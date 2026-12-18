@@ -138,6 +138,88 @@
   .menu-footer { border-top: 1px solid var(--border); margin-top: 4px; padding: 6px 14px 2px; display: flex; gap: 12px; }
   .menu-footer button { font-size: 12px; color: var(--text2); background: none; border: none; cursor: pointer; padding: 4px 0; font-family: inherit; }
   .menu-footer button:hover { color: var(--text); }
+  /* VIEW TOGGLE + BY MODEL */
+  .ph-txt { flex: 1; min-width: 0; }
+  .segs { display: flex; }
+  .seg { height: 32px; padding: 0 12px; border: 1px solid var(--ib); background: var(--white); color: #4A5366; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; margin-left: -1px; white-space: nowrap; }
+  .seg:first-child { margin-left: 0; border-radius: 4px 0 0 4px; }
+  .seg:last-child { border-radius: 0 4px 4px 0; }
+  .seg.solo { border-radius: 4px; }
+  .seg:hover { background: var(--sh); }
+  .seg[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: #fff; position: relative; }
+  .seg:focus-visible, .mb:focus-visible, .cb:focus-visible, .nv:focus-visible { outline: 2px solid rgba(238,49,36,.7); outline-offset: -2px; }
+  #view-toggle[hidden] { display: none; }
+  .mv { display: flex; gap: 14px; align-items: flex-start; }
+  .mv-nav { flex: 0 0 230px; margin: 0; padding: 8px 0; position: sticky; top: 20px; max-height: calc(100vh - 40px); overflow-y: auto; }
+  .mv-nav .nh { padding: 6px 14px 8px; font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--text2); }
+  .nv { display: flex; justify-content: space-between; gap: 8px; width: 100%; padding: 7px 14px; border: 0; border-left: 3px solid transparent; background: none; font: inherit; font-size: 13px; text-align: left; color: var(--text); cursor: pointer; }
+  .nv:hover { background: var(--sh); }
+  .nv[aria-current="true"] { background: #FDF1F0; border-left-color: var(--red); font-weight: 600; }
+  .nv .n { color: var(--text2); font-variant-numeric: tabular-nums; flex-shrink: 0; }
+  .mv-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .mv-head { padding: 14px 18px; display: flex; flex-direction: column; gap: 12px; }
+  .mv-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+  .mv-top h2 { font-size: 17px; font-weight: 600; }
+  .mv-sub { font-size: 12px; color: var(--text2); }
+  .mv-ctrls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end; }
+  .lbl { display: block; font-size: 11px; color: var(--text2); margin-bottom: 3px; }
+  .mv-q { flex: 1 1 260px; }
+  .mv-q input { width: 100%; height: 32px; padding: 0 10px; font: inherit; font-size: 13px; border: 1px solid var(--ib); border-radius: 4px; color: var(--text); outline: none; }
+  .mv-q input:focus, .mv-secsel select:focus { border-color: var(--red); box-shadow: 0 0 0 2px rgba(238,49,36,.1); }
+  .mv-secsel { display: none; width: 100%; }
+  .mv-secsel select { width: 100%; min-width: 0; height: 40px; }
+  .mv-chips { display: none; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+  .chip { flex-shrink: 0; height: 36px; padding: 0 14px; border: 1px solid var(--ib); border-radius: 18px; background: var(--white); font: inherit; font-size: 13px; font-weight: 600; color: #4A5366; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: #fff; }
+  .gw { overflow: auto; max-height: calc(100vh - 300px); min-height: 200px; }
+  .mx { border-collapse: separate; border-spacing: 0; font-size: 13px; table-layout: auto; }
+  .mx th, .mx td { border-bottom: 1px solid #E6E9EF; padding: 0; white-space: nowrap; vertical-align: middle; overflow: visible; }
+  .mx thead th { position: sticky; background: var(--th); z-index: 2; color: #4A5366; }
+  .mx .r1 th { top: 0; height: 26px; padding: 0 10px; text-align: left; font-size: 10px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--text2); }
+  .mx .r2 th { top: 26px; text-transform: none; letter-spacing: 0; padding: 6px 10px; border-bottom: 1px solid var(--border); text-align: right; vertical-align: bottom; font-size: 11px; font-weight: 700; white-space: normal; min-width: 84px; max-width: 132px; line-height: 1.3; }
+  .mx .mc { position: sticky; left: 0; z-index: 1; background: var(--white); border-right: 1px solid var(--border); text-align: left; }
+  .mx thead .mc { z-index: 3; background: var(--th); text-align: left; min-width: 160px; }
+  .mx .gs { border-left: 1px solid var(--border); }
+  .mx td.na { padding: 0 10px; text-align: right; color: var(--textm); }
+  .was { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #7B4BB7; margin-left: 5px; vertical-align: 1px; }
+  .cb { display: flex; align-items: center; justify-content: flex-end; gap: 6px; width: 100%; min-height: 44px; padding: 6px 10px; border: 0; background: none; font: inherit; text-align: right; color: var(--text); cursor: pointer; font-variant-numeric: tabular-nums; }
+  .cb.multi { flex-direction: column; align-items: stretch; justify-content: center; gap: 0; }
+  .cb:hover, .mb:hover { background: #FDF1F0; }
+  .din { display: inline-block; flex-shrink: 0; width: 7px; height: 7px; border-radius: 50%; background: #2E9E5B; }
+  .cb .ln { display: flex; justify-content: flex-end; align-items: center; gap: 8px; line-height: 1.5; }
+  .cb .ln i { font-style: normal; font-size: 10px; color: var(--text2); }
+  .mb { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; width: 100%; min-height: 44px; padding: 6px 14px; border: 0; background: none; font: inherit; text-align: left; cursor: pointer; color: var(--text); }
+  .mb b { font-size: 13px; font-weight: 600; }
+  .mb span { font-size: 11px; color: var(--text2); }
+  .mb span.inb { color: #237A47; font-weight: 600; }
+  .legend { padding: 8px 14px; border-top: 1px solid var(--border); background: var(--sh); font-size: 11px; color: var(--text2); display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 5px; vertical-align: 1px; }
+  .ot { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 12.5px; table-layout: fixed; }
+  .ot th { position: sticky; top: 0; z-index: 1; background: var(--th); text-align: left; padding: 8px 12px; font-size: 10px; letter-spacing: .05em; text-transform: uppercase; color: #4A5366; }
+  .ot td { padding: 7px 12px; border-bottom: 1px solid #E6E9EF; vertical-align: middle; }
+  .ot td.sku { font-family: 'Courier New', monospace; font-weight: 700; color: #1A4E82; overflow-wrap: anywhere; }
+  .ot td.p { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .ot tr.sku-row { cursor: pointer; }
+  .ot tr.sku-row:hover td { background: #FDF1F0; }
+  .ot .add-col { width: 48px; text-align: center; padding: 0; }
+  .mv-empty { padding: 32px; text-align: center; color: var(--text2); }
+  .mv-empty .nv { display: inline-flex; width: auto; border: 1px solid var(--border); border-radius: 4px; margin: 4px; }
+  .pl { width: 100%; }
+  .pl .cb { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 56px; padding: 8px 16px; border-top: 1px solid #E6E9EF; text-align: left; }
+  .pl .cb b { font-weight: 600; } .pl .cb span { font-size: 12px; color: var(--text2); display: block; }
+  @media (max-width: 640px) {
+    body { padding: 12px; }
+    .ph { flex-wrap: wrap; padding: 12px 14px; }
+    .ph-icon { display: none; }
+    .ph-txt { flex-basis: 100%; }
+    .mv-nav { display: none; }
+    .mv-secsel { display: block; }
+    .mv-top h2 { display: none; }
+    .mv-chips { display: flex; }
+    .mv-all-ctl { display: none; }
+    .mv-terms-ctl { flex: 1 1 100%; } .mv-terms-ctl .segs { width: 100%; } .mv-terms-ctl .seg { flex: 1; height: 36px; }
+    .ot .c-desc { display: none; }
+  }
 </style>
 </head>
 <body>
@@ -152,11 +234,38 @@
         <path d="M6 11h8M6 14h5" stroke="white" stroke-width="1.4" stroke-linecap="round"/>
       </svg>
     </div>
-    <div>
+    <div class="ph-txt">
       <h1>Search price list</h1>
-      <div class="sub">Tap a row to see everything about a part number, or <strong>+</strong> to add it to the end of your BOM. Right-click a column header to show or hide columns; drag headers to reorder and their right edge to resize.</div>
+      <div class="sub" id="ph-sub">Tap a row to see everything about a part number, or <strong>+</strong> to add it to the end of your BOM. Right-click a column header to show or hide columns; drag headers to reorder and their right edge to resize.</div>
+    </div>
+    <div class="segs" id="view-toggle" role="group" aria-label="View" hidden>
+      <button type="button" class="seg" id="vt-model" aria-pressed="false" onclick="showView('model')">By model</button>
+      <button type="button" class="seg" id="vt-table" aria-pressed="true" onclick="showView('table')">Table</button>
     </div>
   </div>
+
+  <!-- BY MODEL -->
+  <div id="model-view" hidden>
+    <div class="mv">
+      <nav class="card mv-nav" id="mv-nav" aria-label="Products"></nav>
+      <div class="mv-main">
+        <div class="card mv-head">
+          <label class="mv-secsel"><span class="lbl">Product</span><select id="mv-secsel" onchange="pickSection(this.value)"></select></label>
+          <div class="mv-top"><h2 id="mv-title"></h2><span class="mv-sub" id="mv-sub"></span></div>
+          <div class="mv-ctrls">
+            <label class="mv-q"><span class="lbl">Filter models and offerings</span><input type="search" id="mv-q" placeholder="e.g. 70G 90G IPS" autocomplete="off" oninput="mv.q=this.value;renderModel()"></label>
+            <div class="mv-terms-ctl"><span class="lbl" id="mv-term-lbl">Term</span><div class="segs" id="mv-terms" role="group" aria-label="Term"></div></div>
+            <div class="mv-all-ctl"><span class="lbl">Offerings</span><button type="button" class="seg solo" id="mv-all" onclick="mv.all=!mv.all;saveMv();renderModel()"></button></div>
+          </div>
+          <div class="mv-chips" id="mv-chips" role="group" aria-label="Offering"></div>
+        </div>
+        <div class="card" id="mv-grid"></div>
+        <div class="card" id="mv-other"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="table-view">
 
   <!-- META + CONTROLS CARD -->
   <div class="card">
@@ -196,6 +305,7 @@
         </tbody>
       </table>
     </div>
+  </div>
   </div>
 
 </div>
@@ -274,7 +384,7 @@ async function loadPricing() {
 
 /* ── Helpers ── */
 function esc(s) {
-  return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
 function fmtPrice(v) {
   if (v === '' || v == null) return '<span class="muted">—</span>';
@@ -639,6 +749,280 @@ document.getElementById('results-body').addEventListener('keydown', e => {
   }
 });
 
+/* ── By model: models down the side, offerings across ──
+   The hub (index.html, plGrid) sends the structure: each product's models,
+   and its offerings as columns keyed by the part number with the model taken
+   out, so one offering lines up across models. Prices come from allRows. */
+const TERM_ORDER = ['12','24','36','48','60'];
+const TERM_SHORT = { 12:'1 yr', 24:'2 yr', 36:'3 yr', 48:'4 yr', 60:'5 yr' };
+const TERM_RE = /-(12|24|36|48|60|DD)$/i;
+const GRP_LABEL = { hw:'Hardware', bdl:'Hardware bundles', svc:'Service bundles', sub:'À-la-carte', care:'FortiCare & RMA', other:'Other services' };
+const MV_KEY = 'fabricbom_plgrid';
+const OTHER_MAX = 400;
+let grid = null;
+let hub = { inBom: new Set(), term: 'DD' };
+const mv = Object.assign({ view: 'model', sec: '', all: false, q: '', term: null, col: null }, (() => { try { return JSON.parse(localStorage.getItem(MV_KEY)) || {}; } catch (_) { return {}; } })());
+mv.q = ''; mv.term = null; mv.col = null;
+function saveMv() { try { localStorage.setItem(MV_KEY, JSON.stringify({ view: mv.view, sec: mv.sec, all: mv.all })); } catch (_) {} }
+
+const priceOf = new Map(), descOf = new Map();
+function indexRows() {
+  priceOf.clear(); descOf.clear();
+  for (const r of allRows) {
+    const k = String(r.SKU || '').trim().toUpperCase();
+    if (!k || priceOf.has(k)) continue;
+    const p = parseFloat(String(r.Price ?? '').replace(/[^0-9.]/g, ''));
+    priceOf.set(k, isNaN(p) ? null : p);
+    descOf.set(k, String(r['Description #1'] || '').trim());
+  }
+}
+const withTerm = (k, t) => k.replace(TERM_RE, '-' + t);
+const isDD = k => /-DD$/.test(k);
+const stripYears = d => String(d || '').replace(/\s*\b\d+\s*-?\s*[Yy](?:ea)?rs?\b\.?/g, '').replace(/\s{2,}/g, ' ').trim();
+function termsOf(k) { return isDD(k) ? TERM_ORDER.filter(t => priceOf.has(withTerm(k, t))) : []; }
+// price at a term: a number, null (listed without a price) or undefined (not sold so)
+function priceAt(k, t) { return isDD(k) ? priceOf.get(withTerm(k, t)) : priceOf.get(k); }
+function descFor(k) { if (!isDD(k)) return descOf.get(k) || ''; const t = termsOf(k)[0]; return t ? stripYears(descOf.get(withTerm(k, t))) : ''; }
+const money0 = n => '$' + Math.round(n).toLocaleString('en-US');
+const money2 = n => '$' + Number(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+// A column's name, short enough for a header: the group above already says what kind it is
+function colName(c) {
+  let l = c.label || c.id;
+  l = l.replace(/^Hardware plus\s+/i, '').replace(/^FortiCare Premium and\s+/i, '').replace(/^FortiGuard\s+/i, '').replace(/\s+(Service|Subscription)$/i, '');
+  return l || c.label || c.id;
+}
+
+function curSec() { return grid && (grid.sections.find(s => s.name === mv.sec) || grid.sections[0]); }
+// Each word filters models (a model name), offerings (an offering's name, old
+// name or code) or, failing both, the part numbers outside the grid.
+const _hay = new Map();
+function otherHay(k) { let h = _hay.get(k); if (h == null) _hay.set(k, h = (k + ' ' + descFor(k)).toLowerCase()); return h; }
+const modelHay = m => (m.name + ' ' + (m.hw || '')).toLowerCase();
+const colHay = c => (c.label + ' ' + c.full + ' ' + (c.was || '') + ' ' + c.id + ' ' + GRP_LABEL[c.grp]).toLowerCase();
+function applyFilter(s, q) {
+  const toks = String(q || '').toLowerCase().split(/\s+/).filter(Boolean);
+  const base = mv.all ? s.cols : s.cols.filter(c => c.main);
+  if (!toks.length) return { models: s.models, cols: base, other: s.other, toks };
+  const mT = [], cT = []; let rest = false;
+  for (const t of toks) {
+    if (s.models.some(m => modelHay(m).includes(t))) mT.push(t);
+    else if (s.cols.some(c => colHay(c).includes(t))) cT.push(t);
+    else rest = true;
+  }
+  let models = [], cols = [];
+  if (!rest) {
+    cols = cT.length ? s.cols.filter(c => c.grp === 'hw' || cT.some(t => colHay(c).includes(t))) : base;
+    models = mT.length ? s.models.filter(m => mT.some(t => modelHay(m).includes(t))) : s.models;
+    if (cT.length) models = models.filter(m => cols.some(c => c.grp !== 'hw' && m.cells[c.id]));
+  }
+  const other = s.other.filter(k => toks.every(t => otherHay(k).includes(t)));
+  return { models, cols, other, toks };
+}
+function secTerms(s) {
+  const have = new Set();
+  const look = k => { if (isDD(k)) for (const t of termsOf(k)) have.add(t); };
+  for (const m of s.models) for (const k of Object.values(m.cells)) look(k);
+  s.other.forEach(look);
+  return TERM_ORDER.filter(t => have.has(t));
+}
+const narrow = () => matchMedia('(max-width: 640px)').matches;
+
+function renderNav() {
+  const nav = document.getElementById('mv-nav'), sel = document.getElementById('mv-secsel'), s = curSec();
+  nav.innerHTML = '<div class="nh">Products</div>' + grid.sections.map(x =>
+    `<button type="button" class="nv" data-sec="${esc(x.name)}" aria-current="${x === s}"><span>${esc(x.name)}</span><span class="n">${x.count.toLocaleString()}</span></button>`).join('');
+  sel.innerHTML = grid.sections.map(x => `<option value="${esc(x.name)}"${x === s ? ' selected' : ''}>${esc(x.name)} (${x.count.toLocaleString()})</option>`).join('');
+}
+function pickSection(name) {
+  mv.sec = name; mv.col = null; mv.term = null; saveMv();
+  renderNav(); renderModel();
+  document.getElementById('model-view').scrollIntoView({ block: 'start' });
+}
+document.getElementById('mv-nav').addEventListener('click', e => { const b = e.target.closest('[data-sec]'); if (b) pickSection(b.dataset.sec); });
+
+function renderModel() {
+  if (!grid) return;
+  const s = curSec();
+  const terms = secTerms(s);
+  if (!mv.term || (mv.term !== 'all' && !terms.includes(mv.term))) mv.term = terms.includes(hub.term) ? hub.term : (terms.includes('12') ? '12' : terms[0] || 'all');
+  const f = applyFilter(s, mv.q);
+  document.getElementById('mv-title').textContent = s.name;
+  document.getElementById('mv-sub').textContent = [
+    s.models.length ? `${s.models.length.toLocaleString()} model${s.models.length === 1 ? '' : 's'} · ${s.cols.length} offerings` : '',
+    `${s.count.toLocaleString()} part numbers`,
+    mv.term === 'all' ? 'all terms' : `${TERM_SHORT[mv.term] || ''} prices`
+  ].filter(Boolean).join(' · ');
+  // term buttons
+  const ptw = TERM_SHORT[hub.term] ? `project uses ${TERM_SHORT[hub.term].replace(' yr', '-year')}` : hub.term === 'DD' ? 'project is co-term' : '';
+  document.getElementById('mv-term-lbl').textContent = 'Term' + (ptw ? ` (${ptw})` : '');
+  const opts = terms.length > 1 ? [...terms, 'all'] : terms;
+  document.getElementById('mv-terms').innerHTML = opts.map(t =>
+    `<button type="button" class="seg" data-term="${t}" aria-pressed="${mv.term === t}">${t === 'all' ? 'All terms' : TERM_SHORT[t]}</button>`).join('');
+  document.querySelector('.mv-terms-ctl').style.display = opts.length ? '' : 'none';
+  const more = s.cols.length - s.cols.filter(c => c.main).length;
+  const allBtn = document.getElementById('mv-all');
+  allBtn.textContent = mv.all ? 'Main offerings only' : `All ${s.cols.length} offerings`;
+  allBtn.parentElement.style.display = more > 0 ? '' : 'none';
+  if (narrow()) renderPhone(s, f); else renderGridTable(s, f);
+  renderOther(s, f);
+}
+document.getElementById('mv-terms').addEventListener('click', e => { const b = e.target.closest('[data-term]'); if (b) { mv.term = b.dataset.term; renderModel(); } });
+
+function cellHtml(k, gs) {
+  const td = gs ? ' class="gs"' : '';
+  if (!k) return `<td${td}><div class="na" title="Not sold for this model" style="padding:0 10px;text-align:right;color:var(--textm)">—</div></td>`;
+  const inb = hub.inBom.has(k) ? '<i class="din" title="In your BOM"></i>' : '';
+  if (mv.term === 'all' && isDD(k)) {
+    const ts = termsOf(k);
+    if (!ts.length) return `<td${td}><div style="padding:0 10px;text-align:right;color:var(--textm)">—</div></td>`;
+    return `<td${td}><button type="button" class="cb multi" data-k="${esc(k)}" aria-label="${esc(k)}${inb ? ', in your BOM' : ''}">` +
+      ts.map((t, i) => { const p = priceAt(k, t); return `<span class="ln">${i ? '' : inb}<i>${TERM_SHORT[t]}</i><span>${p == null ? '—' : money0(p)}</span></span>`; }).join('') + `</button></td>`;
+  }
+  const p = mv.term === 'all' ? priceAt(k, '') : priceAt(k, mv.term);
+  if (p === undefined) {
+    const ts = termsOf(k).map(t => TERM_SHORT[t]).join(', ');
+    return `<td${td}><div style="padding:0 10px;text-align:right;color:var(--textm)" title="${esc(ts ? 'Sold as ' + ts : 'Not in the price list')}">—</div></td>`;
+  }
+  return `<td${td}><button type="button" class="cb" data-k="${esc(k)}" title="${p == null ? '' : esc(money2(p))}" aria-label="${esc(k)}${p == null ? '' : ', ' + esc(money2(p))}${inb ? ', in your BOM' : ''}">${inb}${p == null ? 'No price' : money0(p)}</button></td>`;
+}
+function renderGridTable(s, f) {
+  const box = document.getElementById('mv-grid');
+  box.hidden = !s.models.length;
+  if (!s.models.length) { box.innerHTML = ''; return; }
+  if (!f.models.length || !f.cols.length) { box.innerHTML = noMatchHtml(s, f); return; }
+  const runs = [];
+  f.cols.forEach((c, j) => { const r = runs[runs.length - 1]; if (r && r.grp === c.grp) r.n++; else runs.push({ grp: c.grp, n: 1, j }); });
+  const starts = new Set(runs.map(r => r.j));
+  let h = '<div class="gw"><table class="mx"><thead><tr class="r1"><th class="mc" scope="col"></th>' +
+    runs.map(r => `<th scope="colgroup" colspan="${r.n}" class="gs">${esc(GRP_LABEL[r.grp] || r.grp)}</th>`).join('') + '</tr>' +
+    '<tr class="r2"><th class="mc" scope="col">Model</th>' +
+    f.cols.map((c, j) => `<th scope="col"${starts.has(j) ? ' class="gs"' : ''} title="${esc((c.full || c.label) + (c.was ? '\nPreviously called: ' + c.was : ''))}">${esc(colName(c))}${c.was ? '<span class="was" aria-label="renamed"></span>' : ''}</th>`).join('') +
+    '</tr></thead><tbody>';
+  for (const m of f.models) {
+    const n = Object.values(m.cells).filter(k => hub.inBom.has(k)).length;
+    h += `<tr><th class="mc" scope="row"><button type="button" class="mb" data-m="${esc(m.name)}" title="Everything sold with ${esc(m.name)}"><b>${esc(m.name)}</b>${n ? `<span class="inb">${n} in BOM</span>` : ''}</button></th>` +
+      f.cols.map((c, j) => cellHtml(m.cells[c.id], starts.has(j))).join('') + '</tr>';
+  }
+  h += '</tbody></table></div><div class="legend">' +
+    '<span><span class="dot" style="background:#2E9E5B"></span>In your BOM</span>' +
+    '<span>— not sold for that model</span>' +
+    (f.cols.some(c => c.was) ? `<span><span class="dot" style="background:#7B4BB7"></span>Renamed since ${esc(grid.prevList || 'the last list')} (hover for the old name)</span>` : '') +
+    '<span>Tap a price for its part numbers, or a model for everything sold with it.</span></div>';
+  box.innerHTML = h;
+}
+// Phone: one offering at a time, as a list of models
+function renderPhone(s, f) {
+  const box = document.getElementById('mv-grid'), chips = document.getElementById('mv-chips');
+  box.hidden = !s.models.length;
+  chips.innerHTML = '';
+  if (!s.models.length) { box.innerHTML = ''; return; }
+  if (!f.models.length || !f.cols.length) { box.innerHTML = noMatchHtml(s, f); return; }
+  if (!f.cols.some(c => c.id === mv.col)) mv.col = (f.cols.find(c => c.grp === 'bdl') || f.cols[0]).id;
+  chips.innerHTML = f.cols.map(c => `<button type="button" class="chip" data-col="${esc(c.id)}" aria-pressed="${c.id === mv.col}">${esc(colName(c))}</button>`).join('');
+  const c = f.cols.find(x => x.id === mv.col);
+  const rows = f.models.filter(m => m.cells[c.id]);
+  box.innerHTML = `<div class="ch"><h2>${esc(colName(c))}</h2><span class="mv-sub" style="margin-left:auto">${rows.length} model${rows.length === 1 ? '' : 's'}</span></div><div class="pl">` +
+    rows.map(m => {
+      const k = m.cells[c.id], ts = termsOf(k);
+      const p = mv.term === 'all' ? null : priceAt(k, mv.term);
+      const txt = mv.term === 'all' && ts.length ? ts.map(t => `${TERM_SHORT[t]} ${priceAt(k, t) == null ? '—' : money0(priceAt(k, t))}`).join(' · ')
+        : p == null ? (isDD(k) || p === undefined ? '—' : 'No price') : money2(p);
+      const din = hub.inBom.has(k) ? '<i class="din" title="In your BOM"></i> ' : '';
+      return `<button type="button" class="cb" data-k="${esc(k)}"><span><b>${din}${esc(m.name)}</b><span>${esc(k)}</span></span><b>${esc(txt)}</b></button>`;
+    }).join('') + '</div>';
+}
+document.getElementById('mv-chips').addEventListener('click', e => { const b = e.target.closest('[data-col]'); if (b) { mv.col = b.dataset.col; renderModel(); } });
+function noMatchHtml(s, f) {
+  const other = grid.sections.filter(x => x !== s && (() => { const r = applyFilter(x, mv.q); return r.models.length && r.cols.length || r.other.length; })());
+  return `<div class="mv-empty">Nothing in ${esc(s.name)}${f.other.length ? '’s grid' : ''} matches “${esc(mv.q)}”.` +
+    (other.length ? `<div style="margin-top:10px">Found in: ${other.slice(0, 8).map(x => `<button type="button" class="nv" data-sec="${esc(x.name)}">${esc(x.name)}</button>`).join('')}</div>` : '') + '</div>';
+}
+// Part numbers that belong to no model: a plain list, term versions together
+function renderOther(s, f) {
+  const box = document.getElementById('mv-other');
+  if (!f.other.length) { box.hidden = true; box.innerHTML = ''; if (!s.models.length && f.toks.length) { box.hidden = false; box.innerHTML = noMatchHtml(s, f); } return; }
+  box.hidden = false;
+  const rows = f.other.slice(0, OTHER_MAX);
+  const head = s.models.length ? 'Other part numbers' : 'Part numbers';
+  const price = k => {
+    if (!isDD(k)) { const p = priceOf.get(k); return p == null ? '—' : money2(p); }
+    if (mv.term === 'all') return termsOf(k).map(t => `<span style="display:block"><span style="font-size:10px;color:var(--text2);font-weight:400">${TERM_SHORT[t]}</span> ${priceAt(k, t) == null ? '—' : money2(priceAt(k, t))}</span>`).join('');
+    const p = priceAt(k, mv.term);
+    return p === undefined ? `<span style="color:var(--textm);font-weight:400" title="${esc('Sold as ' + termsOf(k).map(t => TERM_SHORT[t]).join(', '))}">—</span>` : p == null ? '—' : money2(p);
+  };
+  box.innerHTML = `<div class="ch"><h2>${head}</h2><span class="mv-sub" style="margin-left:auto">${f.other.length.toLocaleString()}${s.models.length ? ' not tied to one model' : ''}</span></div>` +
+    `<div style="overflow:auto;max-height:${s.models.length ? '420px' : 'calc(100vh - 300px)'}"><table class="ot"><thead><tr>` +
+    (EMBEDDED ? '<th class="add-col" scope="col"><span class="sr-only">Add</span></th>' : '') +
+    '<th scope="col" style="width:30%">Part number</th><th scope="col" class="c-desc">Description</th><th scope="col" style="width:18%;text-align:right">Price</th></tr></thead><tbody>' +
+    rows.map(k => `<tr class="sku-row" tabindex="0" data-k="${esc(k)}">` +
+      (EMBEDDED ? `<td class="add-col"><button type="button" class="add-btn" aria-label="Add ${esc(k)} to the BOM" title="Add to the end of the BOM">+</button></td>` : '') +
+      `<td class="sku">${esc(k)}${hub.inBom.has(k) ? ' <span class="dot" style="background:#2E9E5B;margin:0 0 0 4px" title="In your BOM"></span>' : ''}</td><td class="c-desc">${esc(descFor(k))}</td><td class="p">${price(k)}</td></tr>`).join('') +
+    '</tbody></table></div>' +
+    (f.other.length > OTHER_MAX ? `<div class="page-note">Showing the first ${OTHER_MAX} of ${f.other.length.toLocaleString()}. Filter to narrow them down.</div>` : '');
+}
+
+// Opening a price: the card follows the project term when the grid shows that term
+function openKey(k, goesWith) {
+  if (!EMBEDDED || !k) return;
+  if (!isDD(k) || goesWith || mv.term === 'all' || mv.term === hub.term) toHub({ type: 'FABRICBOM_SKU_CARD', sku: k, exact: !isDD(k), goesWith: !!goesWith });
+  else toHub({ type: 'FABRICBOM_SKU_CARD', sku: withTerm(k, mv.term), exact: true });
+}
+document.getElementById('model-view').addEventListener('click', e => {
+  const sec = e.target.closest('.mv-empty [data-sec]');
+  if (sec) { document.getElementById('mv-q').value = mv.q; pickSection(sec.dataset.sec); return; }
+  const add = e.target.closest('.add-btn');
+  if (add) {
+    const k = add.closest('[data-k]').dataset.k;
+    toHub({ type: 'FABRICBOM_QUICK_ADD', sku: k, qty: 1 });
+    add.classList.add('done'); add.textContent = '✓';
+    clearTimeout(add._t); add._t = setTimeout(() => { add.classList.remove('done'); add.textContent = '+'; }, 1200);
+    return;
+  }
+  const mb = e.target.closest('[data-m]');
+  if (mb) { const m = curSec().models.find(x => x.name === mb.dataset.m); if (m) openKey(m.hw || Object.values(m.cells)[0], true); return; }
+  const k = e.target.closest('[data-k]');
+  if (k && !String(window.getSelection() || '').length) openKey(k.dataset.k, false);
+});
+document.getElementById('mv-other').addEventListener('keydown', e => {
+  const tr = e.target.closest && e.target.closest('tr.sku-row');
+  if (tr && e.target === tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openKey(tr.dataset.k, false); }
+});
+let _wasNarrow = narrow();
+addEventListener('resize', () => { if (narrow() !== _wasNarrow) { _wasNarrow = narrow(); if (mv.view === 'model') renderModel(); } });
+
+function showView(v) {
+  if (v === 'model' && !grid) v = 'table';
+  mv.view = v; saveMv();
+  document.getElementById('model-view').hidden = v !== 'model';
+  document.getElementById('table-view').hidden = v !== 'table';
+  document.getElementById('vt-model').setAttribute('aria-pressed', v === 'model');
+  document.getElementById('vt-table').setAttribute('aria-pressed', v === 'table');
+  document.getElementById('ph-sub').innerHTML = v === 'model'
+    ? (narrow() ? 'Pick an offering to see its price for every model. Tap a model for its part numbers and <strong>Add to BOM</strong>.'
+      : 'Each product’s models down the side and its offerings across the top. Tap a price for its part numbers and <strong>Add to BOM</strong>, or a model for everything sold with it.')
+    : 'Tap a row to see everything about a part number, or <strong>+</strong> to add it to the end of your BOM. Right-click a column header to show or hide columns; drag headers to reorder and their right edge to resize.';
+  if (v === 'model') { renderNav(); renderModel(); } else redraw();
+}
+function setHub(d) {
+  if (Array.isArray(d.inBom)) hub.inBom = new Set(d.inBom);
+  if (d.term) hub.term = String(d.term);
+}
+window.addEventListener('message', e => {
+  if (!EMBEDDED || e.source !== window.parent || !e.data) return;
+  if (e.data.type === 'FABRICBOM_PL_GRID') {
+    setHub(e.data);
+    const g = e.data.grid;
+    grid = g && Array.isArray(g.sections) && g.sections.some(s => s.models.length) ? g : null;
+    if (!grid) return;
+    document.getElementById('view-toggle').hidden = false;
+    const q = new URLSearchParams(location.search).get('q');
+    showView(q ? 'table' : mv.view === 'table' ? 'table' : 'model');
+  } else if (e.data.type === 'FABRICBOM_PL_BOM') {
+    setHub(e.data);
+    if (grid && mv.view === 'model') renderModel();
+  }
+});
+
 /* ── Init ── */
 async function init() {
   try {
@@ -673,6 +1057,9 @@ async function init() {
     if (q) { document.getElementById('search-input').value = q; compileQuery(q); }
     redraw();
     if (q) onSearch();
+    // The By model view needs the hub's model families
+    indexRows();
+    toHub({ type: 'FABRICBOM_PL_GRID_REQ' });
   } catch (err) {
     document.getElementById('results-body').innerHTML =
       `<tr><td class="empty-state">Error reading IndexedDB: ${esc(err.message)}</td></tr>`;

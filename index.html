@@ -198,6 +198,7 @@
   .skc-from b{font-weight:700;}
   .skc-d1{margin:0;font-size:14px;line-height:1.45;color:#2A2F3A;}
   .skc-d2{margin:6px 0 0;font-size:13px;line-height:1.45;color:#6B7589;}
+  .skc-was{margin:8px 0 0;padding:7px 10px;border-radius:6px;background:#F6F1FC;color:#4A3A63;font-size:12.5px;line-height:1.45;}
   .skc-lbl{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8A93A8;margin-bottom:6px;}
   .skc-terms{margin-top:16px;}
   .skc-tr{display:grid;grid-template-columns:62px 1fr auto;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;font-size:13px;}
@@ -2100,6 +2101,7 @@ function saveCart() {
     }
     _undoBaseline = cur;
     localStorage.setItem('fortibom_cart', JSON.stringify({ cart, seq, collapsed }));
+    _plgNotify();
   } catch(e) {
     toast('Could not save cart — browser storage may be full.');
   }
@@ -2932,7 +2934,8 @@ window.addEventListener('message', e => {
   if (e.data.type === 'FORTIBOM_CLOSE') { closeSkuModal(); return; }
   if (e.data.type === 'FABRICBOM_SKU_HEIGHT') { sizeSkuBox(e.data.height); return; }
   if (e.data.type === 'FABRICBOM_QUICK_ADD') { quickAddSku(e.data.sku, e.data.qty || 1); return; }
-  if (e.data.type === 'FABRICBOM_SKU_CARD') { openSkuCard(e.data.sku, { exact: true }); return; }
+  if (e.data.type === 'FABRICBOM_SKU_CARD') { openSkuCard(e.data.sku, { exact: e.data.exact !== false, goesWith: !!e.data.goesWith }); return; }
+  if (e.data.type === 'FABRICBOM_PL_GRID_REQ') { if (e.source) plGridReply(e.source); return; }
   if (e.data.type !== 'FORTIBOM_ADD' && e.data.type !== 'FABRICBOM_ADD') return;
   const { product, label, rows, meta } = e.data;
   if (_skuEditId !== null) {
@@ -4729,6 +4732,148 @@ function famCardHtml(sku) {
     `</details>`;
 }
 
+// ── PRICE LIST BY MODEL (Search price list's grid) ───────────────────────────
+// The price list as models × offerings, for products/asku.html. Each model is a
+// family from famIndex(). An offering is a part number with the model taken out
+// (FC-10-FG30G-950-02-DD → FC-10-·-950-02-DD, FG-30G-BDL-950-DD → BDL-950-DD),
+// so one offering lines up across every model and keeps its column when
+// Fortinet renames it. Only the structure goes to the page: it reads the
+// prices from the price list itself.
+const PLG_FGHW = 'FortiGate & FortiWiFi Hardware';
+let _plGrid = null;
+// The left-hand product a family group belongs to; FortiGate hardware comes in
+// one family group per model, so it's gathered into one.
+function _plgSection(fam, model) {
+  if (model && /^Forti(Gate|WiFi)-/i.test(model)) return PLG_FGHW;
+  const f = String(fam || '').trim();
+  if (/^(FG|FWF)-?\d/i.test(f) || /^FortiWiFi$/i.test(f)) return PLG_FGHW;
+  return f || 'Other';
+}
+// A part number's row in the list in use (a -DD one: its first term version).
+function _plgHit(k) {
+  if (!_plBySku) return null;
+  if (!/-DD$/.test(k)) return _plBySku.get(k) || null;
+  for (const t of TERM_ORDER) { const h = _plBySku.get(_withTerm(k, t)); if (h) return h; }
+  return null;
+}
+function _plgSkuCount(k) { const vs = /-DD$/.test(k) && _termIdx ? _termIdx.get(k) : null; return vs ? vs.size : 1; }
+// The column a family's part number goes in.
+function _plgColId(f, k) {
+  if (f.hw.includes(k)) { const r = /-([A-Z])$/.exec(k); return r && f.hw.length > 1 ? 'HW-' + r[1] : 'HW'; }
+  const b = k.indexOf('-BDL-');
+  if (b > 0) return k.slice(b + 1);
+  const m = FAM_SVC_RE.exec(k);
+  return m ? k.replace(new RegExp('^(' + _famEsc(m[1]) + '-\\d{1,3}-)' + _famEsc(m[2]) + '-'), '$1·-') : null;
+}
+// A description as an offering: without the model's name or the years.
+function _plgLabel(f, desc) {
+  let d = _stripYears(desc || '');
+  if (_famNorm(d).startsWith(_famNorm(f.name))) d = d.slice(f.name.length).replace(/^[\s:,–-]+/, '');
+  const i = d.indexOf(' (');
+  return { short: (i > 3 ? d.slice(0, i) : d).trim(), full: d.trim() };
+}
+const _plgSame = (a, b) => _famNorm(_stripYears(a)) === _famNorm(_stripYears(b));
+const _plgTop = m => { let best = '', n = -1; for (const [k, c] of m) if (c > n) { best = k; n = c; } return best; };
+async function plGrid() {
+  if (!(await loadPriceIndex())) return null;
+  const F = famIndex();
+  if (!F) return null;
+  const lists = plSorted(), top = _plIdx ? lists.findIndex(m => m.id === _plIdx.inUse) : -1;
+  const prev = top > 0 ? lists[top - 1] : null;
+  const sig = _plSig + '|' + (prev ? prev.id : '');
+  if (_plGrid && _plGrid.sig === sig) return _plGrid.data;
+  const snap = prev ? await getPlSnap(prev.id).catch(() => null) : null;
+  const prevDesc = sku => { const j = snap ? _plFind(snap, sku) : -1; return j < 0 ? '' : snap.descs[j] || ''; };
+  const secs = new Map();
+  const sec = name => { let s = secs.get(name); if (!s) secs.set(name, s = { name, count: 0, cols: new Map(), models: [], other: [] }); return s; };
+  for (const f of F.byName.values()) {
+    const keys = [...f.hw, ...f.bdl, ...f.svc];
+    if (!keys.length) continue;
+    const fams = new Map();
+    for (const k of keys) { const h = _plgHit(k), g = h && h.row && String(h.row['Product Family Group'] || '').trim(); if (g) fams.set(g, (fams.get(g) || 0) + 1); }
+    const s = sec(_plgSection(_plgTop(fams), f.hw.length ? f.name : ''));
+    const model = { name: f.name, hw: f.hw[0] || null, cells: {} };
+    for (const k of keys) {
+      s.count += _plgSkuCount(k);
+      const id = _plgColId(f, k);
+      if (!id || model.cells[id]) { s.other.push(k); continue; }
+      model.cells[id] = k;
+      let c = s.cols.get(id);
+      if (!c) s.cols.set(id, c = { id, n: 0, shorts: new Map(), fulls: new Map(), grp: new Map(), was: '', price: 0 });
+      c.n++;
+      const lab = id.startsWith('HW') ? { short: 'Hardware' + (id.length > 2 ? ' ' + id.slice(2) : ''), full: '' } : _plgLabel(f, F.keys.get(k));
+      c.shorts.set(lab.short, (c.shorts.get(lab.short) || 0) + 1);
+      if (lab.full) c.fulls.set(lab.full, (c.fulls.get(lab.full) || 0) + 1);
+      const h = _plgHit(k);
+      let g = id.startsWith('HW') ? 'hw' : f.bdl.includes(k) ? 'bdl' : _famSection(k, lab);
+      // Service bundles (FortiCare included) apart from à-la-carte services: the
+      // list's Identifier says Bundle, or failing that the description names FortiCare
+      if (g === 'sub' && (/bundle/i.test(String((h && h.row && h.row.Identifier) || '')) || /\bFortiCare\b/i.test(lab.full))) g = 'svc';
+      c.grp.set(g, (c.grp.get(g) || 0) + 1);
+      if (h) { const p = Number(String(h.price ?? '').replace(/[^0-9.]/g, '')); if (!isNaN(p)) c.price = Math.max(c.price, p); }
+      if (snap && !c.was && h) {
+        const termSku = /-DD$/.test(k) ? TERM_ORDER.map(t => _withTerm(k, t)).find(x => _plBySku.has(x)) : k;
+        const old = termSku && prevDesc(termSku);
+        if (old && !_plgSame(old, h.desc)) { const ol = _plgLabel(f, old); if (ol.full && !_plgSame(ol.full, lab.full)) c.was = ol.full; }
+      }
+    }
+    s.models.push(model);
+  }
+  // part numbers that belong to no model
+  for (const k of F.keys.keys()) {
+    if (F.of.has(k)) continue;
+    const h = _plgHit(k);
+    const s = sec(_plgSection(h && h.row && h.row['Product Family Group'], ''));
+    s.count += _plgSkuCount(k);
+    s.other.push(k);
+  }
+  const GRP = ['hw', 'bdl', 'svc', 'sub', 'care', 'other'];
+  const nat = (a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' });
+  const sections = [...secs.values()].map(s => {
+    const cols = [...s.cols.values()].map(c => ({ id: c.id, label: _plgTop(c.shorts), full: _plgTop(c.fulls), grp: _plgTop(c.grp), n: c.n, was: c.was, price: c.price }));
+    cols.sort((a, b) => GRP.indexOf(a.grp) - GRP.indexOf(b.grp) || (a.grp === 'hw' ? a.id.localeCompare(b.id) : 0) || b.n - a.n || b.price - a.price);
+    // The main offerings: hardware and bundles, then the ones most models are sold with
+    const many = Math.max(2, Math.ceil(s.models.length * 0.4));
+    let room = 14;
+    for (const c of cols) { c.main = room > 0 && (c.grp === 'hw' || c.grp === 'bdl' || c.grp === 'svc' || c.n >= many || s.models.length < 3); if (c.main) room--; delete c.price; }
+    if (!cols.some(c => c.main)) cols.slice(0, 8).forEach(c => { c.main = true; });
+    s.models.sort((a, b) => nat(a.name, b.name));
+    s.other.sort(nat);
+    return { name: s.name, count: s.count, cols, models: s.models, other: s.other };
+  }).sort((a, b) => (b.name === PLG_FGHW) - (a.name === PLG_FGHW) || (a.name === 'Other') - (b.name === 'Other') || nat(a.name, b.name));
+  const data = { sig, sections, prevList: prev ? plList(prev) : '' };
+  _plGrid = { sig, data };
+  return data;
+}
+// What the BOM holds, as the grid's keys (term versions as -DD), and the project term.
+function _plgState() {
+  const inBom = new Set();
+  for (const e of cart) for (const r of (!e._type && e.rows) || []) if (r.section === undefined && r.sku) inBom.add(_termKey(r.sku));
+  return { inBom: [...inBom], term: getCurrentTerm() };
+}
+async function plGridReply(win) {
+  let grid = null;
+  try { grid = await plGrid(); } catch (e) { console.warn('Price list grid', e); }
+  win.postMessage({ type: 'FABRICBOM_PL_GRID', grid, ..._plgState() }, '*');
+}
+// Keep an open Search price list in step with the BOM
+function _plgNotify() {
+  const f = document.getElementById('pf');
+  if (!f || f.style.display === 'none' || !/asku\.html/.test(f.getAttribute('src') || '') || !f.contentWindow) return;
+  try { f.contentWindow.postMessage({ type: 'FABRICBOM_PL_BOM', ..._plgState() }, '*'); } catch (_) {}
+}
+// The wording a part number had in the list before the one in use, when it changed.
+async function plPrevDesc(sku) {
+  if (!_plIdx || !_plBySku) return null;
+  const lists = plSorted(), i = lists.findIndex(m => m.id === _plIdx.inUse);
+  if (i < 1) return null;
+  const snap = await getPlSnap(lists[i - 1].id).catch(() => null);
+  const S = String(sku || '').trim().toUpperCase(), j = snap ? _plFind(snap, S) : -1;
+  const now = (_plBySku.get(S) || {}).desc;
+  if (j < 0 || !snap.descs[j] || !now || _plgSame(snap.descs[j], now)) return null;
+  return { was: snap.descs[j], list: lists[i - 1] };
+}
+
 // ── PART NUMBER CARD ─────────────────────────────────────────────────────────
 // Everything the price list says about one part number, with Add to BOM.
 // Opened from the sidebar search (one card per part number, term versions
@@ -4756,7 +4901,7 @@ function openSkuCard(rawSku, opts) {
   const wasOpen = !document.getElementById('skc').hidden;
   const ret = wasOpen && _skc ? _skc.ret : document.activeElement;
   if (!wasOpen) {
-    _famOpen = false;   // "Goes with" stays open only while moving between its part numbers
+    _famOpen = !!(opts && opts.goesWith);   // "Goes with" stays open only while moving between its part numbers
     _skcFrom = (opts && opts.from) || null;   // the BOM line it was opened from: adds go under it
   }
   _skc = { sku: addSku };
@@ -4771,6 +4916,7 @@ function openSkuCard(rawSku, opts) {
       ? `In this BOM <b>×${h(from.qty.toLocaleString())}</b> · ${h(from.group)}`
       : `Adds go under <b>${h(from.shown)}</b> · ${h(from.group)}`}</span></p>` : '') +
     `<p class="skc-d1">${h(desc1 || '')}</p>` + (desc2 ? `<p class="skc-d2">${h(desc2)}</p>` : '') +
+    `<p class="skc-was" id="skc-was" hidden></p>` +
     `<button type="button" class="skc-tick" id="skc-tick" hidden onclick="skcShowHistory()"></button>`;
   if (multi) {
     html += `<div class="skc-terms"><div class="skc-lbl">List price by term</div>` + versions.map(t => {
@@ -4797,6 +4943,14 @@ function openSkuCard(rawSku, opts) {
   // Price history follows the highlighted row (the project's term, or this exact part number)
   const chartSku = exact || !multi ? sku : detailSku;
   if (hist) hxInit(multi ? versions.map(t => _withTerm(sku, t)) : [sku], chartSku);
+  // Renamed since the list before? Say what it was called.
+  if (hist) plPrevDesc(chartSku).then(w => {
+    const el = document.getElementById('skc-was');
+    if (!w || !el || !_skc || _skc.sku !== addSku) return;
+    el.innerHTML = `<b>Previously called:</b> ${h(multi && !exact ? _stripYears(w.was) : w.was)}`;
+    el.title = `Its description in ${plList(w.list)}`;
+    el.hidden = false;
+  }).catch(() => {});
   // from a BOM line, another part number starts at that line's quantity (one per device)
   document.getElementById('skc-qty').value = from && !from.self ? from.qty : 1;
   document.getElementById('skc-add').disabled = isReadOnly();
