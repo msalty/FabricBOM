@@ -1,255 +1,366 @@
+<!DOCTYPE html>
 <!--
   FabricBOM Build Report
   Product: FortiClient
+  Spec: fabricbom-bomgen-spec-v2.0.2
   Source ordering guide: FC-OG-R27-20260429
-  Price list verified against: 2026Q3-NULL-PRICE-LIST.csv
-  Generated: 2026-09-15
-  Spec: fabricbom-bomgen-spec-v1.2.1
-
-  Price-list schema note: Q3 file has columns Identifier, Product Family Group, Product, Product Type, Item, SKU, Category.
-  'Item' used as Description #1 (leading term phrase '1 Year' removed); term derived from SKU suffix.
-  No Comments column -> EOL/EOS/replacement flags could not be checked.
-  All SKUs below also have -24/-48 variants; emitted as -DD (shell substitutes -12/-36/-60).
+  Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
+  Generated: 2026-12-27
 
   SKU Reconciliation:
-  ✓  exact            FC1-10-EMS05-428-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC1-10-EMS05-429-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC1-10-EMS05-485-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC1-10-EMS05-537-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC1-10-EMS05-538-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC1-10-EMS05-539-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC1-10-EMS04-428-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC1-10-EMS04-429-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ⚠  price-list-only  FC1-10-EMS04-537-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)  [not in OG forensics table; included per user 2026-09-15]
-  ⚠  price-list-only  FC1-10-EMS04-538-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)  [not in OG forensics table; included per user 2026-09-15]
-  ✓  exact            FC2-10-EMS05-428-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC2-10-EMS05-429-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC2-10-EMS05-485-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC2-10-EMS05-537-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC2-10-EMS05-538-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC2-10-EMS05-539-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC2-10-EMS04-428-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC2-10-EMS04-429-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ⚠  price-list-only  FC2-10-EMS04-537-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)  [not in OG forensics table; included per user 2026-09-15]
-  ⚠  price-list-only  FC2-10-EMS04-538-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)  [not in OG forensics table; included per user 2026-09-15]
-  ✓  exact            FC3-10-EMS05-428-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC3-10-EMS05-429-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC3-10-EMS05-485-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC3-10-EMS05-537-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC3-10-EMS05-538-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC3-10-EMS05-539-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC3-10-EMS04-428-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC3-10-EMS04-429-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ⚠  price-list-only  FC3-10-EMS04-537-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)  [not in OG forensics table; included per user 2026-09-15]
-  ⚠  price-list-only  FC3-10-EMS04-538-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)  [not in OG forensics table; included per user 2026-09-15]
-  ✓  exact            FC4-10-EMS05-428-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC4-10-EMS05-429-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC4-10-EMS05-485-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC4-10-EMS05-537-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC4-10-EMS05-538-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC4-10-EMS05-539-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC4-10-EMS04-428-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ✓  exact            FC4-10-EMS04-429-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)
-  ⚠  price-list-only  FC4-10-EMS04-537-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)  [not in OG forensics table; included per user 2026-09-15]
-  ⚠  price-list-only  FC4-10-EMS04-538-01-DD       (multi-term: -12, -24, -36, -48, -60; family FortiClient)  [not in OG forensics table; included per user 2026-09-15]
-  ✓  exact            FC1-10-FCBPS-310-02-DD       (multi-term: -12, -36, -60; family FortiClient)
-  ✓  exact            FC2-10-FCBPS-310-02-DD       (multi-term: -12, -36, -60; family FortiClient)
-  ✓  exact            FC5-10-FCBPS-310-02-DD       (multi-term: -12, -36, -60; family FortiClient)
-  ✓  exact            FC1-10-FCTST-1284-02-DD      (multi-term: -12, -36, -60; family FortiIdentity Cloud)
-  ✗  unresolved       FC1Z-15-EMS05-428-02-00      (co-term renewal SKU; not in price list; NOT emitted)
-  ✗  unresolved       FC2Z-15-EMS05-428-02-00      (co-term renewal SKU; not in price list; NOT emitted)
-  ✗  unresolved       FC1Z-15-EMS05-429-02-00      (co-term upgrade SKU; not in price list; NOT emitted)
-  ✗  unresolved       FC2Z-15-EMS05-429-02-00      (co-term upgrade SKU; not in price list; NOT emitted)
-  Single-term SKUs: none.
+  ✓  exact                           FC1-10-EMS04-428-01-DD
+  ✓  exact                           FC1-10-EMS04-429-01-DD
+  ✓  exact                           FC1-10-EMS04-537-01-DD
+  ✓  exact                           FC1-10-EMS04-538-01-DD
+  ✓  exact                           FC1-10-EMS05-428-01-DD
+  ✓  exact                           FC1-10-EMS05-429-01-DD
+  ✓  exact                           FC1-10-EMS05-485-01-DD
+  ✓  exact                           FC1-10-EMS05-537-01-DD
+  ✓  exact                           FC1-10-EMS05-538-01-DD
+  ✓  exact                           FC1-10-EMS05-539-01-DD
+  ✓  exact                           FC1-10-FCBPS-310-02-DD
+  ✓  exact                           FC1-10-FCTST-1284-02-DD
+  ✓  exact                           FC2-10-EMS04-428-01-DD
+  ✓  exact                           FC2-10-EMS04-429-01-DD
+  ✓  exact                           FC2-10-EMS04-537-01-DD
+  ✓  exact                           FC2-10-EMS04-538-01-DD
+  ✓  exact                           FC2-10-EMS05-428-01-DD
+  ✓  exact                           FC2-10-EMS05-429-01-DD
+  ✓  exact                           FC2-10-EMS05-485-01-DD
+  ✓  exact                           FC2-10-EMS05-537-01-DD
+  ✓  exact                           FC2-10-EMS05-538-01-DD
+  ✓  exact                           FC2-10-EMS05-539-01-DD
+  ✓  exact                           FC2-10-FCBPS-310-02-DD
+  ✓  exact                           FC3-10-EMS04-428-01-DD
+  ✓  exact                           FC3-10-EMS04-429-01-DD
+  ✓  exact                           FC3-10-EMS04-537-01-DD
+  ✓  exact                           FC3-10-EMS04-538-01-DD
+  ✓  exact                           FC3-10-EMS05-428-01-DD
+  ✓  exact                           FC3-10-EMS05-429-01-DD
+  ✓  exact                           FC3-10-EMS05-485-01-DD
+  ✓  exact                           FC3-10-EMS05-537-01-DD
+  ✓  exact                           FC3-10-EMS05-538-01-DD
+  ✓  exact                           FC3-10-EMS05-539-01-DD
+  ✓  exact                           FC4-10-EMS04-428-01-DD
+  ✓  exact                           FC4-10-EMS04-429-01-DD
+  ✓  exact                           FC4-10-EMS04-537-01-DD
+  ✓  exact                           FC4-10-EMS04-538-01-DD
+  ✓  exact                           FC4-10-EMS05-428-01-DD
+  ✓  exact                           FC4-10-EMS05-429-01-DD
+  ✓  exact                           FC4-10-EMS05-485-01-DD
+  ✓  exact                           FC4-10-EMS05-537-01-DD
+  ✓  exact                           FC4-10-EMS05-538-01-DD
+  ✓  exact                           FC4-10-EMS05-539-01-DD
+  ✓  exact                           FC5-10-FCBPS-310-02-DD
 
-  Open questions resolved during build:
-  - 2026-09-15: FC1Z/FC2Z-15-EMS05-428/429-02-00 not found anywhere (no FC#Z- or -15- SKUs in list) -> user chose
-    'guidance text only': Renew/Upgrade lifecycle scenarios rendered as co-term guidance with no SKU rows.
-  - 2026-09-15: FC1-FC4-10-EMS04-537-01 / -538-01 (on-prem forensics) exist in price list but not in OG forensics
-    table -> user chose to include them (consistent with OG on-prem upgrade matrix and forensics FAQ).
-  - OG lifecycle examples show literal -12 SKUs (FC2-10-EMS05-428-01-12, FC1-10-EMS05-428-01-12); emitted as -DD
-    because -12/-36/-60 all exist.
-  Build ID: forticlient-bomgen-20260915-194000
+  Open questions:
+  - Forensics for your own server (FC1 to FC4-10-EMS04-537 and 538) is on the price list and in the guide upgrade matrix, but the guide order table prints only the hosted part numbers. Offered.
+  - Chromebook licenses (403) are on the price list; the guide refers to the data sheet for them. Left off.
+
+  Notes:
+  - Packs are filled largest first and the rest rounded up in packs of 25, as in the guide example.
 -->
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FortiClient BOM Generator — FabricBOM</title>
-<meta name="description" content="Build a FortiClient Bill of Materials for FabricBOM. Choose deployment, solution tier, endpoint count, and add-on services, then add the result to your BOM.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FortiClient BOM builder — FabricBOM</title>
+<meta name="description" content="Build a FortiClient bill of materials: a deployment, edition and device count, then add the part numbers to your FabricBOM BOM.">
 <meta name="robots" content="noindex">
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-<meta http-equiv="Pragma" content="no-cache" />
-<meta http-equiv="Expires" content="0" />
-<meta name="build-timestamp" content="2026-09-15T19:40:00Z" />
-<meta name="build-id" content="forticlient-bomgen-20260915-194000" />
+<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
+<meta name="build-id" content="forticlient-bomgen-20261227-180000">
 <style>
-:root {
-  --forti-red:#EE3124; --forti-border:#DDE1E9; --forti-bg:#F2F4F7; --forti-white:#FFFFFF;
-  --forti-text:#2A2F3A; --forti-text-secondary:#6B7589; --forti-text-muted:#9BA5BA;
-  --forti-section-header:#F7F9FC; --forti-input-border:#C8CDD9; --forti-table-head:#EEF1F6;
-  --forti-table-stripe:#F7F9FC; --forti-info-bg:#EEF3FF; --forti-info-border:#B8CBF5;
-  --forti-info-text:#3557A5; --forti-warn-bg:#FFF8EE; --forti-warn-border:#F5D9A0; --forti-warn-text:#8A5800;
-}
-* { box-sizing:border-box; }
-[hidden] { display:none !important; }
-body { margin:0; padding:20px; background:var(--forti-bg); color:var(--forti-text); font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif; font-size:13px; line-height:1.5; }
-code, .sku { font-family:'Courier New',monospace; font-size:12px; color:#1A4E82; }
-p { margin:0 0 10px; }
-.visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+  /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
+     Paste verbatim. Product-specific CSS goes in the block marked
+     "Product-specific" below it, and must use these tokens. */
+  :root{
+    --text:#2A2F3A; --label:#4A5168; --muted:#6B7589; --faint:#8C94A6; --icon:#AEB5C3;
+    --line:#E6E9EF; --line2:#EEF0F4; --input:#C8CDD9; --bg:#F2F4F7;
+    --red:#EE3124; --red-h:#D42A1E; --red-bg:#FDECEA; --link:#C0392B; --link-h:#962D22;
+    --blue:#1A4E82; --green:#1E7A45; --err:#B3261E;
+    --warn-bg:#FFF4E0; --warn-b:#F0D9A8; --warn-t:#8A5300; --warn-ink:#5C3A00;
+    --info-bg:#EEF3FB; --info-b:#CFDCEF; --info-ink:#1E3A5F;
+    --ring:0 0 0 3px rgba(238,49,36,.14);
+    --pad:32px; --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;}
+  [hidden]{display:none!important;}
+  button,input,select,textarea{font:inherit;color:inherit;}
+  fieldset{border:none;min-width:0;}
+  :focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  i[data-ic]{display:inline-block;width:14px;height:14px;flex-shrink:0;}   /* holds the space until drawIcons() runs */
 
-/* Header */
-.page-head { display:flex; align-items:center; gap:12px; margin-bottom:14px; }
-.page-icon { width:40px; height:40px; background-color:var(--forti-red); background-image:url('../forti-icons/FortiClient-white.svg'); background-size:70%; background-position:center; background-repeat:no-repeat; border-radius:4px; flex-shrink:0; }
-.page-head h1 { margin:0; font-size:18px; font-weight:600; }
-.page-sub { font-size:11px; color:var(--forti-text-secondary); }
+  /* Page frame */
+  .pg{width:100%;max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:28px var(--pad) 32px;display:flex;flex-direction:column;gap:20px;flex:1 0 auto;}
+  .tab-panel{display:flex;flex-direction:column;gap:20px;min-width:0;}
 
-/* Cards */
-.card { background:var(--forti-white); border:1px solid var(--forti-border); border-radius:4px; margin-bottom:14px; overflow:hidden; }
-.card-header { background:var(--forti-section-header); border-bottom:1px solid var(--forti-border); padding:9px 18px; font-weight:600; font-size:13px; }
-.card-header .hint { font-weight:400; color:var(--forti-text-secondary); font-size:12px; margin-left:6px; }
-.card-body { padding:14px 18px; }
-.card-body > * + * { margin-top:12px; }
+  /* Header (the app's breadcrumb sits above it) */
+  .pg-head{display:flex;flex-direction:column;gap:6px;}
+  .pg-title{display:flex;align-items:center;gap:12px;min-width:0;}
+  /* product icon: the library's white file on Fortinet red, the same file the app's sidebar shows */
+  .pg-ic{width:40px;height:40px;border-radius:10px;flex-shrink:0;background:var(--red) var(--ic,none) center/62% no-repeat;}
+  .pg-head h1{font-size:26px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;}
+  .pg-sub{font-size:14px;color:var(--label);max-width:720px;}
+  .pg-src{display:flex;align-items:flex-start;gap:6px;font-size:13px;color:var(--muted);}
+  .pg-src svg{flex-shrink:0;margin-top:2px;color:var(--faint);}
 
-/* Forms */
-label { display:block; font-size:12px; font-weight:600; color:var(--forti-text-secondary); margin-bottom:4px; }
-.r { color:var(--forti-red); }
-input[type=text], input[type=number], select, textarea { background:white; border:1px solid var(--forti-input-border); border-radius:3px; padding:6px 9px; font-size:13px; width:100%; font-family:inherit; color:var(--forti-text); }
-input:focus, select:focus, textarea:focus { outline:none; border-color:var(--forti-red); box-shadow:0 0 0 2px rgba(238,49,36,.1); }
-input.invalid, select.invalid { border-color:var(--forti-red); background:#FEF8F8; }
-.field-err { display:block; color:#C0392B; font-size:11px; margin-top:4px; }
-.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(210px, 100%), 1fr)); gap:14px; }
-.field-help { font-size:11px; color:var(--forti-text-muted); margin-top:4px; }
-fieldset { border:none; margin:0; padding:0; min-width:0; }
-legend { font-size:12px; font-weight:600; color:var(--forti-text-secondary); margin-bottom:6px; padding:0; }
+  /* Buttons and links */
+  .tb-btn{height:40px;padding:0 14px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;font-weight:600;color:var(--text);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s;}
+  .tb-btn:hover{background:#F7F8FA;border-color:var(--icon);}
+  .tb-btn:disabled{opacity:.45;cursor:default;}
+  .tb-btn svg{flex-shrink:0;}
+  .tb-primary{background:var(--red);border-color:var(--red);color:#fff;}
+  .tb-primary:hover{background:var(--red-h);border-color:var(--red-h);}
+  .tb-btn.is-done{background:var(--green);border-color:var(--green);color:#fff;}
+  .tb-sm{height:34px;padding:0 12px;font-size:13px;border-radius:6px;}
+  .lnk{background:none;border:none;padding:6px 2px;font-weight:600;color:var(--link);cursor:pointer;border-radius:4px;}
+  .lnk:hover{color:var(--link-h);text-decoration:underline;}
 
-/* Model cards */
-.model-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(185px, 1fr)); gap:8px; }
-.model-card { border:1px solid var(--forti-border); border-radius:4px; padding:9px 12px; cursor:pointer; background:white; }
-.model-card:hover { border-color:var(--forti-input-border); }
-.model-card:focus-visible { outline:none; box-shadow:0 0 0 2px rgba(238,49,36,.35); }
-.model-card.selected { border:2px solid var(--forti-red); background:#FEF8F8; padding:8px 11px; }
-.model-card .m-name { font-weight:600; }
-.model-card .m-sub { font-size:11px; color:var(--forti-text-secondary); margin-top:2px; }
-.model-card .m-state { font-size:10px; font-weight:700; color:#C0392B; margin-top:4px; }
-.model-card:not(.selected) .m-state { display:none; }
+  /* Tabs */
+  /* the bottom rule is an inset shadow so the row can scroll sideways on narrow phones without clipping the red underline */
+  .tabs{display:flex;align-items:flex-end;gap:4px;box-shadow:inset 0 -1px 0 var(--line);overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{flex-shrink:0;height:44px;padding:0 14px;border:none;border-bottom:2px solid transparent;background:none;font-size:15px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;}
+  .tab:hover{color:var(--text);}
+  .tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--red);}
+  .tab:focus-visible{outline-offset:-2px;}
+  .tab-n{min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#E6E9EF;color:var(--label);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;}
+  .tabs-end{flex-shrink:0;margin:0 4px 0 auto;align-self:center;white-space:nowrap;}
 
-/* Callouts */
-.callout { border-radius:3px; padding:9px 12px; font-size:12px; line-height:1.6; display:flex; gap:8px; }
-.callout > div { flex:1; }
-.callout[hidden] { display:none; }
-.info { background:var(--forti-info-bg); border:1px solid var(--forti-info-border); color:var(--forti-info-text); }
-.warn { background:var(--forti-warn-bg); border:1px solid var(--forti-warn-border); color:var(--forti-warn-text); }
-.callout ul { margin:4px 0 0; padding-left:18px; }
+  /* Cards */
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;min-width:0;}
+  .card-h{display:flex;align-items:center;gap:10px;min-width:0;}
+  .card-h h2{flex:1;min-width:0;font-size:17px;line-height:1.3;font-weight:700;overflow-wrap:anywhere;}
+  .card-m{font-size:13px;color:var(--muted);font-weight:400;}
+  .sn{width:26px;height:26px;border-radius:50%;background:var(--red-bg);color:var(--link);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .card > p:not([class]),.prose{font-size:14px;line-height:1.5;color:var(--label);}
+  .card > p:not([class]) strong{color:var(--text);}
+  .card-h + .hint{margin-top:-6px;}
+  .acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;}
+  .stack{display:flex;flex-direction:column;gap:inherit;}
 
-/* Live indicator */
-#band-indicator { background:#EEF3FF; border:1px solid #B8CBF5; border-radius:3px; padding:5px 10px; font-size:12px; color:#3557A5; margin-top:6px; }
-#band-indicator[hidden] { display:none; }
+  /* Fields */
+  .fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px 20px;}
+  .fld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .fld > label,.fld > legend,.fld-l{padding:0;font-size:13px;font-weight:600;color:var(--label);}
+  .fld > legend{margin-bottom:6px;}
+  .req{color:var(--red);}
+  .hint{font-size:13px;color:var(--muted);line-height:1.4;}
+  .in{width:100%;min-width:0;height:40px;padding:0 12px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;color:var(--text);}
+  .in:hover{border-color:var(--icon);}
+  .in:focus{outline:none;border-color:var(--red);box-shadow:var(--ring);}
+  .in[aria-invalid="true"],.step:has(input[aria-invalid="true"]){border-color:var(--err);background:#FFF8F7;}
+  .sel{position:relative;display:flex;min-width:0;}
+  .sel select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;text-overflow:ellipsis;}
+  .sel > svg{position:absolute;right:11px;top:50%;margin-top:-7px;width:14px;height:14px;pointer-events:none;color:var(--label);}
+  .field-err{display:flex;align-items:flex-start;gap:6px;font-size:13px;font-weight:600;color:var(--err);line-height:1.4;}
+  .field-err svg{flex-shrink:0;margin-top:2px;}
 
-/* Buttons */
-.btn { font-family:inherit; font-size:13px; font-weight:600; border-radius:3px; padding:7px 14px; cursor:pointer; border:1px solid transparent; }
-.btn:focus-visible { outline:none; box-shadow:0 0 0 2px rgba(238,49,36,.35); }
-.btn-primary { background:#CC2A1F; color:white; } /* forti-red darkened for 4.5:1 text contrast */
-.btn-primary:hover { background:#B42217; }
-.btn-add { background:#2E7D32; color:white; }
-.btn-add:hover { background:#276B2B; }
-.btn-ghost { background:white; color:var(--forti-text); border-color:var(--forti-input-border); }
-.btn-ghost:hover { background:var(--forti-section-header); }
-.btn-sm { font-size:12px; padding:4px 10px; }
-.actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
-.smsg, .emsg { font-size:12px; margin-left:4px; }
+  /* Quantity stepper */
+  .step{display:inline-flex;width:148px;max-width:100%;height:40px;border:1px solid var(--input);border-radius:8px;background:#fff;overflow:hidden;}
+  .step button{width:40px;flex-shrink:0;border:none;background:#F4F6F9;font-size:20px;line-height:1;color:var(--label);cursor:pointer;}
+  .step button:hover{background:#E9ECF1;color:var(--text);}
+  .step button:disabled{background:#F8F9FB;color:var(--icon);cursor:default;}
+  .step button:focus-visible{outline-offset:-2px;}
+  .step input{flex:1;min-width:0;width:100%;border:none;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;background:transparent;-moz-appearance:textfield;}
+  .step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+  .step input:focus{outline:none;}
+  .step:focus-within{border-color:var(--red);box-shadow:var(--ring);}
+  .step.sm{width:112px;height:34px;border-radius:6px;}
+  .step.sm button{width:32px;font-size:17px;}
+  .step.sm input{font-size:14px;}
 
-/* BOM table */
-.table-wrap { overflow-x:auto; }
-table { width:100%; border-collapse:collapse; font-size:12px; }
-thead th { background:var(--forti-table-head); border:1px solid var(--forti-border); padding:7px 11px; font-size:10px; text-transform:uppercase; letter-spacing:.05em; color:var(--forti-text-secondary); text-align:left; }
-tbody td { border:1px solid var(--forti-border); padding:7px 11px; vertical-align:top; }
-tbody tr:nth-child(even) td { background:var(--forti-table-stripe); }
-.section-row td { background:#EAECF3!important; font-weight:700; font-size:10px; text-transform:uppercase; letter-spacing:.06em; color:var(--forti-text-secondary); padding:5px 11px; border-top:2px solid #C5CAD9; }
-.note-row td { background:var(--forti-warn-bg)!important; color:var(--forti-warn-text); }
-.nc { color:var(--forti-text-muted); }
-td.qty { text-align:center; white-space:nowrap; width:70px; }
-td.sku-cell { white-space:nowrap; }
-.badge { font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; border-radius:2px; padding:1px 4px; display:inline-block; }
-.badge-req  { background:#FEF0EE; color:#C0392B; border:1px solid #F5C6C2; }
-.badge-opt  { background:#EEF3FF; color:#3557A5; border:1px solid #B8CBF5; }
-.badge-mand { background:#FFF8EE; color:#8A5800; border:1px solid #F5D9A0; }
-.badge-inc  { background:#EEF3FF; color:#3557A5; border:1px solid #B8CBF5; }
-.example-table input[type=number] { width:70px; padding:4px 6px; text-align:center; }
+  /* Choice cards (radio group) */
+  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;}
+  .opt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:12px 42px 12px 14px;border:1px solid var(--input);border-radius:10px;background:#fff;text-align:left;cursor:pointer;transition:border-color .12s,background .12s,box-shadow .12s;}
+  .opt:hover{border-color:var(--icon);background:#FAFBFC;}
+  .opt::after{content:'';position:absolute;top:13px;right:14px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--icon);background:#fff;box-sizing:border-box;}
+  .opt[aria-checked="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);background:#FFF8F7;}
+  .opt[aria-checked="true"]::after{border:5.5px solid var(--red);}
+  .opt[aria-disabled="true"]{opacity:.45;cursor:default;}
+  .opt-t{font-size:15px;font-weight:700;color:var(--text);}
+  .opt-s{font-size:13px;color:var(--muted);line-height:1.35;}
+  /* form-factor art from the Fortinet icon library (color version), only on form-factor choices */
+  .opt:has(.opt-ic){display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:2px;align-content:center;}
+  .opt:has(.opt-ic) > :not(.opt-ic){grid-column:2;}
+  .opt-ic{grid-row:1 / span 2;align-self:center;width:40px;height:40px;}
 
-/* Tabs */
-.tabs { display:flex; gap:0; border-bottom:1px solid var(--forti-border); margin-bottom:14px; flex-wrap:wrap; }
-.tab { padding:9px 18px; cursor:pointer; background:transparent; border:none; font-size:13px; font-family:inherit; color:var(--forti-text-secondary); border-bottom:2px solid transparent; margin-bottom:-1px; }
-.tab.active { color:var(--forti-text); border-bottom-color:var(--forti-red); font-weight:600; }
-.tab:focus-visible { outline:none; box-shadow:inset 0 0 0 2px rgba(238,49,36,.35); }
-.tab[hidden] { display:none; }
-.tab-panel { display:none; }
-.tab-panel.active { display:block; }
+  /* Checkbox rows */
+  .chk{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:10px 0;cursor:pointer;}
+  .chk input,.addon input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;flex-shrink:0;accent-color:var(--red);cursor:pointer;}
+  .chk-t{font-size:15px;font-weight:600;}
+  .chk-s{display:block;font-size:13px;font-weight:400;color:var(--muted);}
 
-/* Comparison table */
-.cmp-table { width:100%; border-collapse:collapse; font-size:12px; margin:0; }
-.cmp-table caption { text-align:left; padding-bottom:6px; font-weight:600; color:var(--forti-text-secondary); }
-.cmp-table thead th { background:var(--forti-table-head); border:1px solid var(--forti-border); padding:7px 11px; font-size:10px; text-transform:uppercase; letter-spacing:.05em; color:var(--forti-text-secondary); text-align:left; }
-.cmp-table tbody td, .cmp-table tbody th { border:1px solid var(--forti-border); padding:6px 11px; vertical-align:top; text-align:left; }
-.cmp-table tbody td:first-child, .cmp-table tbody th[scope=row] { background:var(--forti-section-header); font-weight:600; color:var(--forti-text); width:34%; }
-.cmp-table tbody tr:nth-child(even) td:not(:first-child) { background:var(--forti-table-stripe); }
-.cmp-table tr.cmp-sec th { background:#EAECF3; font-size:10px; text-transform:uppercase; letter-spacing:.06em; color:var(--forti-text-secondary); border-top:2px solid #C5CAD9; }
-.cmp-table .cmp-yes { color:#2E7D32; font-weight:600; }
-.cmp-table .cmp-no  { color:var(--forti-text-muted); }
-.cmp-table .cmp-self { color:var(--forti-text-muted); font-style:italic; }
-.cmp-foot { font-size:11px; color:var(--forti-text-secondary); margin-top:8px; }
-.cmp-foot p { margin:2px 0; }
+  /* Callouts */
+  .callout{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border:1px solid;border-radius:10px;font-size:14px;line-height:1.45;}
+  .callout > svg{flex-shrink:0;width:16px;height:16px;margin-top:2px;}
+  .callout > div{flex:1;min-width:0;overflow-wrap:anywhere;}
+  .callout.info{background:var(--info-bg);border-color:var(--info-b);color:var(--info-ink);}
+  .callout.info > svg{color:var(--blue);}
+  .callout.warn{background:var(--warn-bg);border-color:var(--warn-b);color:var(--warn-ink);}
+  .callout.warn > svg{color:var(--warn-t);}
 
-/* Add-on item */
-.addon-item { padding:10px 0; border-bottom:1px solid var(--forti-border); }
-.addon-item:last-child { border-bottom:none; }
-.addon-item .addon { display:flex; align-items:center; gap:8px; cursor:pointer; margin:0; }
-.addon-item .addon input[type=checkbox] { margin:0; flex-shrink:0; width:16px; height:16px; }
-.addon-item .addon-label { font-size:13px; font-weight:600; color:var(--forti-text); }
-.addon-item .addon-desc { margin:5px 0 0 24px; font-size:12px; line-height:1.5; color:var(--forti-text-secondary); }
-.addon-item .addon-constraint { margin:6px 0 0 24px; font-size:11px; color:var(--forti-warn-text); background:var(--forti-warn-bg); border:1px solid var(--forti-warn-border); border-radius:3px; padding:5px 9px; line-height:1.5; }
-.addon-item .addon-sku { margin:6px 0 0 24px; font-size:11px; color:var(--forti-text-muted); }
-.addon-item .addon-sku-code { color:#1A4E82; font-family:'Courier New', monospace; font-size:11px; }
-.addon-item .addon-status { margin:4px 0 0 24px; font-size:11px; font-weight:600; color:var(--forti-text-secondary); }
-.addon-item[aria-disabled="true"] { opacity:0.4; pointer-events:none; }
+  /* Comparison table */
+  .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  /* wide tables: a soft shadow on the right edge while there is more to scroll */
+  .cmp-wrap.wide{background:linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) 100% 0 / 40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(30,36,48,.16),transparent) 100% 0 / 14px 100% no-repeat scroll;}
+  .cmp-hint{display:none;}
+  .cmp-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 130px + 140px);}
+  .cmp-table th,.cmp-table td{padding:10px 12px;text-align:left;vertical-align:top;border-top:1px solid var(--line2);}
+  .cmp-table thead th{border-top:none;padding-top:0;font-size:13px;font-weight:600;color:var(--muted);}
+  .cmp-table th:first-child{padding-left:0;}
+  .cmp-table tbody th{width:30%;font-weight:600;color:var(--text);}
+  .cmp-table td{color:var(--label);}
+  .cmp-yes{color:var(--green);font-weight:600;}
+  .cmp-no{color:var(--faint);}
+  .cmp-wrap.wide th:first-child{position:sticky;left:0;z-index:1;background:#fff;}
 
-/* FAQ */
-.og-faq { margin-top:18px; border:1px solid var(--forti-border); border-radius:3px; background:var(--forti-section-header); }
-.og-faq summary { padding:9px 14px; cursor:pointer; font-weight:600; font-size:12px; color:var(--forti-text-secondary); user-select:none; outline:none; }
-.og-faq summary:hover { background:var(--forti-table-stripe); }
-.og-faq summary:focus-visible { box-shadow:inset 0 0 0 2px var(--forti-red); }
-.og-faq[open] summary { border-bottom:1px solid var(--forti-border); }
-.og-faq dl { padding:4px 14px 12px; margin:0; font-size:12px; }
-.og-faq dt { font-weight:600; color:var(--forti-text); margin-top:10px; }
-.og-faq dd { margin:4px 0 0 0; color:var(--forti-text-secondary); line-height:1.5; }
+  /* Add-ons */
+  .addons{display:flex;flex-direction:column;}
+  .addon-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:6px;padding:16px 0;border-top:1px solid var(--line2);}
+  .addon-item:first-child{border-top:none;padding-top:0;}
+  .addon-item:last-child{padding-bottom:0;}
+  .addon-item > *{grid-column:1;}
+  .addon{display:flex;align-items:flex-start;gap:10px;cursor:pointer;}
+  .addon-label{font-size:15px;font-weight:600;color:var(--text);}
+  .addon-ctl{grid-column:2;grid-row:1 / span 4;align-self:start;}
+  .addon-ctl .sel{width:220px;max-width:100%;}
+  .addon-item:has(.addon input[type=checkbox]) > :is(.addon-desc,.addon-constraint,.addon-sku){margin-left:30px;}
+  .addon-desc{font-size:14px;line-height:1.45;color:var(--label);}
+  .addon-constraint{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.4;color:var(--warn-t);}
+  .addon-constraint svg{flex-shrink:0;margin-top:2px;}
+  .addon-sku{font-size:13px;color:var(--muted);}
+  .addon-item[aria-disabled="true"]{opacity:.45;}
 
-/* Build report */
-.st-exact { color:#2E7D32; font-weight:600; }
-.st-warn { color:var(--forti-warn-text); font-weight:600; }
-.st-bad { color:#C0392B; font-weight:600; }
+  /* Part numbers (click to open the app's part number card) */
+  .sk{font-family:'Courier New',monospace;font-size:14px;font-weight:700;line-height:20px;color:var(--blue);overflow-wrap:anywhere;}
+  button.sk{max-width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .12s;}
+  button.sk:hover{text-decoration-color:currentColor;}
+  .sk .dd{color:var(--faint);}
+  .addon-sku .sk{font-size:13px;}
 
-#stale-banner[hidden] { display:none; }
+  /* Line items: what gets added, example BOMs */
+  .lines{list-style:none;display:flex;flex-direction:column;container:lines / inline-size;}
+  .ln-h,.ln{display:grid;grid-template-columns:minmax(0,1fr) 64px 116px;}
+  .lines.edit .ln-h,.lines.edit .ln{grid-template-columns:minmax(0,1fr) 128px 116px;}
+  .ln-h{padding-bottom:6px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);}
+  .ln-h > :nth-child(2){text-align:center;}
+  .ln{align-items:start;padding:12px 0;border-top:1px solid var(--line2);}
+  .ln-h + .ln,.ln-h + .ln-sec{border-top:none;}
+  .ln-main{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:16px;}
+  .ln-desc{font-size:14px;line-height:1.4;color:var(--label);overflow-wrap:anywhere;}
+  .ln-note{font-size:13px;line-height:1.4;color:var(--muted);}
+  .ln-qty{display:flex;justify-content:center;line-height:20px;font-weight:600;font-variant-numeric:tabular-nums;}
+  .ln-m{display:none;}
+  .ln-sec{padding:14px 0 2px;font-size:13px;font-weight:700;color:var(--label);border-top:1px solid var(--line2);}
+  .ln-call{padding:10px 0;border-top:1px solid var(--line2);}
+  .ln-empty{padding:18px 16px;border:1px dashed var(--input);border-radius:8px;text-align:center;color:var(--muted);}
+  .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;white-space:nowrap;}
+  .k-req{background:#fff;box-shadow:inset 0 0 0 1px #DDE1E9;color:var(--label);}
+  .k-opt,.k-inc{background:#EAF1FB;color:var(--blue);}
+  .k-mand{background:#FCEDEC;color:#A3271D;}
+  .k-excl{background:#F0F1F4;color:var(--muted);}
+  /* build report results (?qa=1 only) */
+  .k-ok{background:#E8F3EC;color:var(--green);}
+  .k-warn{background:var(--warn-bg);color:var(--warn-t);}
+  .k-bad{background:#FCEDEC;color:#A3271D;}
+  .lines > li:first-child{border-top:none;}
+  .lines.flat .ln{grid-template-columns:minmax(0,1fr);}
+  .lines.flat .ln-main{padding-right:0;}
+  .lines.flat .ln-m{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+  @container lines (max-width:560px){
+    .ln-h{display:none;}
+    .ln,.lines.edit .ln{grid-template-columns:minmax(0,1fr);}
+    .ln-main{padding-right:0;}
+    .ln > .ln-qty,.ln > .ln-type{display:none;}
+    .ln-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:4px;font-size:13px;color:var(--muted);}
+    .ln-m .k-req{display:none;}
+    .ln-m:empty{display:none;}
+    .lines.edit .ln > .ln-qty{display:flex;justify-content:flex-start;margin-top:8px;}
+    .ln-sec{padding-top:16px;}
+  }
 
-@media print {
-  body { background:white; padding:0; }
-  .page-head, .tabs, #stale-banner, .build-stamp, #panel-builder > :not(#bom-section), #bom-section .actions { display:none !important; }
-  #panel-examples, #panel-buildreport { display:none !important; }
-  .card { border:none; }
-}
+  /* Ordering notes */
+  .og-faq{background:#fff;border:1px solid var(--line);border-radius:10px;}
+  .og-faq summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;font-size:15px;font-weight:600;cursor:pointer;border-radius:10px;}
+  .og-faq summary::-webkit-details-marker{display:none;}
+  .og-faq summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--label);border-bottom:2px solid var(--label);transform:translateY(-2px) rotate(45deg);transition:transform .15s;}
+  .og-faq[open] summary::after{transform:translateY(2px) rotate(-135deg);}
+  .og-faq summary:focus-visible{outline-offset:-2px;}
+  .og-faq dl{display:flex;flex-direction:column;gap:12px;padding:14px 20px 18px;border-top:1px solid var(--line2);}
+  .og-faq dt{font-weight:600;}
+  .og-faq dd{margin-top:2px;color:var(--label);line-height:1.5;}
+
+  /* Build stamp */
+  .build-stamp{font-size:12px;line-height:1.5;color:var(--faint);overflow-wrap:anywhere;}
+  .build-stamp code{font-family:'Courier New',monospace;}
+
+  /* Add to BOM bar */
+  #foot{position:sticky;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E9;box-shadow:0 -4px 16px rgba(30,36,48,.06);}
+  .f-in{max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:12px var(--pad);display:flex;align-items:center;gap:12px 24px;min-height:64px;}
+  .f-sum{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;}
+  .f-t{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s.warn{color:var(--warn-t);font-weight:600;}
+  #add-btn{min-width:150px;}
+
+  /* Phones */
+  @media (max-width:600px){
+    :root{--pad:16px;}
+    .pg{padding-top:16px;padding-bottom:24px;gap:16px;}
+    .tab-panel{gap:16px;}
+    .pg-head h1{font-size:22px;line-height:1.25;}
+    .pg-ic{width:32px;height:32px;border-radius:8px;}
+    .card{padding:16px;gap:12px;}
+    .card-h h2{font-size:16px;}
+    .tab{padding:0 10px;}
+    .in,.step,.tb-btn{height:44px;}
+    .in,.step input{font-size:16px;}
+    .step button{width:44px;}
+    .step.sm{width:148px;height:44px;border-radius:8px;}
+    .step.sm button{width:44px;}
+    .step.sm input{font-size:16px;}
+    .cmp-wrap.wide + .cmp-hint{display:block;}
+    .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 120px + 112px);}
+    .cmp-wrap.wide th:first-child{width:112px;}
+    .addon-item{grid-template-columns:minmax(0,1fr);}
+    .addon-ctl{grid-column:1;grid-row:auto;margin-top:4px;}
+    .addon-ctl .sel{width:100%;}
+    .addon-item:has(.addon input[type=checkbox]) > .addon-ctl{margin-left:30px;}
+    .og-faq summary{padding:0 16px;}
+    .og-faq dl{padding:12px 16px 16px;}
+    .f-in{padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:12px;}
+    #add-btn{height:48px;min-width:0;padding:0 18px;font-size:15px;}
+  }
+  /* Smallest phones (320–360px): keep "Nothing to add yet" and the first problem whole.
+     The bar's button drops its glyph and keeps its width; the second line may wrap to two. */
+  @media (max-width:360px){
+    .f-in{gap:10px;}
+    #add-btn{flex-shrink:0;padding:0 14px;}
+    #add-btn svg{display:none;}
+    .f-s{white-space:normal;text-wrap:balance;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important;} }
+  @media print{ #foot,.tabs{display:none!important;} body{background:#fff;} }
+  /* ── end of kit ── */
+/* ── Product-specific ── */
+.fields:not(:has(> :not([hidden]))){display:none;}
 </style>
 </head>
 <body>
 <script type="application/json" id="fabricbom-page-meta">
 {
-  "schemaVersion": "1.2.1",
-  "spec": "fabricbom-bomgen-spec-v1.2.1",
+  "schemaVersion": "2.0.2",
+  "spec": "fabricbom-bomgen-spec-v2.0.2",
   "product": "FortiClient",
-  "productDisplayName": "FortiClient",
-  "buildId": "forticlient-bomgen-20260915-194000",
-  "buildTimestamp": "2026-09-15T19:40:00Z",
+  "buildId": "forticlient-bomgen-20261227-180000",
+  "buildTimestamp": "2026-12-27T18:00:00Z",
   "orderingGuide": "FC-OG-R27-20260429",
-  "priceList": "2026Q3-NULL-PRICE-LIST.csv",
+  "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
   "tabs": [
     {
       "id": "builder",
@@ -258,22 +369,17 @@ td.sku-cell { white-space:nowrap; }
     },
     {
       "id": "examples",
-      "label": "Example BOMs",
-      "default": false,
-      "presentIf": "ordering guide had examples"
+      "label": "Examples",
+      "default": false
     },
     {
       "id": "buildreport",
-      "label": "Build Report",
+      "label": "Build report",
       "default": false,
       "qaOnly": true
     }
   ],
   "actions": {
-    "previewBom": {
-      "selector": "[data-fb-role=preview-bom]",
-      "jsFn": "generateBOM"
-    },
     "addToProject": {
       "selector": "[data-fb-role=add-to-project]",
       "jsFn": "addToProjectBOM"
@@ -286,543 +392,230 @@ td.sku-cell { white-space:nowrap; }
       "selector": "[data-fb-role=copy-tsv]",
       "jsFn": "copyTSV"
     },
-    "printPreview": {
-      "selector": "[data-fb-role=print-preview]",
-      "jsFn": "window.print"
-    },
     "addExample": {
       "selector": "[data-fb-role=add-example]",
       "jsFn": "addExampleToProjectBOM"
-    },
-    "resetExample": {
-      "selector": "[data-fb-role=reset-example]",
-      "jsFn": "resetExample"
     }
   },
   "form": {
-    "deployment": {
-      "kind": "select",
-      "selector": "[data-fb-role=deployment-select]",
-      "values": [
-        "cloud",
-        "onprem"
-      ],
-      "apiFn": "setDeployment",
-      "notes": "Disabled for standalone; onprem disabled when model=managed"
-    },
-    "model": {
+    "f-dep": {
+      "label": "Deployment type",
       "kind": "radio-cards",
-      "selector": "[data-fb-role=model-card]",
       "values": [
-        "ztna",
-        "epp",
-        "managed",
-        "standalone"
+        "5",
+        "4",
+        "st"
       ],
-      "notes": "managed is cloud-only"
+      "required": true
     },
-    "quantity": {
+    "f-ed": {
+      "label": "Edition",
+      "kind": "radio-cards",
+      "values": [
+        "428",
+        "429",
+        "485"
+      ],
+      "required": true,
+      "when": "v.dep && v.dep!=='st'"
+    },
+    "f-n": {
+      "label": "Devices",
       "kind": "number",
-      "selector": "[data-fb-role=quantity-input]",
-      "min": 1,
-      "notes": "Endpoints for ztna/epp/managed (packed 10000/2000/500/25); users for standalone (min 50)"
+      "min": 25,
+      "max": 250000,
+      "when": "v.ed"
     },
-    "addons": {
-      "kind": "checkbox",
-      "selector": "[data-fb-role=addon]",
-      "values": [
-        "bps",
-        "forensics"
-      ],
-      "notes": "bps: banded FC1/FC2/FC5 by licensed endpoints, unavailable for managed (included) and standalone. forensics: replaces license SKUs with 537/538/539 bundles, unavailable for standalone.",
-      "liveSkuSelector": "[data-fb-role=addon-row][data-addon-id] [data-fb-role=addon-sku]"
+    "f-s": {
+      "label": "Users",
+      "kind": "number",
+      "min": 50,
+      "max": 250000,
+      "when": "v.dep==='st'"
+    },
+    "addon-fo": {
+      "label": "Forensics service",
+      "kind": "checkbox"
+    },
+    "addon-bps": {
+      "label": "Best Practice Service",
+      "kind": "checkbox"
     }
   },
-  "examples": [
-    "new-500-ztna",
-    "add-50-ztna"
-  ],
   "postMessage": {
     "addType": "FABRICBOM_ADD",
-    "staleType": "FABRICBOM_STALE"
+    "skuCardType": "FABRICBOM_SKU_CARD",
+    "footType": "FABRICBOM_FOOT"
   }
 }
 </script>
-
-<div id="stale-banner" role="alert" hidden style="background:#FEF0EE; color:#C0392B; border:1px solid #F5C6C2; border-radius:3px; padding:9px 12px; margin-bottom:14px; font-size:12px;">
-  ⚠ A newer version of this page is available on disk.
-  <button onclick="location.reload(true)" data-fb-role="reload-stale" style="margin-left:8px; background:var(--forti-red); color:white; border:none; padding:3px 10px; border-radius:3px; cursor:pointer;">Reload</button>
+<div class="pg">
+<header class="pg-head" role="banner">
+<div class="pg-title">
+<span class="pg-ic" role="img" aria-label="FortiClient" style="--ic:url('../forti-icons/FortiClient-white.svg')"></span>
+<h1>FortiClient</h1>
 </div>
-
-<header class="page-head" role="banner">
-  <div class="page-icon" role="img" aria-label="FortiClient"></div>
-  <div>
-    <h1>FortiClient</h1>
-    <div class="page-sub">Ordering Guide FC-OG-R27-20260429 · Verified against 2026Q3 price list (2026Q3-NULL-PRICE-LIST.csv)</div>
-  </div>
+<p class="pg-sub">Pick a deployment, edition and device count. The part numbers go to your BOM.</p>
+<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide FC-OG-R27-20260429 · Checked against the 2026Q4 price list</span></p>
 </header>
-
-<div role="navigation" aria-label="FortiClient BOM page sections">
-<nav role="tablist" aria-label="FortiClient BOM sections" class="tabs" data-fb-role="tablist">
-  <button role="tab" id="tab-builder" data-fb-role="tab" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" onclick="switchTab('builder')">Builder</button>
-  <button role="tab" id="tab-examples" data-fb-role="tab" data-panel="examples" aria-selected="false" aria-controls="panel-examples" class="tab" tabindex="-1" onclick="switchTab('examples')">Example BOMs</button>
-  <button role="tab" id="tab-buildreport" data-fb-role="tab" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" tabindex="-1" onclick="switchTab('buildreport')" hidden>Build Report</button>
+<nav class="tabs" role="tablist" aria-label="FortiClient BOM builder sections" data-fb-role="tablist">
+<button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
+<button type="button" role="tab" id="tab-examples" data-panel="examples" aria-selected="false" aria-controls="panel-examples" class="tab" data-fb-role="tab" tabindex="-1" onclick="switchTab('examples')">Examples <span class="tab-n" aria-label="2 examples">2</span></button>
+<button type="button" role="tab" id="tab-buildreport" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" data-fb-role="tab" tabindex="-1" hidden onclick="switchTab('buildreport')">Build report</button>
+<button type="button" class="lnk tabs-end" data-fb-role="reset-form" data-builder-only onclick="resetForm()">Start over</button>
 </nav>
+<main id="main-content">
+<section id="panel-builder" class="tab-panel active" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel">
+<section class="card" data-fb-role="product-intro" aria-labelledby="h-intro">
+<div class="card-h"><h2 id="h-intro">What is FortiClient?</h2></div>
+<p>FortiClient is an app for computers and phones that connects people safely to work and checks that each device is healthy. Higher editions add antivirus and ransomware protection. You manage it from one console, called EMS, that Fortinet hosts or you run yourself.</p>
+<div class="callout info" role="note"><i data-ic="info"></i><div><strong>Where to start:</strong> pick who runs the console, then the protection each device needs.</div></div>
+</section>
+<section class="card" data-fb-role="comparison" aria-labelledby="h-cmp">
+<div class="card-h"><h2 id="h-cmp">Compare editions</h2></div>
+<div class="cmp-wrap wide" style="--cols:3">
+<table class="cmp-table" id="cmp">
+<caption class="visually-hidden">Compare editions</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">VPN/ZTNA</th><th scope="col">EPP/ATP</th><th scope="col">Managed</th></tr></thead>
+<tbody>
+<tr><th scope="row">Secure remote access</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Web filtering and vulnerability checks</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Antivirus and ransomware protection</th><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Software inventory and USB control</th><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Fortinet sets it up and watches it</th><td class="cmp-no">No</td><td class="cmp-no">No</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Run your own console</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-no">No</td></tr>
+</tbody>
+</table>
 </div>
-
-<main id="main-content" role="main">
-
-<!-- ======================= BUILDER ======================= -->
-<section id="panel-builder" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel" class="tab-panel active">
-
-  <!-- 3a. Product introduction -->
-  <section class="card" data-fb-role="product-intro" aria-labelledby="intro-h">
-    <header class="card-header" id="intro-h">What is FortiClient?</header>
-    <div class="card-body">
-      <p>FortiClient is the software agent Fortinet installs on laptops and desktops. At its base tier it gives users secure remote access, either through a virtual private network (VPN) or through Zero Trust Network Access (ZTNA), which checks each device's security posture before letting it reach a specific application behind a FortiGate. Higher tiers add endpoint protection against malware and ransomware, or hand day-to-day operation to Fortinet's own team.</p>
-      <p>Every endpoint is managed from the Endpoint Management Server (EMS). The customer can run EMS on their own server or use FortiClient Cloud, where Fortinet hosts it. Licenses are sold per device in packs of 25, 500, 2,000, and 10,000, and each pack includes FortiCare Premium support.</p>
-      <div class="callout info" role="note"><div><strong>Where to start:</strong> choose Cloud or On-premise under <em>Deployment &amp; solution</em> first. Licenses can't be converted between the two later. Then pick a solution tier and enter the number of endpoints.</div></div>
-    </div>
-  </section>
-
-  <!-- 3b. Comparison -->
-  <section class="card" data-fb-role="comparison" aria-labelledby="cmp-h">
-    <header class="card-header" id="cmp-h">What each solution tier includes</header>
-    <div class="card-body">
-      <div class="table-wrap">
-        <table class="cmp-table">
-          <caption class="visually-hidden">Feature comparison of the FortiClient VPN/ZTNA, EPP/ATP and Managed solution tiers.</caption>
-          <thead><tr><th scope="col">Feature</th><th scope="col">VPN/ZTNA</th><th scope="col">EPP/ATP</th><th scope="col">Managed</th></tr></thead>
-          <tbody>
-            <tr class="cmp-sec"><th scope="colgroup" colspan="4">Zero trust agent</th></tr>
-            <tr><th scope="row">Zero Trust Network Access (ZTNA)</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Central management</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Central logging and reporting</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">SSL VPN with MFA*</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">IPsec VPN with MFA*</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Single sign-on mobility agent</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr class="cmp-sec"><th scope="colgroup" colspan="4">IT hygiene</th></tr>
-            <tr><th scope="row">Vulnerability agent and remediation</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">FortiGuard web filtering</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Software inventory</th><td class="cmp-no">— Not included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Removable media control</th><td class="cmp-no">— Not included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr class="cmp-sec"><th scope="colgroup" colspan="4">CASB</th></tr>
-            <tr><th scope="row">Cloud/API-based CASB</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">SaaS application control (inline CASB)</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">FortiGuard real-time SaaS application database updates</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Malware detection for cloud data</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr class="cmp-sec"><th scope="colgroup" colspan="4">Endpoint security (EPP)</th></tr>
-            <tr><th scope="row">FortiClient Cloud Sandbox (SaaS)</th><td class="cmp-no">— Not included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">FortiSandbox integration (PaaS / public cloud / on-premise)</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">AI-powered next-generation antivirus</th><td class="cmp-no">— Not included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Automated endpoint quarantine</th><td class="cmp-no">— Not included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Ransomware protection</th><td class="cmp-no">— Not included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">FortiGuard outbreak detection</th><td class="cmp-no">— Not included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr class="cmp-sec"><th scope="colgroup" colspan="4">Managed service (delivered by Fortinet experts)</th></tr>
-            <tr><th scope="row">Endpoint onboarding</th><td class="cmp-no">— Not included</td><td class="cmp-no">— Not included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Initial provisioning</th><td class="cmp-no">— Not included</td><td class="cmp-no">— Not included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Security Fabric setup and integration</th><td class="cmp-no">— Not included</td><td class="cmp-no">— Not included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Vulnerability monitoring</th><td class="cmp-no">— Not included</td><td class="cmp-no">— Not included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Endpoint security monitoring</th><td class="cmp-no">— Not included</td><td class="cmp-no">— Not included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr class="cmp-sec"><th scope="colgroup" colspan="4">Additional services</th></tr>
-            <tr><th scope="row">Best Practice Service (BPS) consultation</th><td>Account add-on</td><td>Account add-on</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Endpoint forensics analysis**</th><td>Optional</td><td>Optional</td><td>Optional</td></tr>
-            <tr><th scope="row">24×7 support</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">On-premise / air-gap option</th><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td><td class="cmp-no">— Not included</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="cmp-foot">
-        <p>EPP/ATP = Endpoint Protection Platform / Advanced Threat Protection. CASB = Cloud Access Security Broker. MFA = multifactor authentication.</p>
-        <p>* FortiClient licenses don't include FortiToken; order it separately if the customer needs MFA tokens.</p>
-        <p>** Forensics is ordered as a separate bundle SKU; use the <em>Endpoint Forensics service</em> option below.</p>
-        <p>Chromebook security (central management through EMS, web filtering and additional services) is also available. Chromebook and FortiSASE licensing are covered in their own ordering guides and aren't built on this page.</p>
-      </div>
-      <div class="table-wrap" style="margin-top:14px;">
-        <table class="cmp-table">
-          <caption class="visually-hidden">Features included in the FortiClient Standalone VPN tier, which does not use EMS.</caption>
-          <thead><tr><th scope="col">Standalone VPN (no EMS)</th><th scope="col">Included</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">IPsec VPN</th><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Single sign-on mobility agent</th><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">FortiPAM agent</th><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">FortiIdentity Cloud user management</th><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">FortiToken for MFA</th><td class="cmp-yes">✓ Included</td></tr>
-            <tr><th scope="row">Email-based support</th><td class="cmp-yes">✓ Included</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3c. Configuration: deployment & solution -->
-  <section class="card" aria-labelledby="cfg-h">
-    <header class="card-header" id="cfg-h">Deployment &amp; solution</header>
-    <div class="card-body">
-      <div class="callout info" role="note"><div><strong>Cloud or on-premise?</strong> FortiClient Cloud is an EMS instance that Fortinet hosts, so there is no server to build or patch. It manages up to 250,000 endpoints and doesn't need a FortiCloud Premium subscription. On-premise EMS runs on the customer's Linux server (EMS 7.4) or Windows Server (EMS 7.2 and earlier), in their datacenter or public cloud. Choose on-premise for air-gapped networks.</div></div>
-      <div class="callout warn" role="note"><div><strong>No cross-upgrades:</strong> a cloud license can't be upgraded to on-premise, or the reverse. Moving between them means buying new SKUs for the new EMS instance. The Best Practice Service team can help with the migration.</div></div>
-      <div>
-        <label for="f-deploy">Deployment <span class="r" aria-hidden="true">*</span></label>
-        <select id="f-deploy" data-fb-role="deployment-select" required aria-required="true" aria-describedby="deploy-help" onchange="onConfigChange()">
-          <option value="cloud">Cloud: FortiClient Cloud (Fortinet-hosted EMS)</option>
-          <option value="onprem">On-premise EMS (customer-hosted)</option>
-        </select>
-        <div id="deploy-help" class="field-help">Sets which license family (EMS05 cloud or EMS04 on-premise) is ordered.</div>
-      </div>
-      <div id="standalone-deploy-note" class="callout info" role="note" aria-live="polite" hidden><div>Standalone VPN doesn't use EMS, so the deployment choice doesn't apply. Users are managed through FortiIdentity Cloud.</div></div>
-
-      <div class="callout info" role="note"><div><strong>Which tier?</strong>
-        <ul>
-          <li><strong>VPN/ZTNA</strong> covers secure remote access plus basic hygiene: vulnerability scanning, web filtering and CASB.</li>
-          <li><strong>EPP/ATP</strong> adds full endpoint protection: AI-based antivirus, sandboxing, ransomware protection and automatic quarantine. It includes everything in VPN/ZTNA.</li>
-          <li><strong>Managed</strong> is EPP/ATP plus Fortinet experts who onboard, provision and monitor the endpoints. It is cloud-only and includes Best Practice Service consultation.</li>
-          <li><strong>Standalone VPN</strong> is per-user IPsec VPN for small sites that don't want EMS. The minimum order is 50 users.</li>
-        </ul>
-      </div></div>
-      <fieldset class="model-group">
-        <legend>Solution tier <span class="r" aria-hidden="true">*</span></legend>
-        <div role="radiogroup" aria-label="Solution tier" aria-required="true" class="model-grid" id="model-grid">
-          <div role="radio" tabindex="0" aria-checked="true" data-fb-role="model-card" data-model-id="ztna" class="model-card selected" onclick="selectModel('ztna')" onkeydown="cardKey(event,'ztna')">
-            <div class="m-name">VPN/ZTNA</div>
-            <div class="m-sub">Secure access, hygiene and CASB</div>
-            <div class="m-state">Selected</div>
-          </div>
-          <div role="radio" tabindex="-1" aria-checked="false" data-fb-role="model-card" data-model-id="epp" class="model-card" onclick="selectModel('epp')" onkeydown="cardKey(event,'epp')">
-            <div class="m-name">EPP/ATP</div>
-            <div class="m-sub">VPN/ZTNA plus endpoint protection</div>
-            <div class="m-state">Selected</div>
-          </div>
-          <div role="radio" tabindex="-1" aria-checked="false" data-fb-role="model-card" data-model-id="managed" class="model-card" onclick="selectModel('managed')" onkeydown="cardKey(event,'managed')">
-            <div class="m-name">Managed</div>
-            <div class="m-sub">EPP/ATP run by Fortinet experts. Cloud only.</div>
-            <div class="m-state">Selected</div>
-          </div>
-          <div role="radio" tabindex="-1" aria-checked="false" data-fb-role="model-card" data-model-id="standalone" class="model-card" onclick="selectModel('standalone')" onkeydown="cardKey(event,'standalone')">
-            <div class="m-name">Standalone VPN</div>
-            <div class="m-sub">No EMS, per user, minimum 50</div>
-            <div class="m-state">Selected</div>
-          </div>
-        </div>
-      </fieldset>
-      <div id="managed-onprem-note" class="callout warn" role="note" aria-live="polite" hidden><div><strong>Managed isn't available on-premise.</strong> Managed FortiClient runs only on FortiClient Cloud. Switch to Cloud to select it.</div></div>
-      <div id="fortitoken-note" class="callout warn" role="note" aria-live="polite"><div><strong>FortiToken is not included.</strong> The SSL and IPsec VPN multifactor authentication features need FortiToken, which is ordered separately (see the FortiToken ordering guide).</div></div>
-      <div id="mix-note" class="callout info" role="note" aria-live="polite"><div><strong>Mixing tiers on one EMS:</strong> a single EMS instance can run VPN/ZTNA and EPP/ATP licenses side by side. Fortinet still recommends one license type per EMS, especially when the licenses would expire on different dates. Need endpoint detection and response (EDR) or extended detection and response (XDR)? That's FortiEndpoint, which has its own ordering guide.</div></div>
-    </div>
-  </section>
-
-  <!-- 3c. Configuration: quantity -->
-  <section class="card" aria-labelledby="qty-h">
-    <header class="card-header" id="qty-h">Quantity</header>
-    <div class="card-body">
-      <div id="count-model-note" class="callout info" role="note" aria-live="polite"><div><strong>Licensed per device.</strong> Both FortiClient Cloud and on-premise EMS count endpoints, not users. The page fills the count with the largest packs first (10,000 / 2,000 / 500 / 25), rounds any remainder up to a 25-pack, and merges small packs into the next size when they add up to it.</div></div>
-      <div id="standalone-moq-note" class="callout info" role="note" aria-live="polite" hidden><div><strong>Licensed per user.</strong> Each Standalone VPN user license covers up to 3 of that user's endpoints. The minimum order through this SKU is 50 users. Smaller deployments (minimum 5) can be bought from the FortiCloud Marketplace with FortiPoints.</div></div>
-      <div style="max-width:320px;">
-        <label for="f-qty"><span id="f-qty-label-text">Endpoints to license</span> <span class="r" aria-hidden="true">*</span></label>
-        <input id="f-qty" type="number" min="1" step="1" value="25" required aria-required="true" data-fb-role="quantity-input" aria-describedby="f-qty-err band-indicator" oninput="onConfigChange()">
-        <span id="f-qty-err" class="field-err" data-fb-role="field-error" role="alert" hidden>Enter a whole number of endpoints, 1 or more.</span>
-        <div id="band-indicator" role="status" aria-live="polite" hidden>
-          <span id="band-text"></span>
-        </div>
-      </div>
-      <div id="overprov-note" class="callout info" role="note" aria-live="polite" hidden><div id="overprov-text"></div></div>
-      <div id="cloud-max-warn" class="callout warn" role="note" aria-live="polite" hidden><div><strong>Over the FortiClient Cloud limit.</strong> One FortiClient Cloud instance manages at most 250,000 endpoints. Plan multiple instances or an on-premise design, and confirm the architecture with Fortinet before quoting.</div></div>
-    </div>
-  </section>
-
-  <!-- 3d. Add-on services -->
-  <section class="card" aria-labelledby="addon-h">
-    <header class="card-header" id="addon-h">Additional services</header>
-    <div class="card-body">
-      <div class="callout info" role="note"><div><strong>Onboarding options:</strong> the customer can deploy it themselves using Fortinet's documentation, get expert guidance through Best Practice Service, have onboarding done for them with the Managed tier, or hire Professional Services for an SLA-backed project.</div></div>
-      <div role="group" aria-label="Additional services">
-        <div class="addon-item" data-fb-role="addon-row" data-addon-id="bps" id="row-bps">
-          <label class="addon">
-            <input type="checkbox" id="addon-bps" data-fb-role="addon" data-addon-id="bps" checked aria-describedby="bps-desc bps-con bps-status" onchange="onAddonChange()">
-            <span class="addon-label">FortiCare Best Practice Service (BPS) consultation</span>
-          </label>
-          <div class="addon-desc" id="bps-desc">An annual subscription that gives the customer on-demand access to FortiClient and EMS specialists. They can help with deployment design, stable upgrade paths, license upgrades, and EMS migrations with little data loss. Fortinet recommends adding it to every new deal.</div>
-          <div class="addon-constraint" id="bps-con">The BPS band follows the <strong>licensed</strong> endpoint count: 25–999 uses FC1, 1,000–9,999 uses FC2, and 10,000 or more uses FC5. Order one per customer. It's already included with Managed and isn't offered with Standalone VPN.</div>
-          <div class="addon-status" id="bps-status" aria-live="polite"></div>
-          <div class="addon-sku">SKU: <code class="addon-sku-code" data-fb-role="addon-sku" id="bps-sku">—</code></div>
-        </div>
-        <div class="addon-item" data-fb-role="addon-row" data-addon-id="forensics" id="row-forensics">
-          <label class="addon">
-            <input type="checkbox" id="addon-forensics" data-fb-role="addon" data-addon-id="forensics" aria-describedby="for-desc for-con for-status" onchange="onAddonChange()">
-            <span class="addon-label">Endpoint Forensics service (with SOC-as-a-Service support)</span>
-          </label>
-          <div class="addon-desc" id="for-desc">When an incident happens, FortiGuard Labs analysts remotely collect and examine evidence from the affected endpoints and deliver a detailed report. Selecting this swaps each license pack for the matching bundle that includes forensics and Security Operations Center as a Service (SOCaaS) support.</div>
-          <div class="addon-constraint" id="for-con">This <strong>replaces</strong> the base license SKUs; it isn't an extra line. The customer needs FortiAnalyzer, on-premise or Cloud, to forward FortiClient logs to SOCaaS, and FortiAnalyzer isn't included. Add FortiAnalyzer Cloud log storage, or check that the on-premise FortiAnalyzer has room. On-premise EMS must be 7.2.2 or later. Not available for Standalone VPN.</div>
-          <div class="addon-status" id="for-status" aria-live="polite"></div>
-          <div class="addon-sku">SKU: <code class="addon-sku-code" data-fb-role="addon-sku" id="for-sku">—</code></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3f. Actions -->
-  <section class="card" aria-label="BOM actions">
-    <div class="card-body">
-      <div class="actions">
-        <button class="btn btn-primary" data-fb-role="preview-bom" onclick="generateBOM()">Preview BOM</button>
-        <button class="btn btn-add" data-fb-role="add-to-project" onclick="addToProjectBOM()">Add to BOM</button>
-        <button class="btn btn-ghost" data-fb-role="reset-form" onclick="resetForm()">Reset</button>
-        <span id="smsg" class="smsg" data-fb-role="status" role="status" aria-live="polite" aria-atomic="true"></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3g. Preview -->
-  <section class="card" id="bom-section" aria-labelledby="bom-h" hidden>
-    <header class="card-header" id="bom-h">BOM preview <span class="hint" id="bom-label"></span></header>
-    <div class="card-body">
-      <div class="table-wrap">
-        <table id="bom-preview" data-fb-role="preview-table">
-          <caption class="visually-hidden">Preview of the FortiClient BOM rows that will be added to the BOM.</caption>
-          <thead><tr><th scope="col">Part Number</th><th scope="col">Description</th><th scope="col">Qty</th><th scope="col">Type</th><th scope="col">Notes</th></tr></thead>
-          <tbody id="bom-body"></tbody>
-        </table>
-      </div>
-      <p class="field-help">Warning and note rows appear here only; they aren't sent to the BOM. Set the 1, 3 or 5-year term in the BOM.</p>
-      <div class="actions">
-        <button class="btn btn-ghost btn-sm" data-fb-role="copy-tsv" onclick="copyTSV()">Copy TSV</button>
-        <button class="btn btn-ghost btn-sm" data-fb-role="print-preview" onclick="window.print()">Print</button>
-      </div>
-    </div>
-  </section>
-
-  <details class="og-faq" data-fb-role="og-faq">
-    <summary>Ordering process notes</summary>
-    <dl>
-      <dt>What's the simplest way to order?</dt>
-      <dd>Buy per-device packs for a 1 to 5-year term. The Example BOMs tab walks through a new order, adding endpoints, renewing and upgrading.</dd>
-      <dt>How do I move a customer from one FortiClient tier to another?</dt>
-      <dd>Use the co-term tool, which upgrades the existing licenses through the end of their current term. Upgrades only work within cloud or within on-premise, never across them. The upgrade matrix is on the Example BOMs tab.</dd>
-      <dt>The customer has older EMS01 or EMS03 licenses. Can they upgrade to EMS04 or EMS05?</dt>
-      <dd>No. The feature sets changed, so there's no direct upgrade path. Quote new EMS04 or EMS05 SKUs at renewal. If they're on-premise with the older SKUs, renewal is a good time to consider moving to FortiClient Cloud.</dd>
-      <dt>Where did the FortiSASE option go?</dt>
-      <dd>It's still available, and FortiClient licenses can be upgraded to FortiSASE. The SKUs are covered in the FortiSASE ordering guide.</dd>
-      <dt>Is there certification for the customer's administrators?</dt>
-      <dd>Yes. The FCP FortiClient EMS Administrator course covers provisioning endpoints, Security Fabric integration, and configuring the ZTNA agent and endpoint security features. Training SKUs and delivery options are listed on training.fortinet.com.</dd>
-    </dl>
-  </details>
+<p class="hint cmp-hint">Swipe sideways to compare all 3.</p>
 </section>
-
-<!-- ======================= EXAMPLES ======================= -->
-<section id="panel-examples" role="tabpanel" aria-labelledby="tab-examples" data-fb-role="panel" class="tab-panel" hidden>
-  <div class="callout info" role="note" style="margin-bottom:14px;"><div>These scenarios come from the ordering guide's order lifecycle. Change the quantities if you need to, then add the example straight to the BOM. The Builder tab isn't affected. Set the term in the BOM.</div></div>
-  <div id="examples-host"></div>
-
-  <section class="card" data-fb-role="lifecycle-guidance" aria-labelledby="life-h">
-    <header class="card-header" id="life-h">Renewals and upgrades (co-term tool)</header>
-    <div class="card-body">
-      <p style="color:var(--forti-text-secondary); font-size:12px;">These steps use renewal SKUs that the co-term tool creates for each quote. They aren't on the price list, so there's no part number to add from this page. Build them in the co-term tool.</p>
-      <div class="callout info" role="note"><div><strong>Renew all endpoints.</strong> Say a customer bought one 500-pack and later added two 25-packs, for 550 endpoints. At the first renewal, run all three packs through the co-term tool together. It renews each pack at its own band (two 25-pack band lines and one 500-pack band line) and moves every contract to the same expiry date.</div></div>
-      <div class="callout info" role="note"><div><strong>Upgrade all endpoints.</strong> To move those 550 VPN/ZTNA endpoints to EPP/ATP, use the co-term tool to upgrade every pack through the end of the current term. After that, renew normally at the EPP/ATP tier.</div></div>
-      <div class="callout warn" role="note"><div><strong>Upgrade limits:</strong> no upgrades between cloud and on-premise. Chromebook licenses can't be upgraded to or from any other tier. EMS01 and EMS03 licenses can't be upgraded to EMS04 or EMS05.</div></div>
-
-      <div class="table-wrap">
-        <table class="cmp-table" data-fb-role="upgrade-matrix-cloud">
-          <caption>Cloud license upgrades. Find the current license in the first column and read across.</caption>
-          <thead><tr><th scope="col">Upgrade from</th><th scope="col">ZTNA/VPN</th><th scope="col">EPP/ATP</th><th scope="col">Managed</th><th scope="col">SASE agent-based*</th><th scope="col">SASE agentless*</th><th scope="col">Chromebook</th><th scope="col">Managed + Forensics</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">ZTNA/VPN</th><td class="cmp-self">Current license</td><td class="cmp-yes">✓ Supported</td><td class="cmp-yes">✓ Supported</td><td class="cmp-yes">✓ Supported</td><td class="cmp-no">— Not supported</td><td class="cmp-no">— Not supported</td><td class="cmp-yes">✓ Supported</td></tr>
-            <tr><th scope="row">EPP/ATP</th><td class="cmp-yes">✓ Supported</td><td class="cmp-self">Current license</td><td class="cmp-yes">✓ Supported</td><td class="cmp-yes">✓ Supported</td><td class="cmp-no">— Not supported</td><td class="cmp-no">— Not supported</td><td class="cmp-yes">✓ Supported</td></tr>
-            <tr><th scope="row">Managed</th><td class="cmp-yes">✓ Supported</td><td class="cmp-yes">✓ Supported</td><td class="cmp-self">Current license</td><td class="cmp-yes">✓ Supported</td><td class="cmp-no">— Not supported</td><td class="cmp-no">— Not supported</td><td class="cmp-yes">✓ Supported</td></tr>
-            <tr><th scope="row">Chromebook</th><td class="cmp-no">— Not supported</td><td class="cmp-no">— Not supported</td><td class="cmp-no">— Not supported</td><td class="cmp-no">— Not supported</td><td class="cmp-no">— Not supported</td><td class="cmp-self">Current license</td><td class="cmp-no">— Not supported</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="table-wrap">
-        <table class="cmp-table" data-fb-role="upgrade-matrix-onprem">
-          <caption>On-premise license upgrades</caption>
-          <thead><tr><th scope="col">Upgrade from</th><th scope="col">ZTNA/VPN</th><th scope="col">EPP/ATP</th><th scope="col">ZTNA + Forensics</th><th scope="col">EPP/ATP + Forensics</th><th scope="col">Chromebook</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">ZTNA/VPN</th><td class="cmp-self">Current license</td><td class="cmp-yes">✓ Supported</td><td class="cmp-yes">✓ Supported</td><td class="cmp-yes">✓ Supported</td><td class="cmp-no">— Not supported</td></tr>
-            <tr><th scope="row">EPP/ATP</th><td class="cmp-yes">✓ Supported</td><td class="cmp-self">Current license</td><td class="cmp-yes">✓ Supported</td><td class="cmp-yes">✓ Supported</td><td class="cmp-no">— Not supported</td></tr>
-            <tr><th scope="row">Chromebook</th><td class="cmp-no">— Not supported</td><td class="cmp-no">— Not supported</td><td class="cmp-no">— Not supported</td><td class="cmp-no">— Not supported</td><td class="cmp-self">Current license</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="cmp-foot">* SASE upgrades are ordered through the FortiSASE ordering guide.</p>
-    </div>
-  </section>
-
-  <section class="card" aria-labelledby="size-h">
-    <header class="card-header" id="size-h">Sizing and architecture notes</header>
-    <div class="card-body">
-      <div class="callout warn" role="note"><div><strong>Forensics needs log capacity.</strong> Forensics bundles forward FortiClient logs to SOCaaS through FortiAnalyzer, which isn't included. For FortiAnalyzer Cloud, add log storage. For on-premise FortiAnalyzer, confirm it has room for the extra endpoint logs.</div></div>
-      <div class="callout info" role="note"><div><strong>Capacity:</strong> one FortiClient Cloud instance manages up to 250,000 endpoints. On-premise EMS can run on Linux (7.4) or Windows Server (7.2 and earlier), in the customer's datacenter or in a public cloud.</div></div>
-    </div>
-  </section>
+<section class="card" aria-labelledby="h-s1" id="card-s1" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">1</span><h2 id="h-s1">Deployment</h2></div>
+<fieldset class="fld" id="w-dep" data-w>
+<legend class="visually-hidden">Deployment type</legend>
+<div class="opts" role="radiogroup" aria-label="Deployment type" id="f-dep">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="5" data-fb-role="model-card" onclick="pick('dep','5')"><img class="opt-ic" src="../forti-icons/Hosted.svg" alt=""><span class="opt-t">Hosted by Fortinet</span><span class="opt-s">FortiClient Cloud, no server to run</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="4" data-fb-role="model-card" onclick="pick('dep','4')"><img class="opt-ic" src="../forti-icons/VM.svg" alt=""><span class="opt-t">Your own server</span><span class="opt-s">Console on Linux or a virtual machine</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="st" data-fb-role="model-card" onclick="pick('dep','st')"><img class="opt-ic" src="../forti-icons/Software.svg" alt=""><span class="opt-t">Standalone VPN</span><span class="opt-s">No console, for small teams</span></button>
+</div>
+<p class="field-err" data-err-for="f-dep" role="alert" hidden></p>
+</fieldset>
 </section>
-
-<!-- ======================= BUILD REPORT (QA) ======================= -->
-<section id="panel-buildreport" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" class="tab-panel" hidden>
-  <section class="card" aria-labelledby="br-h">
-    <header class="card-header" id="br-h">Build report</header>
-    <div class="card-body">
-      <p style="font-size:12px; color:var(--forti-text-secondary);">Ordering guide FC-OG-R27-20260429 · Price list 2026Q3-NULL-PRICE-LIST.csv · Build forticlient-bomgen-20260915-194000</p>
-      <div class="table-wrap">
-        <table>
-          <caption class="visually-hidden">SKU reconciliation results for this page</caption>
-          <thead><tr><th scope="col">Status</th><th scope="col">SKU</th><th scope="col">Terms in price list</th><th scope="col">Family</th><th scope="col">Description (price list)</th></tr></thead>
-          <tbody id="br-body"></tbody>
-        </table>
-      </div>
-      <div class="callout warn" role="note"><div><strong>Unresolved (not emitted):</strong> FC1Z-15-EMS05-428-02-00, FC2Z-15-EMS05-428-02-00, FC1Z-15-EMS05-429-02-00, FC2Z-15-EMS05-429-02-00. These co-term renewal and upgrade SKUs aren't in the price list. On 2026-09-15 the user chose to show them as guidance text only.</div></div>
-      <div class="callout info" role="note"><div><strong>Build notes:</strong>
-        <ul>
-          <li>The Q3 price list has no <code>Description #1</code>, <code>Term (Month)</code> or <code>Comments</code> columns. Descriptions come from <code>Item</code> with the "1 Year" wording removed, and terms come from the SKU suffix.</li>
-          <li>With no <code>Comments</code> column, end-of-life, end-of-sale and replacement flags couldn't be checked.</li>
-          <li>Every SKU also has -24 and -48 (2-year and 4-year) versions in the price list. The BOM only substitutes -12, -36 and -60.</li>
-          <li>EMS04-537 and EMS04-538 (on-premise forensics) aren't in the ordering guide's forensics table but are on the price list. On 2026-09-15 the user chose to include them, consistent with the guide's on-premise upgrade matrix and forensics FAQ.</li>
-          <li>FC1-10-FCTST-1284-02 is filed under the FortiIdentity Cloud product family in the price list (exact SKU match).</li>
-        </ul>
-      </div></div>
-    </div>
-  </section>
+<section class="card" aria-labelledby="h-s2" id="card-s2" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">2</span><h2 id="h-s2">Edition</h2></div>
+<p class="hint" data-wait>Choose a deployment type first.</p>
+<fieldset class="fld" id="w-ed" data-w hidden>
+<legend class="visually-hidden">Edition</legend>
+<div class="opts" role="radiogroup" aria-label="Edition" id="f-ed">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="428" data-fb-role="model-card" onclick="pick('ed','428')"><span class="opt-t">VPN/ZTNA</span><span class="opt-s">Secure remote access</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="429" data-fb-role="model-card" onclick="pick('ed','429')"><span class="opt-t">EPP/ATP</span><span class="opt-s">Adds antivirus and ransomware protection</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="485" data-fb-role="model-card" onclick="pick('ed','485')"><span class="opt-t">Managed</span><span class="opt-s">Adds Fortinet experts. Hosted only</span></button>
+</div>
+<p class="field-err" data-err-for="f-ed" role="alert" hidden></p>
+</fieldset>
+<div class="callout info" role="note" aria-live="polite" id="c1" hidden><i data-ic="info"></i><div><strong>Standalone has one edition.</strong> It includes VPN, email support and up to three devices for each user.</div></div>
+</section>
+<section class="card" aria-labelledby="h-s3" id="card-s3" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">3</span><h2 id="h-s3">Size</h2></div>
+<p class="hint" data-wait>Choose a deployment type first.</p>
+<div class="fields">
+<div class="fld" id="w-n" data-w hidden>
+<label for="f-n">Devices</label>
+<div class="step"><button type="button" aria-label="Fewer devices" onclick="stepQty('f-n',-1)">−</button><input id="f-n" type="number" inputmode="numeric" min="25" max="250000" value="100" data-fb-role="quantity-input" oninput="refresh()"><button type="button" aria-label="More devices" onclick="stepQty('f-n',1)">+</button></div>
+<p class="hint" id="h-n" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-n" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-s" data-w hidden>
+<label for="f-s">Users</label>
+<div class="step"><button type="button" aria-label="Fewer users" onclick="stepQty('f-s',-1)">−</button><input id="f-s" type="number" inputmode="numeric" min="50" max="250000" value="50" oninput="refresh()"><button type="button" aria-label="More users" onclick="stepQty('f-s',1)">+</button></div>
+<p class="hint" id="h-s" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-s" role="alert" hidden></p>
+</div>
+</div>
+</section>
+<section class="card" aria-labelledby="h-s4" id="card-s4" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">4</span><h2 id="h-s4">Add-ons<span class="card-m"> · optional</span></h2></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="fo" id="w-fo" data-w>
+<label class="addon"><input type="checkbox" id="addon-fo" data-fb-role="addon" data-addon-id="fo" onchange="refresh()"><span class="addon-label">Forensics service</span></label>
+<p class="addon-desc">Fortinet investigators examine a device after an attack and report what happened.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Replaces the edition part number. Not for standalone.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-fo">—</span></p>
+</div>
+</div>
+<div class="callout warn" role="note" aria-live="polite" id="c2" hidden><i data-ic="warn"></i><div><strong>Forensics needs a FortiAnalyzer.</strong> Use an appliance, virtual machine or FortiAnalyzer Cloud with enough storage. It is not included here.</div></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="bps" id="w-bps" data-w>
+<label class="addon"><input type="checkbox" id="addon-bps" data-fb-role="addon" data-addon-id="bps" onchange="refresh()"><span class="addon-label">Best Practice Service</span></label>
+<p class="addon-desc">A product expert answers questions about setup, upgrades and moving servers.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Recommended for new customers. Managed includes it.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-bps">—</span></p>
+</div>
+</div>
+</section>
+<details class="og-faq" data-fb-role="og-faq">
+<summary>Ordering notes</summary>
+<dl>
+<dt>Is it priced by device or by person?</dt>
+<dd>By device. Only the standalone VPN is priced by person, with three devices each.</dd>
+<dt>Can I move between hosted and my own server?</dt>
+<dd>Not by upgrading. You need new licenses for the new console, and the Best Practice Service can help you move.</dd>
+<dt>How do I renew or upgrade?</dt>
+<dd>Use the Fortinet co-term tool so every license ends on the same date.</dd>
+<dt>Are FortiTokens included?</dt>
+<dd>No. Order FortiToken separately if you want a second sign-in step.</dd>
+<dt>What about Chromebooks or FortiSASE?</dt>
+<dd>They have their own licenses. FortiSASE has its own page here.</dd>
+</dl>
+</details>
+<section class="card" aria-labelledby="h-out" id="card-out">
+<div class="card-h"><h2 id="h-out">What gets added</h2><button type="button" class="tb-btn tb-sm" data-fb-role="copy-tsv" onclick="copyTSV()">Copy</button></div>
+<p class="hint">Support and license terms follow your BOM's term. Prices show in your BOM.</p>
+<ul class="lines" id="out" data-fb-role="preview-lines" aria-label="Part numbers this adds to your BOM"></ul>
+</section>
+</section>
+<section id="panel-examples" class="tab-panel" role="tabpanel" aria-labelledby="tab-examples" data-fb-role="panel" hidden>
+<p class="prose">Starting points from the ordering guide. Change any quantity, then add the example to your BOM.</p>
+<div id="ex-list" class="stack"></div>
+</section>
+<section id="panel-buildreport" class="tab-panel" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" hidden>
+<section class="card" aria-labelledby="h-br">
+<div class="card-h"><h2 id="h-br">Build report</h2></div>
+<p class="hint">Ordering guide FC-OG-R27-20260429 · Price list 2026Q4 Mid Price list AMER (effective 2026-12-07) · Generated 2026-12-27</p>
+<ul class="lines flat" id="br-list" aria-label="How each part number on this page was checked against the price list"></ul>
+</section>
 </section>
 </main>
-
-<footer class="build-stamp" style="margin-top:18px; padding-top:10px; border-top:1px solid var(--forti-border); font-size:11px; color:var(--forti-text-muted); text-align:right;">
-  Build <code>forticlient-bomgen-20260915-194000</code> · Generated 2026-09-15 19:40 UTC
-</footer>
-
+<footer class="build-stamp" role="contentinfo">Build <code>forticlient-bomgen-20261227-180000</code> · Ordering guide FC-OG-R27-20260429 · 2026Q4 price list</footer>
+</div>
+<div id="foot" role="region" aria-label="Add to BOM">
+<div class="f-in">
+<div class="f-sum"><span class="f-t" id="f-t">Nothing to add yet</span><span class="f-s" id="f-s"></span></div>
+<button type="button" class="tb-btn tb-primary" id="add-btn" data-fb-role="add-to-project" onclick="addToProjectBOM()"><i data-ic="plus"></i>Add to BOM</button>
+</div>
+</div>
+<p id="smsg" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-fb-role="status"></p>
 <script>
-'use strict';
-// ================= Data (baked at build time) =================
-// Descriptions: 2026Q3-NULL-PRICE-LIST.csv "Item" column (term phrase removed).
-const SKU_DB = {
- "FC1-10-EMS05-428-01-DD": "Endpoint-based Licenses - VPN/ZTNA FortiClient VPN/ZTNA Agent Subscription for 25 endpoints. Includes EMS hosted by FortiCloud with FortiCare Premium.",
- "FC1-10-EMS05-429-01-DD": "Endpoint-based Licenses - EPP/ATP FortiClient EPP/ATP Subscription for 25 endpoints. Includes VPN/ZTNA Agent, EPP/ATP and EMS hosted by FortiCloud with FortiCare Premium.",
- "FC1-10-EMS05-485-01-DD": "Endpoint-based Licenses - Managed FortiClient Managed FortiClient Subscription for 25 endpoints. Includes VPN/ZTNA Agent,EPP/ATP, Deployment Assistance, Endpoint Monitoring Service and FortiClient Cloud with FortiCare Premium.",
- "FC1-10-EMS05-537-01-DD": "Endpoint-based Licenses - VPN/ZTNA Agent plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 25 endpoints.",
- "FC1-10-EMS05-538-01-DD": "Endpoint-based Licenses - VPN/ZTNA Agent and EPP/ATP plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 25 endpoints.",
- "FC1-10-EMS05-539-01-DD": "Endpoint-based Licenses - Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscription Plus FortiGuard Forensics Service Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support with FortiCare Premium for 25 endpoints",
- "FC1-10-EMS04-428-01-DD": "Endpoint-based Licenses - VPN/ZTNA (On Premise Deployments) FortiClient VPN/ZTNA Agent Subscriptions for 25 endpoints, includes on-prem EMS and FortiCare Premium.",
- "FC1-10-EMS04-429-01-DD": "Endpoint-based Licenses - EPP/ATP (On Premise Deployments) FortiClient EPP/ATP Subscription for 25 endpoints, Includes VPN/ZTNA Agent, EPP/ATP on-prem EMS with FortiCare Premium.",
- "FC1-10-EMS04-537-01-DD": "Endpoint-based Licenses - FortiClient VPN/ZTNA Agent plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 25 endpoints.",
- "FC1-10-EMS04-538-01-DD": "Endpoint-based Licenses - FortiClient EPP/ATP plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 25 endpoints.",
- "FC2-10-EMS05-428-01-DD": "Endpoint-based Licenses - VPN/ZTNA FortiClient VPN/ZTNA Agent Subscription for 500 endpoints. Includes EMS hosted by FortiCloud with FortiCare Premium.",
- "FC2-10-EMS05-429-01-DD": "Endpoint-based Licenses - EPP/ATP FortiClient EPP/ATP Subscription for 500 endpoints. Includes VPN/ZTNA Agent, EPP/ATP and EMS hosted by FortiCloud with FortiCare Premium.",
- "FC2-10-EMS05-485-01-DD": "Endpoint-based Licenses - Managed FortiClient Managed FortiClient Subscription for 500 endpoints. Includes VPN/ZTNA Agent,EPP/ATP, Deployment Assistance, Endpoint Monitoring Service and FortiClient Cloud with FortiCare Premium.",
- "FC2-10-EMS05-537-01-DD": "Endpoint-based Licenses - VPN/ZTNA Agent plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service (FAZ required - not included) and SOCaaS Support with FortiCare Premium for 500 endpoints.",
- "FC2-10-EMS05-538-01-DD": "Endpoint-based Licenses - VPN/ZTNA Agent and EPP/ATP plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 500 endpoints.",
- "FC2-10-EMS05-539-01-DD": "Endpoint-based Licenses - Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscription Plus FortiGuard Forensics Service Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support with FortiCare Premium for 500 endpoints",
- "FC2-10-EMS04-428-01-DD": "Endpoint-based Licenses - VPN/ZTNA (On Premise Deployments) FortiClient VPN/ZTNA Agent Subscriptions for 500 endpoints, includes on-prem EMS and FortiCare Premium.",
- "FC2-10-EMS04-429-01-DD": "Endpoint-based Licenses - EPP/ATP (On Premise Deployments) FortiClient EPP/ATP Subscription for 500 endpoints. Includes VPN/ZTNA Agent, EPP/ATP on-prem EMS with FortiCare Premium.",
- "FC2-10-EMS04-537-01-DD": "Endpoint-based Licenses - FortiClient VPN/ZTNA Agent plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 500 endpoints.",
- "FC2-10-EMS04-538-01-DD": "Endpoint-based Licenses - FortiClient EPP/ATP plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 500 endpoints.",
- "FC3-10-EMS05-428-01-DD": "Endpoint-based Licenses - VPN/ZTNA FortiClient VPN/ZTNA Agent Subscription for 2000 endpoints. Includes EMS hosted by FortiCloud with FortiCare Premium.",
- "FC3-10-EMS05-429-01-DD": "Endpoint-based Licenses - EPP/ATP FortiClient EPP/ATP Subscription for 2000 endpoints. Includes VPN/ZTNA Agent, EPP/ATP and EMS hosted by FortiCloud with FortiCare Premium.",
- "FC3-10-EMS05-485-01-DD": "Endpoint-based Licenses - Managed FortiClient Managed FortiClient Subscription for 2000 endpoints. Includes VPN/ZTNA Agent, EPP/ATP, Deployment Assistance, Endpoint Monitoring Service and FortiClient Cloud with FortiCare Premium.",
- "FC3-10-EMS05-537-01-DD": "Endpoint-based Licenses - VPN/ZTNA Agent plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 2,000 endpoints.",
- "FC3-10-EMS05-538-01-DD": "Endpoint-based Licenses - VPN/ZTNA Agent and EPP/ATP plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 2,000 endpoints.",
- "FC3-10-EMS05-539-01-DD": "Endpoint-based Licenses - Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscription Plus FortiGuard Forensics Service Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support with FortiCare Premium for 2,000 endpoints.",
- "FC3-10-EMS04-428-01-DD": "Endpoint-based Licenses - VPN/ZTNA (On Premise Deployments) FortiClient VPN/ZTNA Agent Subscriptions for 2000 endpoints, includes on-prem EMS and FortiCare Premium.",
- "FC3-10-EMS04-429-01-DD": "Endpoint-based Licenses - EPP/ATP (On Premise Deployments) FortiClient EPP/ATP Subscription for 2000 endpoints. Includes VPN/ZTNA Agent, EPP/ATP on-prem EMS with FortiCare Premium.",
- "FC3-10-EMS04-537-01-DD": "Endpoint-based Licenses - FortiClient VPN/ZTNA Agent plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 2,000 endpoints.",
- "FC3-10-EMS04-538-01-DD": "Endpoint-based Licenses - FortiClient EPP/ATP plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 2,000 endpoints.",
- "FC4-10-EMS05-428-01-DD": "Endpoint-based Licenses - VPN/ZTNA FortiClient VPN/ZTNA Agent Subscription for 10,000 endpoints. Includes EMS hosted by FortiCloud with FortiCare Premium.",
- "FC4-10-EMS05-429-01-DD": "Endpoint-based Licenses - EPP/ATP FortiClient EPP/ATP Subscription for 10,000 endpoints. Includes VPN/ZTNA Agent, EPP/ATP and EMS hosted by FortiCloud with FortiCare Premium.",
- "FC4-10-EMS05-485-01-DD": "Endpoint-based Licenses - Managed FortiClient Managed FortiClient Subscription for 10,000 endpoints. Includes VPN/ZTNA Agent, EPP/ATP, Deployment Assistance, Endpoint Monitoring Service and FortiClient Cloud with FortiCare Premium.",
- "FC4-10-EMS05-537-01-DD": "Endpoint-based Licenses - VPN/ZTNA Agent plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 10,000 endpoints.",
- "FC4-10-EMS05-538-01-DD": "Endpoint-based Licenses - VPN/ZTNA Agent and EPP/ATP plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 10,000 endpoints.",
- "FC4-10-EMS05-539-01-DD": "Endpoint-based Licenses - Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscription Plus FortiGuard Forensics Service Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support with FortiCare Premium for 10,000 endpoints.",
- "FC4-10-EMS04-428-01-DD": "Endpoint-based Licenses - VPN/ZTNA (On Premise Deployments) FortiClient VPN/ZTNA Agent Subscriptions for 10,000 endpoints, includes on-prem EMS and FortiCare Premium.",
- "FC4-10-EMS04-429-01-DD": "Endpoint-based Licenses - EPP/ATP (On Premise Deployments) FortiClient EPP/ATP Subscription for 10,000 endpoints. Includes VPN/ZTNA Agent, EPP/ATP on-prem EMS with FortiCare Premium.",
- "FC4-10-EMS04-537-01-DD": "Endpoint-based Licenses - FortiClient VPN/ZTNA Agent plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 10,000 endpoints.",
- "FC4-10-EMS04-538-01-DD": "Endpoint-based Licenses - FortiClient EPP/ATP plus FortiGuard Forensics Subscription FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 10,000 endpoints.",
- "FC1-10-FCBPS-310-02-DD": "FortiCare BPS Subscription for FortiClient FortiClient Best Practice Service for up to 999 Endpoints/users",
- "FC2-10-FCBPS-310-02-DD": "FortiCare BPS Subscription for FortiClient FortiClient Best Practice Service for 1,000 - 9999 Endpoints/Users",
- "FC5-10-FCBPS-310-02-DD": "FortiCare BPS Subscription for FortiClient FortiClient Best Practice Service for 10,000+ Endpoints/Users",
- "FC1-10-FCTST-1284-02-DD": "FortiClient StandAlone VPN Standalone FortiClient VPN Bundle including Firmware & General Updates, email support and VPN. Subscription for up to 3 endpoints. MOQ 50 seats. MoQ for Marketplace purchase is 5."
+// ── FabricBOM product page kit v2.0.1 (JS) ── paste verbatim ────────────────
+// Interface glyphs: the app's own set (same paths as index.html), so pages and app match.
+// Fortinet's icon library has no interface glyphs; product and form-factor art comes from it (§5.8).
+// In markup write <i data-ic="warn"></i>; drawIcons() swaps in the glyph. Never hand-write an <svg>.
+const IC = {
+  info: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.4v3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="5" r=".85" fill="currentColor"/></svg>',
+  warn: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5l6 10.5H2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 7v2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".8" fill="currentColor"/></svg>',
+  err:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.9v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10.9" r=".85" fill="currentColor"/></svg>',
+  plus: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  check:'<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  chev: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  doc:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.8h5.2l3 3v9.4H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 1.8v3h3.2M6 8.2h4.2M6 10.8h4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
 };
-const BUILD_REPORT = [{"status": "exact", "sku": "FC1-10-EMS05-428-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC1-10-EMS05-429-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC1-10-EMS05-485-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC1-10-EMS05-537-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC1-10-EMS05-538-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC1-10-EMS05-539-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC1-10-EMS04-428-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC1-10-EMS04-429-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "user-added", "sku": "FC1-10-EMS04-537-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "user-added", "sku": "FC1-10-EMS04-538-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC2-10-EMS05-428-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC2-10-EMS05-429-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC2-10-EMS05-485-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC2-10-EMS05-537-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC2-10-EMS05-538-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC2-10-EMS05-539-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC2-10-EMS04-428-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC2-10-EMS04-429-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "user-added", "sku": "FC2-10-EMS04-537-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "user-added", "sku": "FC2-10-EMS04-538-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC3-10-EMS05-428-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC3-10-EMS05-429-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC3-10-EMS05-485-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC3-10-EMS05-537-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC3-10-EMS05-538-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC3-10-EMS05-539-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC3-10-EMS04-428-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC3-10-EMS04-429-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "user-added", "sku": "FC3-10-EMS04-537-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "user-added", "sku": "FC3-10-EMS04-538-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC4-10-EMS05-428-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC4-10-EMS05-429-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC4-10-EMS05-485-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC4-10-EMS05-537-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC4-10-EMS05-538-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC4-10-EMS05-539-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC4-10-EMS04-428-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC4-10-EMS04-429-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "user-added", "sku": "FC4-10-EMS04-537-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "user-added", "sku": "FC4-10-EMS04-538-01-DD", "terms": "-12, -24, -36, -48, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC1-10-FCBPS-310-02-DD", "terms": "-12, -36, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC2-10-FCBPS-310-02-DD", "terms": "-12, -36, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC5-10-FCBPS-310-02-DD", "terms": "-12, -36, -60", "family": "FortiClient"}, {"status": "exact", "sku": "FC1-10-FCTST-1284-02-DD", "terms": "-12, -36, -60", "family": "FortiIdentity Cloud"}];
+function drawIcons(root = document) { root.querySelectorAll('i[data-ic]').forEach(i => { if (IC[i.dataset.ic]) i.outerHTML = IC[i.dataset.ic]; }); }
+const KIND_LABEL = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included', excl:'Excluded' };
 
-const PRODUCT = 'FortiClient';
-const CLOUD_MAX = 250000;
-const STANDALONE_MOQ = 50;
-const PACKS = [ // largest first
-  { size:10000, band:'FC4', label:'10000-pack' },
-  { size:2000,  band:'FC3', label:'2000-pack' },
-  { size:500,   band:'FC2', label:'500-pack' },
-  { size:25,    band:'FC1', label:'25-pack' },
-];
-const DEPLOY = {
-  cloud:  { ems:'EMS05', name:'Cloud (FortiClient Cloud)' },
-  onprem: { ems:'EMS04', name:'On-premise EMS' },
-};
-const SOLUTIONS = {
-  ztna:       { name:'VPN/ZTNA', code:'428', forCode:'537', deployments:['cloud','onprem'] },
-  epp:        { name:'EPP/ATP',  code:'429', forCode:'538', deployments:['cloud','onprem'] },
-  managed:    { name:'Managed',  code:'485', forCode:'539', deployments:['cloud'] },
-  standalone: { name:'Standalone VPN', sku:'FC1-10-FCTST-1284-02-DD' },
-};
-const BPS_BANDS = [ // checked in order
-  { min:10000, sku:'FC5-10-FCBPS-310-02-DD', band:'FC5', range:'10,000+ endpoints' },
-  { min:1000,  sku:'FC2-10-FCBPS-310-02-DD', band:'FC2', range:'1,000–9,999 endpoints' },
-  { min:0,     sku:'FC1-10-FCBPS-310-02-DD', band:'FC1', range:'25–999 endpoints' },
-];
-const DEFAULTS = { deployment:'cloud', model:'ztna', qty:25, addons:{ bps:true, forensics:false } };
+function toHub(msg) { if (window.parent && window.parent !== window) window.parent.postMessage(msg, '*'); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c])); }
 
-// ================= State =================
-let _lastRows = [];
-let _lastLabel = '';
-let _lastMeta = {};
-let _selectedModelId = DEFAULTS.model;
-const _addonPref = { bps:DEFAULTS.addons.bps, forensics:DEFAULTS.addons.forensics };
-
-const _examples = {
-  'new-500-ztna': {
-    title: 'New order: 500 VPN/ZTNA endpoints (cloud)',
-    scenario: 'A new FortiClient Cloud customer needs VPN/ZTNA on 500 devices. One 500-pack covers the whole deployment.',
-    defaultRows: [
-      { sku:'FC2-10-EMS05-428-01-DD', qty:1, kind:'req', note:'500-pack' },
-    ],
-  },
-  'add-50-ztna': {
-    title: 'Add 50 VPN/ZTNA endpoints (cloud)',
-    scenario: 'The same customer grows by 50 devices. Two 25-packs cover the increase. At the first renewal, bring these onto the original expiry date with the co-term tool (see below).',
-    defaultRows: [
-      { sku:'FC1-10-EMS05-428-01-DD', qty:2, kind:'req', note:'25-pack' },
-    ],
-  },
-};
-for (const ex of Object.values(_examples)) ex.defaultRows.forEach(r => { r.desc = SKU_DB[r.sku]; });
-
-// ================= Helpers =================
-const $ = id => document.getElementById(id);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const fmt = n => Number(n).toLocaleString('en-US');
-
-function setDisabled(el, isDisabled) {
-  if (!el) return;
-  el.setAttribute('aria-disabled', String(isDisabled));
-  if ('disabled' in el) el.disabled = isDisabled;
-  el.style.opacity = isDisabled ? '0.4' : '';
-  el.style.pointerEvents = isDisabled ? 'none' : '';
-  if (isDisabled) el.setAttribute('tabindex', '-1');
-  else if (el.matches('input,select,button,div.addon-item')) el.removeAttribute('tabindex');
-}
-
-function setShown(el, show) { if (!el) return; if (show) el.removeAttribute('hidden'); else el.setAttribute('hidden', ''); }
-
-function validate(fieldId, errId, condition, message) {
-  const field = $(fieldId), err = $(errId);
-  if (message) err.textContent = message;
-  if (!condition) {
-    field.classList.add('invalid');
-    field.setAttribute('aria-invalid', 'true');
-    err.removeAttribute('hidden');
-    return false;
-  }
-  field.classList.remove('invalid');
-  field.removeAttribute('aria-invalid');
-  err.setAttribute('hidden', '');
-  return true;
-}
-
+// Only rows with a real part number go to the BOM (see Cart filtering rule).
 function cartRowsFrom(rows) {
   return rows.filter(r => {
     if (r.section) return false;
@@ -833,484 +626,475 @@ function cartRowsFrom(rows) {
     return true;
   });
 }
-
-// ================= Tabs =================
-function switchTab(panelId) {
-  const tab = document.querySelector(`[role="tab"][data-panel="${panelId}"]`);
-  if (!tab || tab.hidden) return;
-  document.querySelectorAll('[role="tab"]').forEach(t => {
-    const active = t.dataset.panel === panelId;
-    t.classList.toggle('active', active);
-    t.setAttribute('aria-selected', String(active));
-    t.setAttribute('tabindex', active ? '0' : '-1');
-  });
-  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
-    const active = p.id === 'panel-' + panelId;
-    p.classList.toggle('active', active);
-    if (active) p.removeAttribute('hidden'); else p.setAttribute('hidden', '');
-  });
+function lineCounts(rows) {
+  const items = cartRowsFrom(rows).filter(r => r.kind !== 'excl' && r.qty > 0);
+  return { lines: items.length, units: items.reduce((n, r) => n + r.qty, 0) };
 }
-document.querySelector('[role="tablist"]').addEventListener('keydown', e => {
-  if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-  const tabs = [...document.querySelectorAll('[role="tab"]')].filter(t => !t.hidden);
-  const i = tabs.indexOf(document.activeElement);
-  if (i < 0) return;
-  const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
-  next.focus(); switchTab(next.dataset.panel);
+function plural(n, one, many) { return `${n.toLocaleString()} ${n === 1 ? one : many}`; }
+
+function setDisabled(el, off) {
+  el.setAttribute('aria-disabled', String(off));
+  if ('disabled' in el) el.disabled = off;
+  if (off) el.setAttribute('tabindex', '-1'); else if (!el.matches('[role=radio]')) el.removeAttribute('tabindex');
+}
+
+// A part number as a button: the app opens its part number card (price, history, goes-with).
+function skuHtml(sku) {
+  const m = /^(.*?)(-DD)$/.exec(sku);
+  const txt = m ? `${esc(m[1])}<span class="dd" title="Term follows your BOM">${m[2]}</span>` : esc(sku);
+  return `<button type="button" class="sk" data-sku="${esc(sku)}" title="Show ${esc(sku)} details">${txt}</button>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-sku]');
+  if (b) toHub({ type: 'FABRICBOM_SKU_CARD', sku: b.dataset.sku });
 });
 
-// ================= Solution cards =================
-function cards() { return [...document.querySelectorAll('[data-fb-role="model-card"]')]; }
-function syncCardTabindex() {
-  cards().forEach(c => c.setAttribute('tabindex', c.dataset.modelId === _selectedModelId ? '0' : '-1'));
-}
-function selectModel(id) {
-  const card = document.querySelector(`[data-fb-role="model-card"][data-model-id="${id}"]`);
-  if (!card || card.getAttribute('aria-disabled') === 'true') return false;
-  _selectedModelId = id;
-  cards().forEach(c => {
-    const on = c.dataset.modelId === id;
-    c.classList.toggle('selected', on);
-    c.setAttribute('aria-checked', String(on));
+// rows → line items. opts.edit = example id: quantities become steppers.
+function renderLines(el, rows, opts = {}) {
+  const ed = opts.edit;
+  const head = `<li class="ln-h" aria-hidden="true"><span>Part number</span><span>Qty</span><span>Type</span></li>`;
+  let html = '', n = 0;
+  rows.forEach((r, i) => {
+    if (r.section) { html += `<li class="ln-sec">${esc(r.section)}</li>`; return; }
+    if (!cartRowsFrom([r]).length) {   // warning / note pseudo-row: shown, never added
+      html += `<li class="ln-call"><div class="callout warn" role="note">${IC.warn}<div>${esc(r.desc)}</div></div></li>`; return;
+    }
+    n++;
+    const tag = KIND_LABEL[r.kind] ? `<span class="tag k-${r.kind}">${KIND_LABEL[r.kind]}</span>` : '';
+    const qty = ed
+      ? `<div class="step sm"><button type="button" aria-label="Fewer ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',-1)">−</button><input id="q-${ed}-${i}" type="number" inputmode="numeric" min="0" value="${r.qty}" aria-label="Quantity of ${esc(r.sku)}" data-ex="${esc(ed)}" data-i="${i}" oninput="onExampleQty(this)"><button type="button" aria-label="More ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',1)">+</button></div>`
+      : `<span>${r.qty.toLocaleString()}</span>`;
+    html += `<li class="ln"><div class="ln-main">${skuHtml(r.sku)}` +
+      (r.desc ? `<span class="ln-desc">${esc(r.desc)}</span>` : '') +
+      (r.note ? `<span class="ln-note">${esc(r.note)}</span>` : '') +
+      `<span class="ln-m">${ed ? '' : `<span>Qty ${r.qty.toLocaleString()}</span>`}${tag}</span></div>` +
+      `<div class="ln-qty">${qty}</div><div class="ln-type">${tag}</div></li>`;
   });
-  syncCardTabindex();
-  onConfigChange();
+  el.innerHTML = n ? head + html : `<li class="ln-empty">${esc(opts.empty || 'Nothing to add yet.')}</li>`;
+}
+
+function stepQty(id, d) {
+  const el = document.getElementById(id); if (!el) return;
+  const min = el.min === '' ? 0 : +el.min, max = el.max === '' ? Infinity : +el.max;
+  el.value = String(Math.min(max, Math.max(min, (parseInt(el.value, 10) || 0) + d)));
+  el.dispatchEvent(new Event('input', { bubbles: true }));
+}
+
+function switchTab(id) {
+  document.querySelectorAll('[role="tab"]').forEach(t => {
+    const on = t.dataset.panel === id;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+  });
+  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
+    const on = p.id === 'panel-' + id;
+    p.classList.toggle('active', on);
+    p.hidden = !on;
+  });
+  const foot = document.getElementById('foot');
+  if (foot) foot.hidden = id !== 'builder';
+  document.querySelectorAll('[data-builder-only]').forEach(el => { el.hidden = id !== 'builder'; });
+  postFootHeight();
+}
+// Left/Right/Home/End move between tabs (WAI-ARIA tabs pattern).
+document.addEventListener('keydown', e => {
+  const t = e.target.closest('[role="tab"]'); if (!t) return;
+  const tabs = [...document.querySelectorAll('[role="tab"]:not([hidden])')];
+  let i = tabs.indexOf(t);
+  if (e.key === 'ArrowRight') i = (i + 1) % tabs.length; else if (e.key === 'ArrowLeft') i = (i - 1 + tabs.length) % tabs.length;
+  else if (e.key === 'Home') i = 0; else if (e.key === 'End') i = tabs.length - 1; else return;
+  e.preventDefault(); tabs[i].focus(); switchTab(tabs[i].dataset.panel);
+});
+
+// Radio cards: one role="radiogroup" of <button role="radio">; arrows move the choice.
+function selectRadio(groupEl, value) {
+  groupEl.querySelectorAll('[role="radio"]').forEach(b => {
+    const on = b.dataset.value === value;
+    b.setAttribute('aria-checked', String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  if (!groupEl.querySelector('[aria-checked="true"]')) {
+    const first = groupEl.querySelector('[role="radio"]:not([aria-disabled="true"])'); if (first) first.tabIndex = 0;
+  }
+}
+document.addEventListener('keydown', e => {
+  const r = e.target.closest('[role="radio"]'); if (!r || !['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)) return;
+  const all = [...r.closest('[role="radiogroup"]').querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+  const i = all.indexOf(r) + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1);
+  const next = all[(i + all.length) % all.length];
+  e.preventDefault(); next.focus(); next.click();
+});
+
+// Inline errors: errors = { fieldId: 'message' }. Fields without one are cleared.
+function showErrors(errors) {
+  document.querySelectorAll('[data-err-for]').forEach(p => {
+    const id = p.dataset.errFor, msg = errors[id];
+    const field = document.getElementById(id);
+    p.hidden = !msg;
+    if (msg) p.innerHTML = IC.err + `<span>${esc(msg)}</span>`;
+    if (field) { if (msg) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid'); }
+  });
+}
+function focusFirstError() {
+  const f = document.querySelector('.tab-panel:not([hidden]) [aria-invalid="true"]'); if (!f) return;
+  const target = f.matches('[role="radiogroup"]') ? f.querySelector('[role="radio"]:not([aria-disabled="true"])') : f;
+  target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  target.focus({ preventScroll: true });
+}
+
+// The sticky bar: summary on the left, Add to BOM on the right.
+// The label names the product (it travels alone into exports); the bar drops that, the header already says it.
+function renderFoot(label, rows, problem) {
+  const c = lineCounts(rows);
+  const short = label.startsWith(PRODUCT + ' ') ? label.slice(PRODUCT.length + 1).replace(/^·\s*/, '') : label;
+  document.getElementById('f-t').textContent = problem && !c.lines ? 'Nothing to add yet' : short;
+  const s = document.getElementById('f-s');
+  s.textContent = problem || `${plural(c.lines, 'line item', 'line items')} · ${plural(c.units, 'unit', 'units')}`;
+  s.classList.toggle('warn', !!problem);
+}
+function flashAdded(btn) {
+  if (!btn.dataset.html) btn.dataset.html = btn.innerHTML;
+  btn.classList.add('is-done');
+  btn.innerHTML = IC.check + 'Added';
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.classList.remove('is-done'); btn.innerHTML = btn.dataset.html; }, 1600);
+}
+function announce(msg) { const s = document.getElementById('smsg'); s.textContent = ''; setTimeout(() => { s.textContent = msg; }, 30); }
+
+// Tell the app how tall the bar is, so its "Added to BOM" toast sits above it.
+function postFootHeight() {
+  const f = document.getElementById('foot');
+  toHub({ type: 'FABRICBOM_FOOT', height: f && !f.hidden ? Math.round(f.getBoundingClientRect().height) : 0 });
+}
+addEventListener('load', () => {
+  postFootHeight();
+  const f = document.getElementById('foot');
+  if (f && 'ResizeObserver' in window) new ResizeObserver(postFootHeight).observe(f);
+});
+
+function copyTSV() {
+  const rows = cartRowsFrom(_lastRows.length ? _lastRows : buildRows().rows);
+  if (!rows.length) return;
+  const tsv = ['Part number\tDescription\tQty\tType', ...rows.map(r => [r.sku, r.desc, r.qty, KIND_LABEL[r.kind] || ''].join('\t'))].join('\n');
+  navigator.clipboard?.writeText(tsv).then(() => announce('Copied ' + plural(rows.length, 'line item', 'line items') + '.'), () => {});
+}
+drawIcons();
+// ── end of kit JS ──
+
+// ── Product-specific ────────────────────────────────────────────────────────
+const PRODUCT = "FortiClient";
+const BUILD_ID = 'forticlient-bomgen-20261227-180000';
+const MODEL_FIELD = 'f-dep', QTY_FIELD = 'f-n';
+
+// Every part number this page can order: base → [term suffix, price list description, flag].
+// -DD follows the BOM's term; a literal suffix means the price list has only that term.
+const PN = {
+  "FC1-10-EMS04-428-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA (On Premise Deployments) 1 Year FortiClient VPN/ZTNA Agent Subscriptions for 25 endpoints, includes on-prem EMS and FortiCare Premium."],
+  "FC1-10-EMS04-429-01": ["-DD", "Endpoint-based Licenses - EPP/ATP (On Premise Deployments) 1 Year FortiClient EPP/ATP Subscription for 25 endpoints, Includes VPN/ZTNA Agent, EPP/ATP on-prem EMS with FortiCare Premium."],
+  "FC1-10-EMS04-537-01": ["-DD", "Endpoint-based Licenses - FortiClient VPN/ZTNA Agent plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 25 endpoints."],
+  "FC1-10-EMS04-538-01": ["-DD", "Endpoint-based Licenses - FortiClient EPP/ATP plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 25 endpoints."],
+  "FC1-10-EMS05-428-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA 1 Year FortiClient VPN/ZTNA Agent Subscription for 25 endpoints. Includes EMS hosted by FortiCloud with FortiCare Premium."],
+  "FC1-10-EMS05-429-01": ["-DD", "Endpoint-based Licenses - EPP/ATP 1 Year FortiClient EPP/ATP Subscription for 25 endpoints. Includes VPN/ZTNA Agent, EPP/ATP and EMS hosted by FortiCloud with FortiCare Premium."],
+  "FC1-10-EMS05-485-01": ["-DD", "Endpoint-based Licenses - Managed FortiClient 1 Year Managed FortiClient Subscription for 25 endpoints. Includes VPN/ZTNA Agent,EPP/ATP, Deployment Assistance, Endpoint Monitoring Service and FortiClient Cloud with FortiCare Premium."],
+  "FC1-10-EMS05-537-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA Agent plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 25 endpoints."],
+  "FC1-10-EMS05-538-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA Agent and EPP/ATP plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 25 endpoints."],
+  "FC1-10-EMS05-539-01": ["-DD", "Endpoint-based Licenses - Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscription Plus FortiGuard Forensics Service 1 Year Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support with FortiCare Premium for 25 endpoints"],
+  "FC1-10-FCBPS-310-02": ["-DD", "FortiCare BPS Subscription for FortiClient 1 Year FortiClient Best Practice Service for up to 999 Endpoints/users"],
+  "FC1-10-FCTST-1284-02": ["-DD", "FortiClient StandAlone VPN 1 Year Standalone FortiClient VPN Bundle including Firmware & General Updates, email support and VPN. Subscription for up to 3 endpoints. MOQ 50 seats. MoQ for Marketplace purchase is 5."],
+  "FC2-10-EMS04-428-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA (On Premise Deployments) 1 Year FortiClient VPN/ZTNA Agent Subscriptions for 500 endpoints, includes on-prem EMS and FortiCare Premium."],
+  "FC2-10-EMS04-429-01": ["-DD", "Endpoint-based Licenses - EPP/ATP (On Premise Deployments) 1 Year FortiClient EPP/ATP Subscription for 500 endpoints. Includes VPN/ZTNA Agent, EPP/ATP on-prem EMS with FortiCare Premium."],
+  "FC2-10-EMS04-537-01": ["-DD", "Endpoint-based Licenses - FortiClient VPN/ZTNA Agent plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 500 endpoints."],
+  "FC2-10-EMS04-538-01": ["-DD", "Endpoint-based Licenses - FortiClient EPP/ATP plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 500 endpoints."],
+  "FC2-10-EMS05-428-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA 1 Year FortiClient VPN/ZTNA Agent Subscription for 500 endpoints. Includes EMS hosted by FortiCloud with FortiCare Premium."],
+  "FC2-10-EMS05-429-01": ["-DD", "Endpoint-based Licenses - EPP/ATP 1 Year FortiClient EPP/ATP Subscription for 500 endpoints. Includes VPN/ZTNA Agent, EPP/ATP and EMS hosted by FortiCloud with FortiCare Premium."],
+  "FC2-10-EMS05-485-01": ["-DD", "Endpoint-based Licenses - Managed FortiClient 1 Year Managed FortiClient Subscription for 500 endpoints. Includes VPN/ZTNA Agent,EPP/ATP, Deployment Assistance, Endpoint Monitoring Service and FortiClient Cloud with FortiCare Premium."],
+  "FC2-10-EMS05-537-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA Agent plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service (FAZ required - not included) and SOCaaS Support with FortiCare Premium for 500 endpoints."],
+  "FC2-10-EMS05-538-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA Agent and EPP/ATP plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 500 endpoints."],
+  "FC2-10-EMS05-539-01": ["-DD", "Endpoint-based Licenses - Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscription Plus FortiGuard Forensics Service 1 Year Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support with FortiCare Premium for 500 endpoints"],
+  "FC2-10-FCBPS-310-02": ["-DD", "FortiCare BPS Subscription for FortiClient 1 Year FortiClient Best Practice Service for 1,000 - 9999 Endpoints/Users"],
+  "FC3-10-EMS04-428-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA (On Premise Deployments) 1 Year FortiClient VPN/ZTNA Agent Subscriptions for 2000 endpoints, includes on-prem EMS and FortiCare Premium."],
+  "FC3-10-EMS04-429-01": ["-DD", "Endpoint-based Licenses - EPP/ATP (On Premise Deployments) 1 Year FortiClient EPP/ATP Subscription for 2000 endpoints. Includes VPN/ZTNA Agent, EPP/ATP on-prem EMS with FortiCare Premium."],
+  "FC3-10-EMS04-537-01": ["-DD", "Endpoint-based Licenses - FortiClient VPN/ZTNA Agent plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 2,000 endpoints."],
+  "FC3-10-EMS04-538-01": ["-DD", "Endpoint-based Licenses - FortiClient EPP/ATP plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 2,000 endpoints."],
+  "FC3-10-EMS05-428-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA 1 Year FortiClient VPN/ZTNA Agent Subscription for 2000 endpoints. Includes EMS hosted by FortiCloud with FortiCare Premium."],
+  "FC3-10-EMS05-429-01": ["-DD", "Endpoint-based Licenses - EPP/ATP 1 Year FortiClient EPP/ATP Subscription for 2000 endpoints. Includes VPN/ZTNA Agent, EPP/ATP and EMS hosted by FortiCloud with FortiCare Premium."],
+  "FC3-10-EMS05-485-01": ["-DD", "Endpoint-based Licenses - Managed FortiClient 1 Year Managed FortiClient Subscription for 2000 endpoints. Includes VPN/ZTNA Agent, EPP/ATP, Deployment Assistance, Endpoint Monitoring Service and FortiClient Cloud with FortiCare Premium."],
+  "FC3-10-EMS05-537-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA Agent plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 2,000 endpoints."],
+  "FC3-10-EMS05-538-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA Agent and EPP/ATP plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 2,000 endpoints."],
+  "FC3-10-EMS05-539-01": ["-DD", "Endpoint-based Licenses - Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscription Plus FortiGuard Forensics Service 1 Year Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support with FortiCare Premium for 2,000 endpoints."],
+  "FC4-10-EMS04-428-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA (On Premise Deployments) 1 Year FortiClient VPN/ZTNA Agent Subscriptions for 10,000 endpoints, includes on-prem EMS and FortiCare Premium."],
+  "FC4-10-EMS04-429-01": ["-DD", "Endpoint-based Licenses - EPP/ATP (On Premise Deployments) 1 Year FortiClient EPP/ATP Subscription for 10,000 endpoints. Includes VPN/ZTNA Agent, EPP/ATP on-prem EMS with FortiCare Premium."],
+  "FC4-10-EMS04-537-01": ["-DD", "Endpoint-based Licenses - FortiClient VPN/ZTNA Agent plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 10,000 endpoints."],
+  "FC4-10-EMS04-538-01": ["-DD", "Endpoint-based Licenses - FortiClient EPP/ATP plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (On Premises EMS) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 10,000 endpoints."],
+  "FC4-10-EMS05-428-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA 1 Year FortiClient VPN/ZTNA Agent Subscription for 10,000 endpoints. Includes EMS hosted by FortiCloud with FortiCare Premium."],
+  "FC4-10-EMS05-429-01": ["-DD", "Endpoint-based Licenses - EPP/ATP 1 Year FortiClient EPP/ATP Subscription for 10,000 endpoints. Includes VPN/ZTNA Agent, EPP/ATP and EMS hosted by FortiCloud with FortiCare Premium."],
+  "FC4-10-EMS05-485-01": ["-DD", "Endpoint-based Licenses - Managed FortiClient 1 Year Managed FortiClient Subscription for 10,000 endpoints. Includes VPN/ZTNA Agent, EPP/ATP, Deployment Assistance, Endpoint Monitoring Service and FortiClient Cloud with FortiCare Premium."],
+  "FC4-10-EMS05-537-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA Agent plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 10,000 endpoints."],
+  "FC4-10-EMS05-538-01": ["-DD", "Endpoint-based Licenses - VPN/ZTNA Agent and EPP/ATP plus FortiGuard Forensics Subscription 1 Year FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support (FAZ required - not included) with FortiCare Premium for 10,000 endpoints."],
+  "FC4-10-EMS05-539-01": ["-DD", "Endpoint-based Licenses - Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscription Plus FortiGuard Forensics Service 1 Year Managed FortiClient VPN/ZTNA Agent and EPP/ATP Subscriptions (EMS hosted by FortiCloud) plus FortiClient Forensic Service and SOCaaS Support with FortiCare Premium for 10,000 endpoints."],
+  "FC5-10-FCBPS-310-02": ["-DD", "FortiCare BPS Subscription for FortiClient 1 Year FortiClient Best Practice Service for 10,000+ Endpoints/Users"],
+};
+// Fill the largest pack first; round the remainder up with the smallest.
+function pack(total, tiers) {
+  let left = total; const out = [];
+  for (const [size, base] of tiers) { const n = Math.floor(left / size); if (n) { out.push([base, n]); left -= n * size; } }
+  if (left > 0) { const s = tiers[tiers.length - 1][1], hit = out.find(o => o[0] === s); if (hit) hit[1]++; else out.push([s, 1]); }
+  return out;
+}
+// 10,000, 2,000, 500 and 25 device packs.
+const PACKS = [[10000, 4], [2000, 3], [500, 2], [25, 1]], SIZE = { 1: 25, 2: 500, 3: 2000, 4: 10000 };
+const FORENSICS = { 428: 537, 429: 538, 485: 539 };
+function rules() { return {}; }
+function licenses(v, add, code, kind) {
+  pack(v.n, PACKS).forEach(([p, n]) => add('Subscriptions', `FC${p}-10-EMS0${v.dep}-${code}-01`, n, kind, `${SIZE[p].toLocaleString()} devices each`));
+}
+function mainRows(v, add) {
+  if (v.dep === 'st') return add('Subscriptions', 'FC1-10-FCTST-1284-02', v.s, 'req', 'One per user');
+  if (!v.fo) licenses(v, add, v.ed, 'req');
+}
+const ADDONS = {
+  fo: (v, add) => licenses(v, add, FORENSICS[v.ed], 'req'),
+  bps: (v, add) => add('Subscriptions', `FC${v.n >= 10000 ? 5 : v.n >= 1000 ? 2 : 1}-10-FCBPS-310-02`, 1, 'opt', 'One for the whole order'),
+};
+const labelOf = v => v.dep === 'st' ? `Standalone ×${v.s.toLocaleString()}` : `${v.dep === '5' ? 'Cloud ' : ''}${{ 428: 'VPN/ZTNA', 429: 'EPP/ATP', 485: 'Managed' }[v.ed]} ×${v.n.toLocaleString()}`;
+
+// Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
+const FIELDS = [
+  { id:'dep', t:'radio', err:"Choose a deployment type" },
+  { id:'ed', t:'radio', err:"Choose an edition", when: v => v.dep && v.dep!=='st', off: (v, o) => v.dep === '4' && o === '485' },
+  { id:'n', t:'num', unit:"devices", min:25, max:250000, val:100, when: v => v.ed, hint: v => `Sold in packs of 25, 500, 2,000 and 10,000. Covers ${(Math.ceil(v.n / 25) * 25).toLocaleString()}.` },
+  { id:'s', t:'num', unit:"users", min:50, max:250000, val:50, when: v => v.dep==='st', hint: v => 'Minimum 50' },
+  { id:'fo', t:'chk', addon:true, avail: v => v.ed },
+  { id:'bps', t:'chk', addon:true, avail: v => v.ed && v.ed!=='485' },
+];
+const CALLOUTS = [['c1', v => v.dep==='st'], ['c2', v => v.fo]];
+
+// ── Shared page behavior ────────────────────────────────────────────────────
+let _lastRows = [], _lastLabel = '', _lastMeta = {}, _tried = false;
+const $ = id => document.getElementById(id);
+const fid = f => (f.t === 'chk' && f.addon ? 'addon-' : 'f-') + f.id;
+const EMPTY = { radio: null, sel: '', num: 0, chk: false };
+
+// A part number by its base (no term). PN holds only part numbers found in the price list.
+function part(base, qty, kind, note) {
+  const p = PN[base];
+  if (!p) throw new Error('Not in the price list: ' + base);
+  const row = { sku: base + p[0], desc: p[1], qty, kind };
+  if (note) row.note = note;
+  if (/^-\d\d$/.test(p[0])) row.keepTerm = true;   // sold in one term only
+  return row;
+}
+
+// Values → rows, label and problems. Everything the page shows or sends comes from here.
+const SECTIONS = ['Hardware', 'Support', 'Subscriptions', 'Licenses', 'Add-ons', 'Accessories'];
+function calc(v) {
+  const errors = {};
+  for (const f of FIELDS) {
+    if (f.when && !f.when(v)) continue;
+    if ((f.t === 'radio' || (f.t === 'sel' && f.req)) && !v[f.id]) errors[fid(f)] = f.err;
+    if (f.t === 'num' && !(v[f.id] >= f.min)) errors[fid(f)] = `Enter at least ${f.min.toLocaleString()} ${f.unit}`;
+    if (f.t === 'num' && v[f.id] > f.max) errors[fid(f)] = `Enter ${f.max.toLocaleString()} or fewer`;
+  }
+  Object.entries(rules(v)).forEach(([id, msg]) => { errors[id] ||= msg; });
+  const addonParts = {}, by = {};
+  let rows = [], label = PRODUCT;
+  if (!Object.keys(errors).length) {
+    const add = (section, base, qty, kind, note) => { if (qty > 0) (by[section] ||= []).push(part(base, qty, kind, note)); };
+    const warnings = [];
+    mainRows(v, add, text => warnings.push({ sku: '⚠', desc: text, qty: null, kind: 'note' }));
+    for (const [id, fn] of Object.entries(ADDONS)) {
+      const f = FIELDS.find(x => x.id === id);
+      if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) continue;
+      const out = [];
+      fn(v, (section, base, qty, kind, note) => { if (qty > 0) out.push([section, base, qty, kind, note]); });
+      addonParts[id] = out.map(o => part(o[1], o[2], o[3], o[4]));
+      if (v[id]) out.forEach(o => add(...o));
+    }
+    rows = [...SECTIONS.filter(s => by[s]).flatMap(s => [{ section: s }, ...by[s]]), ...warnings];
+    label = `${PRODUCT} ${labelOf(v)}`;
+  }
+  const meta = { buildId: BUILD_ID, ...Object.fromEntries(Object.entries(v).filter(([, x]) => x)) };
+  return { rows, label, meta, errors, addonParts };
+}
+
+function readValues() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) { v[f.id] = EMPTY[f.t]; continue; }
+    v[f.id] = f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+  }
+  return v;
+}
+function buildRows() { return calc(readValues()); }
+
+// Show, hide and refill controls to match the choices so far.
+function syncForm() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f)), on = !f.when || f.when(v), usable = on && (!f.avail || f.avail(v));
+    $('w-' + f.id).hidden = !on;
+    if (f.avail) { setDisabled(el, !usable); $('w-' + f.id).setAttribute('aria-disabled', String(!usable)); if (!usable && f.t === 'chk') el.checked = false; }
+    if (on && f.opts) {
+      const list = f.opts(v), key = JSON.stringify(list);
+      if (el.dataset.key !== key) {
+        const was = el.value;
+        el.innerHTML = (f.ph ? `<option value="">${esc(f.ph)}</option>` : '') + list.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');
+        el.dataset.key = key;
+        el.value = list.some(o => o[0] === was) ? was : f.ph ? '' : list[0]?.[0] ?? '';
+      }
+    }
+    if (on && f.off) el.querySelectorAll('[role=radio]').forEach(b => {
+      const off = f.off(v, b.dataset.value); setDisabled(b, off);
+      if (off && b.getAttribute('aria-checked') === 'true') selectRadio(el, null);
+    });
+    v[f.id] = !usable ? EMPTY[f.t] : f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+    if (f.hint) $('h-' + f.id).textContent = usable ? f.hint(v) || '' : '';
+  }
+  CALLOUTS.forEach(([id, when]) => { $(id).hidden = !when(v); });
+  document.querySelectorAll('[data-step]').forEach(card => {
+    const wait = card.querySelector('[data-wait]');
+    if (wait) wait.hidden = [...card.querySelectorAll('[data-w]')].some(w => !w.hidden);
+  });
+}
+
+function pick(group, v) { selectRadio($('f-' + group), v); refresh(); }
+
+function generateBOM() {
+  _tried = true;
+  const r = buildRows();
+  showErrors(r.errors);
+  if (Object.keys(r.errors).length) return false;
+  _lastRows = r.rows; _lastLabel = r.label; _lastMeta = r.meta;
   return true;
 }
-function cardKey(e, id) {
-  if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); selectModel(id); return; }
-  const dir = { ArrowRight:1, ArrowDown:1, ArrowLeft:-1, ArrowUp:-1 }[e.key];
-  if (!dir) return;
-  e.preventDefault();
-  const list = cards();
-  let i = list.findIndex(c => c.dataset.modelId === id);
-  for (let n = 0; n < list.length; n++) {
-    i = (i + dir + list.length) % list.length;
-    if (list[i].getAttribute('aria-disabled') !== 'true') { selectModel(list[i].dataset.modelId); list[i].focus(); return; }
-  }
-}
 
-// ================= SKU derivation (single source for form + add-on display) =================
-function licenseSku(band, ems, code) { return `${band}-10-${ems}-${code}-01-DD`; }
-
-function packEndpoints(total) {
-  const counts = PACKS.map(() => 0);
-  let rem = total;
-  PACKS.forEach((p, i) => { counts[i] = Math.floor(rem / p.size); rem -= counts[i] * p.size; });
-  if (rem > 0) counts[PACKS.length - 1] += 1;
-  // merge smaller packs into the next size up when they add up to it
-  for (let i = PACKS.length - 1; i > 0; i--) {
-    const ratio = PACKS[i - 1].size / PACKS[i].size;
-    const k = Math.floor(counts[i] / ratio);
-    if (k > 0) { counts[i] -= k * ratio; counts[i - 1] += k; }
-  }
-  return PACKS.map((p, i) => ({ ...p, qty: counts[i] })).filter(p => p.qty > 0);
-}
-
-function bpsBandFor(licensed) { return BPS_BANDS.find(b => licensed >= b.min); }
-
-function readForm() {
-  const raw = $('f-qty').value.trim();
-  const n = Number(raw);
-  return {
-    model: _selectedModelId,
-    deployment: $('f-deploy').value,
-    qtyRaw: raw,
-    qty: (raw !== '' && Number.isInteger(n)) ? n : NaN,
-  };
-}
-
-function deriveConfig() {
-  const f = readForm();
-  const cfg = { ...f, packs:[], licensed:0, standalone: f.model === 'standalone' };
-  const qtyOk = Number.isInteger(f.qty) && f.qty >= (cfg.standalone ? STANDALONE_MOQ : 1);
-  cfg.qtyOk = qtyOk;
-  if (cfg.standalone) {
-    cfg.bps = { available:false, reason:'Not offered for Standalone VPN (no EMS).' };
-    cfg.forensics = { available:false, reason:'Needs EMS. Not available for Standalone VPN.' };
-    return cfg;
-  }
-  const sol = SOLUTIONS[f.model];
-  const ems = DEPLOY[f.deployment].ems;
-  cfg.ems = ems;
-  if (qtyOk) {
-    cfg.packs = packEndpoints(f.qty);
-    cfg.licensed = cfg.packs.reduce((s, p) => s + p.qty * p.size, 0);
-  }
-  // BPS
-  if (f.model === 'managed') cfg.bps = { available:false, reason:'Already included with Managed FortiClient.' };
-  else {
-    const band = qtyOk ? bpsBandFor(cfg.licensed) : null;
-    cfg.bps = { available:true, band, sku: band ? band.sku : null };
-  }
-  // Forensics (swaps the license SKU family)
-  cfg.forensics = {
-    available: true,
-    skus: cfg.packs.map(p => ({ qty:p.qty, sku: licenseSku(p.band, ems, sol.forCode), pack:p })),
-    pattern: `FC#-10-${ems}-${sol.forCode}-01-DD`,
-  };
-  cfg.forensicsOn = $('addon-forensics').checked && !$('addon-forensics').disabled;
-  cfg.bpsOn = $('addon-bps').checked && !$('addon-bps').disabled;
-  cfg.licenseLines = cfg.packs.map(p => ({
-    qty: p.qty, pack: p,
-    sku: licenseSku(p.band, ems, cfg.forensicsOn ? sol.forCode : sol.code),
-  }));
-  return cfg;
-}
-
-// ================= UI sync =================
-function applyAddonAvailability(id, available) {
-  const row = $('row-' + id), cb = $('addon-' + id);
-  const wasDisabled = cb.disabled;
-  if (!available && !wasDisabled) { _addonPref[id] = cb.checked; cb.checked = false; }
-  setDisabled(row, !available);
-  setDisabled(cb, !available);
-  if (available && wasDisabled) cb.checked = _addonPref[id];
-}
-
-function updateAvailability() {
-  const m = _selectedModelId, dep = $('f-deploy');
-  // Standalone: deployment not applicable
-  setDisabled(dep, m === 'standalone');
-  // Managed is cloud-only
-  const onpremOpt = dep.querySelector('option[value="onprem"]');
-  onpremOpt.disabled = (m === 'managed');
-  onpremOpt.setAttribute('aria-disabled', String(m === 'managed'));
-  const managedCard = document.querySelector('[data-model-id="managed"]');
-  setDisabled(managedCard, dep.value === 'onprem' && m !== 'managed');
-  syncCardTabindex();
-}
-
-function recomputeAddonSkus(cfg) {
-  cfg = cfg || deriveConfig();
-  applyAddonAvailability('bps', cfg.bps.available);
-  applyAddonAvailability('forensics', cfg.forensics.available);
-  cfg = deriveConfig(); // re-read checkbox state after availability changes
-
-  // BPS
-  if (!cfg.bps.available) { $('bps-sku').textContent = '—'; $('bps-status').textContent = 'Unavailable: ' + cfg.bps.reason; }
-  else if (!cfg.bps.band) { $('bps-sku').textContent = 'FC#-10-FCBPS-310-02-DD'; $('bps-status').textContent = 'Enter a valid endpoint count to pick the band.'; }
-  else { $('bps-sku').textContent = cfg.bps.sku; $('bps-status').textContent = `Band ${cfg.bps.band.band} (${cfg.bps.band.range}), based on ${fmt(cfg.licensed)} licensed endpoints.`; }
-
-  // Forensics
-  if (!cfg.forensics.available) { $('for-sku').textContent = '—'; $('for-status').textContent = 'Unavailable: ' + cfg.forensics.reason; }
-  else if (!cfg.forensics.skus.length) { $('for-sku').textContent = cfg.forensics.pattern; $('for-status').textContent = 'Enter a valid endpoint count to see the bundle SKUs.'; }
-  else {
-    $('for-sku').textContent = cfg.forensics.skus.map(s => `${s.qty}× ${s.sku}`).join(' + ');
-    $('for-status').textContent = cfg.forensicsOn ? 'Selected: these bundles replace the base license SKUs.' : '';
-  }
-  return cfg;
-}
-
-function updateIndicator(cfg) {
-  const ind = $('band-indicator'), txt = $('band-text');
-  if (cfg.standalone) {
-    $('f-qty-label-text').textContent = 'Users to license (minimum 50)';
-    $('f-qty').min = String(STANDALONE_MOQ);
-    if (cfg.qtyOk) { txt.textContent = `${fmt(cfg.qty)} users, each covering up to 3 endpoints (up to ${fmt(cfg.qty * 3)} endpoints)`; setShown(ind, true); }
-    else setShown(ind, false);
-    return;
-  }
-  $('f-qty-label-text').textContent = 'Endpoints to license';
-  $('f-qty').min = '1';
-  if (!cfg.qtyOk) { setShown(ind, false); return; }
-  const packs = cfg.packs.map(p => `${p.qty} × ${p.label}`).join(' + ');
-  const bps = cfg.bps.band ? ` · BPS band ${cfg.bps.band.band}` : '';
-  txt.textContent = `Packs: ${packs} = ${fmt(cfg.licensed)} licensed endpoints${bps}`;
-  setShown(ind, true);
-}
-
-function updateCallouts(cfg) {
-  const m = cfg.model;
-  setShown($('standalone-deploy-note'), m === 'standalone');
-  setShown($('managed-onprem-note'), cfg.deployment === 'onprem' && m !== 'standalone');
-  setShown($('fortitoken-note'), m !== 'standalone');
-  setShown($('mix-note'), m !== 'standalone');
-  setShown($('count-model-note'), m !== 'standalone');
-  setShown($('standalone-moq-note'), m === 'standalone');
-  setShown($('cloud-max-warn'), m !== 'standalone' && cfg.deployment === 'cloud' && cfg.qtyOk && cfg.qty > CLOUD_MAX);
-  const over = !cfg.standalone && cfg.qtyOk && cfg.licensed > cfg.qty;
-  if (over) $('overprov-text').innerHTML = `<strong>Rounded up to whole packs:</strong> the packs cover ${fmt(cfg.licensed)} endpoints, ${fmt(cfg.licensed - cfg.qty)} more than the ${fmt(cfg.qty)} you entered. Check pricing: sometimes a single larger pack costs less than several small ones.`;
-  setShown($('overprov-note'), over);
-}
-
-function onConfigChange() {
-  updateAvailability();
-  const cfg = recomputeAddonSkus();
-  updateIndicator(cfg);
-  updateCallouts(cfg);
-  if (!$('bom-section').hasAttribute('hidden')) generateBOM({ quiet:true });
-}
-function onAddonChange() {
-  ['bps','forensics'].forEach(id => { const cb = $('addon-' + id); if (!cb.disabled) _addonPref[id] = cb.checked; });
-  onConfigChange();
-}
-
-// ================= Builder: BOM =================
-function generateBOM(opts) {
-  opts = opts || {};
-  const cfg = deriveConfig();
-  const qtyMsg = cfg.standalone
-    ? 'Standalone VPN needs at least 50 users, as a whole number.'
-    : 'Enter a whole number of endpoints, 1 or more.';
-  const ok = validate('f-qty', 'f-qty-err', cfg.qtyOk, qtyMsg);
-  if (!ok) {
-    if (opts.quiet) setShown($('bom-section'), false);
-    const s = $('smsg'); s.textContent = 'Fix the highlighted field to build the BOM.'; s.style.color = '#C0392B';
-    return false;
-  }
-  const rows = [];
-  let label, meta;
-
-  if (cfg.standalone) {
-    rows.push({ section:'FortiClient Standalone VPN (per user)' });
-    rows.push({ sku:SOLUTIONS.standalone.sku, desc:SKU_DB[SOLUTIONS.standalone.sku], qty:cfg.qty, kind:'req', note:'Per user · up to 3 endpoints each · minimum 50 · co-term -DD' });
-    rows.push({ sku:'—', desc:'Managed through FortiIdentity Cloud (no EMS). Includes FortiToken for MFA and email-based support.', qty:null, kind:'note', note:'' });
-    label = `FortiClient Standalone VPN · ${fmt(cfg.qty)} users`;
-    meta = { solution:'Standalone VPN', users:cfg.qty };
-  } else {
-    const sol = SOLUTIONS[cfg.model];
-    const dep = DEPLOY[cfg.deployment];
-    rows.push({ section:`FortiClient ${sol.name}${cfg.forensicsOn ? ' + Forensics' : ''} · ${dep.name}` });
-    cfg.licenseLines.forEach(l => rows.push({
-      sku:l.sku, desc:SKU_DB[l.sku], qty:l.qty, kind:'req',
-      note:`${l.pack.label} (${fmt(l.pack.size * l.qty)} endpoints) · includes FortiCare Premium · co-term -DD`,
-    }));
-    if (cfg.forensicsOn) rows.push({ sku:'⚠', desc:'Forensics and SOCaaS need FortiAnalyzer (on-premise or Cloud), which is not included. Add FortiAnalyzer Cloud log storage or confirm on-premise capacity.' + (cfg.deployment === 'onprem' ? ' EMS must be 7.2.2 or later.' : ''), qty:null, kind:'note' });
-    if (cfg.licensed > cfg.qty) rows.push({ sku:'—', desc:`Packs cover ${fmt(cfg.licensed)} endpoints (${fmt(cfg.qty)} requested).`, qty:null, kind:'note' });
-    if (cfg.deployment === 'cloud' && cfg.qty > CLOUD_MAX) rows.push({ sku:'⚠', desc:'More than 250,000 endpoints exceeds a single FortiClient Cloud instance. Confirm the architecture with Fortinet.', qty:null, kind:'note' });
-
-    rows.push({ section:'Additional services' });
-    if (cfg.model === 'managed') rows.push({ sku:'—', desc:'Best Practice Service consultation is included with Managed FortiClient.', qty:null, kind:'inc', note:'No separate SKU' });
-    else if (cfg.bpsOn) rows.push({ sku:cfg.bps.sku, desc:SKU_DB[cfg.bps.sku], qty:1, kind:'opt', note:`Band ${cfg.bps.band.band} (${cfg.bps.band.range}) · one per customer · co-term -DD` });
-    else rows.push({ sku:'—', desc:'Best Practice Service not selected. Fortinet recommends it for every new deal.', qty:null, kind:'note' });
-    rows.push({ sku:'⚠', desc:'FortiToken is not included with FortiClient licenses. Order it separately if MFA tokens are needed.', qty:null, kind:'note' });
-
-    const packTxt = cfg.packs.map(p => `${p.qty}×${p.size}`).join(' + ');
-    label = `FortiClient ${sol.name}${cfg.forensicsOn ? ' + Forensics' : ''} · ${cfg.deployment === 'cloud' ? 'Cloud' : 'On-prem'} · ${fmt(cfg.qty)} endpoints (${packTxt})`;
-    meta = {
-      deployment: dep.name, solution: sol.name, endpointsRequested: cfg.qty, endpointsLicensed: cfg.licensed,
-      packs: packTxt, forensics: !!cfg.forensicsOn,
-      bps: cfg.model === 'managed' ? 'included' : (cfg.bpsOn ? cfg.bps.band.band : 'none'),
-    };
-  }
-
-  _lastRows = rows; _lastLabel = label; _lastMeta = meta;
-  renderBOM(rows);
-  $('bom-label').textContent = label;
-  const wasHidden = $('bom-section').hasAttribute('hidden');
-  setShown($('bom-section'), true);
-  if (wasHidden && !opts.quiet) $('bom-section').scrollIntoView({ behavior:'smooth', block:'nearest' });
-  if (!opts.quiet) { const s = $('smsg'); s.textContent = ''; }
-  return true;
-}
-
-function badge(kind) {
-  const map = { req:['badge-req','Required'], mand:['badge-mand','Mandatory'], opt:['badge-opt','Optional'], inc:['badge-inc','Included'] };
-  const b = map[kind]; return b ? `<span class="badge ${b[0]}">${b[1]}</span>` : '';
-}
-
-function renderBOM(rows) {
-  $('bom-body').innerHTML = rows.map(r => {
-    if (r.section) return `<tr class="section-row"><td colspan="5">${esc(r.section)}</td></tr>`;
-    const isNote = cartRowsFrom([r]).length === 0;
-    const isWarn = r.sku === '⚠';
-    const glyph = isWarn ? '⚠' : (r.kind === 'note' ? 'ⓘ' : r.sku);
-    return `<tr class="${isWarn ? 'note-row' : ''}">
-      <td class="sku-cell">${isNote ? `<span role="img" aria-label="${isWarn ? 'Warning' : (r.kind === 'inc' ? 'No SKU' : 'Note')}">${esc(glyph)}</span>` : `<code>${esc(r.sku)}</code>`}</td>
-      <td class="${isNote ? '' : 'nc'}">${esc(r.desc)}</td>
-      <td class="qty">${r.qty == null ? '' : esc(r.qty)}</td>
-      <td>${badge(r.kind)}</td>
-      <td class="nc">${esc(r.note || '')}</td></tr>`;
-  }).join('');
+function refresh() {
+  syncForm();
+  const r = buildRows();
+  _lastRows = r.rows;
+  if (_tried) showErrors(r.errors);
+  const first = Object.values(r.errors)[0];
+  renderLines($('out'), r.rows, { empty: first ? first + ' to see the part numbers.' : 'Nothing to add yet.' });
+  renderFoot(r.label, r.rows, first);
+  Object.keys(ADDONS).forEach(id => {
+    const parts = r.addonParts[id] || [];
+    $('sku-' + id).innerHTML = parts.length ? parts.map(p => skuHtml(p.sku) + (p.qty > 1 ? ` ×${p.qty.toLocaleString()}` : '')).join(', ') : '—';
+  });
 }
 
 function addToProjectBOM() {
-  if (!generateBOM()) return false;
-  const s = $('smsg');
-  if (window.parent && window.parent !== window) {
-    window.parent.postMessage({
-      type: 'FABRICBOM_ADD',
-      product: PRODUCT,
-      label: _lastLabel,
-      rows: cartRowsFrom(_lastRows),
-      meta: _lastMeta,
-    }, '*');
-    s.textContent = '✓ Added to BOM.';
-    s.style.color = '#2E7D32';
-  } else {
-    s.textContent = 'Preview only. Open this page inside FabricBOM to add it to a BOM.';
-    s.style.color = 'var(--forti-text-secondary)';
-  }
+  if (!generateBOM()) { focusFirstError(); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:_lastLabel, rows:cartRowsFrom(_lastRows), meta:_lastMeta });
+  flashAdded($('add-btn'));
+  announce(`Added ${_lastLabel} to your BOM.`);
   return true;
 }
 
 function resetForm() {
-  $('f-deploy').value = DEFAULTS.deployment;
-  $('f-qty').value = String(DEFAULTS.qty);
-  _addonPref.bps = DEFAULTS.addons.bps; _addonPref.forensics = DEFAULTS.addons.forensics;
-  ['bps','forensics'].forEach(id => { setDisabled($('row-' + id), false); setDisabled($('addon-' + id), false); $('addon-' + id).checked = _addonPref[id]; });
-  cards().forEach(c => setDisabled(c, false));
-  validate('f-qty', 'f-qty-err', true);
-  setShown($('bom-section'), false);
-  _lastRows = []; _lastLabel = ''; _lastMeta = {};
-  $('smsg').textContent = '';
-  selectModel(DEFAULTS.model);
-}
-
-function copyTSV() {
-  const lines = [['Part Number','Description','Qty','Type','Notes'].join('\t')];
-  _lastRows.forEach(r => {
-    if (r.section) { lines.push(r.section); return; }
-    lines.push([r.sku, r.desc, r.qty ?? '', r.kind, r.note || ''].join('\t'));
-  });
-  const text = lines.join('\n');
-  const s = $('smsg');
-  const done = () => { s.textContent = '✓ Copied BOM as TSV.'; s.style.color = '#2E7D32'; };
-  const fallback = () => {
-    const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', '');
-    ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
-    try { document.execCommand('copy'); done(); } catch (e) { s.textContent = 'Copy failed. Select the table and copy it manually.'; s.style.color = '#C0392B'; }
-    ta.remove();
-  };
-  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
-}
-
-// ================= Examples =================
-function renderExamples() {
-  $('examples-host').innerHTML = Object.entries(_examples).map(([id, ex]) => `
-  <section class="card example-card" data-example-id="${id}" data-fb-role="example-card" aria-labelledby="ex-h-${id}">
-    <header class="card-header" id="ex-h-${id}">${esc(ex.title)}</header>
-    <div class="card-body">
-      <p style="color:var(--forti-text-secondary); font-size:12px;">${esc(ex.scenario)}</p>
-      <div class="table-wrap">
-      <table class="example-table">
-        <caption class="visually-hidden">Example BOM rows for ${esc(ex.title)}</caption>
-        <thead><tr><th scope="col">Part Number</th><th scope="col">Description</th><th scope="col">Qty</th><th scope="col">Type</th></tr></thead>
-        <tbody>${ex.defaultRows.map((r, i) => `
-          <tr><td class="sku-cell"><code>${esc(r.sku)}</code></td><td class="nc">${esc(r.desc)}</td>
-          <td class="qty"><label class="visually-hidden" for="ex-${id}-q${i}">Quantity for ${esc(r.sku)}</label>
-            <input type="number" id="ex-${id}-q${i}" min="0" step="1" value="${r.qty}" data-fb-role="example-qty" data-example-id="${id}" data-row="${i}"></td>
-          <td>${badge(r.kind)}</td></tr>`).join('')}
-        </tbody>
-      </table>
-      </div>
-      <div class="actions">
-        <button class="btn btn-add" data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')">Add Example to BOM</button>
-        <button class="btn btn-ghost" data-fb-role="reset-example" data-example-id="${id}" onclick="resetExample('${id}')">Reset Example</button>
-        <span class="emsg" id="emsg-${id}" data-fb-role="status" role="status" aria-live="polite" aria-atomic="true"></span>
-      </div>
-    </div>
-  </section>`).join('');
-}
-
-function readExampleRows(exampleId) {
-  const ex = _examples[exampleId];
-  return ex.defaultRows.map((r, i) => {
-    const el = $(`ex-${exampleId}-q${i}`);
-    const n = Number(el.value);
-    const ok = el.value.trim() !== '' && Number.isInteger(n) && n >= 0;
-    el.setAttribute('aria-invalid', String(!ok));
-    el.classList.toggle('invalid', !ok);
-    return { ...r, qty: ok ? n : NaN };
-  });
-}
-
-function addExampleToProjectBOM(exampleId) {
-  const ex = _examples[exampleId];
-  if (!ex) return false;
-  const msg = $('emsg-' + exampleId);
-  const rows = readExampleRows(exampleId);
-  if (rows.some(r => Number.isNaN(r.qty))) { msg.textContent = 'Quantities must be whole numbers, 0 or more.'; msg.style.color = '#C0392B'; return false; }
-  const sendRows = rows.filter(r => r.qty > 0);
-  if (!sendRows.length) { msg.textContent = 'Set at least one quantity above zero.'; msg.style.color = '#C0392B'; return false; }
-  if (window.parent && window.parent !== window) {
-    window.parent.postMessage({
-      type: 'FABRICBOM_ADD',
-      product: PRODUCT,
-      label: 'FortiClient — Example: ' + ex.title,
-      rows: cartRowsFrom(sendRows),
-      meta: { source:'example', exampleId },
-    }, '*');
-    msg.textContent = '✓ Added to BOM.'; msg.style.color = '#2E7D32';
-  } else {
-    msg.textContent = 'Open this page inside FabricBOM to add it to a BOM.'; msg.style.color = 'var(--forti-text-secondary)';
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if (f.t === 'radio') selectRadio(el, null); else if (f.t === 'chk') el.checked = false; else el.value = f.val;
   }
+  _tried = false; showErrors({});
+  refresh();
+}
+
+function toggleCmp(btn) {
+  const rows = document.querySelectorAll('#cmp .cmp-extra'), show = rows[0].hidden;
+  rows.forEach(r => { r.hidden = !show; });
+  btn.textContent = show ? 'Show fewer rows' : btn.dataset.more;
+  btn.setAttribute('aria-expanded', String(show));
+}
+
+const _examples = {
+  "new500": { title:"500 devices, new order", scenario:"Remote access for 500 devices with the hosted console.", rows:[
+    { section:"Subscriptions" },
+    part("FC2-10-EMS05-428-01", 1, "req", "500 devices each"),
+  ] },
+  "add50": { title:"50 more devices", scenario:"Adds 50 devices to an existing remote access order.", rows:[
+    { section:"Subscriptions" },
+    part("FC1-10-EMS05-428-01", 2, "req", "25 devices each"),
+  ] },
+};
+const _exQty = {};
+function renderExamples() {
+  const el = $('ex-list'); if (!el) return;
+  el.innerHTML = Object.entries(_examples).map(([id, ex]) => {
+    const c = lineCounts(ex.rows);
+    return `<section class="card example-card" data-fb-role="example-card" data-example-id="${id}" aria-labelledby="h-ex-${id}">
+      <div class="card-h"><h2 id="h-ex-${id}">${esc(ex.title)}</h2><span class="card-m">${plural(c.lines, 'line item', 'line items')}</span></div>
+      <p>${esc(ex.scenario)}</p>
+      <ul class="lines edit" id="ex-${id}" aria-label="Part numbers in ${esc(ex.title)}"></ul>
+      <div class="acts">
+        <button type="button" class="tb-btn" data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')">${IC.plus}Add to BOM</button>
+        <button type="button" class="lnk" data-fb-role="reset-example" data-example-id="${id}" onclick="resetExample('${id}')">Reset quantities</button>
+      </div>
+    </section>`;
+  }).join('');
+  Object.entries(_examples).forEach(([id, ex]) => renderLines($('ex-' + id), ex.rows, { edit:id }));
+}
+function onExampleQty(inp) { (_exQty[inp.dataset.ex] ||= {})[inp.dataset.i] = Math.max(0, parseInt(inp.value, 10) || 0); }
+function readExampleRows(id) { const ex = _examples[id]; return ex ? ex.rows.map((r, i) => r.sku ? { ...r, qty: _exQty[id]?.[i] ?? r.qty } : r) : []; }
+function addExampleToProjectBOM(id) {
+  const ex = _examples[id]; if (!ex) return false;
+  const rows = cartRowsFrom(readExampleRows(id)).filter(r => r.qty > 0);
+  if (!rows.length) { announce('Set at least one quantity above zero.'); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:`${PRODUCT} · ${ex.title}`, rows, meta:{ buildId:BUILD_ID, source:'example', exampleId:id } });
+  flashAdded(document.querySelector(`[data-fb-role=add-example][data-example-id="${id}"]`));
+  announce(`Added ${ex.title} to your BOM.`);
   return true;
 }
+function resetExample(id) { delete _exQty[id]; if (_examples[id]) renderLines($('ex-' + id), _examples[id].rows, { edit:id }); }
 
-function resetExample(exampleId) {
-  const ex = _examples[exampleId]; if (!ex) return;
-  ex.defaultRows.forEach((r, i) => { const el = $(`ex-${exampleId}-q${i}`); el.value = r.qty; el.removeAttribute('aria-invalid'); el.classList.remove('invalid'); });
-  $('emsg-' + exampleId).textContent = '';
+// Build report (?qa=1): one entry per part number, from the same table the page orders from.
+const BUILD_REPORT = Object.entries(PN).map(([base, p]) => ({ sku: base + p[0], r: p[2] ? '⚠ ' + p[2] : '✓ exact', note: p[1] }));
+if (new URLSearchParams(location.search).get('qa') === '1') {
+  $('tab-buildreport').hidden = false;
+  $('br-list').innerHTML = BUILD_REPORT.map(x =>
+    `<li class="ln"><div class="ln-main"><span class="sk">${esc(x.sku)}</span><span class="ln-note">${esc(x.note)}</span><span class="ln-m"><span class="tag ${x.r[0] === '✓' ? 'k-ok' : 'k-warn'}">${esc(x.r)}</span></span></div></li>`).join('');
 }
 
-// ================= Build report tab =================
-function renderBuildReport() {
-  const cls = { 'exact':'st-exact', 'user-added':'st-warn' };
-  const lbl = { 'exact':'✓ exact', 'user-added':'⚠ price-list only (user approved)' };
-  $('br-body').innerHTML = BUILD_REPORT.map(r => `<tr><td class="${cls[r.status] || 'st-bad'}">${esc(lbl[r.status] || r.status)}</td><td><code>${esc(r.sku)}</code></td><td>${esc(r.terms)}</td><td>${esc(r.family)}</td><td class="nc">${esc(SKU_DB[r.sku])}</td></tr>`).join('');
-}
-
-// ================= Programmatic Page API =================
+// For agents and tests: read the page and drive it without clicking.
 window.fabricbomPage = Object.freeze({
-  schemaVersion: '1.2.1',
+  schemaVersion: '2.0.2',
   product: PRODUCT,
-  buildId: document.querySelector('meta[name="build-id"]')?.content || '',
-  getMeta() { return JSON.parse(document.getElementById('fabricbom-page-meta').textContent); },
+  buildId: BUILD_ID,
+  getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
   getState() {
+    const r = buildRows();
     return {
       activeTab: document.querySelector('[role="tab"][aria-selected="true"]')?.dataset.panel || null,
-      model: _selectedModelId,
-      deployment: $('f-deploy').value,
-      quantity: Number(document.querySelector('[data-fb-role=quantity-input]')?.value || 0),
-      addons: [...document.querySelectorAll('[data-fb-role=addon]:checked')].map(el => el.dataset.addonId),
-      addonSkus: Object.fromEntries([...document.querySelectorAll('[data-fb-role=addon-row]')].map(r => [r.dataset.addonId, r.querySelector('[data-fb-role=addon-sku]').textContent])),
-      previewRows: _lastRows.map(r => ({ ...r })),
+      fields: Object.fromEntries(Object.keys(this.getMeta().form).map(id => {
+        const el = $(id);
+        return [id, el.matches('[role=radiogroup]') ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null : el.type === 'checkbox' ? el.checked : el.value];
+      })),
+      label: r.label, rows: r.rows.map(x => ({ ...x })), problems: { ...r.errors },
     };
   },
-  setTab: (panelId) => switchTab(panelId),
-  setModel: (modelId) => selectModel(modelId),
-  setDeployment: (dep) => { const el = $('f-deploy'); const opt = el.querySelector(`option[value="${dep}"]`); if (!el.disabled && opt && !opt.disabled) { el.value = dep; el.dispatchEvent(new Event('change', { bubbles:true })); return true; } return false; },
-  setQuantity: (n) => { const el = document.querySelector('[data-fb-role=quantity-input]'); if (el) { el.value = String(n); el.dispatchEvent(new Event('input', { bubbles:true })); } },
-  setAddon: (addonId, on) => { const el = document.querySelector(`[data-fb-role=addon][data-addon-id="${addonId}"]`); if (el && el.disabled === false) { el.checked = !!on; el.dispatchEvent(new Event('change', { bubbles:true })); } },
-  preview: () => generateBOM(),
-  addToProject: () => addToProjectBOM(),
-  reset: () => resetForm(),
-  listExamples: () => Object.keys(_examples),
-  addExample: (exampleId) => addExampleToProjectBOM(exampleId),
+  setTab(id) { switchTab(id); },
+  setField(id, value) {
+    const el = $(id); if (!el || el.getAttribute('aria-disabled') === 'true' || el.disabled) return false;
+    if (el.matches('[role=radiogroup]')) { const b = el.querySelector(`[role=radio][data-value="${value}"]:not([aria-disabled="true"])`); if (!b) return false; b.click(); return true; }
+    if (el.type === 'checkbox') el.checked = !!value; else el.value = String(value);
+    el.dispatchEvent(new Event(el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'input', { bubbles:true }));
+    return true;
+  },
+  setModel(id) { return this.setField(MODEL_FIELD, id); },
+  setQuantity(n) { return this.setField(QTY_FIELD, n); },
+  setAddon(id, on) { return this.setField('addon-' + id, on); },
+  preview() { return generateBOM(); },
+  addToProject() { return addToProjectBOM(); },
+  reset() { resetForm(); },
+  listExamples() { return Object.keys(_examples); },
+  addExample(id) { return addExampleToProjectBOM(id); },
 });
 
-// ================= Init =================
 renderExamples();
-renderBuildReport();
-if (new URLSearchParams(location.search).get('qa') === '1') $('tab-buildreport').removeAttribute('hidden');
-onConfigChange();
-
-// ================= Cache-busting self-check =================
-(function checkVersion() {
-  const baked = document.querySelector('meta[name="build-timestamp"]')?.content;
-  if (!baked) return;
-  if (location.protocol === 'file:') return;
-  fetch(location.pathname + '?_cb=' + Date.now(), { cache:'no-store' })
-    .then(r => r.ok ? r.text() : null)
-    .then(html => {
-      if (!html) return;
-      const m = html.match(/<meta name="build-timestamp" content="([^"]+)"/);
-      if (m && m[1] !== baked) {
-        document.getElementById('stale-banner').removeAttribute('hidden');
-        if (window.parent && window.parent !== window) {
-          window.parent.postMessage({
-            type: 'FABRICBOM_STALE',
-            buildId: document.querySelector('meta[name="build-id"]')?.content,
-            bakedTimestamp: baked,
-            liveTimestamp: m[1],
-          }, '*');
-        }
-      }
-    })
-    .catch(() => {});
-})();
+refresh();
 </script>
 </body>
 </html>
