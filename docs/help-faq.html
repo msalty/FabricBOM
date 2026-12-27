@@ -3,1116 +3,690 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FabricBOM – Help & FAQ</title>
+<title>FabricBOM – Help</title>
 <link rel="icon" type="image/x-icon" href="../favicon.ico">
 <link rel="icon" type="image/png" sizes="192x192" href="../icons/pwa-192x192.png">
 <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
 <meta name="theme-color" content="#1A1D23">
 <style>
   :root {
-    --forti-red: #EE3124;
-    --forti-dark: #1A1D23;
-    --forti-sidebar: #21252D;
-    --forti-sidebar-hover: #2A2F3A;
-    --forti-sidebar-active: #2E3340;
-    --forti-border: #363C4A;
-    --forti-text-primary: #E8EAF0;
-    --forti-text-secondary: #8A93A8;
-    --forti-text-muted: #555E72;
-    --forti-content-bg: #F2F4F7;
-    --hh: 52px;
-    --sw: 240px;
-    --c-white: #fff;
-    --c-border: #DDE1E9;
-    --c-text: #2A2F3A;
-    --c-text2: #6B7589;
-    --c-textm: #9BA5BA;
-    --c-sh: #F7F9FC;
-    --c-th: #EEF1F6;
+    --forti-red:#EE3124; --forti-dark:#1A1D23; --forti-sidebar:#21252D; --forti-sidebar-hover:#2A2F3A; --forti-sidebar-active:#2E3340;
+    --forti-border:#363C4A; --forti-text-primary:#E8EAF0; --forti-text-secondary:#A9B1C4; --forti-text-muted:#8A93A8;
+    --hh:52px; --pad:32px;
+    --text:#2A2F3A; --label:#4A5168; --muted:#6B7589; --line:#E6E9EF; --line2:#EEF0F4; --input:#C8CDD9; --link:#C0392B;
   }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-
-  body {
-    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-    background: var(--forti-dark);
-    color: var(--forti-text-primary);
-    height: 100vh;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-size:14px;background:var(--forti-dark);color:var(--text);height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column;-webkit-text-size-adjust:100%;}
+  :focus-visible{outline:2px solid #EE3124;outline-offset:2px;}
 
   /* TOP BAR */
-  #top-bar {
-    height: var(--hh);
-    background: var(--forti-dark);
-    border-bottom: 1px solid var(--forti-border);
-    display: flex;
-    align-items: center;
-    padding: 0 20px;
-    gap: 16px;
-    flex-shrink: 0;
-    z-index: 200;
-  }
-  .logo-wrap { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-  .logo-icon { width: 28px; height: 28px; flex-shrink: 0; }
-  .product-name { font-size: 15px; font-weight: 600; color: var(--forti-text-primary); letter-spacing: .01em; }
-  .product-name span { color: var(--forti-red); }
-  .tb-div { width: 1px; height: 24px; background: var(--forti-border); margin: 0 4px; }
-  .tb-sub { font-size: 12px; color: var(--forti-text-secondary); letter-spacing: .03em; text-transform: uppercase; }
-  .spacer { flex: 1; }
-  .tb-back {
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    padding: 5px 12px;
-    border-radius: 3px;
-    border: 1px solid var(--forti-border);
-    background: rgba(255,255,255,.04);
-    text-decoration: none;
-    font-size: 12px;
-    color: var(--forti-text-secondary);
-    font-family: inherit;
-    transition: background .12s, color .12s;
-  }
-  .tb-back:hover { background: rgba(255,255,255,.08); color: var(--forti-text-primary); }
-  .tb-back svg { width: 13px; height: 13px; }
-
-  /* LAYOUT */
-  #main { display: flex; flex: 1; overflow: hidden; }
+  #top-bar{height:var(--hh);display:flex;align-items:center;gap:12px;padding:0 20px;flex-shrink:0;border-bottom:1px solid var(--forti-border);z-index:200;}
+  #ham-btn{display:flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border:0;border-radius:6px;color:var(--forti-text-secondary);cursor:pointer;}
+  #ham-btn:hover{color:#fff;background:rgba(255,255,255,.08);}
+  .logo-wrap{display:flex;align-items:center;gap:10px;text-decoration:none;border-radius:4px;}
+  .logo-icon{width:28px;height:28px;}
+  .product-name{font-size:15px;font-weight:600;color:var(--forti-text-primary);}
+  .product-name span{color:var(--forti-red);}
+  .tb-back{margin-left:auto;display:flex;align-items:center;gap:7px;height:36px;padding:0 14px;border:1px solid var(--forti-border);border-radius:8px;background:rgba(255,255,255,.04);font-size:13px;font-weight:600;color:var(--forti-text-primary);text-decoration:none;white-space:nowrap;}
+  .tb-back:hover{background:rgba(255,255,255,.1);}
+  .tb-back svg{width:14px;height:14px;}
 
   /* SIDEBAR */
-  #sidebar {
-    width: var(--sw);
-    background: var(--forti-sidebar);
-    border-right: 1px solid var(--forti-border);
-    display: flex;
-    flex-direction: column;
-    flex-shrink: 0;
-    overflow-y: auto;
-    overflow-x: hidden;
-    transition: width .25s ease, border .25s ease;
-  }
-  #sidebar.collapsed { width: 0; overflow: hidden; border-right: none; }
-  #sidebar::-webkit-scrollbar { width: 4px; }
-  #sidebar::-webkit-scrollbar-thumb { background: var(--forti-border); border-radius: 2px; }
-  .nsl {
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-    color: var(--forti-text-muted);
-    padding: 20px 16px 8px;
-  }
-  .ni {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 9px 16px;
-    cursor: pointer;
-    transition: background .12s;
-    border-left: 2px solid transparent;
-    color: inherit;
-    text-decoration: none;
-  }
-  .ni:hover { background: var(--forti-sidebar-hover); }
-  .ni.active { background: var(--forti-sidebar-active); border-left-color: var(--forti-red); }
-  .ni-label {
-    font-size: 13px;
-    color: var(--forti-text-secondary);
-    font-weight: 400;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-  .ni.active .ni-label { color: var(--forti-text-primary); font-weight: 500; }
-  .n-sep { height: 1px; background: var(--forti-border); margin: 8px 0; }
+  #main{display:flex;flex:1;min-height:0;}
+  #sidebar{width:240px;flex-shrink:0;overflow-y:auto;padding-bottom:16px;background:var(--forti-sidebar);border-right:1px solid var(--forti-border);}
+  #sidebar.collapsed{display:none;}
+  .nsl{padding:18px 16px 6px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--forti-text-muted);}
+  .ni{display:flex;align-items:center;min-height:36px;padding:6px 16px;border-left:2px solid transparent;font-size:13px;color:var(--forti-text-secondary);text-decoration:none;}
+  .ni:hover{background:var(--forti-sidebar-hover);}
+  .ni:focus-visible{outline-offset:-2px;}
+  .ni.active{background:var(--forti-sidebar-active);border-left-color:var(--forti-red);color:var(--forti-text-primary);font-weight:500;}
+  #sidebar-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:90;}
 
   /* CONTENT */
-  #content {
-    flex: 1;
-    background: var(--forti-content-bg);
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    min-height: 0;
-  }
-  #content-scroll {
-    flex: 1;
-    overflow-y: auto;
-    overflow-x: hidden;
-    min-height: 0;
-  }
-  #content-scroll::-webkit-scrollbar { width: 6px; }
-  #content-scroll::-webkit-scrollbar-thumb { background: var(--c-border); border-radius: 3px; }
+  #content{flex:1;min-width:0;display:flex;flex-direction:column;background:#F2F4F7;}
+  #ch{height:40px;display:flex;align-items:center;gap:6px;padding:0 20px;flex-shrink:0;background:#fff;border-bottom:1px solid #DDE1E9;font-size:12px;color:var(--muted);}
+  #ch a{color:inherit;text-decoration:none;}
+  #ch a:hover{text-decoration:underline;}
+  #ch b{font-weight:500;color:var(--text);}
+  #content-scroll{flex:1;overflow-y:auto;min-height:0;}
+  .vw{width:100%;max-width:calc(880px + 2 * var(--pad));margin:0 auto;padding:28px var(--pad) 48px;display:flex;flex-direction:column;gap:20px;}
+  .vw h1{font-size:26px;line-height:1.2;font-weight:700;}
+  .sub{margin-top:4px;line-height:1.45;color:var(--muted);}
+  .find{position:relative;}
+  .find svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--muted);pointer-events:none;}
+  .find input{width:100%;height:40px;border:1px solid var(--input);border-radius:8px;background:#fff;padding:0 12px 0 38px;font:inherit;color:var(--text);outline:none;}
+  .find input::placeholder{color:var(--muted);}
+  .find input:focus{border-color:#EE3124;box-shadow:0 0 0 3px rgba(238,49,36,.14);}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 4px;scroll-margin-top:16px;}
+  .card h2{padding-bottom:12px;font-size:17px;line-height:1.3;font-weight:700;}
+  .qa{border-top:1px solid var(--line2);scroll-margin-top:16px;}
+  .qa summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:10px 0;list-style:none;font-size:14px;font-weight:600;line-height:1.4;cursor:pointer;border-radius:4px;}
+  .qa summary::-webkit-details-marker{display:none;}
+  .qa summary:hover{color:var(--link);}
+  .qa-ch{width:14px;height:14px;flex-shrink:0;color:var(--muted);transition:transform .15s;}
+  .qa[open] .qa-ch{transform:rotate(90deg);}
+  .qa-body{padding:0 0 18px 24px;max-width:720px;line-height:1.6;color:var(--label);overflow-wrap:break-word;}
+  .qa-body > * + *{margin-top:10px;}
+  .qa-body strong{font-weight:600;color:var(--text);}
+  .qa-body a{color:var(--link);}
+  .qa-body ul,.qa-body ol{padding-left:20px;}
+  .qa-body li + li{margin-top:6px;}
+  .qa-body code,.qa-body kbd{background:#F1F3F6;border-radius:4px;padding:1px 6px;font-size:13px;color:var(--text);}
+  .qa-body code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+  .qa-body kbd{font-family:inherit;border:1px solid var(--input);}
+  .qa-body .note{padding:10px 12px;background:#FFF4E0;border-radius:8px;color:#7A4A00;}
+  .shot{display:block;width:100%;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:none;cursor:zoom-in;}
+  .shot:hover{border-color:#AEB5C3;}
+  .shot img{display:block;width:100%;height:auto;}
+  .shot.phone{max-width:240px;}
+  .none{padding:40px 24px;background:#fff;border:1px dashed var(--input);border-radius:10px;text-align:center;color:var(--label);}
+  .none b{display:block;margin-bottom:4px;font-size:17px;color:var(--text);}
+  [hidden]{display:none!important;}
 
-  /* BREADCRUMB BAR */
-  #ch { height: 40px; background: #fff; border-bottom: 1px solid #DDE1E9; display: flex; align-items: center; padding: 0 20px; gap: 6px; flex-shrink: 0; flex-wrap: nowrap; overflow: hidden; min-width: 0; }
-  .bci { font-size: 12px; color: #6B7589; white-space: nowrap; flex-shrink: 0; }
-  .bcs { font-size: 11px; color: #B0B8CC; flex-shrink: 0; }
-  .bci.cur { color: #2A2F3A; font-weight: 500; }
+  /* LARGER SCREENSHOT */
+  #lb{border:0;padding:0;margin:auto;max-width:min(1200px,96vw);max-height:94vh;max-height:94dvh;background:none;}
+  #lb::backdrop{background:rgba(0,0,0,.8);}
+  #lb img{display:block;max-width:100%;max-height:94vh;max-height:94dvh;width:auto;height:auto;border-radius:8px;cursor:zoom-out;}
+  #lb button{position:fixed;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:8px;background:rgba(0,0,0,.6);color:#fff;font-size:18px;cursor:pointer;}
 
-  .content-inner {
-    max-width: 820px;
-    padding: 24px 24px 48px;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    width: 100%;
+  @media (max-width:768px){
+    #sidebar{position:fixed;top:var(--hh);left:0;bottom:0;z-index:100;width:min(300px,86vw);transform:translateX(-100%);visibility:hidden;transition:transform .25s ease,visibility .25s;}
+    #sidebar.collapsed{display:block;}
+    #sidebar.open{transform:none;visibility:visible;box-shadow:4px 0 24px rgba(0,0,0,.45);}
+    #sidebar.open + #content + #sidebar-overlay{display:block;}
+    .ni{min-height:44px;font-size:14px;}
+    #ham-btn{width:44px;height:44px;margin-left:-12px;}
+    .tb-back{height:40px;}
   }
-
-  .page-title {
-    font-size: 18px;
-    font-weight: 600;
-    color: var(--c-text);
-    padding-bottom: 4px;
+  @media (max-width:600px){
+    :root{--pad:16px;}
+    .vw{padding-top:16px;gap:16px;}
+    .card{padding:16px 16px 4px;}
+    .find input{height:44px;font-size:16px;}
+    .qa summary{min-height:48px;font-size:15px;}
+    .qa-body{padding-left:0;font-size:15px;}
   }
-  .page-sub {
-    font-size: 13px;
-    color: var(--c-text2);
-    margin-top: 4px;
-    line-height: 1.5;
-  }
-
-  /* CARDS */
-  .lc {
-    background: var(--c-white);
-    border: 1px solid var(--c-border);
-    border-radius: 4px;
-    overflow: hidden;
-  }
-  .lch {
-    background: var(--c-sh);
-    border-bottom: 1px solid var(--c-border);
-    padding: 10px 18px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .lch h2 {
-    font-size: 11px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: .07em;
-    color: var(--c-text2);
-  }
-  .lch-icon {
-    width: 16px;
-    height: 16px;
-    flex-shrink: 0;
-    color: var(--forti-red);
-  }
-  .lcb { padding: 0; }
-
-  /* Q&A ITEMS */
-  details.qa {
-    border-bottom: 1px solid var(--c-border);
-  }
-  details.qa:last-child { border-bottom: none; }
-
-  details.qa summary {
-    list-style: none;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 13px 18px;
-    cursor: pointer;
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--c-text);
-    user-select: none;
-    transition: background .12s;
-    position: relative;
-  }
-  details.qa summary::-webkit-details-marker { display: none; }
-  details.qa summary::before {
-    content: '';
-    display: block;
-    width: 7px;
-    height: 7px;
-    border-right: 1.5px solid var(--c-textm);
-    border-bottom: 1.5px solid var(--c-textm);
-    transform: rotate(-45deg);
-    flex-shrink: 0;
-    transition: transform .15s;
-    margin-left: 2px;
-  }
-  details.qa[open] summary::before {
-    transform: rotate(45deg) translateY(-2px);
-  }
-  details.qa summary:hover { background: var(--c-sh); }
-  details.qa[open] summary {
-    background: var(--c-sh);
-    border-bottom: 1px solid var(--c-border);
-    color: var(--forti-red);
-  }
-  details.qa[open] summary::before {
-    border-color: var(--forti-red);
-  }
-
-  .qa-body {
-    padding: 14px 18px 16px 37px;
-    font-size: 13px;
-    color: var(--c-text2);
-    line-height: 1.65;
-  }
-  .qa-body p { margin-bottom: 10px; }
-  .qa-body p:last-child { margin-bottom: 0; }
-  .qa-body strong { color: var(--c-text); font-weight: 600; }
-  .qa-body em { font-style: italic; }
-  .qa-body ul, .qa-body ol {
-    padding-left: 18px;
-    margin: 8px 0;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-  }
-  .qa-body li { line-height: 1.55; }
-  .qa-body .note {
-    background: #FFF8E1;
-    border-left: 3px solid #F7941D;
-    border-radius: 0 3px 3px 0;
-    padding: 10px 14px;
-    margin-top: 10px;
-    font-size: 12px;
-    color: #7A5A00;
-    line-height: 1.55;
-  }
-  .qa-body .note strong { color: #5A4000; }
-  .qa-body code,
-  .qa-body kbd {
-    font-family: 'Courier New', monospace;
-    font-size: 12px;
-    background: var(--c-th);
-    border: 1px solid var(--c-border);
-    border-radius: 2px;
-    padding: 1px 5px;
-    color: var(--c-text);
-  }
-
-  /* scroll-margin so anchor links clear the fixed top bar */
-  .section-anchor { scroll-margin-top: 24px; }
-
-  /* MEDIA THUMBNAIL */
-  .media-thumb {
-    display: inline-block;
-    margin-top: 14px;
-    cursor: pointer;
-    border: 1px solid var(--c-border);
-    border-radius: 4px;
-    overflow: hidden;
-    max-width: 380px;
-    width: 100%;
-    transition: border-color .15s, box-shadow .15s;
-    text-decoration: none;
-  }
-  .media-thumb:hover { border-color: var(--forti-red); box-shadow: 0 2px 14px rgba(0,0,0,.12); }
-  .media-thumb img { display: block; width: 100%; height: auto; }
-  .media-caption {
-    font-size: 11px;
-    color: var(--c-textm);
-    margin-top: 6px;
-    display: flex;
-    align-items: center;
-    gap: 5px;
-  }
-  .media-caption svg { flex-shrink: 0; }
-
-  /* LIGHTBOX */
-  #lb-overlay {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,.88);
-    z-index: 500;
-    align-items: center;
-    justify-content: center;
-    padding: 24px;
-    cursor: zoom-out;
-  }
-  #lb-overlay.open { display: flex; }
-  #lb-img {
-    max-width: 100%;
-    max-height: 100%;
-    border-radius: 4px;
-    box-shadow: 0 8px 40px rgba(0,0,0,.6);
-    object-fit: contain;
-    cursor: default;
-  }
-  #lb-close {
-    position: fixed;
-    top: 14px;
-    right: 18px;
-    background: rgba(255,255,255,.1);
-    border: 1px solid rgba(255,255,255,.2);
-    color: #fff;
-    border-radius: 3px;
-    width: 30px;
-    height: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    font-size: 16px;
-    line-height: 1;
-    font-family: inherit;
-    transition: background .12s;
-  }
-  #lb-close:hover { background: rgba(255,255,255,.2); }
-
-  #ham-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 4px 6px;
-    color: var(--forti-text-secondary);
-    flex-shrink: 0;
-    border-radius: 3px;
-  }
-  #ham-btn:hover { color: var(--forti-text-primary); background: rgba(255,255,255,.06); }
-
-  #sidebar-overlay {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,.45);
-    z-index: 90;
-  }
-  #sidebar-overlay.on { display: block; }
-
-  @media (max-width: 768px) {
-    #sidebar {
-      position: fixed;
-      top: var(--hh);
-      left: 0;
-      bottom: 0;
-      z-index: 100;
-      width: 240px !important;
-      transform: translateX(-100%);
-      transition: transform .25s ease;
-    }
-    #sidebar.open { transform: translateX(0); box-shadow: 4px 0 24px rgba(0,0,0,.45); }
-    #sidebar-overlay.on { display: block; }
-    .content-inner { padding: 16px 16px 40px; }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important;} }
+  @media print{
+    body,#main,#content,#content-scroll{display:block;height:auto;overflow:visible;background:#fff;}
+    #top-bar,#sidebar,#ch,.find,.shot{display:none!important;}
+    .card{border:0;padding:0;}
   }
 </style>
 </head>
 <body>
 
-<div id="top-bar">
-  <button id="ham-btn" aria-label="Toggle menu" onclick="toggleSidebar()">
-    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-      <path d="M3 5h12M3 9h12M3 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-    </svg>
+<header id="top-bar">
+  <button type="button" id="ham-btn" aria-label="Help topics" aria-controls="sidebar" aria-expanded="false">
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 5h12M3 9h12M3 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
   </button>
   <a class="logo-wrap" href="../index.html" title="Back to FabricBOM">
-    <svg class="logo-icon" viewBox="0 0 28 28" fill="none">
+    <svg class="logo-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
       <rect width="28" height="28" rx="4" fill="#EE3124"/>
       <path d="M6 8h16v3H6zM6 12.5h10v3H6zM6 17h16v3H6z" fill="white"/>
     </svg>
     <span class="product-name"><span>Fabric</span>BOM</span>
   </a>
-  <div class="tb-div"></div>
-  <div class="spacer"></div>
   <a class="tb-back" href="../index.html">
-    <svg viewBox="0 0 13 13" fill="none">
-      <path d="M5.5 2.5L2 6l3.5 3.5M2 6h9" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    Back to App
+    <svg viewBox="0 0 13 13" fill="none" aria-hidden="true"><path d="M5.5 2.5L2 6l3.5 3.5M2 6h9" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Back to app
   </a>
-</div>
-
-<div id="sidebar-overlay" onclick="closeSidebar()"></div>
+</header>
 
 <div id="main">
-  <nav id="sidebar" aria-label="FAQ sections">
-    <div class="nsl">Working with BOMs</div>
-    <a class="ni active" href="#adding-products" onclick="closeSidebar()">
-      <span class="ni-label">Adding Products</span>
-    </a>
-    <a class="ni" href="#editing-items" onclick="closeSidebar()">
-      <span class="ni-label">Editing Items</span>
-    </a>
-    <a class="ni" href="#group-headers" onclick="closeSidebar()">
-      <span class="ni-label">Sections</span>
-    </a>
-    <a class="ni" href="#editing-project-info" onclick="closeSidebar()">
-      <span class="ni-label">Project Information</span>
-    </a>
-    <a class="ni" href="#saving" onclick="closeSidebar()">
-      <span class="ni-label">Saving a BOM</span>
-    </a>
-    <a class="ni" href="#opening" onclick="closeSidebar()">
-      <span class="ni-label">Opening Saved BOMs</span>
-    </a>
-    <a class="ni" href="#restoring" onclick="closeSidebar()">
-      <span class="ni-label">Restoring a Version</span>
-    </a>
-    <div class="n-sep"></div>
-    <div class="nsl">Help Topics</div>
-    <a class="ni" href="#pricing" onclick="closeSidebar()">
-      <span class="ni-label">Pricing</span>
-    </a>
-    <a class="ni" href="#readonly" onclick="closeSidebar()">
-      <span class="ni-label">Read-Only Mode</span>
-    </a>
-    <a class="ni" href="#export-import" onclick="closeSidebar()">
-      <span class="ni-label">Exporting &amp; Importing</span>
-    </a>
-    <a class="ni" href="#printing" onclick="closeSidebar()">
-      <span class="ni-label">Printing</span>
-    </a>
-    <a class="ni" href="#data-privacy" onclick="closeSidebar()">
-      <span class="ni-label">Data Storage &amp; Privacy</span>
-    </a>
+  <nav id="sidebar" aria-label="Help topics">
+    <div class="nsl">Building a BOM</div>
+    <a class="ni" href="#start">Getting started</a>
+    <a class="ni" href="#adding-products">Adding products and parts</a>
+    <a class="ni" href="#editing-items">Editing a BOM</a>
+    <a class="ni" href="#group-headers">Sections</a>
+    <a class="ni" href="#editing-project-info">Project details and term</a>
+    <div class="nsl">Saving and sharing</div>
+    <a class="ni" href="#saving">Saving and opening</a>
+    <a class="ni" href="#export-import">Exporting and opening files</a>
+    <a class="ni" href="#readonly">Read-only and passwords</a>
+    <div class="nsl">Prices and quotes</div>
+    <a class="ni" href="#pricing">Price lists</a>
+    <a class="ni" href="#price-changes">Price changes</a>
+    <a class="ni" href="#quotes">Pricing &amp; Quotes</a>
+    <div class="nsl">More help</div>
+    <a class="ni" href="#data-privacy">Privacy and your data</a>
+    <a class="ni" href="#troubleshooting">Troubleshooting</a>
   </nav>
-
-  <div id="content">
-    <div id="ch">
-      <span class="bci">FabricBOM</span>
-      <span class="bcs">›</span>
-      <span class="bci cur">Help &amp; FAQ</span>
-    </div>
+  <main id="content">
+    <div id="ch"><a href="../index.html">FabricBOM</a><span aria-hidden="true">›</span><b>Help</b></div>
     <div id="content-scroll">
-    <div class="content-inner">
-
+    <div class="vw">
       <div>
-        <div class="page-title">Help &amp; FAQ</div>
-        <div class="page-sub">Common questions and answers about using FabricBOM. Click any question to expand the answer.</div>
+        <h1>Help</h1>
+        <p class="sub">Click a question to see the answer, or search.</p>
       </div>
-
-      <!-- ADDING PRODUCTS -->
-      <div id="adding-products" class="lc section-anchor">
-        <div class="lch">
-          <svg class="lch-icon" viewBox="0 0 16 16" fill="none">
-            <rect x="1" y="4" width="14" height="8" rx="1" stroke="currentColor" stroke-width="1.2"/>
-            <path d="M8 7v2M7 8h2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
-          <h2>Adding a Product to a BOM</h2>
-        </div>
-        <div class="lcb">
-
-          <details class="qa">
-            <summary>How do I start a brand new BOM?</summary>
-            <div class="qa-body">
-              <p>Click <strong>New BOM</strong> at the top of the left sidebar. If the current BOM has anything in it, you'll be asked to confirm first — it clears every product and resets the Project Information fields (SE name, default term, and any boilerplate scope notes come back from your Settings defaults).</p>
-              <p>This does not touch anything in <strong>Saved BOMs</strong>, so click <strong>Save</strong> in the BOM toolbar first if you want to come back to it later.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>How do I add a new SKU or part number to my BOM?</summary>
-            <div class="qa-body">
-              <p><strong>Quickest, with a price list loaded:</strong> type part of a part number or description in the search box at the top of the left sidebar (or press <kbd>/</kbd>). Matching part numbers appear under the menu with their price; tap <strong>+</strong> to add one, or tap the result to see its card with every term's price and <strong>Add to BOM</strong>. These go into an <em>Added from search</em> block at the very end of the BOM, and the BOM scrolls to the new line and highlights it. The same <strong>+</strong> and card are on every row of <strong>Search price list</strong>.</p>
-              <p>Or click the red <strong>Add</strong> button just below <em>Project Information</em>. It offers three choices:</p>
-              <ul>
-                <li><strong>Add part numbers</strong> — for SKUs you already know. With a price list loaded (in <strong>Settings</strong>), it opens on a search box: type part of a part number or a description, such as <code>60F UTP</code> or <code>FortiSwitch 148F</code>, and tap <strong>+ Add</strong> on each result you want. Tapping it again adds one more. Subscriptions and bundles show their 1, 3 and 5-year prices side by side, with your project's license term highlighted. To bring in a list from an email or a spreadsheet, use <strong>or paste a list</strong> beside the search box: one part number per line, with an optional quantity (<code>FS-148F 4</code>, <code>FS-148F, 4</code> and <code>4x FS-148F</code> all work). Part numbers in the price list are filled in for you, the same part listed twice becomes one line, and anything the price list doesn't have is listed with <strong>Add anyway</strong> so you can type its description. Searches understand <code>OR</code>, <code>NOT</code> and <code>"quoted phrases"</code>, and the family / type filters narrow the list. Without a price list, or for anything not in it, use <strong>Enter a part number manually</strong> and type the part number, description and quantity. Everything you add collects in <strong>Your list</strong> below the search, one line per part number: set the quantity with <strong>−</strong> / <strong>+</strong>, pick the type (Required, Optional…), and tap <strong>More</strong> for the description, notes, and whether to keep the part number's own term (<strong>As-Is</strong>) instead of the project's. Give the lines a <strong>Heading in the BOM</strong> if you like, then tap <strong>Add N to BOM</strong>. Subscription SKUs are added with <code>-DD</code>, so the project's license term is applied for you. A part number the price list only sells in one term (some services are 1-year only) keeps its own suffix and says <em>1 year only</em>; in the BOM it stays as it is whatever term you pick. A line that keeps its own term says so under its description, with a <strong>Use … term</strong> link to make it follow the project term.</li>
-                <li><strong>Configure a product…</strong> — opens the product list (on a phone it's behind the ☰ button) so you can pick a product such as <strong>FortiGate (FGT)</strong> or <strong>FortiSwitch (FSW)</strong> and build it step by step.</li>
-                <li><strong>Add section</strong> — a divider for the BOM; see <em>Sections</em> below.</li>
-              </ul>
-              <p><strong>Add part numbers</strong> is also in the sidebar, under <strong>PART NUMBERS</strong>.</p>
-              <a class="media-thumb" href="javascript:void(0)" onclick="openLightbox('screenshots/fabricbom-docs-adding_sku.gif')" aria-label="View full-size walkthrough">
-                <img src="screenshots/fabricbom-docs-adding_sku.gif" alt="Walkthrough: adding a SKU to a BOM" loading="lazy">
-              </a>
-              <div class="media-caption">
-                <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><circle cx="5.5" cy="5.5" r="5" stroke="currentColor" stroke-width="1"/><path d="M5.5 3.5v3M5.5 8v.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
-                Click to view full size
-              </div>
-            </div>
-          </details>
-
-        </div>
+      <div class="find">
+        <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><circle cx="5.2" cy="5.2" r="3.4" stroke="currentColor" stroke-width="1.3"/><path d="M7.8 7.8l2.4 2.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        <input type="search" id="find" placeholder="Search help" aria-label="Search help" autocomplete="off">
       </div>
+      <p class="sub" id="found" role="status" style="margin:-12px 0 -8px;"></p>
 
-      <!-- EDITING ITEMS -->
-      <div id="editing-items" class="lc section-anchor">
-        <div class="lch">
-          <svg class="lch-icon" viewBox="0 0 16 16" fill="none">
-            <path d="M9.5 2.5l4 4L5 15H1v-4L9.5 2.5z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
-            <path d="M7.5 4.5l4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
-          <h2>Editing Items on a BOM</h2>
-        </div>
-        <div class="lcb">
+      <section class="card" id="start" aria-labelledby="start-t">
+        <h2 id="start-t">Getting started</h2>
+        <details class="qa" id="how-do-i-build-a-bom">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I build a BOM?</summary>
+          <div class="qa-body">
+            <ol>
+              <li>Pick a product in the sidebar, choose the options, and click <strong>Add to BOM</strong>. If you already know the part numbers, use <strong>Add part numbers</strong> instead.</li>
+              <li>Repeat for each product, then open <strong>Current BOM</strong>.</li>
+              <li>Add the customer name and pick the license term at the top.</li>
+              <li>Click <strong>Save</strong> to keep it, or <strong>Export</strong> to send it to someone.</li>
+            </ol>
+            <p>To see prices, <a href="#upload-price-list">add a Fortinet price list</a>. It’s optional.</p>
+          </div>
+        </details>
+        <details class="qa" id="how-do-i-start-a-new-bom">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I start a new BOM?</summary>
+          <div class="qa-body">
+            <p>Click <strong>New BOM</strong> at the top of the sidebar. It clears every product and the project details, and asks first if there’s anything to lose. Save the current BOM first if you want to keep it. Your saved BOMs aren’t affected.</p>
+            <p>New BOMs can start with your name, usual license term and standard notes. Set those in <strong>Settings ▸ New BOMs</strong>.</p>
+          </div>
+        </details>
+        <details class="qa" id="can-i-install-it-or-use-it-offline">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Can I install it, or use it offline?</summary>
+          <div class="qa-body">
+            <p>Yes to both. After your first visit, FabricBOM works without a connection.</p>
+            <ul>
+              <li><strong>Computer:</strong> in Chrome or Edge, use the install icon in the address bar.</li>
+              <li><strong>iPhone or iPad:</strong> in Safari, tap Share, then <strong>Add to Home Screen</strong>.</li>
+              <li><strong>Android:</strong> in Chrome’s menu, tap <strong>Install app</strong> or <strong>Add to Home screen</strong>.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
 
-          <details class="qa" open>
-            <summary>How do I edit an existing item on a BOM?</summary>
-            <div class="qa-body">
-              <p>This is only applicable if the BOM is <strong>not</strong> in Read-Only mode. You can make changes directly within the table for that specific product block:</p>
-              <ul>
-                <li><strong>Change Quantity:</strong> Click directly into the number box in the <strong>QTY</strong> column to adjust the unit count.</li>
-                <li><strong>Change Item Type:</strong> Click the dropdown in the <strong>TYPE</strong> column (showing options like <em>REQUIRED</em>, <em>OPTIONAL</em>, or <em>EXCLUDED</em>) to change how the item is factored into your project.</li>
-                <li><strong>Update Notes:</strong> Click the text field in the <strong>NOTES</strong> column to add, modify, or delete custom details.</li>
-                <li><strong>Rename a product:</strong> Click its title at the top of the block and type, or use the <strong>pencil icon</strong> at the top-right of the block to edit its line items.</li>
-                <li><strong>Remove a product:</strong> To delete a block entirely, click the <strong>✕</strong> button next to the pencil icon.</li>
-              </ul>
-            </div>
-          </details>
+      <section class="card" id="adding-products" aria-labelledby="adding-products-t">
+        <h2 id="adding-products-t">Adding products and parts</h2>
+        <details class="qa" id="how-do-i-find-a-product-in-the-sidebar">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I find a product in the sidebar?</summary>
+          <div class="qa-body">
+            <p>Products are grouped the way Fortinet groups its <a href="https://docs.fortinet.com/ordering-guides" target="_blank" rel="noopener">ordering guides</a>. Click a category to open or close it, or use <strong>Collapse all</strong> to see just the headings.</p>
+            <p>It’s often quicker to search: press <kbd>/</kbd> and type part of the name.</p>
+          </div>
+        </details>
+        <details class="qa" id="how-do-i-add-part-numbers-i-already-know">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I add part numbers I already know?</summary>
+          <div class="qa-body">
+            <p>Click <strong>Add ▸ Add part numbers</strong>. With a price list loaded, search by part number or description, such as <code>60F UTP</code>, and click <strong>+ Add</strong> on each one you want. Clicking again adds one more.</p>
+            <p>Your choices collect in <strong>Your list</strong>, where you can set the quantity, type and notes. Then click <strong>Add to BOM</strong>.</p>
+            <p>If something isn’t in the price list, or you don’t have one, use <strong>Enter a part number manually</strong>.</p>
+            <button type="button" class="shot" onclick="openLightbox(this)" aria-label="View larger: The Add menu, open on the Current BOM page"><img src="screenshots/help-add.png" alt="The Add menu, open on the Current BOM page" width="960" height="440" loading="lazy"></button>
+          </div>
+        </details>
+        <details class="qa" id="how-do-i-paste-in-a-list-of-part-numbers">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I paste in a list of part numbers?</summary>
+          <div class="qa-body">
+            <p>In <strong>Add part numbers</strong>, click <strong>or paste a list</strong>. Put one part number on each line, with a quantity if you like. These all work:</p>
+            <ul>
+              <li><code>FS-148F 4</code></li>
+              <li><code>FS-148F, 4</code></li>
+              <li><code>4x FS-148F</code></li>
+            </ul>
+            <p>Repeated part numbers become one line. Anything that isn’t in your price list is shown to you first, and <strong>Add anyway</strong> lets you keep it and type a description.</p>
+          </div>
+        </details>
+        <details class="qa" id="whats-the-fastest-way-to-add-one-part">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>What’s the fastest way to add one part?</summary>
+          <div class="qa-body">
+            <p>With a price list loaded, press <kbd>/</kbd> and type part of the part number or description. Matches appear in the sidebar with their prices. Click <strong>+</strong> to add one, or click the result to see its details first.</p>
+            <p>These go into a block called <strong>Added from search</strong> at the end of the BOM.</p>
+          </div>
+        </details>
+        <details class="qa" id="can-i-narrow-a-parts-search">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Can I narrow a parts search?</summary>
+          <div class="qa-body">
+            <p>Yes. Every word you type has to match. You can also use <code>OR</code>, <code>NOT</code> and <code>"exact phrases"</code>. <strong>Filters</strong>, under the search box, narrows by product family and type.</p>
+          </div>
+        </details>
+        <details class="qa" id="how-do-i-find-the-subscriptions-and-support-for-a-model">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I find the subscriptions and support for a model?</summary>
+          <div class="qa-body">
+            <p>Open the card for the hardware, or for any of its subscriptions, by clicking its part number in the BOM or in search results. Then open <strong>Goes with</strong>. It lists what your price list has for that model: hardware versions, bundles, subscriptions, and FortiCare and RMA services. Click <strong>+</strong> to add one.</p>
+            <ul>
+              <li><strong>From a BOM line</strong>, it goes right under that line, at the same quantity.</li>
+              <li><strong>From search</strong>, it goes into <strong>Added from search</strong> at the end.</li>
+            </ul>
+            <p>On a phone, tap the line in the BOM, then <strong>Details</strong>. Accessories such as power supplies aren’t listed, because the price list doesn’t tie them to one model.</p>
+          </div>
+        </details>
+      </section>
 
-          <details class="qa">
-            <summary>How do I reorder the line items inside a product block?</summary>
-            <div class="qa-body">
-              <p>Each row in the table has a <strong>grip handle</strong> in the left-most column. Drag it up or down to move that line item — this works with a mouse and by touch on a phone or tablet. You can also click the handle and use the <kbd>↑</kbd> and <kbd>↓</kbd> arrow keys.</p>
-              <p>Sub-heading rows inside a block move the same way, and dragging a SKU past one changes which sub-heading it sits under.</p>
-              <p>Reordering works <em>within</em> a product block. To move a line item into a different block, open that block's <strong>pencil</strong> (Edit) icon and add it there.</p>
-            </div>
-          </details>
+      <section class="card" id="editing-items" aria-labelledby="editing-items-t">
+        <h2 id="editing-items-t">Editing a BOM</h2>
+        <details class="qa" id="how-do-i-change-a-quantity-type-or-note">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I change a quantity, type or note?</summary>
+          <div class="qa-body">
+            <p>On a computer, edit the line right in the table: type a quantity, click the type to change it, or click the speech bubble to add a note. Click <strong>✕</strong> to remove the line.</p>
+            <p>On a phone, tap the line to open its options.</p>
+            <button type="button" class="shot" onclick="openLightbox(this)" aria-label="View larger: Changing a line item’s type on a computer"><img src="screenshots/help-edit.png" alt="Changing a line item’s type on a computer" width="960" height="625" loading="lazy"></button>
+            <button type="button" class="shot phone" onclick="openLightbox(this)" aria-label="View larger: Editing a line item on a phone"><img src="screenshots/help-phone.png" alt="Editing a line item on a phone" width="390" height="700" loading="lazy"></button>
+          </div>
+        </details>
+        <details class="qa" id="what-do-the-item-types-mean">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>What do the item types mean?</summary>
+          <div class="qa-body">
+            <ul>
+              <li><strong>Required</strong> and <strong>Mandatory</strong> count toward the total.</li>
+              <li><strong>Optional</strong> counts toward the total, and the BOM also shows the total without optional items.</li>
+              <li><strong>Included</strong> marks something that comes with another item. If it has a price, it still counts toward the total.</li>
+              <li><strong>Excluded</strong> stays on the BOM but isn’t counted.</li>
+              <li><strong>Attention</strong> means your price list doesn’t have that part number.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="qa" id="how-do-i-rename-edit-or-remove-a-product">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I rename, edit or remove a product?</summary>
+          <div class="qa-body">
+            <p>Click the product’s name to rename it. Click <strong>Edit</strong> to change its line items and sub-headings. The <strong>⋯</strong> menu has <strong>Copy</strong>, <strong>Move up</strong>, <strong>Move down</strong> and <strong>Remove product</strong>. On a phone, everything is in the <strong>⋯</strong> menu.</p>
+          </div>
+        </details>
+        <details class="qa" id="how-do-i-change-the-order-of-things">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I change the order of things?</summary>
+          <div class="qa-body">
+            <p>Drag the dotted handle on the left of any product, section or line item. For a line item, you can also click its handle and press <kbd>↑</kbd> or <kbd>↓</kbd>. On a phone, use <strong>Move up</strong> and <strong>Move down</strong>.</p>
+            <p>Line items move within their own product. Dragging one past a sub-heading puts it under that sub-heading.</p>
+          </div>
+        </details>
+        <details class="qa" id="can-i-copy-a-product-or-a-whole-section">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Can I copy a product or a whole section?</summary>
+          <div class="qa-body">
+            <p>Yes. Choose <strong>Copy</strong> in its <strong>⋯</strong> menu. A <strong>Paste</strong> button then appears at the top of the BOM and puts the copy at the end, as does <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>V</kbd>. To paste into a section, use that section’s <strong>⋯</strong> menu.</p>
+            <p>The copy is separate from the original. You can also open another BOM and paste it there.</p>
+          </div>
+        </details>
+        <details class="qa" id="can-i-undo-a-change">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Can I undo a change?</summary>
+          <div class="qa-body">
+            <p>Yes, press <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>Z</kbd>. After you remove something, the message at the bottom of the screen also has an <strong>Undo</strong> button. You can set how many steps are kept in <strong>Settings ▸ Display and editing</strong>.</p>
+          </div>
+        </details>
+      </section>
 
-          <details class="qa">
-            <summary>Can I copy an item and paste it somewhere else in the BOM?</summary>
-            <div class="qa-body">
-              <p>Yes. Every product block has a <strong>copy icon</strong> (two overlapping pages) next to its pencil and ✕ buttons, and every section has one too — copying a section takes all of the products underneath it.</p>
-              <p>Once something is copied, a <strong>Paste</strong> button appears next to <strong>Add</strong> showing what's on the clipboard. Use it to:</p>
-              <ul>
-                <li><strong>Paste at the end of the BOM</strong> — click the Paste button in the toolbar, choose <em>Paste</em> from the <strong>Add</strong> menu, or press <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>V</kbd>.</li>
-                <li><strong>Paste into a specific section</strong> — click the clipboard icon that appears on that section.</li>
-              </ul>
-              <p>The pasted copy is fully independent, so editing it won't change the original. The clipboard holds one item at a time, survives a page reload, and is shared with other FabricBOM tabs in the same browser — which makes it a quick way to move a product block from one project into another. Click the <strong>×</strong> on the Paste button to clear it.</p>
-            </div>
-          </details>
+      <section class="card" id="group-headers" aria-labelledby="group-headers-t">
+        <h2 id="group-headers-t">Sections</h2>
+        <details class="qa" id="what-is-a-section">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>What is a section?</summary>
+          <div class="qa-body">
+            <p>A divider that groups products, for example by site, phase or option. Everything below a section belongs to it until the next one.</p>
+            <p>Sub-headings are different: they sit inside one product, such as “Hardware” and “Support”.</p>
+          </div>
+        </details>
+        <details class="qa" id="how-do-i-add-a-section">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I add a section?</summary>
+          <div class="qa-body">
+            <p>Click <strong>Add ▸ Add section</strong> and give it a name. It goes at the bottom of the BOM. Then drag products under it, or click <strong>+ Add part numbers</strong> on the section.</p>
+          </div>
+        </details>
+        <details class="qa" id="what-else-can-i-do-with-a-section">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>What else can I do with a section?</summary>
+          <div class="qa-body">
+            <ul>
+              <li><strong>Rename:</strong> click its name.</li>
+              <li><strong>Collapse:</strong> click the arrow beside its name. Collapsed sections still print in full.</li>
+              <li><strong>Move or copy:</strong> drag it, or use its <strong>⋯</strong> menu. The products in it come along.</li>
+              <li><strong>Show a total:</strong> with a price list loaded, choose <strong>Show subtotal</strong> in its <strong>⋯</strong> menu.</li>
+              <li><strong>Remove:</strong> choose <strong>Remove section</strong> in its <strong>⋯</strong> menu. The products stay in the BOM.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
 
-          <a class="media-thumb" href="javascript:void(0)" onclick="openLightbox('screenshots/fabricbom-docs-editing_bom_items.gif')" aria-label="View full-size walkthrough">
-            <img src="screenshots/fabricbom-docs-editing_bom_items.gif" alt="Walkthrough: editing items on a BOM" loading="lazy">
-          </a>
+      <section class="card" id="editing-project-info" aria-labelledby="editing-project-info-t">
+        <h2 id="editing-project-info-t">Project details and term</h2>
+        <details class="qa" id="how-do-i-add-the-customer-name-and-other-details">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I add the customer name and other details?</summary>
+          <div class="qa-body">
+            <p>Click <strong>Add details</strong> at the top of the BOM. Once something is filled in, it says <strong>Edit details</strong>. You can set the customer or opportunity, opportunity ID, SE, date and scope notes.</p>
+          </div>
+        </details>
+        <details class="qa" id="how-do-i-change-the-license-term">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I change the license term?</summary>
+          <div class="qa-body">
+            <p>Use the term menu at the top of the BOM: co-term, 1, 3 or 5 years. It applies to every subscription on the BOM and changes the ending of the part numbers to match: <code>-DD</code>, <code>-12</code>, <code>-36</code> or <code>-60</code>.</p>
+          </div>
+        </details>
+        <details class="qa" id="why-didnt-one-line-change-to-the-new-term">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Why didn’t one line change to the new term?</summary>
+          <div class="qa-body">
+            <p>With a price list loaded, a part number only moves to a term Fortinet sells it in. If the term you picked isn’t available, the line uses the nearest one and says so.</p>
+            <p>A line can also be set to keep its own term. Those have a <strong>Use … term</strong> link that makes them follow the project’s term again.</p>
+          </div>
+        </details>
+      </section>
 
-        </div>
-      </div>
+      <section class="card" id="saving" aria-labelledby="saving-t">
+        <h2 id="saving-t">Saving and opening</h2>
+        <details class="qa" id="saving-how">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I save a BOM?</summary>
+          <div class="qa-body">
+            <p>Click <strong>Save</strong>. If there’s no customer or opportunity name yet, you’ll be asked for one. An orange dot on the button means there are changes you haven’t saved. A green <strong>Saved</strong> means you’re up to date.</p>
+          </div>
+        </details>
+        <details class="qa" id="opening">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I open a saved BOM?</summary>
+          <div class="qa-body">
+            <p>Go to <strong>Saved BOMs</strong> in the sidebar and click <strong>Open</strong>. It replaces the current BOM, so save that first if you need it.</p>
+          </div>
+        </details>
+        <details class="qa" id="restoring">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I go back to an earlier save?</summary>
+          <div class="qa-body">
+            <p>Each time you save under the same name, the earlier saves are kept. In <strong>Saved BOMs</strong>, click <strong>earlier saves</strong> under the project, then <strong>Open</strong> next to the date you want.</p>
+          </div>
+        </details>
+        <details class="qa" id="how-do-i-delete-a-saved-bom">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I delete a saved BOM?</summary>
+          <div class="qa-body">
+            <p>In <strong>Saved BOMs</strong>, open its <strong>⋯</strong> menu and choose <strong>Delete</strong>. This also deletes its earlier saves and can’t be undone.</p>
+          </div>
+        </details>
+        <details class="qa" id="backup">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I move everything to another computer?</summary>
+          <div class="qa-body">
+            <p>In <strong>Settings ▸ Backup</strong>, click <strong>Download backup</strong>. On the other computer, use <strong>Add from file</strong> to keep what’s already there, or <strong>Replace from file</strong> to erase it and restore the backup exactly.</p>
+            <p><strong>Back up all</strong> in Saved BOMs is different. It downloads a readable list of your BOMs, not a full backup.</p>
+          </div>
+        </details>
+      </section>
 
-      <!-- GROUP HEADERS -->
-      <div id="group-headers" class="lc section-anchor">
-        <div class="lch">
-          <svg class="lch-icon" viewBox="0 0 16 16" fill="none">
-            <path d="M1 4h14M1 8h10M1 12h12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
-          <h2>Sections</h2>
-        </div>
-        <div class="lcb">
+      <section class="card" id="export-import" aria-labelledby="export-import-t">
+        <h2 id="export-import-t">Exporting and opening files</h2>
+        <details class="qa" id="exporting">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I export a BOM?</summary>
+          <div class="qa-body">
+            <p>Click <strong>Export</strong> and choose one:</p>
+            <ul>
+              <li><strong>Excel</strong> has the project details and a table you can sort and filter. It’s usually the best one to send to a customer.</li>
+              <li><strong>CSV</strong> has the same line items for use in other tools.</li>
+              <li><strong>Print / Save as PDF</strong> is laid out for paper.</li>
+              <li><strong>Copy share link</strong> gives you a link that opens the BOM in FabricBOM.</li>
+              <li><strong>Copy to clipboard</strong> copies the line items for Excel, CSV or Markdown.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="qa" id="printing">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I print, or save a PDF?</summary>
+          <div class="qa-body">
+            <p>Choose <strong>Export ▸ Print / Save as PDF</strong>. In your browser’s print window, pick your printer or <strong>Save as PDF</strong>, and portrait or landscape. For more control over page breaks and column widths, export to Excel and print from there.</p>
+          </div>
+        </details>
+        <details class="qa" id="whats-in-a-share-link">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>What’s in a share link?</summary>
+          <div class="qa-body">
+            <p>The whole BOM, packed into the link itself: line items, notes and project details. Prices aren’t included, so the other person sees prices only if they’ve loaded their own price list.</p>
+            <p>Anyone with the link can open it. To hide the customer, opportunity ID and scope notes, <a href="#readonly">lock the BOM with a password</a> first.</p>
+          </div>
+        </details>
+        <details class="qa" id="opening-files">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>What files can I open?</summary>
+          <div class="qa-body">
+            <p>Choose <strong>Open file</strong> in the BOM’s <strong>⋯</strong> menu:</p>
+            <ul>
+              <li><strong>.fbom</strong> is the full project. Download one from the same menu.</li>
+              <li><strong>Excel files exported from FabricBOM</strong> reopen as the full project, including edits you made in Excel. Leave the hidden <i>FabricBOM data</i> sheet in place.</li>
+              <li><strong>CSV files, or any spreadsheet with a Part Number or SKU column</strong>, replace the line items and keep your project details.</li>
+            </ul>
+            <p>Opening a file replaces the current BOM, so save it first if you need it.</p>
+          </div>
+        </details>
+      </section>
 
-          <details class="qa" open>
-            <summary>How do I add a section to my BOM?</summary>
-            <div class="qa-body">
-              <p>A section is a divider in the BOM, such as a site, a phase, or an option. Click the red <strong>Add</strong> button below Project Information and choose <strong>Add section</strong>, then give it a name and an optional note. The new section goes at the bottom of the BOM; drag products below it — everything below a section belongs to it until the next one.</p>
-              <p>Sections are different from <em>sub-headings</em>, which sit inside one product block (for example "Hardware + Enterprise Bundle") and are added with <strong>Add sub-heading</strong> when you add or edit part numbers.</p>
-            </div>
-          </details>
+      <section class="card" id="readonly" aria-labelledby="readonly-t">
+        <h2 id="readonly-t">Read-only and passwords</h2>
+        <details class="qa" id="readonly-how">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I make a BOM read-only?</summary>
+          <div class="qa-body">
+            <p>Click <strong>Read-only</strong> at the top of the BOM. On a phone, it’s in the <strong>⋯</strong> menu. This prevents changes until you click <strong>Turn off</strong>.</p>
+          </div>
+        </details>
+        <details class="qa" id="do-i-need-a-password">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Do I need a password?</summary>
+          <div class="qa-body">
+            <p>No. When you turn on read-only, you’re asked whether you want one.</p>
+            <ul>
+              <li><strong>Without a password</strong>, everything can be seen, and anyone can turn read-only off.</li>
+              <li><strong>With a password</strong>, the customer, opportunity ID and scope notes are encrypted, including in files and links you share. Line items can still be seen.</li>
+            </ul>
+            <p class="note">Save the password when it’s shown. There’s no way to unlock the BOM without it, so give it to anyone who needs to.</p>
+          </div>
+        </details>
+      </section>
 
-          <details class="qa">
-            <summary>Why should I use sections?</summary>
-            <div class="qa-body">
-              <p>Sections keep a Bill of Materials organized, especially for larger or more complex projects. Use them to group products by:</p>
-              <ul>
-                <li><strong>Physical location</strong> — e.g., "HQ Data Center," "Branch Offices"</li>
-                <li><strong>Solution category</strong> — e.g., "Core Networking," "Endpoint Security"</li>
-                <li><strong>Deployment phase</strong> — e.g., "Phase 1," "Phase 2"</li>
-              </ul>
-            </div>
-          </details>
+      <section class="card" id="pricing" aria-labelledby="pricing-t">
+        <h2 id="pricing-t">Price lists</h2>
+        <details class="qa" id="upload-price-list">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I add a price list?</summary>
+          <div class="qa-body">
+            <p>Click <strong>Add a price list</strong> in the sidebar and pick Fortinet’s price list, as an Excel (XLSX) or CSV file. You can also drop the file on any <strong>Add a price list</strong> box. The name and effective date are read from the file.</p>
+            <p>It stays on your device. FabricBOM doesn’t come with prices.</p>
+          </div>
+        </details>
+        <details class="qa" id="what-changes-once-a-price-list-is-loaded">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>What changes once a price list is loaded?</summary>
+          <div class="qa-body">
+            <ul>
+              <li>The BOM shows list prices and totals.</li>
+              <li>You can search the price list when you add parts.</li>
+              <li>Descriptions come from the price list. To see your own text again, turn off <strong>Settings ▸ Display and editing ▸ Use price list descriptions</strong>.</li>
+              <li>Part numbers that aren’t in the list are marked <strong>Attention</strong>, and the bell tells you how many there are.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="qa" id="can-i-keep-more-than-one-price-list">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Can I keep more than one price list?</summary>
+          <div class="qa-body">
+            <p>Yes. FabricBOM uses the newest one and keeps the others for price history. You can see and delete them in <strong>Settings ▸ Price lists</strong>.</p>
+            <ul>
+              <li>Adding the same list again replaces it.</li>
+              <li>If a list looks like a different region or currency, you’re asked before it replaces the ones you have.</li>
+              <li>If you delete the list in use, the next newest takes over.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="qa" id="why-does-it-say-my-price-list-is-over-90-days-old">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Why does it say my price list is over 90 days old?</summary>
+          <div class="qa-body">
+            <p>Fortinet updates its price list regularly, so yours may be out of date. Add the current one and the message goes away, or click <strong>Remind me next week</strong>.</p>
+          </div>
+        </details>
+      </section>
 
-          <details class="qa">
-            <summary>How do I rename a section?</summary>
-            <div class="qa-body">
-              <p>Click its name and type, or use the <strong>pencil</strong> icon on the section to change its name, note, or whether it shows a price total.</p>
-            </div>
-          </details>
+      <section class="card" id="price-changes" aria-labelledby="price-changes-t">
+        <h2 id="price-changes-t">Price changes</h2>
+        <details class="qa" id="what-changed-in-a-new-price-list">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>What changed in a new price list?</summary>
+          <div class="qa-body">
+            <p>After you add a newer list, click the bell and choose <strong>See the changes</strong>, or go to <strong>Settings ▸ Price lists</strong> and click <strong>What changed since</strong>. You’ll see prices that went up or down, new part numbers and removed ones.</p>
+            <p>If a part number on your BOM was removed, its line says so and shows its last price.</p>
+          </div>
+        </details>
+        <details class="qa" id="how-has-one-part-numbers-price-changed">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How has one part number’s price changed?</summary>
+          <div class="qa-body">
+            <p>Open its card and choose <strong>All details</strong>. With two or more price lists loaded, a chart shows its price in each one. Hover over or tap a point to see the price and how much it has changed since. For a subscription, pick the term above the chart.</p>
+          </div>
+        </details>
+        <details class="qa" id="how-has-my-whole-boms-price-changed">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How has my whole BOM’s price changed?</summary>
+          <div class="qa-body">
+            <p>Click the <strong>Project total</strong> at the bottom of the BOM. With two or more price lists loaded, you’ll see the BOM’s total in each one and the part numbers that moved it most.</p>
+            <p>Only part numbers priced in every list are counted, so a new model doesn’t look like a price rise. The rest are under <strong>Not counted</strong>, so this figure can be lower than the project total. It’s always list price, before discounts.</p>
+          </div>
+        </details>
+      </section>
 
-          <details class="qa">
-            <summary>Can I reorganize my BOM using sections?</summary>
-            <div class="qa-body">
-              <p>Absolutely. FabricBOM is designed to be flexible. You can drag product blocks beneath any section — or drag a whole section, which brings its products along — allowing you to structure your final export exactly how you want to present it.</p>
-            </div>
-          </details>
+      <section class="card" id="quotes" aria-labelledby="quotes-t">
+        <h2 id="quotes-t">Pricing &amp; Quotes</h2>
+        <details class="qa" id="how-do-i-apply-partner-discounts">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I apply partner discounts?</summary>
+          <div class="qa-body">
+            <p>Open <strong>Pricing &amp; Quotes</strong> in the sidebar and choose the BOM, a section if you only want part of it, and the partner type. Each line shows its list price, discount and net price, with totals at the bottom.</p>
+            <p>To change the discount on one line, type a new one. The <strong>↺</strong> button puts it back.</p>
+          </div>
+        </details>
+        <details class="qa" id="where-do-the-discount-rates-come-from">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Where do the discount rates come from?</summary>
+          <div class="qa-body">
+            <p>You add them. FabricBOM doesn’t come with any. Open <strong>Discount rate matrix</strong> at the bottom of Pricing &amp; Quotes, then import a CSV or type in a rate for each price list category. Until you do, quotes stay at list price.</p>
+          </div>
+        </details>
+        <details class="qa" id="how-do-i-export-a-quote-to-salesforce">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I export a quote to Salesforce?</summary>
+          <div class="qa-body">
+            <p>In Pricing &amp; Quotes, click <strong>Export to SFDC</strong> and choose AMER, EMEA or APAC. You’ll get a CSV for Salesforce CPQ. Lines without a discount are exported at list price, and the menu tells you how many there are.</p>
+          </div>
+        </details>
+      </section>
 
-          <details class="qa">
-            <summary>How do I remove a section I no longer need?</summary>
-            <div class="qa-body">
-              <p>Click the <strong>✕</strong> on the right of the section. Only the divider is removed — the products under it stay in the BOM.</p>
-            </div>
-          </details>
+      <section class="card" id="data-privacy" aria-labelledby="data-privacy-t">
+        <h2 id="data-privacy-t">Privacy and your data</h2>
+        <details class="qa" id="where-is-my-data-kept">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Where is my data kept?</summary>
+          <div class="qa-body">
+            <p>In this browser, on this device. Your BOMs, price lists and discount rates aren’t sent to a server, and there are no accounts. Nobody else can see them unless you share a file or a link.</p>
+          </div>
+        </details>
+        <details class="qa" id="can-i-lose-my-data">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Can I lose my data?</summary>
+          <div class="qa-body">
+            <p>Yes. Clearing your browser’s site data for FabricBOM deletes it, and private windows don’t keep it. It also doesn’t sync between browsers or devices. <a href="#backup">Download a backup</a> now and then, or save important BOMs as files.</p>
+          </div>
+        </details>
+        <details class="qa" id="how-do-i-delete-my-data">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>How do I delete my data?</summary>
+          <div class="qa-body">
+            <p>Go to <strong>Settings ▸ Delete data</strong>. You can delete price lists, earlier saves or saved BOMs, or erase everything.</p>
+          </div>
+        </details>
+      </section>
 
-        </div>
-      </div>
+      <section class="card" id="troubleshooting" aria-labelledby="troubleshooting-t">
+        <h2 id="troubleshooting-t">Troubleshooting</h2>
+        <details class="qa" id="im-still-seeing-an-old-version">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>I’m still seeing an old version</summary>
+          <div class="qa-body">
+            <p>Reload the page once or twice. If that doesn’t help, go to <strong>Settings ▸ Troubleshooting ▸ Fix a stuck update</strong> and click <strong>Reload app</strong>. Your data isn’t affected.</p>
+          </div>
+        </details>
+        <details class="qa" id="a-part-number-has-no-price">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>A part number has no price</summary>
+          <div class="qa-body">
+            <p>Your price list doesn’t have it. Check it for typos, and check that your price list is current. The bell can take you to the first one on your BOM.</p>
+          </div>
+        </details>
+        <details class="qa" id="i-found-a-mistake-or-want-to-suggest-something">
+          <summary><svg class="qa-ch" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3l3 3-3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>I found a mistake, or want to suggest something</summary>
+          <div class="qa-body">
+            <p>Open an issue on <a href="https://github.com/msalty/FabricBOM/issues" target="_blank" rel="noopener">GitHub</a>. For a wrong or missing part number, include the product and the part number.</p>
+            <p>FabricBOM isn’t an official Fortinet product. Always check a BOM against Fortinet’s ordering guides before you order.</p>
+          </div>
+        </details>
+      </section>
 
-      <!-- EDITING PROJECT INFO -->
-      <div id="editing-project-info" class="lc section-anchor">
-        <div class="lch">
-          <svg class="lch-icon" viewBox="0 0 16 16" fill="none">
-            <rect x="1" y="2" width="14" height="12" rx="1.5" stroke="currentColor" stroke-width="1.2"/>
-            <path d="M4 6h8M4 9h5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
-          <h2>Editing Project Information</h2>
-        </div>
-        <div class="lcb">
-
-          <details class="qa" open>
-            <summary>How do I edit the Project Information on a BOM?</summary>
-            <div class="qa-body">
-              <ol>
-                <li><strong>Locate the Project Information Section:</strong> Look at the white box at the top of your main working area, just above the "Add" button. This section displays details like your project name, Engineer, Date, and Term.</li>
-                <li><strong>Click the Edit Button:</strong> In the top-right corner of that white box, click the <strong>Edit</strong> button (which features a small pencil icon).</li>
-              </ol>
-              <p>Clicking this will allow you to modify those top-level project details.</p>
-            </div>
-          </details>
-
-        </div>
-      </div>
-
-      <!-- SAVING -->
-      <div id="saving" class="lc section-anchor">
-        <div class="lch">
-          <svg class="lch-icon" viewBox="0 0 16 16" fill="none">
-            <path d="M2 2h9l3 3v9a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
-            <rect x="4" y="1" width="6" height="5" rx=".5" stroke="currentColor" stroke-width="1.1"/>
-            <rect x="3" y="9" width="10" height="6" rx=".5" stroke="currentColor" stroke-width="1.1"/>
-          </svg>
-          <h2>Saving a BOM</h2>
-        </div>
-        <div class="lcb">
-
-          <details class="qa" open>
-            <summary>How do I save my current BOM?</summary>
-            <div class="qa-body">
-              <p>Click <strong>Save</strong> in the toolbar just above your first list of items (it's also under <strong>File ▸ Save Project</strong>). If the project doesn't have a Customer / Opportunity name yet, you'll be asked for one — saves are grouped by that name, and each save of the same name is kept as a version.</p>
-              <p>The button shows whether you're up to date: <strong>Save</strong> with an orange dot means there are unsaved changes; a green <strong>Saved</strong> means the BOM matches its last save.</p>
-              <p>Once your project is saved, you can easily retrieve it later by clicking on <strong>Saved BOMs</strong> in the top-left sidebar menu.</p>
-            </div>
-          </details>
-
-        </div>
-      </div>
-
-      <!-- OPENING SAVED PROJECTS -->
-      <div id="opening" class="lc section-anchor">
-        <div class="lch">
-          <svg class="lch-icon" viewBox="0 0 16 16" fill="none">
-            <path d="M1 4.5A1.5 1.5 0 0 1 2.5 3h3.086a1 1 0 0 1 .707.293L7.5 4.5H13.5A1.5 1.5 0 0 1 15 6v6a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 1 12V4.5z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
-          </svg>
-          <h2>Opening Saved BOMs</h2>
-        </div>
-        <div class="lcb">
-
-          <details class="qa" open>
-            <summary>How do I open a previously saved BOM?</summary>
-            <div class="qa-body">
-              <ol>
-                <li><strong>Locate the Left Sidebar:</strong> Look at the dark grey menu panel on the far left.</li>
-                <li><strong>Click on "Saved BOMs":</strong> Near the top of the sidebar, click <strong>Saved BOMs</strong>.</li>
-              </ol>
-              <p>Clicking this will take you to a screen where you can view, select, and load any of your previously saved builds.</p>
-            </div>
-          </details>
-
-        </div>
-      </div>
-
-      <!-- RESTORING A VERSION -->
-      <div id="restoring" class="lc section-anchor">
-        <div class="lch">
-          <svg class="lch-icon" viewBox="0 0 16 16" fill="none">
-            <path d="M1.5 8A6.5 6.5 0 1 0 8 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-            <path d="M1.5 3.5V8h4.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M8 5v3.5l2 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
-          <h2>Restoring a Previous Version</h2>
-        </div>
-        <div class="lcb">
-
-          <details class="qa" open>
-            <summary>How do I restore a previous version of a BOM?</summary>
-            <div class="qa-body">
-              <p>FabricBOM retains a history of your previous saves, allowing you to easily recover an older version if an accidental overwrite occurs.</p>
-              <ol>
-                <li>Navigate to the <strong>Saved BOMs</strong> menu in the left-hand sidebar.</li>
-                <li>Locate the project you need to restore in the main viewing area.</li>
-                <li>Beneath the project details, click the toggle labeled <strong>▼ [X] prior save(s)</strong> to expand the version history for that specific build.</li>
-                <li>Locate the desired previous save by reviewing the date and time stamps.</li>
-                <li>Click the <strong>Load</strong> button to the right of the target timestamp.</li>
-              </ol>
-              <div class="note">
-                <strong>Note:</strong> Clicking <strong>Load</strong> on a previous save will revert your active workspace to that exact historical state. Be sure to save your current work as a new file first if you do not wish to lose it.
-              </div>
-            </div>
-          </details>
-
-        </div>
-      </div>
-
-      <!-- PRICING -->
-      <div id="pricing" class="lc section-anchor">
-        <div class="lch">
-          <svg class="lch-icon" viewBox="0 0 16 16" fill="none">
-            <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2"/>
-            <path d="M8 4v1.5M8 10.5V12M6 7.5c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
-          <h2>Pricing</h2>
-        </div>
-        <div class="lcb">
-
-          <details class="qa" open>
-            <summary>Can I view and upload pricing information in FabricBOM?</summary>
-            <div class="qa-body">
-              <p>Yes. FabricBOM allows you to seamlessly upload and view your pricing data so it can be applied to your project builds.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>Where do I go to upload my pricing file?</summary>
-            <div class="qa-body">
-              <p>Until a price list is loaded, there's an <strong>Upload price list</strong> button on the welcome screen, on an empty BOM, under the BOM's total, and in the notifications bell at the top right. In the sidebar, <strong>Part numbers &amp; pricing</strong> shows <strong>Add a price list</strong> until one is loaded, and <strong>Price list</strong> afterwards, which opens the <strong>Pricing</strong> section of <strong>Settings</strong>, where you add newer (or older) price lists and delete ones you no longer need.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>How do I upload the pricing file?</summary>
-            <div class="qa-body">
-              <p>Tap <strong>Upload price list</strong> and pick the file, or drag and drop the file onto the <strong>Add a price list</strong> box (on a computer). In <strong>Settings ▸ Price lists</strong> there is also an upload area (<strong>+ Add a price list</strong> once you have one) that works the same way. You can pick or drop several files at once.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>What file formats are supported for pricing uploads?</summary>
-            <div class="qa-body">
-              <p>The tool currently accepts standard Fortinet price lists in either <strong>CSV</strong> or <strong>XLSX</strong> format.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>What happens after I upload the file?</summary>
-            <div class="qa-body">
-              <p>FabricBOM will automatically read the file to determine the name and effective date of the price list. Once successfully uploaded, the system will begin applying those specific prices to the items in your BOMs.</p>
-              <p>It also checks every line of the BOM against the price list, again whenever you change a part number or the license term:</p>
-              <ul>
-                <li><strong>Terms</strong> — a subscription only moves to a term the price list actually has. A part number sold as 1-year only stays <code>-12</code> whatever term you pick, and one that has no version in the chosen term uses the nearest term it does have, with a note under it saying so.</li>
-                <li><strong>Descriptions</strong> — each line shows the price list's description for its part number. Your own text isn't lost: turn off <strong>Settings ▸ Display and editing ▸ Use price list descriptions</strong> to see it again.</li>
-                <li><strong>Unknown part numbers</strong> — a line the price list doesn't have is marked <em>Attention</em>, and the bell at the top right says how many there are; <strong>Show it</strong> takes you to the first one.</li>
-              </ul>
-              <a class="media-thumb" href="javascript:void(0)" onclick="openLightbox('screenshots/fabricbom-docs-saving_pricing.gif')" aria-label="View full-size walkthrough">
-                <img src="screenshots/fabricbom-docs-saving_pricing.gif" alt="Walkthrough: uploading and saving a pricing file" loading="lazy">
-              </a>
-              <div class="media-caption">
-                <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><circle cx="5.5" cy="5.5" r="5" stroke="currentColor" stroke-width="1"/><path d="M5.5 3.5v3M5.5 8v.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
-                Click to view full size
-              </div>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>Can I keep more than one price list?</summary>
-            <div class="qa-body">
-              <p>Yes. Each price list you upload is kept, and FabricBOM always uses the <strong>newest</strong> one for the BOM, Search price list and Pricing &amp; Quotes. "Newest" goes by the effective date in the file, or in the file name, or failing both the day you uploaded it. Uploading an older list adds it to your price history without changing the one in use.</p>
-              <ul>
-                <li><strong>Earlier price lists</strong> keep only the part number, price and description, so they take little space. They're listed under the one in use in <strong>Settings ▸ Price lists</strong>, each with a <strong>Delete</strong> button.</li>
-                <li>Uploading the <strong>same list again</strong> replaces it rather than adding a copy.</li>
-                <li>If a new file looks like a <strong>different region or currency</strong> (a different name after the "|", few part numbers in common, or prices far apart), FabricBOM asks first. Choosing OK replaces all your price lists with it, so prices in different currencies are never compared.</li>
-                <li>Deleting the list in use switches to the next newest. Only part numbers, prices and descriptions were kept for that one, so a note asks you to upload its file again if you need the other columns.</li>
-              </ul>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>How do I find the subscriptions and support for a model?</summary>
-            <div class="qa-body">
-              <p>Open the card for the hardware (FG-401G, say) or any of its subscriptions, from search or by clicking the part number in your BOM, and expand <strong>Goes with FortiGate-401G</strong>. It lists everything in your price list for that model:</p>
-              <ul>
-                <li><strong>Hardware</strong>, including region versions such as FAP-431F-A and FAP-431F-E</li>
-                <li><strong>Hardware bundles</strong></li>
-                <li><strong>Subscriptions</strong>, priciest first, such as Enterprise and NGFW services, single FortiGuard services, and cloud services</li>
-                <li><strong>FortiCare &amp; RMA</strong>, and any one-time services</li>
-              </ul>
-              <p>Prices are for the project's term. <strong>+</strong> adds a part number and keeps the card open, so you can add several; open one to see its own card.</p>
-              <p>Where it goes depends on where you opened the card. From the BOM, it goes right under the line you clicked, in the same product, at that line's quantity: two FG-401G get two Enterprise AI Service. If that product already has the part number, its quantity goes up instead. From search, it goes into <em>Added from search</em> at the end of the BOM. On a phone, tap the line in the BOM, then <strong>Details</strong>.</p>
-              <p>FabricBOM works this out from the price list itself: each subscription's description starts with the model's name, so it doesn't need updating when Fortinet adds a model. Accessories such as power supplies aren't listed, because the price list doesn't tie them to one model.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>How do I see how a part number's price changed?</summary>
-            <div class="qa-body">
-              <p>Open its card from Search price list or the sidebar search. With two or more price lists loaded, a line under the descriptions shows the change since the previous list, such as <em>▲ 4.0% since the Mar 2, 2026 list</em>. Tap it, or open <strong>All details</strong>, for the price history chart:</p>
-              <ul>
-                <li>One point per price list. Hover or tap a point for its price and the percentage change from then to today; on a keyboard, the arrow keys move between points.</li>
-                <li>The line is smoothed, but it never goes above or below the real prices.</li>
-                <li>A dashed <em>New</em> marker shows where the part number first appeared. That means first among the price lists you've loaded, so add older lists to look further back.</li>
-                <li>For a subscription, tap 1 yr, 3 yr or 5 yr above the chart to see that term.</li>
-              </ul>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>How much has my whole BOM's price gone up?</summary>
-            <div class="qa-body">
-              <p>Click or tap the <strong>Project total</strong> at the bottom of the BOM. Like a part number's card, it stays out of sight until you ask, so nothing on the BOM shows a price rise to someone looking over your shoulder. With two or more price lists loaded, you get the BOM's price history:</p>
-              <ul>
-                <li>A chart with the BOM's list price in each price list you've loaded. Hover or tap a point for that list's total and the change from then to today.</li>
-                <li>It compares like for like: each list's total counts only the part numbers priced in <em>all</em> of your lists, so a model that's new this year doesn't show up as a price rise. Anything left out is listed under <strong>Not counted</strong> with the reason, such as <em>New in the Mar 2, 2026 list</em>, so the figure can be a little under the Project total.</li>
-                <li><strong>Biggest changes</strong> lists the part numbers that moved the total most, in dollars, with the price then and now. Tap one to open its card and its own price history.</li>
-              </ul>
-              <p>It counts lines the way the Project total does: the BOM's term, optional lines in, excluded lines out. It's always list price, before any partner discount.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>How do I see everything that changed in a new price list?</summary>
-            <div class="qa-body">
-              <p>After you add a newer price list, the bell shows <strong>What changed in the … price list</strong> with the counts, and <strong>Settings ▸ Price lists</strong> has a <strong>What changed since …</strong> button. Both open a list with four tabs: <strong>Prices up</strong> (largest change first), <strong>Prices down</strong>, <strong>New</strong> and <strong>Removed</strong>. Type in the box to filter, and tap a part number to open its card. A price that moved by less than 0.1% (a cent or so) counts as unchanged.</p>
-              <p>If a BOM line's part number was dropped from the newest list, the line says so, for example <em>Removed in the Nov 2, 2026 price list · last price $1,295.00</em>.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>Why does FabricBOM say my price list is over 90 days old?</summary>
-            <div class="qa-body">
-              <p>Fortinet publishes new price lists regularly. Once the list in use took effect more than 90 days ago, the bell and <strong>Settings ▸ Price lists</strong> suggest getting a newer one, and the sidebar marks it <em>90+ days old</em>. Upload the new list and the notice goes away; <strong>Remind me next week</strong> hides it for seven days.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>How do I apply partner discounts and export a quote to Salesforce?</summary>
-            <div class="qa-body">
-              <p>Open <strong>Pricing &amp; Quotes</strong> under <strong>Part numbers &amp; pricing</strong>. Three choices at the top set up the quote, and it updates as soon as you change any of them:</p>
-              <ul>
-                <li><strong>BOM</strong>: the current BOM (picked for you) or a saved one.</li>
-                <li><strong>Section</strong>: the whole BOM, or one section such as a phase or a site. This only shows when the BOM has sections.</li>
-                <li><strong>Partner type</strong>: whose discount rates to use. FabricBOM remembers your pick. A partner type with no rates says <em>no rates yet</em>. Picking one explains what's missing and offers to import your rate CSV or enter the rates.</li>
-              </ul>
-              <p>Each line shows its list price, discount and net price, grouped like the BOM. The bar at the bottom shows the list total, the discount in dollars and percent, and the net total. To give one line a different discount, type it in the line's <strong>Discount</strong> box (on a phone, tap the line). A typed discount is shaded, and its ↺ button puts the partner type's rate back.</p>
-              <p><strong>Export to SFDC</strong> asks for the region (AMER, EMEA or APAC) and downloads a CSV for Salesforce CPQ. A line with no discount exports at list price (a 0% Disti Discount), and the export menu says how many lines that is.</p>
-              <p>Discounts come from a <strong>discount rate matrix</strong>, under <strong>Discount rate matrix</strong> at the bottom: a discount % for each price list category, per partner type. Until you have one, the quote stays at list price. Import your <code>partner_rate_matrix.csv</code> (or drop it on the panel), type rates in, or add columns for extra partner types and named customers. If the partner type you picked is missing a rate the quote needs, a note above the quote says which category, and <strong>Enter rates</strong> takes you to it.</p>
-            </div>
-          </details>
-
-        </div>
-      </div>
-
-      <!-- READ-ONLY MODE -->
-      <div id="readonly" class="lc section-anchor">
-        <div class="lch">
-          <svg class="lch-icon" viewBox="0 0 16 16" fill="none">
-            <rect x="2.5" y="7" width="11" height="8" rx="1" stroke="currentColor" stroke-width="1.2"/>
-            <path d="M5 7V4.5a3 3 0 0 1 6 0V7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-            <circle cx="8" cy="11" r="1" fill="currentColor"/>
-          </svg>
-          <h2>Read-Only (RO) Mode</h2>
-        </div>
-        <div class="lcb">
-
-          <details class="qa" open>
-            <summary>How do I mark my BOM as Read-Only?</summary>
-            <div class="qa-body">
-              <p>In the white Project Information box at the top of your workspace, locate the checkbox with the padlock labeled <strong>Read-only</strong> (on a phone it shows just the padlock). Click the checkbox to toggle Read-Only mode on.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>What does marking a BOM as Read-Only actually do?</summary>
-            <div class="qa-body">
-              <p>Activating Read-Only mode locks the current BOM, preventing accidental edits, quantity changes, or overwrites.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>Will I be prompted to enter a password when making a BOM Read-Only?</summary>
-            <div class="qa-body">
-              <p>Yes. When you check the <strong>Read-only</strong> box, a prompt will appear asking if you would like to require a password to unlock the BOM. You can choose to generate a password or proceed without one by clicking <strong>No, read-only only</strong>.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>What is the difference between using a password and not using one?</summary>
-            <div class="qa-body">
-              <p><strong>Without a password:</strong> The BOM is locked from editing, but all fields and information remain fully visible to anyone viewing it.</p>
-              <p><strong>With a password:</strong> The BOM is locked, and specific sensitive fields—namely the <em>Customer / Opportunity</em>, <em>Opportunity ID</em>, and <em>Project Scope / Notes</em>—are hidden from anyone who does not have the password to unlock it. These items are encrypted on all exports from a locked BOM and will require a password to decrypt.</p>
-              <div class="note">
-                <strong>Summary:</strong> Without a password, the BOM is read-only but all line items are visible. With a password, <strong>Opportunity ID</strong> and <strong>Project Scope / Notes</strong> are hidden from anyone who doesn't have it.
-              </div>
-            </div>
-          </details>
-
-        </div>
-      </div>
-
-      <!-- EXPORT / IMPORT -->
-      <div id="export-import" class="lc section-anchor">
-        <div class="lch">
-          <svg class="lch-icon" viewBox="0 0 16 16" fill="none">
-            <path d="M8 10V2M5 7l3 3 3-3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M2 12v1a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
-          <h2>Exporting &amp; Importing</h2>
-        </div>
-        <div class="lcb">
-
-          <details class="qa" open>
-            <summary>How do I export my current BOM?</summary>
-            <div class="qa-body">
-              <p>Click <strong>Export</strong> in the BOM toolbar:</p>
-              <ul>
-                <li><strong>Excel (.xlsx)</strong> — project details plus a line-item table you can sort and filter, with list prices and totals when a price list is loaded. Best for sending to a customer.</li>
-                <li><strong>CSV (.csv)</strong> — the same line items as a plain CSV, for importing into other tools.</li>
-                <li><strong>Print / Save as PDF</strong> — a printer-friendly layout of the whole BOM.</li>
-                <li><strong>Copy share link</strong> — a link that opens this BOM in FabricBOM; paste it into email, Teams, or Slack.</li>
-                <li><strong>Copy to clipboard</strong> — the line items as a table for Excel, CSV, or Markdown.</li>
-              </ul>
-              <p>To keep a copy of the full project that you can reopen in FabricBOM later, use <strong>File ▸ Download .fbom file</strong>.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>How do I import a previously exported BOM?</summary>
-            <div class="qa-body">
-              <p>Click <strong>File ▸ Open file</strong> in the BOM toolbar (or <strong>Open file</strong> on the start screen), then pick or drop the file. FabricBOM opens three kinds of file:</p>
-              <ul>
-                <li><strong>.fbom</strong> — the full project.</li>
-                <li><strong>Excel (.xlsx) exported from FabricBOM</strong> — if you haven't changed it, the project comes back exactly. If you edited it in Excel (quantities, added or deleted rows, types, project details), your edits are kept. Leave the hidden <em>FabricBOM data</em> sheet in place — it's what lets the file reopen as a full project.</li>
-                <li><strong>CSV</strong> — read row by row. Because a CSV has no Project Information, it replaces only the BOM's line items and keeps your current project details. Any spreadsheet with a <em>Part Number</em> (or <em>SKU</em>) column works, so you can also bring in a parts list from somewhere else.</li>
-              </ul>
-              <p>Opening a file replaces the current BOM, so save it first if you want to keep it.</p>
-            </div>
-          </details>
-
-        </div>
-      </div>
-
-      <!-- PRINTING -->
-      <div id="printing" class="lc section-anchor">
-        <div class="lch">
-          <svg class="lch-icon" viewBox="0 0 16 16" fill="none">
-            <rect x="3" y="1" width="10" height="7" rx="1" stroke="currentColor" stroke-width="1.2"/>
-            <rect x="3" y="10" width="10" height="5" rx="1" stroke="currentColor" stroke-width="1.2"/>
-            <path d="M3 8H1.5a.5.5 0 0 0-.5.5v4a.5.5 0 0 0 .5.5H3M13 8h1.5a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-.5.5H13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-            <circle cx="12.5" cy="9.5" r=".75" fill="currentColor"/>
-          </svg>
-          <h2>Printing</h2>
-        </div>
-        <div class="lcb">
-
-          <details class="qa" open>
-            <summary>How do I print my BOM?</summary>
-            <div class="qa-body">
-              <p>Because FabricBOM is a web-based tool, you can print your BOM using a couple of straightforward methods:</p>
-              <ul>
-                <li><strong>Directly from your web browser:</strong> The application is built to be printer-friendly. Choose <strong>Export ▸ Print / Save as PDF</strong>, or press <strong>Ctrl + P</strong> (Windows/Linux) or <strong>Cmd + P</strong> (Mac).</li>
-                <li><strong>Export to a spreadsheet first (Recommended for formatting):</strong> If you want more control over page breaks, column widths, or custom formatting, choose <strong>Export ▸ Excel (.xlsx)</strong>, then open and print the file using Microsoft Excel or your preferred spreadsheet application.</li>
-              </ul>
-            </div>
-          </details>
-
-        </div>
-      </div>
-
-      <!-- DATA PRIVACY -->
-      <div id="data-privacy" class="lc section-anchor">
-        <div class="lch">
-          <svg class="lch-icon" viewBox="0 0 16 16" fill="none">
-            <path d="M8 1.5L2 4v4c0 3.5 2.5 6 6 7 3.5-1 6-3.5 6-7V4L8 1.5z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
-            <path d="M5.5 8l2 2 3-3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-          <h2>Data Storage &amp; Privacy</h2>
-        </div>
-        <div class="lcb">
-
-          <details class="qa" open>
-            <summary>Where is my project data and pricing information stored? Is it secure?</summary>
-            <div class="qa-body">
-              <p>Yes, your data is completely secure. FabricBOM is designed with a strict privacy-first approach. All of your information—including your saved BOMs, uploaded price lists, and project details—is stored entirely <strong>locally on your own computer</strong>.</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>Does FabricBOM send my data to a cloud server?</summary>
-            <div class="qa-body">
-              <p>No. Instead of transmitting your sensitive project details or proprietary pricing to an external database or cloud server, FabricBOM utilizes your web browser's built-in, secure storage system (technically known as <em>IndexedDB</em>).</p>
-            </div>
-          </details>
-
-          <details class="qa" open>
-            <summary>What does local storage mean for my data privacy?</summary>
-            <div class="qa-body">
-              <p>Because everything is saved directly to your local browser profile, your data never leaves your machine. This ensures that you maintain complete control over your information, and no third parties—or even the tool's creators—can access or view your builds.</p>
-            </div>
-          </details>
-
-        </div>
-      </div>
-
+      <div class="none" id="none" hidden><b>No matches</b>Try fewer or different words.</div>
     </div>
     </div>
-  </div>
+  </main>
+  <div id="sidebar-overlay"></div>
 </div>
 
-<div id="lb-overlay" onclick="closeLightbox()">
-  <button id="lb-close" onclick="closeLightbox()" aria-label="Close">&#x2715;</button>
-  <img id="lb-img" src="" alt="" onclick="event.stopPropagation()">
-</div>
+<dialog id="lb" aria-label="Screenshot"><img alt=""><button type="button" aria-label="Close">✕</button></dialog>
 
 <script>
-  function openLightbox(src) {
-    const img = document.getElementById('lb-img');
-    img.src = src;
-    document.getElementById('lb-overlay').classList.add('open');
-  }
-  function closeLightbox() {
-    document.getElementById('lb-overlay').classList.remove('open');
-    document.getElementById('lb-img').src = '';
-  }
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+const $ = s => document.querySelector(s);
+const sidebar = $('#sidebar'), ham = $('#ham-btn'), scroller = $('#content-scroll'), find = $('#find');
+const cards = [...document.querySelectorAll('.card')], links = [...document.querySelectorAll('#sidebar .ni')];
+const small = matchMedia('(max-width:768px)');
 
-  function toggleSidebar() {
-    const s = document.getElementById('sidebar');
-    const o = document.getElementById('sidebar-overlay');
-    if (window.innerWidth <= 768) {
-      const open = s.classList.toggle('open');
-      open ? o.classList.add('on') : o.classList.remove('on');
-    } else {
-      s.classList.toggle('collapsed');
-    }
-  }
-  function closeSidebar() {
-    if (window.innerWidth <= 768) {
-      document.getElementById('sidebar').classList.remove('open');
-      document.getElementById('sidebar-overlay').classList.remove('on');
-    }
-  }
+function setMenu(open) {
+  sidebar.classList.toggle('open', open);
+  sidebar.classList.toggle('collapsed', !open);
+  ham.setAttribute('aria-expanded', String(open));
+}
+ham.onclick = () => setMenu(ham.getAttribute('aria-expanded') !== 'true');
+$('#sidebar-overlay').onclick = () => setMenu(false);
+small.onchange = () => setMenu(!small.matches);
+setMenu(!small.matches);
 
-  // Highlight active nav item on scroll
-  const sections = document.querySelectorAll('.section-anchor');
-  const navLinks = document.querySelectorAll('#sidebar .ni');
-  const content = document.getElementById('content-scroll');
-
-  function updateActive() {
-    const atBottom = content.scrollTop + content.clientHeight >= content.scrollHeight - 4;
-    let current = sections[0].id;
-    if (atBottom) {
-      current = sections[sections.length - 1].id;
-    } else {
-      const contentTop = content.getBoundingClientRect().top;
-      sections.forEach(s => {
-        if (s.getBoundingClientRect().top - contentTop <= 80) current = s.id;
-      });
-    }
-    navLinks.forEach(a => {
-      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
-    });
-  }
-
-  content.addEventListener('scroll', updateActive, { passive: true });
-
-  // Smooth-scroll anchor clicks
-  navLinks.forEach(a => {
-    a.addEventListener('click', e => {
-      const id = a.getAttribute('href').slice(1);
-      const target = document.getElementById(id);
-      if (target) {
-        e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        closeSidebar();
-      }
-    });
+// Mark the section being read
+function markSection() {
+  const top = scroller.getBoundingClientRect().top;
+  const shown = cards.filter(c => !c.hidden);
+  if (!shown.length) return;
+  const atEnd = scroller.scrollTop > 0 && scroller.scrollTop + scroller.clientHeight >= scroller.scrollHeight - 4;
+  const cur = atEnd ? shown[shown.length - 1] : shown.filter(c => c.getBoundingClientRect().top - top <= 80).pop() || shown[0];
+  setActive(cur.id);
+}
+function setActive(id) {
+  links.forEach(a => {
+    const on = a.hash === '#' + id;
+    a.classList.toggle('active', on);
+    on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
   });
+}
+scroller.addEventListener('scroll', markSection, { passive: true });
+
+// Links to a section or a question: open it if needed and go there
+function goTo(id) {
+  const el = document.getElementById(id);
+  if (!el || !el.matches('.card,.qa')) return;
+  if (find.value) { find.value = ''; filter(); }
+  if (el.matches('.qa')) el.open = true;
+  el.scrollIntoView({ block: 'start' });
+  markSection();
+  if (el.matches('.card')) setActive(id);
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]');
+  if (!a) return;
+  e.preventDefault();
+  if (small.matches) setMenu(false);
+  history.pushState(null, '', a.hash);
+  goTo(a.hash.slice(1));
+});
+addEventListener('popstate', () => goTo(location.hash.slice(1)));
+
+// Search: every word has to appear in the question or its answer
+function filter() {
+  const words = find.value.toLowerCase().replace(/\u2019/g, "'").split(/\s+/).filter(Boolean);
+  const hits = [];
+  cards.forEach(card => {
+    const title = card.querySelector('h2').textContent;
+    let any = false;
+    card.querySelectorAll('.qa').forEach(qa => {
+      const text = (title + ' ' + qa.textContent).toLowerCase().replace(/\u2019/g, "'");
+      const on = words.every(w => text.includes(w));
+      qa.hidden = !on;
+      if (on) { any = true; hits.push(qa); }
+    });
+    card.hidden = !any;
+  });
+  $('#none').hidden = hits.length > 0;
+  $('#found').textContent = words.length ? `${hits.length} result${hits.length === 1 ? '' : 's'}` : '';
+  if (words.length && hits.length === 1) hits[0].open = true;
+  markSection();
+}
+find.oninput = filter;
+document.addEventListener('keydown', e => {
+  if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && document.activeElement !== find) { e.preventDefault(); find.focus(); }
+  else if (e.key === 'Escape' && small.matches && ham.getAttribute('aria-expanded') === 'true') { setMenu(false); ham.focus(); }
+});
+
+const lb = $('#lb');
+function openLightbox(btn) {
+  const from = btn.querySelector('img'), img = lb.querySelector('img');
+  img.src = from.src; img.alt = from.alt;
+  lb.showModal();
+}
+lb.onclick = () => lb.close();
+
+location.hash ? goTo(location.hash.slice(1)) : markSection();
 </script>
 </body>
 </html>

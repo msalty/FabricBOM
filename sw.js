@@ -12,7 +12,7 @@
 // '/' at a domain root, '/a/b/app/' from a nested path. Never hardcoded.
 const SCOPE_DIR = new URL('./', self.location).pathname;
 
-const VERSION = 'v1.0.3.3.42';
+const VERSION = 'v1.0.3.3.43';
 
 // The directory is percent-encoded so it cannot contain the '|' delimiter.
 // That keeps namespaces of nested installs disjoint as string prefixes: a root
@@ -132,9 +132,9 @@ const SHELL = [
   './plugins/plugin-theme.css',
   './plugins/tracker.html',
   './docs/help-faq.html',
-  './docs/screenshots/fabricbom-screenshot-demobom.jpg',
-  './docs/screenshots/fabricbom-docs-adding_sku.gif',
-  './docs/screenshots/fabricbom-docs-saving_pricing.gif',
+  './docs/screenshots/help-add.png',
+  './docs/screenshots/help-edit.png',
+  './docs/screenshots/help-phone.png',
 ];
 
 self.addEventListener('install', event => {
