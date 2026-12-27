@@ -20,6 +20,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 PRODUCTS = HERE.parent.parent / "products"
 BASELINES = HERE / "baselines"
+INDEX_HTML = HERE.parent.parent / "index.html"
 # The source of truth: Fortinet's own list of its current ordering guides
 INDEX = "https://docs.fortinet.com/ordering-guides"
 
@@ -79,13 +80,27 @@ def fetch(url):
 
 
 def read_index():
-    """Guide title → PDF link, as listed on docs.fortinet.com."""
+    """Guide title → PDF link, and guide title → category, as listed on docs.fortinet.com."""
     page = fetch(INDEX).decode("utf-8", "replace")
-    links = re.findall(r'<a\s[^>]*href="([^"]+\.pdf)"[^>]*>([^<]+)</a>', page)
-    index = {" ".join(htmllib.unescape(title).split()): htmllib.unescape(url) for url, title in links}
+    clean = lambda text: " ".join(htmllib.unescape(text).split())
+    index, categories, category = {}, {}, None
+    for group, url, title in re.findall(
+            r'<tr class="og-group">\s*<td[^>]*>([^<]+)</td>|<a\s[^>]*href="([^"]+\.pdf)"[^>]*>([^<]+)</a>', page):
+        if group:
+            category = re.sub(r"^\d+ ", "", clean(group))  # "01 Firewall & Platform"
+        else:
+            index[clean(title)] = htmllib.unescape(url)
+            categories[clean(title)] = category
     if not index:
         raise ValueError(f"no guides found on {INDEX}")
-    return index
+    return index, categories
+
+
+def wrong_categories(guides, categories):
+    """Pages whose sidebar category (CATALOG in index.html) isn't the one Fortinet lists the guide in."""
+    catalog = dict(re.findall(r"file:'([\w-]+)-bomgen\.html'.*?\bcat:'([^']+)'", INDEX_HTML.read_text(encoding="utf-8")))
+    return [(page, catalog.get(page), categories[guide]) for page, guide in guides.items()
+            if guide in categories and catalog.get(page) != categories[guide]]
 
 
 def read_guide(url):
@@ -216,7 +231,7 @@ def wrong_links(results):
     return [r for r in results if "page_link" in r and r["page_link"] != r["url"]]
 
 
-def report(results):
+def report(results, moved=()):
     groups = {s: [r for r in results if r["status"] == s] for s in ("stale", "error", "untracked", "current")}
     out = [f"**{len(groups['stale'])} out of date, {len(groups['current'])} current, "
            f"{len(groups['error'])} could not be checked, {len(groups['untracked'])} with no guide link.**", ""]
@@ -235,6 +250,10 @@ def report(results):
         out += ["**Guide link at the top of the page is missing or wrong**", ""]
         out += [f"- {r['page']}: {r['page_link'] or 'no link'}, should be {r['url']}"
                 for r in wrong_links(results)] + [""]
+    if moved:
+        out += ["**Sidebar category differs from docs.fortinet.com**", ""]
+        out += [f"- {page}: {ours or 'not in CATALOG'}, should be {theirs or 'checked by hand, no category found'}"
+                for page, ours, theirs in moved] + [""]
     if groups["untracked"]:
         out += ["**No guide link in guides.json, check by hand**", ""]
         out += [f"- {r['page']}: built from {r['on_page']}" for r in groups["untracked"]] + [""]
@@ -281,7 +300,7 @@ def main():
         parser.error("--accept needs the pages you updated")
     names = args.pages or list(guides)
 
-    index = read_index()
+    index, categories = read_index()
     with ProcessPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(check, names, [guides[n] for n in names], [index] * len(names)))
 
@@ -296,13 +315,15 @@ def main():
             if name not in guides and name not in helpers:
                 results.append({"page": name, "status": "error", "error": "missing from guides.json"})
 
-    summary = report(results)
+    moved = wrong_categories({n: guides[n] for n in names}, categories)
+    summary = report(results, moved)
     if args.summary:
         args.summary.write_text(summary)
     print(summary)
     print(details(results))
-    # Out-of-date pages are the normal output; a check that didn't run or a wrong link is a failure
-    return 2 if any(r["status"] == "error" for r in results) or wrong_links(results) else 0
+    # Out-of-date pages are the normal output; a check that didn't run, a wrong link
+    # or a wrong category is a failure
+    return 2 if any(r["status"] == "error" for r in results) or wrong_links(results) or moved else 0
 
 
 if __name__ == "__main__":

@@ -412,7 +412,24 @@
   .ng-b .nsl{padding:10px 16px 4px;font-size:9.5px;color:#848DA2;}
   #sidebar.searching .ng.closed .ng-b{display:block;}
   #sidebar.searching .ng.closed .ng-chev{transform:none;}
-  #sidebar.searching .ng.nomatch{display:none;}
+  #sidebar.searching .ng.nomatch,#sidebar.searching .nc.nomatch{display:none;}
+  /* Product categories inside the Products group */
+  #ng-products{position:relative;}
+  #nav-all{position:absolute;top:0;right:28px;height:34px;padding:4px 6px 0;background:none;border:0;border-radius:4px;color:var(--forti-text-secondary);font:inherit;font-size:11px;cursor:pointer;}
+  #nav-all:hover{color:#fff;text-decoration:underline;}
+  #nav-all[hidden],.ng.closed #nav-all,#sidebar.searching #nav-all{display:none;}
+  .nc-h{display:flex;align-items:center;gap:6px;width:100%;min-height:32px;padding:4px 12px 4px 16px;background:none;border:0;color:var(--forti-text-secondary);font:inherit;font-size:12px;font-weight:600;text-align:left;cursor:pointer;}
+  .nc-h:hover{color:#fff;background:rgba(255,255,255,.04);}
+  .nc-h:focus-visible,#nav-all:focus-visible{outline:2px solid rgba(238,49,36,.75);outline-offset:-2px;}
+  .nc-n{margin-left:auto;font-size:11px;font-weight:500;color:#A3ABBD;}
+  .nc:not(.closed) .nc-n,#sidebar.searching .nc-n{display:none;}
+  .nc-chev{width:12px;height:12px;flex-shrink:0;color:var(--forti-text-muted);transition:transform .15s ease;}
+  .nc:not(.closed) .nc-chev{margin-left:auto;}
+  .nc.closed .nc-chev{transform:rotate(-90deg);}
+  .nc-b{padding-bottom:4px;}
+  .nc.closed .nc-b{display:none;}
+  #sidebar.searching .nc.closed .nc-b{display:block;}
+  #sidebar.searching .nc.closed .nc-chev{transform:none;margin-left:auto;}
   .ni.ni-cta .ni-label{color:#FF8A7F;font-weight:500;}
   .ni.ni-cta .ni-icon{color:#FF8A7F;opacity:1;}
   .ni-meta{margin-left:auto;font-size:10.5px;color:#6FCF97;white-space:nowrap;}
@@ -424,7 +441,8 @@
   .ni.nf.active{background:var(--forti-sidebar-active);box-shadow:inset 0 -2px 0 var(--forti-red);}
   .ni.nf.match{background:rgba(238,49,36,.14);box-shadow:inset 0 0 0 1px rgba(238,49,36,.55);}
   @media (max-width:768px){
-    .ng-h{min-height:44px;padding-top:8px;padding-bottom:8px;}
+    .ng-h,.nc-h{min-height:44px;padding-top:8px;padding-bottom:8px;}
+    #nav-all{height:44px;padding-top:0;font-size:13px;}
     .ni.nf{min-height:48px;}
     #sidebar .ni:not(.nf){min-height:44px;}
     #nav-search-clear{padding:6px 8px;right:2px;font-size:18px;}
@@ -1019,7 +1037,7 @@
   .sp-name{font-size:16px;font-weight:700;line-height:1.35;color:var(--pb-text);overflow-wrap:anywhere;}
   .sp-meta{font-size:13px;line-height:1.45;color:var(--pb-muted);margin-top:3px;overflow-wrap:anywhere;}
   .sp-actions{display:flex;gap:6px;padding:14px 12px 14px 16px;align-items:center;flex-shrink:0;}
-  /* Settings ▸ Pricing: the list in use, earlier lists, add more */
+  /* Settings ▸ Price lists: the list in use, earlier lists, add more */
   #pricing-content .sp-name{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;}
   .sp-badge{font-size:12px;font-weight:600;color:#1E7A45;background:#E3F5EA;border-radius:10px;padding:1px 9px;white-space:nowrap;}
   .sp-old .sp-name{font-size:14px;font-weight:600;}
@@ -1356,6 +1374,7 @@
     </section>
     <section class="ng" id="ng-products" data-ng="products">
       <button type="button" class="ng-h" id="ng-h-products" aria-expanded="true" aria-controls="nav-items" onclick="toggleNavGroup('products')"><span class="ng-t">Products</span><span class="ng-n"></span><svg class="ng-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" id="nav-all" onclick="toggleAllNavCats()" hidden>Collapse all</button>
       <div class="ng-b" id="nav-items" role="group" aria-labelledby="ng-h-products"><div class="n-load">Scanning products…</div></div>
     </section>
     <section class="ng" id="ng-plugins" data-ng="plugins" hidden>
@@ -1947,48 +1966,50 @@
 
 <script src="js/xlsx.mini.min.js"></script>
 <script>
+// Categories: Fortinet's own, in the order of https://docs.fortinet.com/ordering-guides.
+// tools/ordering-guides/check.py reports any that no longer match.
 const CATALOG = [
-  { file:'fortigate-bomgen.html',    label:'FortiGate (FGT)',      cat:'Network Security' },
-  { file:'fortigate-vm-bomgen.html', label:'FortiGate-VM', cat:'Network Security' },
-  { file:'fgaas-bomgen.html', label:'FortiGate-as-a-Service', cat:'Network Security' },
-  { file:'fortiadc-bomgen.html', label:'FortiADC (FAD)', cat:'Network Security' },
-  { file:'fortiaigate-bomgen.html', label:'FortiAIGate', cat:'Network Security' },
-  { file:'fortiddos-bomgen.html', label:'FortiDDoS', cat:'Network Security' },
-  { file:'fortideceptor-bomgen.html', label:'FortiDeceptor (FDC)', cat:'Network Security' },
-  { file:'fortindr-bomgen.html', label:'FortiNDR', cat:'Network Security' },
-  { file:'fortipam-bomgen.html', label:'FortiPAM', cat:'Network Security' },
-  { file:'fortiproxy-bomgen.html', label:'FortiProxy', cat:'Network Security' },
-  { file:'fortisandbox-bomgen.html', label:'FortiSandbox (FSA)', cat:'Network Security' },
-  { file:'fortiweb-bomgen.html', label:'FortiWeb (FWB)', cat:'Network Security' },
+  { file:'fortigate-bomgen.html', label:'FortiGate (FGT)', cat:'Firewall & Platform' },
+  { file:'fortigate-vm-bomgen.html', label:'FortiGate-VM', cat:'Firewall & Platform' },
+  { file:'fgaas-bomgen.html', label:'FortiGate-as-a-Service', cat:'Firewall & Platform' },
+  { file:'fortiproxy-bomgen.html', label:'FortiProxy', cat:'Firewall & Platform' },
+  { file:'fortiap-bomgen.html', label:'FortiAP (FAP)', cat:'LAN & Wireless' },
+  { file:'fortiextender-bomgen.html', label:'FortiExtender (FEX)', cat:'LAN & Wireless' },
+  { file:'fortinac-bomgen.html', label:'FortiNAC', cat:'LAN & Wireless' },
+  { file:'fortipresence-bomgen.html', label:'FortiPresence', cat:'LAN & Wireless' },
+  { file:'fortiswitch-bomgen.html', label:'FortiSwitch (FSW)', cat:'LAN & Wireless' },
+  { file:'fortisase-bomgen.html', label:'FortiSASE', cat:'SASE' },
+  { file:'fortisase-sovereign-bomgen.html', label:'FortiSASE Sovereign', cat:'SASE' },
+  { file:'fortianalyzer-bomgen.html', label:'FortiAnalyzer (FAZ)', cat:'SOC Platform' },
+  { file:'fortisiem-bomgen.html', label:'FortiSIEM', cat:'SOC Platform' },
+  { file:'fortisoar-bomgen.html', label:'FortiSOAR', cat:'SOC Platform' },
+  { file:'fortisoc-bomgen.html', label:'FortiSOC', cat:'SOC Platform' },
+  { file:'forticlient-bomgen.html', label:'FortiClient (FCT)', cat:'Single Security Agent' },
+  { file:'fortidlp-bomgen.html', label:'FortiDLP', cat:'Single Security Agent' },
+  { file:'fortiedr-bomgen.html', label:'FortiEDR', cat:'Single Security Agent' },
+  { file:'fortiendpoint-bomgen.html', label:'FortiEndpoint', cat:'Single Security Agent' },
+  { file:'fortiadc-bomgen.html', label:'FortiADC (FAD)', cat:'Cloud Security' },
+  { file:'fortiaigate-bomgen.html', label:'FortiAIGate', cat:'Cloud Security' },
   { file:'fortiappsec-bomgen.html', label:'FortiAppSec Cloud', cat:'Cloud Security' },
   { file:'forticasb-bomgen.html', label:'FortiCASB', cat:'Cloud Security' },
   { file:'forticnapp-bomgen.html', label:'FortiCNAPP', cat:'Cloud Security' },
-  { file:'fortisase-bomgen.html',    label:'FortiSASE',      cat:'Cloud Security' },
-  { file:'fortisase-sovereign-bomgen.html',    label:'FortiSASE Sovereign',      cat:'Cloud Security' },
-  { file:'fortimail-bomgen.html', label:'FortiMail (FML)', cat:'Email Security' },
-  { file:'fortimail-workspace-bomgen.html', label:'FortiMail Workspace', cat:'Email Security' },
-  { file:'fortisat-bomgen.html', label:'FortiSAT', cat:'Email Security' },
-  { file:'fortiap-bomgen.html',      label:'FortiAP (FAP)',        cat:'Network Access' },
-  { file:'forticamera-bomgen.html', label:'FortiCamera, Recorder', cat:'Network Access' },
-  { file:'fortiextender-bomgen.html', label:'FortiExtender (FEX)', cat:'Network Access' },
-  { file:'fortipresence-bomgen.html', label:'FortiPresence', cat:'Network Access' },
-  { file:'fortiswitch-bomgen.html',  label:'FortiSwitch (FSW)',    cat:'Network Access' },
-  { file:'forticlient-bomgen.html', label:'FortiClient (FCT)', cat:'Endpoint Security' },
-  { file:'fortidlp-bomgen.html', label:'FortiDLP', cat:'Endpoint Security' },
-  { file:'fortiedr-bomgen.html', label:'FortiEDR', cat:'Endpoint Security' },
-  { file:'fortiendpoint-bomgen.html', label:'FortiEndpoint', cat:'Endpoint Security' },
-  { file: 'fortiauthenticator-bomgen.html', label: 'FortiAuthenticator (FAC)', cat: 'Access Control' },
-  { file:'fortinac-bomgen.html',     label:'FortiNAC',       cat:'Access Control' },
-  { file:'fortianalyzer-bomgen.html',label:'FortiAnalyzer (FAZ)',  cat:'Management' },
-  { file:'fortimanager-bomgen.html', label:'FortiManager (FMG)',   cat:'Management' },
-  { file: 'fortiaiops-bomgen.html', label: 'FortiAIOps', cat: 'Management' },
-  { file:'fortimonitor-bomgen.html', label:'FortiMonitor', cat:'Management' },
-  { file: 'fortirecon-bomgen.html', label: 'FortiRecon', cat: 'Management' },
-  { file:'fortisiem-bomgen.html', label:'FortiSIEM', cat:'Management' },
-  { file: 'fortisoar-bomgen.html', label: 'FortiSOAR', cat: 'Management' },
-  { file:'fortisoc-bomgen.html', label:'FortiSOC', cat:'Management' },
-  { file:'socaas-bomgen.html', label:'SOCaaS', cat:'Management' },
+  { file:'fortiddos-bomgen.html', label:'FortiDDoS', cat:'Cloud Security' },
+  { file:'fortiweb-bomgen.html', label:'FortiWeb (FWB)', cat:'Cloud Security' },
+  { file:'fortimail-bomgen.html', label:'FortiMail (FML)', cat:'Email & Workspace Security' },
+  { file:'fortimail-workspace-bomgen.html', label:'FortiMail Workspace', cat:'Email & Workspace Security' },
+  { file:'fortideceptor-bomgen.html', label:'FortiDeceptor (FDC)', cat:'Active Adversary' },
+  { file:'fortindr-bomgen.html', label:'FortiNDR', cat:'Active Adversary' },
+  { file:'fortisandbox-bomgen.html', label:'FortiSandbox (FSA)', cat:'Active Adversary' },
+  { file:'fortiauthenticator-bomgen.html', label:'FortiAuthenticator (FAC)', cat:'Identity' },
+  { file:'fortipam-bomgen.html', label:'FortiPAM', cat:'Identity' },
+  { file:'fortimanager-bomgen.html', label:'FortiManager (FMG)', cat:'Central Management' },
+  { file:'fortiaiops-bomgen.html', label:'FortiAIOps', cat:'Operations' },
+  { file:'fortimonitor-bomgen.html', label:'FortiMonitor', cat:'Operations' },
+  { file:'fortirecon-bomgen.html', label:'FortiRecon', cat:'Cyber Assurance' },
+  { file:'fortisat-bomgen.html', label:'FortiSAT', cat:'Cyber Assurance' },
   { file:'fortiflex-bomgen.html', label:'FortiFlex', cat:'Licensing' },
+  { file:'forticamera-bomgen.html', label:'FortiCamera, Recorder', cat:'Connected Devices' },
+  { file:'socaas-bomgen.html', label:'SOCaaS', cat:'Managed Services' },
   { file:'asku.html', label:'Search price list', cat:'Pricing', pricingOnly:true },
   { file:'pricing-quotes.html', label:'Pricing & Quotes', cat:'Pricing', pricingOnly:true },
   // Opens the Add part numbers dialog (see buildNav) rather than its older full-page copy.
@@ -2272,11 +2293,18 @@ async function buildNav() {
     const items = prods.filter(keep);
     if (!items.length) continue;
     any = true;
-    const lbl = document.createElement('div'); lbl.className='nsl'; lbl.textContent=cat; frag.appendChild(lbl);
-    for (const p of items) frag.appendChild(navItem(p));
+    const id = 'nc-' + cat.toLowerCase().replace(/[^a-z]+/g, '-');
+    const sec = document.createElement('div'); sec.className = 'nc'; sec.dataset.nc = cat;
+    sec.innerHTML = `<button type="button" class="nc-h" id="${id}" aria-expanded="true" aria-controls="${id}-b"><span class="ng-t">${h(cat)}</span><span class="nc-n">${items.length}</span>${NAV_CHEV}</button><div class="nc-b" id="${id}-b" role="group" aria-labelledby="${id}"></div>`;
+    sec.firstElementChild.onclick = () => setNavCats([cat], sec.classList.contains('closed'));
+    for (const p of items) sec.lastElementChild.appendChild(navItem(p));
+    frag.appendChild(sec);
   }
   if (!any) { const msg = document.createElement('div'); msg.className='n-load'; msg.textContent='No product files found in products/'; frag.appendChild(msg); }
+  const first = !c.querySelector('.nc');
   c.replaceChildren(frag);
+  applyNavGroups();
+  if (_markActiveProduct() && first) _showNavCat(activeNav);
   _updateNavCounts();
   const q = document.getElementById('nav-search-input');
   if (q && q.value) filterNav(q.value);
@@ -2284,6 +2312,7 @@ async function buildNav() {
 const NAV_TAG_ICON = '<svg class="ni-icon" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2.5 3.2v4.6l7.6 7.6 5.3-5.3-7.6-7.6H3.2a.7.7 0 0 0-.7.7z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><circle cx="5.9" cy="6.6" r="1.1" fill="currentColor"/></svg>';
 
 // ── SIDEBAR GROUPS (collapsible, remembered) ─────────────────────────────────
+const NAV_CHEV = '<svg class="nc-chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const NAV_GROUPS_KEY = 'fabricbom_nav_groups';
 function _navGroupState() {
   try { return JSON.parse(localStorage.getItem(NAV_GROUPS_KEY) || '{}') || {}; } catch(_) { return {}; }
@@ -2295,6 +2324,26 @@ function applyNavGroups() {
     g.classList.toggle('closed', closed);
     g.querySelector('.ng-h').setAttribute('aria-expanded', String(!closed));
   });
+  const cats = [...document.querySelectorAll('#nav-items .nc')];
+  cats.forEach(c => {
+    const closed = !!st['cat:' + c.dataset.nc];
+    c.classList.toggle('closed', closed);
+    c.firstElementChild.setAttribute('aria-expanded', String(!closed));
+  });
+  const all = document.getElementById('nav-all');
+  all.hidden = !cats.length;
+  all.textContent = cats.some(c => !c.classList.contains('closed')) ? 'Collapse all' : 'Expand all';
+}
+// Open or close product categories; remembered with the groups
+function setNavCats(cats, open) {
+  const st = _navGroupState();
+  for (const c of cats) st['cat:' + c] = !open;
+  try { localStorage.setItem(NAV_GROUPS_KEY, JSON.stringify(st)); } catch(_) {}
+  applyNavGroups();
+}
+function toggleAllNavCats() {
+  const cats = [...document.querySelectorAll('#nav-items .nc')];
+  setNavCats(cats.map(c => c.dataset.nc), cats.every(c => c.classList.contains('closed')));
 }
 function toggleNavGroup(key, open) {
   const st = _navGroupState();
@@ -2650,6 +2699,9 @@ function filterNav(q) {
     const any = [...g.querySelectorAll('.ng-b .ni')].some(el => el.style.display !== 'none');
     g.classList.toggle('nomatch', toks.length > 0 && !any);
   });
+  document.querySelectorAll('#nav-items .nc').forEach(c => {
+    c.classList.toggle('nomatch', toks.length > 0 && ![...c.querySelectorAll('.ni')].some(el => el.style.display !== 'none'));
+  });
   document.querySelectorAll('.nav-foot .ni').forEach(el => {
     const m = toks.length > 0 && _navHit(el, toks);
     el.classList.toggle('match', m);
@@ -2831,11 +2883,27 @@ function setActiveNav(el) {
   document.querySelectorAll('.ni').forEach(n=>n.classList.remove('active'));
   if (el) el.classList.add('active');
   activeNav = el;
+  _activePath = '';
+  _showNavCat(el);
   closeSidebar();
+}
+let _activePath = '';   // the product page on screen, so a rebuilt menu can mark it again
+// Opened from search or restored on load: open the category it's in
+function _showNavCat(el) {
+  const cat = el && el.closest('.nc.closed');
+  if (cat) setNavCats([cat.dataset.nc], true);
+}
+function _markActiveProduct() {
+  const el = _activePath && document.querySelector(`#sidebar .ni[data-product-path="${CSS.escape(_activePath)}"]`);
+  if (!el || el.classList.contains('active')) return false;
+  el.classList.add('active');
+  activeNav = el;
+  return true;
 }
 function loadProduct(path, label, navEl) {
   if (!path.startsWith('blob:')) _saveNavState({ type: 'product', path, label });
   setActiveNav(navEl);
+  _activePath = path;
   document.getElementById('bc').textContent = label;
   document.getElementById('pbv').style.display = 'none';
   document.getElementById('spv').style.display = 'none';

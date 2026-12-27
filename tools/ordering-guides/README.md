@@ -9,7 +9,8 @@ its revision is written down.
 The **Ordering guides** workflow runs it every Monday and keeps one GitHub issue
 (label `ordering-guides`) up to date: opened when a page falls behind, commented on when
 another guide is revised, closed when everything is current. The run fails if a guide
-couldn't be downloaded or read, or if a page's guide link is wrong. Run it any time from the Actions tab.
+couldn't be downloaded or read, or if a page's guide link or sidebar
+category is wrong. Run it any time from the Actions tab.
 
 ## Updating a page
 
@@ -56,7 +57,16 @@ Each page also links to its guide in the line under its title (`data-fb-role="or
 The check compares that link with the one on docs.fortinet.com. Fortinet keeps a guide's address when
 it revises it, so the link always opens the newest guide, even when the page is a revision behind.
 
-FortiPresence has no ordering guide, so it links straight to its datasheet.
+## Sidebar categories
+
+The sidebar groups products the way https://docs.fortinet.com/ordering-guides does, in the same
+order, without Fortinet's numbers. The categories are in `CATALOG` in `index.html`. The check reports
+a product Fortinet has moved, or a category it has renamed. Move the product's line to match.
+
+## Exceptions
+
+FortiPresence has no ordering guide, so it links straight to its datasheet. Its category isn't
+checked; it sits with FortiAP, whose guide covers it.
 FortiNDR's guide has no document id, so its page cites the date stored in the PDF
 (`dated 2026-11-03`).
 FortiAP's guide is tracked, but its datasheet (`FAP-DAT-…`) is not.

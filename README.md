@@ -10,7 +10,7 @@
 
 ## Overview
 
-FabricBOM is a client-side web application for building and exporting structured Bill of Materials quotes for Fortinet network security deployments. Select from 30+ supported products across eight solution categories, configure hardware models, support tiers, and add-on licenses, then assemble everything into a single exportable BOM — no backend, no installation, no internet connection required.
+FabricBOM is a client-side web application for building and exporting structured Bill of Materials quotes for Fortinet network security deployments. Select from 40+ supported products across 15 solution categories, configure hardware models, support tiers, and add-on licenses, then assemble everything into a single exportable BOM — no backend, no installation, no internet connection required.
 
 Designed to be run entirely offline. Install it as a web app on most modern browsers, iOS, or Android for convenient repeat access.
 
@@ -21,7 +21,7 @@ Designed to be run entirely offline. Install it as a web app on most modern brow
 ## Features
 
 ### Building a BOM
-- **30+ product configurators** — dedicated per-product pages organized in a sidebar by solution category
+- **40+ product configurators** — dedicated per-product pages organized in a sidebar by solution category
 - **Per-product configuration** — select hardware model, quantity, FortiCare support tier, and product-specific add-on licenses
 - **Sections** — **Add ▸ Add section** inserts a divider for a site, phase, or option (e.g., "Core Firewall", "Option A – SD-WAN") with an optional note and price total; everything below a section belongs to it until the next one
 - **Item classification** — tag line items as REQUIRED, OPTIONAL, or EXCLUDED; items without pricing auto-flag as ATTENTION
@@ -40,12 +40,12 @@ Designed to be run entirely offline. Install it as a web app on most modern brow
 
 ### Pricing
 - **Price list upload** — drag-and-drop a Fortinet CSV or XLSX price list to apply pricing across all BOM items; columns are matched by name, so old and new Fortinet layouts both import even as columns are added, dropped, or reordered
-- **Several price lists, newest in use** — upload more than one price list (several files at once is fine) and FabricBOM keeps them all, always using the newest by effective date for the BOM, Search price list and Pricing & Quotes. Earlier lists keep part number, price and description, so they take little space; each can be deleted in **Settings ▸ Pricing**. Uploading the same list again replaces it, and a list that looks like a different region or currency asks before mixing the two
-- **What changed** — after a newer list is added, the bell and **Settings ▸ Pricing** offer *What changed since …*: part numbers whose price went up or down (largest change first), new ones, and removed ones, each searchable and opening its card
+- **Several price lists, newest in use** — upload more than one price list (several files at once is fine) and FabricBOM keeps them all, always using the newest by effective date for the BOM, Search price list and Pricing & Quotes. Earlier lists keep part number, price and description, so they take little space; each can be deleted in **Settings ▸ Price lists**. Uploading the same list again replaces it, and a list that looks like a different region or currency asks before mixing the two
+- **What changed** — after a newer list is added, the bell and **Settings ▸ Price lists** offer *What changed since …*: part numbers whose price went up or down (largest change first), new ones, and removed ones, each searchable and opening its card
 - **BOM price history** — click the **Project total** (nothing shows on the BOM until you do) for a chart of the BOM's list price in each list, compared like for like (only part numbers priced in every list count, so new models don't look like price rises), with the biggest changes in dollars and the part numbers left out
 - **Removed part numbers** — a BOM line the newest list no longer has says which price list dropped it and its last price there
 - **Auto-applied pricing** — matched prices appear inline; SKUs with no price match are flagged automatically
-- **Price list check** — every time the BOM is shown, or a part number or the term changes, each line is checked against the price list: subscriptions follow the project term only to a term the price list actually has (a part number sold as -12 only stays -12; one without the chosen term uses the nearest term it does have and says so), and descriptions come from the price list. Your own text is kept, so turning off **Settings ▸ Currency & Pricing ▸ Use price list descriptions** brings it back
+- **Price list check** — every time the BOM is shown, or a part number or the term changes, each line is checked against the price list: subscriptions follow the project term only to a term the price list actually has (a part number sold as -12 only stays -12; one without the chosen term uses the nearest term it does have and says so), and descriptions come from the price list. Your own text is kept, so turning off **Settings ▸ Display and editing ▸ Use price list descriptions** brings it back
 - **Notifications** — the bell in the top bar lights up when something needs attention: no price list yet (with an **Upload price list** button, opened once on a first visit), part numbers the price list doesn't have (**Show it** jumps to the first one), a price list that took effect over 90 days ago (**Upload a newer one**, or **Remind me next week**), or what changed in a newly added price list. A link pinned to the bottom of the panel (currently *Take a tour of the Security Fabric*) lights the bell with a dot until it's dismissed; the link itself stays
 - **Upload from anywhere** — without a price list, the welcome screen and an empty BOM show an **Upload price list** box (drop a file on it or tap the button), and the BOM's footer has an upload link
 - **Section totals** — optionally show a price total on each section
@@ -75,8 +75,8 @@ Designed to be run entirely offline. Install it as a web app on most modern brow
 
 ### App & Accessibility
 - **Progressive Web App** — installable on desktop, iOS, and Android; works fully offline via service worker
-- **Sidebar** — New BOM and a search box on top, then **Current BOM** and **Saved BOMs**, then collapsible groups: **Part numbers & pricing** (Add part numbers, Search price list, Pricing & Quotes, and the price list itself, or *Add a price list* when there isn't one), **Products** by solution category, and **Plugins** when any are installed. Settings, Help and About sit in a footer pinned to the bottom. Each group remembers whether it's open
-- **Search everything from the sidebar** — one box (press `/` or Ctrl/⌘+K) filters the menu as you type, opening any group with a match, and with a price list loaded lists the matching part numbers with their price at the project's term. **+** adds one; tapping a result opens its card; *See all* opens Search price list with the same query
+- **Sidebar** — New BOM and a search box on top, then **Current BOM** and **Saved BOMs**, then collapsible groups: **Part numbers & pricing** (Add part numbers, Search price list, Pricing & Quotes, and the price list itself, or *Add a price list* when there isn't one), **Products** in the same categories as Fortinet's ordering guides page (each opens and closes on its own, or use **Collapse all**), and **Plugins** when any are installed. Settings, Help and About sit in a footer pinned to the bottom. Each group and category remembers whether it's open
+- **Search everything from the sidebar** — one box (press `/` or Ctrl/⌘+K) filters the menu as you type, opening any group or category with a match, and with a price list loaded lists the matching part numbers with their price at the project's term. **+** adds one; tapping a result opens its card; *See all* opens Search price list with the same query
 - **Quick add** — parts added from the sidebar search, a part number card or Search price list go into an *Added from search* block at the very end of the BOM (repeats raise the quantity), and the BOM scrolls to the new line and highlights it — straight away if the BOM is on screen, otherwise when you next open it (the toast has **Show** and **Undo**). A part number sold in several terms is added as -DD so it follows the project term; one picked in a different term on purpose keeps that term
 - **Part number card** — everything the price list says about a part number: descriptions, list price by term with the project's term highlighted, every other column under *All details*, and a quantity with **Add to BOM**. With two or more price lists loaded, a small ticker shows the change since the previous list, and *All details* opens a price history chart: one point per price list, a smooth line that never overshoots the real prices, hover or tap a point for its price and the % change from it to today, and a marker where the part number first appeared. Click a part number in the BOM to open its card, with a line saying which product it's in; on phones, tap the line and then **Details**. A bottom sheet on phones
 - **Goes with** — a part number's card lists what goes with its model, worked out from the price list alone: the hardware (including region versions such as FAP-431F-A / -E), hardware bundles, subscriptions, and FortiCare & RMA, each with its price at the project's term and a **+** to add it. Open one to move to its card. On a card opened from a BOM line, **+** puts the part number right under that line, in the same product and at the line's quantity (one already in that product gets more instead). Subscription part numbers use model codes that can't be derived from the model name (FG4H1 is the 401G), so the grouping goes by the model named at the start of each description
@@ -91,14 +91,21 @@ Designed to be run entirely offline. Install it as a web app on most modern brow
 
 | Category | Products |
 |---|---|
-| Network Security | FortiGate (FGT), FortiGate-VM, FortiGate-as-a-Service (FGaaS), FortiADC (FAD), FortiDDoS, FortiDeceptor (FDC), FortiNDR, FortiPAM, FortiProxy, FortiSandbox (FSA), FortiWeb (FWB) |
-| Cloud Security | FortiAppSec Cloud, FortiCASB, FortiCNAPP, FortiSASE |
-| Email Security | FortiMail (FML), FortiMail Workspace, FortiSAT |
-| Network Access | FortiAP (FAP), FortiCamera and FortiRecorder, FortiExtender (FEX), FortiPresence, FortiSwitch (FSW) |
-| Endpoint Security | FortiClient (FCT), FortiDLP, FortiEDR, FortiEndpoint |
-| Access Control | FortiAuthenticator (FAC), FortiNAC |
-| Management | FortiAnalyzer (FAZ), FortiAIOps, FortiManager (FMG), FortiMonitor, FortiRecon, FortiSIEM, FortiSOAR, FortiSOC, SOCaaS |
+| Firewall & Platform | FortiGate (FGT), FortiGate-VM, FortiGate-as-a-Service (FGaaS), FortiProxy |
+| LAN & Wireless | FortiAP (FAP), FortiExtender (FEX), FortiNAC, FortiPresence, FortiSwitch (FSW) |
+| SASE | FortiSASE, FortiSASE Sovereign |
+| SOC Platform | FortiAnalyzer (FAZ), FortiSIEM, FortiSOAR, FortiSOC |
+| Single Security Agent | FortiClient (FCT), FortiDLP, FortiEDR, FortiEndpoint |
+| Cloud Security | FortiADC (FAD), FortiAIGate, FortiAppSec Cloud, FortiCASB, FortiCNAPP, FortiDDoS, FortiWeb (FWB) |
+| Email & Workspace Security | FortiMail (FML), FortiMail Workspace |
+| Active Adversary | FortiDeceptor (FDC), FortiNDR, FortiSandbox (FSA) |
+| Identity | FortiAuthenticator (FAC), FortiPAM |
+| Central Management | FortiManager (FMG) |
+| Operations | FortiAIOps, FortiMonitor |
+| Cyber Assurance | FortiRecon, FortiSAT |
 | Licensing | FortiFlex |
+| Connected Devices | FortiCamera and FortiRecorder |
+| Managed Services | SOCaaS |
 | Part Numbers | Add part numbers (search the price list or type them in) |
 
 ---
