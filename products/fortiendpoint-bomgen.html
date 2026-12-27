@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<!--
+  FabricBOM Build Report
+  Product: FortiEndpoint
+  Spec: fabricbom-bomgen-spec-v2.0.2
+  Source ordering guide: FEP-OG-R11-20260925
+  Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
+  Generated: 2026-12-27
+
+  SKU Reconciliation:
+  ✓  exact                           FC1-10-EMS05-1112-02-DD
+  ✓  exact                           FC1-10-FCBPS-310-02-DD
+  ✓  exact                           FC1-10-UABPS-310-02-DD
+  ✓  exact                           FC2-10-EMS05-1344-02-DD
+  ✓  exact                           FC2-10-EMS05-1345-02-DD
+  ✓  exact                           FC2-10-EMS05-1346-02-DD
+  ✓  exact                           FC2-10-EMS05-1347-02-DD
+  ✓  exact                           FC2-10-EMS05-1348-02-DD
+  ✓  exact                           FC2-10-EMS05-1349-02-DD
+  ✓  exact                           FC2-10-EMS05-1350-02-DD
+  ✓  exact                           FC2-10-EMS05-1351-02-DD
+  ✓  exact                           FC2-10-EMS05-1352-02-DD
+  ✓  exact                           FC2-10-EMS05-1353-02-DD
+  ✓  exact                           FC2-10-EMS05-1406-02-DD
+  ✓  exact                           FC2-10-FCBPS-310-02-DD
+  ✓  exact                           FC2-10-UABPS-1354-02-DD
+  ✓  exact                           FC2-10-UABPS-310-02-DD
+  ✓  exact                           FC3-10-EMS05-1344-02-DD
+  ✓  exact                           FC3-10-EMS05-1345-02-DD
+  ✓  exact                           FC3-10-EMS05-1346-02-DD
+  ✓  exact                           FC3-10-EMS05-1347-02-DD
+  ✓  exact                           FC3-10-EMS05-1348-02-DD
+  ✓  exact                           FC3-10-EMS05-1349-02-DD
+  ✓  exact                           FC3-10-EMS05-1350-02-DD
+  ✓  exact                           FC3-10-EMS05-1351-02-DD
+  ✓  exact                           FC3-10-EMS05-1352-02-DD
+  ✓  exact                           FC3-10-EMS05-1353-02-DD
+  ✓  exact                           FC3-10-EMS05-1406-02-DD
+  ✓  exact                           FC3-10-UABPS-1354-02-DD
+  ✓  exact                           FC3-10-UABPS-310-02-DD
+  ✓  exact                           FC4-10-EMS05-1344-02-DD
+  ✓  exact                           FC4-10-EMS05-1345-02-DD
+  ✓  exact                           FC4-10-EMS05-1346-02-DD
+  ✓  exact                           FC4-10-EMS05-1347-02-DD
+  ✓  exact                           FC4-10-EMS05-1348-02-DD
+  ✓  exact                           FC4-10-EMS05-1349-02-DD
+  ✓  exact                           FC4-10-EMS05-1350-02-DD
+  ✓  exact                           FC4-10-EMS05-1351-02-DD
+  ✓  exact                           FC4-10-EMS05-1352-02-DD
+  ✓  exact                           FC4-10-EMS05-1353-02-DD
+  ✓  exact                           FC4-10-EMS05-1406-02-DD
+  ✓  exact                           FC4-10-UABPS-1354-02-DD
+  ✓  exact                           FC5-10-FCBPS-310-02-DD
+
+  Open questions:
+  - The partner test license in guide R11 (FC1-10-EMS05-1250) is not on the price list, which has FC1-57-EMS05-1344, 1345, 1347 and 1348 instead. Partner use only, so left off.
+
+  Notes:
+  - The guide prints FCx for the Best Practice Service. The bands come from the price list, and the Complete edition uses its own part number (1354) with different bands.
+  - Incident response is optional for self-managed editions, but the guide gives no part number. Left off.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FortiEndpoint BOM builder — FabricBOM</title>
+<meta name="description" content="Build a FortiEndpoint bill of materials: an edition and device count, then add the part numbers to your FabricBOM BOM.">
+<meta name="robots" content="noindex">
+<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
+<meta name="build-id" content="fortiendpoint-bomgen-20261227-180000">
+<style>
+  /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
+     Paste verbatim. Product-specific CSS goes in the block marked
+     "Product-specific" below it, and must use these tokens. */
+  :root{
+    --text:#2A2F3A; --label:#4A5168; --muted:#6B7589; --faint:#8C94A6; --icon:#AEB5C3;
+    --line:#E6E9EF; --line2:#EEF0F4; --input:#C8CDD9; --bg:#F2F4F7;
+    --red:#EE3124; --red-h:#D42A1E; --red-bg:#FDECEA; --link:#C0392B; --link-h:#962D22;
+    --blue:#1A4E82; --green:#1E7A45; --err:#B3261E;
+    --warn-bg:#FFF4E0; --warn-b:#F0D9A8; --warn-t:#8A5300; --warn-ink:#5C3A00;
+    --info-bg:#EEF3FB; --info-b:#CFDCEF; --info-ink:#1E3A5F;
+    --ring:0 0 0 3px rgba(238,49,36,.14);
+    --pad:32px; --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;}
+  [hidden]{display:none!important;}
+  button,input,select,textarea{font:inherit;color:inherit;}
+  fieldset{border:none;min-width:0;}
+  :focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  i[data-ic]{display:inline-block;width:14px;height:14px;flex-shrink:0;}   /* holds the space until drawIcons() runs */
+
+  /* Page frame */
+  .pg{width:100%;max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:28px var(--pad) 32px;display:flex;flex-direction:column;gap:20px;flex:1 0 auto;}
+  .tab-panel{display:flex;flex-direction:column;gap:20px;min-width:0;}
+
+  /* Header (the app's breadcrumb sits above it) */
+  .pg-head{display:flex;flex-direction:column;gap:6px;}
+  .pg-title{display:flex;align-items:center;gap:12px;min-width:0;}
+  /* product icon: the library's white file on Fortinet red, the same file the app's sidebar shows */
+  .pg-ic{width:40px;height:40px;border-radius:10px;flex-shrink:0;background:var(--red) var(--ic,none) center/62% no-repeat;}
+  .pg-head h1{font-size:26px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;}
+  .pg-sub{font-size:14px;color:var(--label);max-width:720px;}
+  .pg-src{display:flex;align-items:flex-start;gap:6px;font-size:13px;color:var(--muted);}
+  .pg-src svg{flex-shrink:0;margin-top:2px;color:var(--faint);}
+
+  /* Buttons and links */
+  .tb-btn{height:40px;padding:0 14px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;font-weight:600;color:var(--text);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s;}
+  .tb-btn:hover{background:#F7F8FA;border-color:var(--icon);}
+  .tb-btn:disabled{opacity:.45;cursor:default;}
+  .tb-btn svg{flex-shrink:0;}
+  .tb-primary{background:var(--red);border-color:var(--red);color:#fff;}
+  .tb-primary:hover{background:var(--red-h);border-color:var(--red-h);}
+  .tb-btn.is-done{background:var(--green);border-color:var(--green);color:#fff;}
+  .tb-sm{height:34px;padding:0 12px;font-size:13px;border-radius:6px;}
+  .lnk{background:none;border:none;padding:6px 2px;font-weight:600;color:var(--link);cursor:pointer;border-radius:4px;}
+  .lnk:hover{color:var(--link-h);text-decoration:underline;}
+
+  /* Tabs */
+  /* the bottom rule is an inset shadow so the row can scroll sideways on narrow phones without clipping the red underline */
+  .tabs{display:flex;align-items:flex-end;gap:4px;box-shadow:inset 0 -1px 0 var(--line);overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{flex-shrink:0;height:44px;padding:0 14px;border:none;border-bottom:2px solid transparent;background:none;font-size:15px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;}
+  .tab:hover{color:var(--text);}
+  .tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--red);}
+  .tab:focus-visible{outline-offset:-2px;}
+  .tab-n{min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#E6E9EF;color:var(--label);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;}
+  .tabs-end{flex-shrink:0;margin:0 4px 0 auto;align-self:center;white-space:nowrap;}
+
+  /* Cards */
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;min-width:0;}
+  .card-h{display:flex;align-items:center;gap:10px;min-width:0;}
+  .card-h h2{flex:1;min-width:0;font-size:17px;line-height:1.3;font-weight:700;overflow-wrap:anywhere;}
+  .card-m{font-size:13px;color:var(--muted);font-weight:400;}
+  .sn{width:26px;height:26px;border-radius:50%;background:var(--red-bg);color:var(--link);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .card > p:not([class]),.prose{font-size:14px;line-height:1.5;color:var(--label);}
+  .card > p:not([class]) strong{color:var(--text);}
+  .card-h + .hint{margin-top:-6px;}
+  .acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;}
+  .stack{display:flex;flex-direction:column;gap:inherit;}
+
+  /* Fields */
+  .fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px 20px;}
+  .fld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .fld > label,.fld > legend,.fld-l{padding:0;font-size:13px;font-weight:600;color:var(--label);}
+  .fld > legend{margin-bottom:6px;}
+  .req{color:var(--red);}
+  .hint{font-size:13px;color:var(--muted);line-height:1.4;}
+  .in{width:100%;min-width:0;height:40px;padding:0 12px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;color:var(--text);}
+  .in:hover{border-color:var(--icon);}
+  .in:focus{outline:none;border-color:var(--red);box-shadow:var(--ring);}
+  .in[aria-invalid="true"],.step:has(input[aria-invalid="true"]){border-color:var(--err);background:#FFF8F7;}
+  .sel{position:relative;display:flex;min-width:0;}
+  .sel select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;text-overflow:ellipsis;}
+  .sel > svg{position:absolute;right:11px;top:50%;margin-top:-7px;width:14px;height:14px;pointer-events:none;color:var(--label);}
+  .field-err{display:flex;align-items:flex-start;gap:6px;font-size:13px;font-weight:600;color:var(--err);line-height:1.4;}
+  .field-err svg{flex-shrink:0;margin-top:2px;}
+
+  /* Quantity stepper */
+  .step{display:inline-flex;width:148px;max-width:100%;height:40px;border:1px solid var(--input);border-radius:8px;background:#fff;overflow:hidden;}
+  .step button{width:40px;flex-shrink:0;border:none;background:#F4F6F9;font-size:20px;line-height:1;color:var(--label);cursor:pointer;}
+  .step button:hover{background:#E9ECF1;color:var(--text);}
+  .step button:disabled{background:#F8F9FB;color:var(--icon);cursor:default;}
+  .step button:focus-visible{outline-offset:-2px;}
+  .step input{flex:1;min-width:0;width:100%;border:none;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;background:transparent;-moz-appearance:textfield;}
+  .step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+  .step input:focus{outline:none;}
+  .step:focus-within{border-color:var(--red);box-shadow:var(--ring);}
+  .step.sm{width:112px;height:34px;border-radius:6px;}
+  .step.sm button{width:32px;font-size:17px;}
+  .step.sm input{font-size:14px;}
+
+  /* Choice cards (radio group) */
+  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;}
+  .opt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:12px 42px 12px 14px;border:1px solid var(--input);border-radius:10px;background:#fff;text-align:left;cursor:pointer;transition:border-color .12s,background .12s,box-shadow .12s;}
+  .opt:hover{border-color:var(--icon);background:#FAFBFC;}
+  .opt::after{content:'';position:absolute;top:13px;right:14px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--icon);background:#fff;box-sizing:border-box;}
+  .opt[aria-checked="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);background:#FFF8F7;}
+  .opt[aria-checked="true"]::after{border:5.5px solid var(--red);}
+  .opt[aria-disabled="true"]{opacity:.45;cursor:default;}
+  .opt-t{font-size:15px;font-weight:700;color:var(--text);}
+  .opt-s{font-size:13px;color:var(--muted);line-height:1.35;}
+  /* form-factor art from the Fortinet icon library (color version), only on form-factor choices */
+  .opt:has(.opt-ic){display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:2px;align-content:center;}
+  .opt:has(.opt-ic) > :not(.opt-ic){grid-column:2;}
+  .opt-ic{grid-row:1 / span 2;align-self:center;width:40px;height:40px;}
+
+  /* Checkbox rows */
+  .chk{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:10px 0;cursor:pointer;}
+  .chk input,.addon input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;flex-shrink:0;accent-color:var(--red);cursor:pointer;}
+  .chk-t{font-size:15px;font-weight:600;}
+  .chk-s{display:block;font-size:13px;font-weight:400;color:var(--muted);}
+
+  /* Callouts */
+  .callout{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border:1px solid;border-radius:10px;font-size:14px;line-height:1.45;}
+  .callout > svg{flex-shrink:0;width:16px;height:16px;margin-top:2px;}
+  .callout > div{flex:1;min-width:0;overflow-wrap:anywhere;}
+  .callout.info{background:var(--info-bg);border-color:var(--info-b);color:var(--info-ink);}
+  .callout.info > svg{color:var(--blue);}
+  .callout.warn{background:var(--warn-bg);border-color:var(--warn-b);color:var(--warn-ink);}
+  .callout.warn > svg{color:var(--warn-t);}
+
+  /* Comparison table */
+  .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  /* wide tables: a soft shadow on the right edge while there is more to scroll */
+  .cmp-wrap.wide{background:linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) 100% 0 / 40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(30,36,48,.16),transparent) 100% 0 / 14px 100% no-repeat scroll;}
+  .cmp-hint{display:none;}
+  .cmp-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 130px + 140px);}
+  .cmp-table th,.cmp-table td{padding:10px 12px;text-align:left;vertical-align:top;border-top:1px solid var(--line2);}
+  .cmp-table thead th{border-top:none;padding-top:0;font-size:13px;font-weight:600;color:var(--muted);}
+  .cmp-table th:first-child{padding-left:0;}
+  .cmp-table tbody th{width:30%;font-weight:600;color:var(--text);}
+  .cmp-table td{color:var(--label);}
+  .cmp-yes{color:var(--green);font-weight:600;}
+  .cmp-no{color:var(--faint);}
+  .cmp-wrap.wide th:first-child{position:sticky;left:0;z-index:1;background:#fff;}
+
+  /* Add-ons */
+  .addons{display:flex;flex-direction:column;}
+  .addon-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:6px;padding:16px 0;border-top:1px solid var(--line2);}
+  .addon-item:first-child{border-top:none;padding-top:0;}
+  .addon-item:last-child{padding-bottom:0;}
+  .addon-item > *{grid-column:1;}
+  .addon{display:flex;align-items:flex-start;gap:10px;cursor:pointer;}
+  .addon-label{font-size:15px;font-weight:600;color:var(--text);}
+  .addon-ctl{grid-column:2;grid-row:1 / span 4;align-self:start;}
+  .addon-ctl .sel{width:220px;max-width:100%;}
+  .addon-item:has(.addon input[type=checkbox]) > :is(.addon-desc,.addon-constraint,.addon-sku){margin-left:30px;}
+  .addon-desc{font-size:14px;line-height:1.45;color:var(--label);}
+  .addon-constraint{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.4;color:var(--warn-t);}
+  .addon-constraint svg{flex-shrink:0;margin-top:2px;}
+  .addon-sku{font-size:13px;color:var(--muted);}
+  .addon-item[aria-disabled="true"]{opacity:.45;}
+
+  /* Part numbers (click to open the app's part number card) */
+  .sk{font-family:'Courier New',monospace;font-size:14px;font-weight:700;line-height:20px;color:var(--blue);overflow-wrap:anywhere;}
+  button.sk{max-width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .12s;}
+  button.sk:hover{text-decoration-color:currentColor;}
+  .sk .dd{color:var(--faint);}
+  .addon-sku .sk{font-size:13px;}
+
+  /* Line items: what gets added, example BOMs */
+  .lines{list-style:none;display:flex;flex-direction:column;container:lines / inline-size;}
+  .ln-h,.ln{display:grid;grid-template-columns:minmax(0,1fr) 64px 116px;}
+  .lines.edit .ln-h,.lines.edit .ln{grid-template-columns:minmax(0,1fr) 128px 116px;}
+  .ln-h{padding-bottom:6px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);}
+  .ln-h > :nth-child(2){text-align:center;}
+  .ln{align-items:start;padding:12px 0;border-top:1px solid var(--line2);}
+  .ln-h + .ln,.ln-h + .ln-sec{border-top:none;}
+  .ln-main{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:16px;}
+  .ln-desc{font-size:14px;line-height:1.4;color:var(--label);overflow-wrap:anywhere;}
+  .ln-note{font-size:13px;line-height:1.4;color:var(--muted);}
+  .ln-qty{display:flex;justify-content:center;line-height:20px;font-weight:600;font-variant-numeric:tabular-nums;}
+  .ln-m{display:none;}
+  .ln-sec{padding:14px 0 2px;font-size:13px;font-weight:700;color:var(--label);border-top:1px solid var(--line2);}
+  .ln-call{padding:10px 0;border-top:1px solid var(--line2);}
+  .ln-empty{padding:18px 16px;border:1px dashed var(--input);border-radius:8px;text-align:center;color:var(--muted);}
+  .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;white-space:nowrap;}
+  .k-req{background:#fff;box-shadow:inset 0 0 0 1px #DDE1E9;color:var(--label);}
+  .k-opt,.k-inc{background:#EAF1FB;color:var(--blue);}
+  .k-mand{background:#FCEDEC;color:#A3271D;}
+  .k-excl{background:#F0F1F4;color:var(--muted);}
+  /* build report results (?qa=1 only) */
+  .k-ok{background:#E8F3EC;color:var(--green);}
+  .k-warn{background:var(--warn-bg);color:var(--warn-t);}
+  .k-bad{background:#FCEDEC;color:#A3271D;}
+  .lines > li:first-child{border-top:none;}
+  .lines.flat .ln{grid-template-columns:minmax(0,1fr);}
+  .lines.flat .ln-main{padding-right:0;}
+  .lines.flat .ln-m{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+  @container lines (max-width:560px){
+    .ln-h{display:none;}
+    .ln,.lines.edit .ln{grid-template-columns:minmax(0,1fr);}
+    .ln-main{padding-right:0;}
+    .ln > .ln-qty,.ln > .ln-type{display:none;}
+    .ln-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:4px;font-size:13px;color:var(--muted);}
+    .ln-m .k-req{display:none;}
+    .ln-m:empty{display:none;}
+    .lines.edit .ln > .ln-qty{display:flex;justify-content:flex-start;margin-top:8px;}
+    .ln-sec{padding-top:16px;}
+  }
+
+  /* Ordering notes */
+  .og-faq{background:#fff;border:1px solid var(--line);border-radius:10px;}
+  .og-faq summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;font-size:15px;font-weight:600;cursor:pointer;border-radius:10px;}
+  .og-faq summary::-webkit-details-marker{display:none;}
+  .og-faq summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--label);border-bottom:2px solid var(--label);transform:translateY(-2px) rotate(45deg);transition:transform .15s;}
+  .og-faq[open] summary::after{transform:translateY(2px) rotate(-135deg);}
+  .og-faq summary:focus-visible{outline-offset:-2px;}
+  .og-faq dl{display:flex;flex-direction:column;gap:12px;padding:14px 20px 18px;border-top:1px solid var(--line2);}
+  .og-faq dt{font-weight:600;}
+  .og-faq dd{margin-top:2px;color:var(--label);line-height:1.5;}
+
+  /* Build stamp */
+  .build-stamp{font-size:12px;line-height:1.5;color:var(--faint);overflow-wrap:anywhere;}
+  .build-stamp code{font-family:'Courier New',monospace;}
+
+  /* Add to BOM bar */
+  #foot{position:sticky;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E9;box-shadow:0 -4px 16px rgba(30,36,48,.06);}
+  .f-in{max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:12px var(--pad);display:flex;align-items:center;gap:12px 24px;min-height:64px;}
+  .f-sum{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;}
+  .f-t{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s.warn{color:var(--warn-t);font-weight:600;}
+  #add-btn{min-width:150px;}
+
+  /* Phones */
+  @media (max-width:600px){
+    :root{--pad:16px;}
+    .pg{padding-top:16px;padding-bottom:24px;gap:16px;}
+    .tab-panel{gap:16px;}
+    .pg-head h1{font-size:22px;line-height:1.25;}
+    .pg-ic{width:32px;height:32px;border-radius:8px;}
+    .card{padding:16px;gap:12px;}
+    .card-h h2{font-size:16px;}
+    .tab{padding:0 10px;}
+    .in,.step,.tb-btn{height:44px;}
+    .in,.step input{font-size:16px;}
+    .step button{width:44px;}
+    .step.sm{width:148px;height:44px;border-radius:8px;}
+    .step.sm button{width:44px;}
+    .step.sm input{font-size:16px;}
+    .cmp-wrap.wide + .cmp-hint{display:block;}
+    .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 120px + 112px);}
+    .cmp-wrap.wide th:first-child{width:112px;}
+    .addon-item{grid-template-columns:minmax(0,1fr);}
+    .addon-ctl{grid-column:1;grid-row:auto;margin-top:4px;}
+    .addon-ctl .sel{width:100%;}
+    .addon-item:has(.addon input[type=checkbox]) > .addon-ctl{margin-left:30px;}
+    .og-faq summary{padding:0 16px;}
+    .og-faq dl{padding:12px 16px 16px;}
+    .f-in{padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:12px;}
+    #add-btn{height:48px;min-width:0;padding:0 18px;font-size:15px;}
+  }
+  /* Smallest phones (320–360px): keep "Nothing to add yet" and the first problem whole.
+     The bar's button drops its glyph and keeps its width; the second line may wrap to two. */
+  @media (max-width:360px){
+    .f-in{gap:10px;}
+    #add-btn{flex-shrink:0;padding:0 14px;}
+    #add-btn svg{display:none;}
+    .f-s{white-space:normal;text-wrap:balance;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important;} }
+  @media print{ #foot,.tabs{display:none!important;} body{background:#fff;} }
+  /* ── end of kit ── */
+/* ── Product-specific ── */
+.fields:not(:has(> :not([hidden]))){display:none;}
+</style>
+</head>
+<body>
+<script type="application/json" id="fabricbom-page-meta">
+{
+  "schemaVersion": "2.0.2",
+  "spec": "fabricbom-bomgen-spec-v2.0.2",
+  "product": "FortiEndpoint",
+  "buildId": "fortiendpoint-bomgen-20261227-180000",
+  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "orderingGuide": "FEP-OG-R11-20260925",
+  "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
+  "tabs": [
+    {
+      "id": "builder",
+      "label": "Builder",
+      "default": true
+    },
+    {
+      "id": "examples",
+      "label": "Examples",
+      "default": false
+    },
+    {
+      "id": "buildreport",
+      "label": "Build report",
+      "default": false,
+      "qaOnly": true
+    }
+  ],
+  "actions": {
+    "addToProject": {
+      "selector": "[data-fb-role=add-to-project]",
+      "jsFn": "addToProjectBOM"
+    },
+    "resetForm": {
+      "selector": "[data-fb-role=reset-form]",
+      "jsFn": "resetForm"
+    },
+    "copyTsv": {
+      "selector": "[data-fb-role=copy-tsv]",
+      "jsFn": "copyTSV"
+    },
+    "addExample": {
+      "selector": "[data-fb-role=add-example]",
+      "jsFn": "addExampleToProjectBOM"
+    }
+  },
+  "form": {
+    "f-dep": {
+      "label": "Who runs it",
+      "kind": "radio-cards",
+      "values": [
+        "diy",
+        "mg"
+      ],
+      "required": true
+    },
+    "f-ed": {
+      "label": "Edition",
+      "kind": "radio-cards",
+      "values": [
+        "1406",
+        "1344",
+        "1345",
+        "1346",
+        "1347",
+        "1348"
+      ],
+      "required": true,
+      "when": "v.dep"
+    },
+    "f-cust": {
+      "label": "Customer",
+      "kind": "radio-cards",
+      "values": [
+        "new",
+        "old"
+      ],
+      "required": true,
+      "when": "needsBps(v)"
+    },
+    "f-n": {
+      "label": "Devices",
+      "kind": "number",
+      "min": 25,
+      "max": 1000000,
+      "when": "v.ed"
+    },
+    "f-bps": {
+      "label": "Setup help",
+      "kind": "select",
+      "required": false
+    },
+    "f-sto": {
+      "label": "Extra EDR storage",
+      "kind": "number",
+      "min": 0,
+      "max": 999
+    }
+  },
+  "postMessage": {
+    "addType": "FABRICBOM_ADD",
+    "skuCardType": "FABRICBOM_SKU_CARD",
+    "footType": "FABRICBOM_FOOT"
+  }
+}
+</script>
+<div class="pg">
+<header class="pg-head" role="banner">
+<div class="pg-title">
+<span class="pg-ic" role="img" aria-label="FortiEndpoint" style="--ic:url('../forti-icons/FortiEndpoint-white.svg')"></span>
+<h1>FortiEndpoint</h1>
+</div>
+<p class="pg-sub">Pick an edition and device count. The part numbers go to your BOM.</p>
+<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide FEP-OG-R11-20260925 · Checked against the 2026Q4 price list</span></p>
+</header>
+<nav class="tabs" role="tablist" aria-label="FortiEndpoint BOM builder sections" data-fb-role="tablist">
+<button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
+<button type="button" role="tab" id="tab-examples" data-panel="examples" aria-selected="false" aria-controls="panel-examples" class="tab" data-fb-role="tab" tabindex="-1" onclick="switchTab('examples')">Examples <span class="tab-n" aria-label="1 example">1</span></button>
+<button type="button" role="tab" id="tab-buildreport" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" data-fb-role="tab" tabindex="-1" hidden onclick="switchTab('buildreport')">Build report</button>
+<button type="button" class="lnk tabs-end" data-fb-role="reset-form" data-builder-only onclick="resetForm()">Start over</button>
+</nav>
+<main id="main-content">
+<section id="panel-builder" class="tab-panel active" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel">
+<section class="card" data-fb-role="product-intro" aria-labelledby="h-intro">
+<div class="card-h"><h2 id="h-intro">What is FortiEndpoint?</h2></div>
+<p>FortiEndpoint protects computers and phones with one app, one console and one license. It brings together FortiClient for safe access, FortiEDR for stopping attacks, and FortiDLP for protecting data. Fortinet hosts the console, and can also run the service for you.</p>
+<div class="callout info" role="note"><i data-ic="info"></i><div><strong>Where to start:</strong> pick who looks after it, then how much protection each device needs.</div></div>
+</section>
+<section class="card" data-fb-role="comparison" aria-labelledby="h-cmp">
+<div class="card-h"><h2 id="h-cmp">Compare editions</h2></div>
+<div class="cmp-wrap wide" style="--cols:6">
+<table class="cmp-table" id="cmp">
+<caption class="visually-hidden">Compare editions</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">Zero Trust Connect</th><th scope="col">Protect Core</th><th scope="col">Protect Plus</th><th scope="col">Protect XDR</th><th scope="col">Protect Data</th><th scope="col">Complete</th></tr></thead>
+<tbody>
+<tr><th scope="row">Secure access and web filtering</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Antivirus and sandbox</th><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Finds and stops attacks (EDR)</th><td class="cmp-no">No</td><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-no">No</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Links alerts across products (XDR)</th><td class="cmp-no">No</td><td class="cmp-no">No</td><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td class="cmp-no">No</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Data loss prevention</th><td class="cmp-no">No</td><td>Basic</td><td>Basic</td><td>Basic</td><td>Advanced</td><td>Advanced</td></tr>
+<tr><th scope="row">Fortinet analysts watch alerts</th><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+</tbody>
+</table>
+</div>
+<p class="hint cmp-hint">Swipe sideways to compare all 6.</p>
+</section>
+<section class="card" aria-labelledby="h-s1" id="card-s1" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">1</span><h2 id="h-s1">Deployment</h2></div>
+<fieldset class="fld" id="w-dep" data-w>
+<legend class="visually-hidden">Who runs it</legend>
+<div class="opts" role="radiogroup" aria-label="Who runs it" id="f-dep">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="diy" data-fb-role="model-card" onclick="pick('dep','diy')"><span class="opt-t">Your team</span><span class="opt-s">You set it up and manage it</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="mg" data-fb-role="model-card" onclick="pick('dep','mg')"><span class="opt-t">Fortinet</span><span class="opt-s">Setup and management included</span></button>
+</div>
+<p class="field-err" data-err-for="f-dep" role="alert" hidden></p>
+</fieldset>
+</section>
+<section class="card" aria-labelledby="h-s2" id="card-s2" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">2</span><h2 id="h-s2">Edition</h2></div>
+<p class="hint" data-wait>Choose who runs it first.</p>
+<fieldset class="fld" id="w-ed" data-w hidden>
+<legend class="visually-hidden">Edition</legend>
+<div class="opts" role="radiogroup" aria-label="Edition" id="f-ed">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="1406" data-fb-role="model-card" onclick="pick('ed','1406')"><span class="opt-t">Zero Trust Connect</span><span class="opt-s">Secure access only</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="1344" data-fb-role="model-card" onclick="pick('ed','1344')"><span class="opt-t">Protect Core</span><span class="opt-s">Adds antivirus and sandbox</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="1345" data-fb-role="model-card" onclick="pick('ed','1345')"><span class="opt-t">Protect Plus</span><span class="opt-s">Adds EDR</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="1346" data-fb-role="model-card" onclick="pick('ed','1346')"><span class="opt-t">Protect XDR</span><span class="opt-s">Adds EDR and XDR</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="1347" data-fb-role="model-card" onclick="pick('ed','1347')"><span class="opt-t">Protect Data</span><span class="opt-s">Adds advanced data protection</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="1348" data-fb-role="model-card" onclick="pick('ed','1348')"><span class="opt-t">Complete</span><span class="opt-s">Everything</span></button>
+</div>
+<p class="field-err" data-err-for="f-ed" role="alert" hidden></p>
+</fieldset>
+<fieldset class="fld" id="w-cust" data-w hidden>
+<legend>Customer<span class="req" aria-hidden="true">*</span></legend>
+<div class="opts" role="radiogroup" aria-label="Customer" id="f-cust">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="new" data-fb-role="model-card" onclick="pick('cust','new')"><span class="opt-t">New to FortiEndpoint</span><span class="opt-s">Setup service is required</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="old" data-fb-role="model-card" onclick="pick('cust','old')"><span class="opt-t">Already uses it</span><span class="opt-s">Renewal or more devices</span></button>
+</div>
+<p class="field-err" data-err-for="f-cust" role="alert" hidden></p>
+</fieldset>
+<div class="callout info" role="note" aria-live="polite" id="c1" hidden><i data-ic="info"></i><div><strong>Everyone needs the same edition.</strong> You cannot mix editions on one console.</div></div>
+</section>
+<section class="card" aria-labelledby="h-s3" id="card-s3" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">3</span><h2 id="h-s3">Size</h2></div>
+<p class="hint" data-wait>Choose an edition first.</p>
+<div class="fields">
+<div class="fld" id="w-n" data-w hidden>
+<label for="f-n">Devices</label>
+<div class="step"><button type="button" aria-label="Fewer devices" onclick="stepQty('f-n',-1)">−</button><input id="f-n" type="number" inputmode="numeric" min="25" max="1000000" value="100" data-fb-role="quantity-input" oninput="refresh()"><button type="button" aria-label="More devices" onclick="stepQty('f-n',1)">+</button></div>
+<p class="hint" id="h-n" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-n" role="alert" hidden></p>
+</div>
+</div>
+</section>
+<section class="card" aria-labelledby="h-s4" id="card-s4" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">4</span><h2 id="h-s4">Add-ons<span class="card-m"> · optional</span></h2></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="bps" id="w-bps" data-w>
+<label class="addon" for="f-bps"><span class="addon-label">Setup help</span></label>
+<p class="addon-desc">Fortinet experts answer questions and guide you through setup.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Required for new customers on Protect Plus and up. Managed includes it.</span></p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-bps" data-fb-role="addon" data-addon-id="bps" onchange="refresh()"><option value="">None</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-bps">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="sto" id="w-sto" data-w>
+<label class="addon" for="f-sto"><span class="addon-label">Extra EDR storage</span></label>
+<p class="addon-desc">Keeps more attack history. Each one adds 512 GB.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Editions with EDR only.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Extra EDR storage" onclick="stepQty('f-sto',-1)">−</button><input id="f-sto" type="number" inputmode="numeric" min="0" max="999" value="0" data-fb-role="addon" data-addon-id="sto" oninput="refresh()"><button type="button" aria-label="More Extra EDR storage" onclick="stepQty('f-sto',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-sto">—</span></p>
+</div>
+</div>
+</section>
+<details class="og-faq" data-fb-role="og-faq">
+<summary>Ordering notes</summary>
+<dl>
+<dt>Is FortiEndpoint a new product?</dt>
+<dd>It is the new name for the combined FortiClient app. Your devices get the FortiClient agent.</dd>
+<dt>Can I host it myself?</dt>
+<dd>No. FortiEndpoint is cloud only. FortiClient has its own page here if you need your own server.</dd>
+<dt>Can I move from FortiClient Cloud?</dt>
+<dd>Yes, with the Fortinet co-term tool. Your settings and data carry over.</dd>
+<dt>Can I upgrade from FortiEDR or FortiDLP?</dt>
+<dd>Not today. FortiEndpoint sets up new EDR and DLP systems, so it is for new customers of those.</dd>
+</dl>
+</details>
+<section class="card" aria-labelledby="h-out" id="card-out">
+<div class="card-h"><h2 id="h-out">What gets added</h2><button type="button" class="tb-btn tb-sm" data-fb-role="copy-tsv" onclick="copyTSV()">Copy</button></div>
+<p class="hint">Support and license terms follow your BOM's term. Prices show in your BOM.</p>
+<ul class="lines" id="out" data-fb-role="preview-lines" aria-label="Part numbers this adds to your BOM"></ul>
+</section>
+</section>
+<section id="panel-examples" class="tab-panel" role="tabpanel" aria-labelledby="tab-examples" data-fb-role="panel" hidden>
+<p class="prose">Starting points from the ordering guide. Change any quantity, then add the example to your BOM.</p>
+<div id="ex-list" class="stack"></div>
+</section>
+<section id="panel-buildreport" class="tab-panel" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" hidden>
+<section class="card" aria-labelledby="h-br">
+<div class="card-h"><h2 id="h-br">Build report</h2></div>
+<p class="hint">Ordering guide FEP-OG-R11-20260925 · Price list 2026Q4 Mid Price list AMER (effective 2026-12-07) · Generated 2026-12-27</p>
+<ul class="lines flat" id="br-list" aria-label="How each part number on this page was checked against the price list"></ul>
+</section>
+</section>
+</main>
+<footer class="build-stamp" role="contentinfo">Build <code>fortiendpoint-bomgen-20261227-180000</code> · Ordering guide FEP-OG-R11-20260925 · 2026Q4 price list</footer>
+</div>
+<div id="foot" role="region" aria-label="Add to BOM">
+<div class="f-in">
+<div class="f-sum"><span class="f-t" id="f-t">Nothing to add yet</span><span class="f-s" id="f-s"></span></div>
+<button type="button" class="tb-btn tb-primary" id="add-btn" data-fb-role="add-to-project" onclick="addToProjectBOM()"><i data-ic="plus"></i>Add to BOM</button>
+</div>
+</div>
+<p id="smsg" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-fb-role="status"></p>
+<script>
+// ── FabricBOM product page kit v2.0.1 (JS) ── paste verbatim ────────────────
+// Interface glyphs: the app's own set (same paths as index.html), so pages and app match.
+// Fortinet's icon library has no interface glyphs; product and form-factor art comes from it (§5.8).
+// In markup write <i data-ic="warn"></i>; drawIcons() swaps in the glyph. Never hand-write an <svg>.
+const IC = {
+  info: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.4v3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="5" r=".85" fill="currentColor"/></svg>',
+  warn: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5l6 10.5H2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 7v2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".8" fill="currentColor"/></svg>',
+  err:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.9v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10.9" r=".85" fill="currentColor"/></svg>',
+  plus: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  check:'<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  chev: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  doc:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.8h5.2l3 3v9.4H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 1.8v3h3.2M6 8.2h4.2M6 10.8h4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
+};
+function drawIcons(root = document) { root.querySelectorAll('i[data-ic]').forEach(i => { if (IC[i.dataset.ic]) i.outerHTML = IC[i.dataset.ic]; }); }
+const KIND_LABEL = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included', excl:'Excluded' };
+
+function toHub(msg) { if (window.parent && window.parent !== window) window.parent.postMessage(msg, '*'); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c])); }
+
+// Only rows with a real part number go to the BOM (see Cart filtering rule).
+function cartRowsFrom(rows) {
+  return rows.filter(r => {
+    if (r.section) return false;
+    if (!r.sku || typeof r.sku !== 'string') return false;
+    const s = r.sku.trim();
+    if (!s) return false;
+    if (/^[⚠!—\-?]+$/.test(s)) return false;
+    return true;
+  });
+}
+function lineCounts(rows) {
+  const items = cartRowsFrom(rows).filter(r => r.kind !== 'excl' && r.qty > 0);
+  return { lines: items.length, units: items.reduce((n, r) => n + r.qty, 0) };
+}
+function plural(n, one, many) { return `${n.toLocaleString()} ${n === 1 ? one : many}`; }
+
+function setDisabled(el, off) {
+  el.setAttribute('aria-disabled', String(off));
+  if ('disabled' in el) el.disabled = off;
+  if (off) el.setAttribute('tabindex', '-1'); else if (!el.matches('[role=radio]')) el.removeAttribute('tabindex');
+}
+
+// A part number as a button: the app opens its part number card (price, history, goes-with).
+function skuHtml(sku) {
+  const m = /^(.*?)(-DD)$/.exec(sku);
+  const txt = m ? `${esc(m[1])}<span class="dd" title="Term follows your BOM">${m[2]}</span>` : esc(sku);
+  return `<button type="button" class="sk" data-sku="${esc(sku)}" title="Show ${esc(sku)} details">${txt}</button>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-sku]');
+  if (b) toHub({ type: 'FABRICBOM_SKU_CARD', sku: b.dataset.sku });
+});
+
+// rows → line items. opts.edit = example id: quantities become steppers.
+function renderLines(el, rows, opts = {}) {
+  const ed = opts.edit;
+  const head = `<li class="ln-h" aria-hidden="true"><span>Part number</span><span>Qty</span><span>Type</span></li>`;
+  let html = '', n = 0;
+  rows.forEach((r, i) => {
+    if (r.section) { html += `<li class="ln-sec">${esc(r.section)}</li>`; return; }
+    if (!cartRowsFrom([r]).length) {   // warning / note pseudo-row: shown, never added
+      html += `<li class="ln-call"><div class="callout warn" role="note">${IC.warn}<div>${esc(r.desc)}</div></div></li>`; return;
+    }
+    n++;
+    const tag = KIND_LABEL[r.kind] ? `<span class="tag k-${r.kind}">${KIND_LABEL[r.kind]}</span>` : '';
+    const qty = ed
+      ? `<div class="step sm"><button type="button" aria-label="Fewer ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',-1)">−</button><input id="q-${ed}-${i}" type="number" inputmode="numeric" min="0" value="${r.qty}" aria-label="Quantity of ${esc(r.sku)}" data-ex="${esc(ed)}" data-i="${i}" oninput="onExampleQty(this)"><button type="button" aria-label="More ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',1)">+</button></div>`
+      : `<span>${r.qty.toLocaleString()}</span>`;
+    html += `<li class="ln"><div class="ln-main">${skuHtml(r.sku)}` +
+      (r.desc ? `<span class="ln-desc">${esc(r.desc)}</span>` : '') +
+      (r.note ? `<span class="ln-note">${esc(r.note)}</span>` : '') +
+      `<span class="ln-m">${ed ? '' : `<span>Qty ${r.qty.toLocaleString()}</span>`}${tag}</span></div>` +
+      `<div class="ln-qty">${qty}</div><div class="ln-type">${tag}</div></li>`;
+  });
+  el.innerHTML = n ? head + html : `<li class="ln-empty">${esc(opts.empty || 'Nothing to add yet.')}</li>`;
+}
+
+function stepQty(id, d) {
+  const el = document.getElementById(id); if (!el) return;
+  const min = el.min === '' ? 0 : +el.min, max = el.max === '' ? Infinity : +el.max;
+  el.value = String(Math.min(max, Math.max(min, (parseInt(el.value, 10) || 0) + d)));
+  el.dispatchEvent(new Event('input', { bubbles: true }));
+}
+
+function switchTab(id) {
+  document.querySelectorAll('[role="tab"]').forEach(t => {
+    const on = t.dataset.panel === id;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+  });
+  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
+    const on = p.id === 'panel-' + id;
+    p.classList.toggle('active', on);
+    p.hidden = !on;
+  });
+  const foot = document.getElementById('foot');
+  if (foot) foot.hidden = id !== 'builder';
+  document.querySelectorAll('[data-builder-only]').forEach(el => { el.hidden = id !== 'builder'; });
+  postFootHeight();
+}
+// Left/Right/Home/End move between tabs (WAI-ARIA tabs pattern).
+document.addEventListener('keydown', e => {
+  const t = e.target.closest('[role="tab"]'); if (!t) return;
+  const tabs = [...document.querySelectorAll('[role="tab"]:not([hidden])')];
+  let i = tabs.indexOf(t);
+  if (e.key === 'ArrowRight') i = (i + 1) % tabs.length; else if (e.key === 'ArrowLeft') i = (i - 1 + tabs.length) % tabs.length;
+  else if (e.key === 'Home') i = 0; else if (e.key === 'End') i = tabs.length - 1; else return;
+  e.preventDefault(); tabs[i].focus(); switchTab(tabs[i].dataset.panel);
+});
+
+// Radio cards: one role="radiogroup" of <button role="radio">; arrows move the choice.
+function selectRadio(groupEl, value) {
+  groupEl.querySelectorAll('[role="radio"]').forEach(b => {
+    const on = b.dataset.value === value;
+    b.setAttribute('aria-checked', String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  if (!groupEl.querySelector('[aria-checked="true"]')) {
+    const first = groupEl.querySelector('[role="radio"]:not([aria-disabled="true"])'); if (first) first.tabIndex = 0;
+  }
+}
+document.addEventListener('keydown', e => {
+  const r = e.target.closest('[role="radio"]'); if (!r || !['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)) return;
+  const all = [...r.closest('[role="radiogroup"]').querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+  const i = all.indexOf(r) + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1);
+  const next = all[(i + all.length) % all.length];
+  e.preventDefault(); next.focus(); next.click();
+});
+
+// Inline errors: errors = { fieldId: 'message' }. Fields without one are cleared.
+function showErrors(errors) {
+  document.querySelectorAll('[data-err-for]').forEach(p => {
+    const id = p.dataset.errFor, msg = errors[id];
+    const field = document.getElementById(id);
+    p.hidden = !msg;
+    if (msg) p.innerHTML = IC.err + `<span>${esc(msg)}</span>`;
+    if (field) { if (msg) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid'); }
+  });
+}
+function focusFirstError() {
+  const f = document.querySelector('.tab-panel:not([hidden]) [aria-invalid="true"]'); if (!f) return;
+  const target = f.matches('[role="radiogroup"]') ? f.querySelector('[role="radio"]:not([aria-disabled="true"])') : f;
+  target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  target.focus({ preventScroll: true });
+}
+
+// The sticky bar: summary on the left, Add to BOM on the right.
+// The label names the product (it travels alone into exports); the bar drops that, the header already says it.
+function renderFoot(label, rows, problem) {
+  const c = lineCounts(rows);
+  const short = label.startsWith(PRODUCT + ' ') ? label.slice(PRODUCT.length + 1).replace(/^·\s*/, '') : label;
+  document.getElementById('f-t').textContent = problem && !c.lines ? 'Nothing to add yet' : short;
+  const s = document.getElementById('f-s');
+  s.textContent = problem || `${plural(c.lines, 'line item', 'line items')} · ${plural(c.units, 'unit', 'units')}`;
+  s.classList.toggle('warn', !!problem);
+}
+function flashAdded(btn) {
+  if (!btn.dataset.html) btn.dataset.html = btn.innerHTML;
+  btn.classList.add('is-done');
+  btn.innerHTML = IC.check + 'Added';
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.classList.remove('is-done'); btn.innerHTML = btn.dataset.html; }, 1600);
+}
+function announce(msg) { const s = document.getElementById('smsg'); s.textContent = ''; setTimeout(() => { s.textContent = msg; }, 30); }
+
+// Tell the app how tall the bar is, so its "Added to BOM" toast sits above it.
+function postFootHeight() {
+  const f = document.getElementById('foot');
+  toHub({ type: 'FABRICBOM_FOOT', height: f && !f.hidden ? Math.round(f.getBoundingClientRect().height) : 0 });
+}
+addEventListener('load', () => {
+  postFootHeight();
+  const f = document.getElementById('foot');
+  if (f && 'ResizeObserver' in window) new ResizeObserver(postFootHeight).observe(f);
+});
+
+function copyTSV() {
+  const rows = cartRowsFrom(_lastRows.length ? _lastRows : buildRows().rows);
+  if (!rows.length) return;
+  const tsv = ['Part number\tDescription\tQty\tType', ...rows.map(r => [r.sku, r.desc, r.qty, KIND_LABEL[r.kind] || ''].join('\t'))].join('\n');
+  navigator.clipboard?.writeText(tsv).then(() => announce('Copied ' + plural(rows.length, 'line item', 'line items') + '.'), () => {});
+}
+drawIcons();
+// ── end of kit JS ──
+
+// ── Product-specific ────────────────────────────────────────────────────────
+const PRODUCT = "FortiEndpoint";
+const BUILD_ID = 'fortiendpoint-bomgen-20261227-180000';
+const MODEL_FIELD = 'f-dep', QTY_FIELD = 'f-n';
+
+// Every part number this page can order: base → [term suffix, price list description, flag].
+// -DD follows the BOM's term; a literal suffix means the price list has only that term.
+const PN = {
+  "FC1-10-EMS05-1112-02": ["-DD", "FortiEndpoint EDR Additional Storage 1 Year Additional 512GB data retention storage for EDR"],
+  "FC1-10-FCBPS-310-02": ["-DD", "FortiCare BPS Subscription for FortiClient 1 Year FortiClient Best Practice Service for up to 999 Endpoints/users"],
+  "FC1-10-UABPS-310-02": ["-DD", "FortiEndpoint - Best Practice Setup 1 Year FortiEndpoint - Best Practice Service Tier 1 subscriptions for up to 999 Endpoints/users (Mandatory for 1345/1346/1347 SKUs. Recommended for others.)"],
+  "FC2-10-EMS05-1344-02": ["-DD", "FortiEndpoint - Protect Core 1 Year FortiEndpoint - Protect Core includes advanced EPP (with ZTNA/VPN) plus Standard DLP, FortiClient Forensics, SOCaaS integration, FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 25-499 Endpoints."],
+  "FC2-10-EMS05-1345-02": ["-DD", "FortiEndpoint - Protect Plus EDR 1 Year FortiEndpoint - Protect Plus includes EDR (Discover, Protect & Respond), ZTNA/VPN, Advanced EPP, Standard DLP (No Incidents module/retention), FortiClient Forensics, SOCaaS plus FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium 25-499 Endpoints."],
+  "FC2-10-EMS05-1346-02": ["-DD", "FortiEndpoint - Protect XDR/EDR 1 Year FortiEndpoint - Protect XDR includes EDR (Discover, Protect & Respond) with XDR-AI, ZTNA/VPN, Advanced EPP, Standard DLP (No Incidents module/retention), FortiClient Forensics, SOCaaS plus FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 25-499 Endpoints."],
+  "FC2-10-EMS05-1347-02": ["-DD", "FortiEndpoint - Data Protect 1 Year FortiEndpoint - Data protect includes Advanced DLP (including IR, SaaS & FortiAI), ZTNA/VPN, Advanced EPP, FortiClient Forensics,SOCaaS plus FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 25-499 Endpoints."],
+  "FC2-10-EMS05-1348-02": ["-DD", "FortiEndpoint - Complete 1 Year FortiEndpoint - Complete includes ZTNA/VPN, Advanced EPP, EDR with XDR-AI, Advanced DLP (including IR & SaaS & FortiAI), FortiClient Forensics, SOCaaS plus FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 25-499 Endpoints."],
+  "FC2-10-EMS05-1349-02": ["-DD", "Managed FortiEndpoint - Protect Core 1 Year Managed FortiEndpoint Protect Core - ZTNA/VPN, Advanced EPP, FortiIdentity Cloud Essentials plus Standard DLP (No Incidents module/retention) including FortiAnalyzer Cloud and FortiCare Premium for 25-499 Endpoints."],
+  "FC2-10-EMS05-1350-02": ["-DD", "Managed FortiEndpoint - Protect Plus 1 Year Managed FortiEndpoint Protect Plus - ZTNA/VPN, Advanced EPP, EDR (Discover, Protect & Respond), Standard DLP (No Incidents module/retention), FortiClient Forensics, SOCaaS, FortiIdentity Cloud Essentials including FortiAnalyzer Cloud and FortiCare Premium for 25-499 Endpoints."],
+  "FC2-10-EMS05-1351-02": ["-DD", "Managed FortiEndpoint - Protect XDR/EDR 1 Year Managed FortiEndpoint Protect XDR - EDR (Discover, Protect & Respond) with XDR-AI, ZTNA/VPN, Advanced EPP, Standard DLP (No Incidents module/retention), FortiClient Forensics, SOCaaS, FortiIdentity Cloud Essentials plus FortiAnalyzer Cloud and FortiCare Premium for 25-499 Endpoints."],
+  "FC2-10-EMS05-1352-02": ["-DD", "Managed FortiEndpoint - Protect Data 1 Year Managed FortiEndpoint Data protect - Advanced DLP (including IR & SaaS & FortiAI), ZTNA/VPN, Advanced EPP, FortiClient Forensics,SOCaaS, FortiIdentity Cloud Essentials plus FortiAnalyzer Cloud and FortiCare Premium for 25-499 Endpoints."],
+  "FC2-10-EMS05-1353-02": ["-DD", "Managed FortiEndpoint - Complete 1 Year Managed FortiEndpoint Complete - Advanced DLP (including IR & SaaS & FortiAI), ZTNA/VPN, Advanced EPP, EDR with XDR-AI, FortiClient Forensics, SOCaaS, FortiIdentity Cloud Essentials plus FortiAnalyzer Cloud and FortiCare Premium for 25-499 Endpoints."],
+  "FC2-10-EMS05-1406-02": ["-DD", "FortiEndpoint - Zero Trust Connect 1 Year FortiEndpoint - Zero Trust (ZTNA/VPN) Subscription including FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 25-499 Endpoints."],
+  "FC2-10-FCBPS-310-02": ["-DD", "FortiCare BPS Subscription for FortiClient 1 Year FortiClient Best Practice Service for 1,000 - 9999 Endpoints/Users"],
+  "FC2-10-UABPS-1354-02": ["-DD", "FortiEndpoint - Best Practice Setup-Complete 1 Year FortiEndpoint - Best Practice Service Tier 2 subscriptions for up to 999 Endpoints/users (Mandatory for Complete tier - 1348 SKU)"],
+  "FC2-10-UABPS-310-02": ["-DD", "FortiEndpoint - Best Practice Setup 1 Year FortiEndpoint - Best Practice Service Tier 1 subscriptions for up to 1,000 - 9999 Endpoints/Users (Mandatory for 1345/1346/1347 SKUs. Recommended for others.)"],
+  "FC3-10-EMS05-1344-02": ["-DD", "FortiEndpoint - Protect Core 1 Year FortiEndpoint - Protect Core includes advanced EPP (with ZTNA/VPN) plus Standard DLP, FortiClient Forensics, SOCaaS integration, FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 500-4,999 Endpoints."],
+  "FC3-10-EMS05-1345-02": ["-DD", "FortiEndpoint - Protect Plus EDR 1 Year FortiEndpoint - Protect Plus includes EDR (Discover, Protect & Respond), ZTNA/VPN, Advanced EPP, Standard DLP (No Incidents module/retention), FortiClient Forensics, SOCaaS plus FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 500-4,999 Endpoints."],
+  "FC3-10-EMS05-1346-02": ["-DD", "FortiEndpoint - Protect XDR/EDR 1 Year FortiEndpoint - Protect XDR includes EDR (Discover, Protect & Respond) with XDR-AI, ZTNA/VPN, Advanced EPP, Standard DLP (No Incidents module/retention), FortiClient Forensics, SOCaaS plus FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 500-4,999 Endpoints."],
+  "FC3-10-EMS05-1347-02": ["-DD", "FortiEndpoint - Data Protect 1 Year FortiEndpoint - Data protect includes Advanced DLP (including IR & SaaS & FortiAI), ZTNA/VPN, Advanced EPP, FortiClient Forensics,SOCaaS plus FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 500-4,999 Endpoints."],
+  "FC3-10-EMS05-1348-02": ["-DD", "FortiEndpoint - Complete 1 Year FortiEndpoint - Complete includes ZTNA/VPN, Advanced EPP, EDR with XDR-AI, Advanced DLP (including IR & SaaS & FortiAI), FortiClient Forensics, SOCaaS plus FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 500-4,999 Endpoints."],
+  "FC3-10-EMS05-1349-02": ["-DD", "Managed FortiEndpoint - Protect Core 1 Year Managed FortiEndpoint Protect Core - ZTNA/VPN, Advanced EPP, FortiIdentity Cloud Essentials plus Standard DLP (No Incidents module/retention) including FortiAnalyzer Cloud and FortiCare Premium for 500-4,999 Endpoints."],
+  "FC3-10-EMS05-1350-02": ["-DD", "Managed FortiEndpoint - Protect Plus 1 Year Managed FortiEndpoint Protect Plus - ZTNA/VPN, Advanced EPP, EDR (Discover, Protect & Respond), Standard DLP (No Incidents module/retention), FortiClient Forensics, SOCaaS, FortiIdentity Cloud Essentials including FortiAnalyzer Cloud and FortiCare Premium for 500-4,999 Endpoints."],
+  "FC3-10-EMS05-1351-02": ["-DD", "Managed FortiEndpoint - Protect XDR/EDR 1 Year Managed FortiEndpoint Protect XDR - EDR (Discover, Protect & Respond) with XDR-AI, ZTNA/VPN, Advanced EPP, Standard DLP (No Incidents module/retention), FortiClient Forensics, SOCaaS, FortiIdentity Cloud Essentials plus FortiAnalyzer Cloud and FortiCare Premium for 500-4,999 Endpoints."],
+  "FC3-10-EMS05-1352-02": ["-DD", "Managed FortiEndpoint - Protect Data 1 Year Managed FortiEndpoint Data protect - Advanced DLP (including IR & SaaS & FortiAI), ZTNA/VPN, Advanced EPP, FortiClient Forensics,SOCaaS, FortiIdentity Cloud Essentials plus FortiAnalyzer Cloud and FortiCare Premium for 500-4,999 Endpoints."],
+  "FC3-10-EMS05-1353-02": ["-DD", "Managed FortiEndpoint - Complete 1 Year Managed FortiEndpoint Complete - Advanced DLP (including IR & SaaS & FortiAI), ZTNA/VPN, Advanced EPP, EDR with XDR-AI, FortiClient Forensics, SOCaaS, FortiIdentity Cloud Essentials plus FortiAnalyzer Cloud and FortiCare Premium for 500-4,999 Endpoints."],
+  "FC3-10-EMS05-1406-02": ["-DD", "FortiEndpoint - Zero Trust Connect 1 Year FortiEndpoint - Zero Trust (ZTNA/VPN) Subscription including FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 500-4,999 Endpoints."],
+  "FC3-10-UABPS-1354-02": ["-DD", "FortiEndpoint - Best Practice Setup-Complete 1 Year FortiEndpoint - Best Practice Service Tier 2 subscriptions for up to 1,000 - 4999 Endpoints/Users (Mandatory for Complete tier - 1348 SKU )"],
+  "FC3-10-UABPS-310-02": ["-DD", "FortiEndpoint - Best Practice Setup 1 Year FortiEndpoint - Best Practice Service Tier 1 subscriptions for up to 10,000+ Endpoints/Users (Mandatory for 1345/1346/1347 SKUs. Recommended for others. )"],
+  "FC4-10-EMS05-1344-02": ["-DD", "FortiEndpoint - Protect Core 1 Year FortiEndpoint - Protect Core includes advanced EPP (with ZTNA/VPN) plus Standard DLP, FortiClient Forensics, SOCaaS integration, FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 5,000+ Endpoints."],
+  "FC4-10-EMS05-1345-02": ["-DD", "FortiEndpoint - Protect Plus EDR 1 Year FortiEndpoint - Protect Plus includes EDR (Discover, Protect & Respond), ZTNA/VPN, Advanced EPP, Standard DLP (No Incidents module/retention), FortiClient Forensics, SOCaaS plus FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 5000+ Endpoints."],
+  "FC4-10-EMS05-1346-02": ["-DD", "FortiEndpoint - Protect XDR/EDR 1 Year FortiEndpoint - Protect XDR includes EDR (Discover, Protect & Respond) with XDR-AI, ZTNA/VPN, Advanced EPP, Standard DLP (No Incidents module/retention), FortiClient Forensics, SOCaaS plus FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 5000+ Endpoints."],
+  "FC4-10-EMS05-1347-02": ["-DD", "FortiEndpoint - Data Protect 1 Year FortiEndpoint - Data protect includes Advanced DLP (including IR & SaaS & FortiAI), ZTNA/VPN, Advanced EPP, FortiClient Forensics,SOCaaS plus FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 5,000+ Endpoints."],
+  "FC4-10-EMS05-1348-02": ["-DD", "FortiEndpoint - Complete 1 Year FortiEndpoint - Complete includes ZTNA/VPN, Advanced EPP, EDR with XDR-AI, Advanced DLP (including IR & SaaS & FortiAI), FortiClient Forensics, SOCaaS plus FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 5,000+ Endpoints."],
+  "FC4-10-EMS05-1349-02": ["-DD", "Managed FortiEndpoint - Protect Core 1 Year Managed FortiEndpoint Protect Core - ZTNA/VPN, Advanced EPP, FortiIdentity Cloud Essentials plus Standard DLP (No Incidents module/retention) including FortiAnalyzer Cloud and FortiCare Premium for 5,000+ Endpoints."],
+  "FC4-10-EMS05-1350-02": ["-DD", "Managed FortiEndpoint - Protect Plus 1 Year Managed FortiEndpoint Protect Plus - ZTNA/VPN, Advanced EPP, EDR (Discover, Protect & Respond), Standard DLP (No Incidents module/retention), FortiClient Forensics, SOCaaS, FortiIdentity Cloud Essentials including FortiAnalyzer Cloud and FortiCare Premium for 5,000+ Endpoints."],
+  "FC4-10-EMS05-1351-02": ["-DD", "Managed FortiEndpoint - Protect XDR/EDR 1 Year Managed FortiEndpoint Protect XDR - EDR (Discover, Protect & Respond) with XDR-AI, ZTNA/VPN, Advanced EPP, Standard DLP (No Incidents module/retention), FortiClient Forensics, SOCaaS, FortiIdentity Cloud Essentials plus FortiAnalyzer Cloud and FortiCare Premium for 5,000+ Endpoints."],
+  "FC4-10-EMS05-1352-02": ["-DD", "Managed FortiEndpoint - Protect Data 1 Year Managed FortiEndpoint Data protect - Advanced DLP (including IR & SaaS & FortiAI), ZTNA/VPN, Advanced EPP, FortiClient Forensics,SOCaaS, FortiIdentity Cloud Essentials plus FortiAnalyzer Cloud and FortiCare Premium for 5,000+ Endpoints."],
+  "FC4-10-EMS05-1353-02": ["-DD", "Managed FortiEndpoint - Complete 1 Year Managed FortiEndpoint Complete - Advanced DLP (including IR & SaaS & FortiAI), ZTNA/VPN, Advanced EPP, EDR with XDR-AI, FortiClient Forensics, SOCaaS, FIC FortiIdentity Cloud Essentials plus FortiAnalyzer Cloud and FortiCare Premium for 5,000+ Endpoints."],
+  "FC4-10-EMS05-1406-02": ["-DD", "FortiEndpoint - Zero Trust Connect 1 Year FortiEndpoint - Zero Trust (ZTNA/VPN) Subscription including FortiIdentity Cloud Essentials, FortiAnalyzer Cloud and FortiCare Premium for 5,000+ Endpoints."],
+  "FC4-10-UABPS-1354-02": ["-DD", "FortiEndpoint - Best Practice Setup-Complete 1 Year FortiEndpoint - Best Practice Service Tier 2 subscriptions for up to 5,000+ Endpoints/Users (Mandatory for Complete tier - 1348 SKU )"],
+  "FC5-10-FCBPS-310-02": ["-DD", "FortiCare BPS Subscription for FortiClient 1 Year FortiClient Best Practice Service for 10,000+ Endpoints/Users"],
+};
+// Band for a count: bands = [[lowest count, band], ...], lowest first.
+function band(n, bands) { let b = bands[0][1]; for (const [min, x] of bands) if (n >= min) b = x; return b; }
+const BANDS = [[25, 2], [500, 3], [5000, 4]];
+const MANAGED = { 1344: 1349, 1345: 1350, 1346: 1351, 1347: 1352, 1348: 1353 };
+const needsBps = v => v.dep === 'diy' && v.ed >= '1345' && v.ed !== '1406';
+const hasEdr = v => ['1345', '1346', '1348'].includes(v.ed);
+function rules() { return {}; }
+function mainRows(v, add) {
+  add('Subscriptions', `FC${band(v.n, BANDS)}-10-EMS05-${v.dep === 'mg' ? MANAGED[v.ed] : v.ed}-02`, v.n, 'req', 'One per device');
+  if (needsBps(v) && v.cust === 'new') add('Support', v.ed === '1348' ? `FC${band(v.n, [[1, 2], [1000, 3], [5000, 4]])}-10-UABPS-1354-02` : setup(v), 1, 'mand', 'One for the whole order');
+}
+const setup = v => `FC${band(v.n, [[1, 1], [1000, 2], [10000, 3]])}-10-UABPS-310-02`;
+const ADDONS = {
+  bps: (v, add) => v.bps && add('Support', v.bps === 'ua' ? setup(v) : `FC${band(v.n, [[1, 1], [1000, 2], [10000, 5]])}-10-FCBPS-310-02`, 1, 'opt', 'One for the whole order'),
+  sto: (v, add) => add('Subscriptions', 'FC1-10-EMS05-1112-02', v.sto || 1, 'opt', '512 GB each'),
+};
+const labelOf = v => `${v.dep === 'mg' ? 'Managed ' : ''}${{ 1406: 'Zero Trust', 1344: 'Core', 1345: 'Plus', 1346: 'XDR', 1347: 'Data', 1348: 'Complete' }[v.ed]} ×${v.n.toLocaleString()}`;
+
+// Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
+const FIELDS = [
+  { id:'dep', t:'radio', err:"Choose who runs it" },
+  { id:'ed', t:'radio', err:"Choose an edition", when: v => v.dep, off: (v, o) => v.dep === 'mg' && o === '1406' },
+  { id:'cust', t:'radio', err:"Choose new or existing customer", when: v => needsBps(v) },
+  { id:'n', t:'num', unit:"devices", min:25, max:1000000, val:100, when: v => v.ed, hint: v => 'Minimum 25. Price bands start at 500 and 5,000.' },
+  { id:'bps', t:'sel', val:"", req:false, ph:"None", avail: v => v.dep==='diy' && (v.ed==='1406' || v.ed==='1344'), opts: v => v.ed === '1344' ? [['fc', 'Setup help'], ['ua', 'Setup help with data protection']] : [['fc', 'Setup help']] },
+  { id:'sto', t:'num', unit:"packs", min:0, max:999, val:0, avail: v => hasEdr(v) },
+];
+const CALLOUTS = [['c1', v => v.ed]];
+
+// ── Shared page behavior ────────────────────────────────────────────────────
+let _lastRows = [], _lastLabel = '', _lastMeta = {}, _tried = false;
+const $ = id => document.getElementById(id);
+const fid = f => (f.t === 'chk' && f.addon ? 'addon-' : 'f-') + f.id;
+const EMPTY = { radio: null, sel: '', num: 0, chk: false };
+
+// A part number by its base (no term). PN holds only part numbers found in the price list.
+function part(base, qty, kind, note) {
+  const p = PN[base];
+  if (!p) throw new Error('Not in the price list: ' + base);
+  const row = { sku: base + p[0], desc: p[1], qty, kind };
+  if (note) row.note = note;
+  if (/^-\d\d$/.test(p[0])) row.keepTerm = true;   // sold in one term only
+  return row;
+}
+
+// Values → rows, label and problems. Everything the page shows or sends comes from here.
+const SECTIONS = ['Hardware', 'Support', 'Subscriptions', 'Licenses', 'Add-ons', 'Accessories'];
+function calc(v) {
+  const errors = {};
+  for (const f of FIELDS) {
+    if (f.when && !f.when(v)) continue;
+    if ((f.t === 'radio' || (f.t === 'sel' && f.req)) && !v[f.id]) errors[fid(f)] = f.err;
+    if (f.t === 'num' && !(v[f.id] >= f.min)) errors[fid(f)] = `Enter at least ${f.min.toLocaleString()} ${f.unit}`;
+    if (f.t === 'num' && v[f.id] > f.max) errors[fid(f)] = `Enter ${f.max.toLocaleString()} or fewer`;
+  }
+  Object.entries(rules(v)).forEach(([id, msg]) => { errors[id] ||= msg; });
+  const addonParts = {}, by = {};
+  let rows = [], label = PRODUCT;
+  if (!Object.keys(errors).length) {
+    const add = (section, base, qty, kind, note) => { if (qty > 0) (by[section] ||= []).push(part(base, qty, kind, note)); };
+    const warnings = [];
+    mainRows(v, add, text => warnings.push({ sku: '⚠', desc: text, qty: null, kind: 'note' }));
+    for (const [id, fn] of Object.entries(ADDONS)) {
+      const f = FIELDS.find(x => x.id === id);
+      if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) continue;
+      const out = [];
+      fn(v, (section, base, qty, kind, note) => { if (qty > 0) out.push([section, base, qty, kind, note]); });
+      addonParts[id] = out.map(o => part(o[1], o[2], o[3], o[4]));
+      if (v[id]) out.forEach(o => add(...o));
+    }
+    rows = [...SECTIONS.filter(s => by[s]).flatMap(s => [{ section: s }, ...by[s]]), ...warnings];
+    label = `${PRODUCT} ${labelOf(v)}`;
+  }
+  const meta = { buildId: BUILD_ID, ...Object.fromEntries(Object.entries(v).filter(([, x]) => x)) };
+  return { rows, label, meta, errors, addonParts };
+}
+
+function readValues() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) { v[f.id] = EMPTY[f.t]; continue; }
+    v[f.id] = f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+  }
+  return v;
+}
+function buildRows() { return calc(readValues()); }
+
+// Show, hide and refill controls to match the choices so far.
+function syncForm() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f)), on = !f.when || f.when(v), usable = on && (!f.avail || f.avail(v));
+    $('w-' + f.id).hidden = !on;
+    if (f.avail) { setDisabled(el, !usable); $('w-' + f.id).setAttribute('aria-disabled', String(!usable)); if (!usable && f.t === 'chk') el.checked = false; }
+    if (on && f.opts) {
+      const list = f.opts(v), key = JSON.stringify(list);
+      if (el.dataset.key !== key) {
+        const was = el.value;
+        el.innerHTML = (f.ph ? `<option value="">${esc(f.ph)}</option>` : '') + list.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');
+        el.dataset.key = key;
+        el.value = list.some(o => o[0] === was) ? was : f.ph ? '' : list[0]?.[0] ?? '';
+      }
+    }
+    if (on && f.off) el.querySelectorAll('[role=radio]').forEach(b => {
+      const off = f.off(v, b.dataset.value); setDisabled(b, off);
+      if (off && b.getAttribute('aria-checked') === 'true') selectRadio(el, null);
+    });
+    v[f.id] = !usable ? EMPTY[f.t] : f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+    if (f.hint) $('h-' + f.id).textContent = usable ? f.hint(v) || '' : '';
+  }
+  CALLOUTS.forEach(([id, when]) => { $(id).hidden = !when(v); });
+  document.querySelectorAll('[data-step]').forEach(card => {
+    const wait = card.querySelector('[data-wait]');
+    if (wait) wait.hidden = [...card.querySelectorAll('[data-w]')].some(w => !w.hidden);
+  });
+}
+
+function pick(group, v) { selectRadio($('f-' + group), v); refresh(); }
+
+function generateBOM() {
+  _tried = true;
+  const r = buildRows();
+  showErrors(r.errors);
+  if (Object.keys(r.errors).length) return false;
+  _lastRows = r.rows; _lastLabel = r.label; _lastMeta = r.meta;
+  return true;
+}
+
+function refresh() {
+  syncForm();
+  const r = buildRows();
+  _lastRows = r.rows;
+  if (_tried) showErrors(r.errors);
+  const first = Object.values(r.errors)[0];
+  renderLines($('out'), r.rows, { empty: first ? first + ' to see the part numbers.' : 'Nothing to add yet.' });
+  renderFoot(r.label, r.rows, first);
+  Object.keys(ADDONS).forEach(id => {
+    const parts = r.addonParts[id] || [];
+    $('sku-' + id).innerHTML = parts.length ? parts.map(p => skuHtml(p.sku) + (p.qty > 1 ? ` ×${p.qty.toLocaleString()}` : '')).join(', ') : '—';
+  });
+}
+
+function addToProjectBOM() {
+  if (!generateBOM()) { focusFirstError(); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:_lastLabel, rows:cartRowsFrom(_lastRows), meta:_lastMeta });
+  flashAdded($('add-btn'));
+  announce(`Added ${_lastLabel} to your BOM.`);
+  return true;
+}
+
+function resetForm() {
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if (f.t === 'radio') selectRadio(el, null); else if (f.t === 'chk') el.checked = false; else el.value = f.val;
+  }
+  _tried = false; showErrors({});
+  refresh();
+}
+
+function toggleCmp(btn) {
+  const rows = document.querySelectorAll('#cmp .cmp-extra'), show = rows[0].hidden;
+  rows.forEach(r => { r.hidden = !show; });
+  btn.textContent = show ? 'Show fewer rows' : btn.dataset.more;
+  btn.setAttribute('aria-expanded', String(show));
+}
+
+const _examples = {
+  "plus": { title:"600 devices with EDR, new customer", scenario:"Protect Plus run by your own team, with the required setup service.", rows:[
+    { section:"Subscriptions" },
+    part("FC3-10-EMS05-1345-02", 600, "req", "One per device"),
+    { section:"Support" },
+    part("FC1-10-UABPS-310-02", 1, "mand", "One for the whole order"),
+  ] },
+};
+const _exQty = {};
+function renderExamples() {
+  const el = $('ex-list'); if (!el) return;
+  el.innerHTML = Object.entries(_examples).map(([id, ex]) => {
+    const c = lineCounts(ex.rows);
+    return `<section class="card example-card" data-fb-role="example-card" data-example-id="${id}" aria-labelledby="h-ex-${id}">
+      <div class="card-h"><h2 id="h-ex-${id}">${esc(ex.title)}</h2><span class="card-m">${plural(c.lines, 'line item', 'line items')}</span></div>
+      <p>${esc(ex.scenario)}</p>
+      <ul class="lines edit" id="ex-${id}" aria-label="Part numbers in ${esc(ex.title)}"></ul>
+      <div class="acts">
+        <button type="button" class="tb-btn" data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')">${IC.plus}Add to BOM</button>
+        <button type="button" class="lnk" data-fb-role="reset-example" data-example-id="${id}" onclick="resetExample('${id}')">Reset quantities</button>
+      </div>
+    </section>`;
+  }).join('');
+  Object.entries(_examples).forEach(([id, ex]) => renderLines($('ex-' + id), ex.rows, { edit:id }));
+}
+function onExampleQty(inp) { (_exQty[inp.dataset.ex] ||= {})[inp.dataset.i] = Math.max(0, parseInt(inp.value, 10) || 0); }
+function readExampleRows(id) { const ex = _examples[id]; return ex ? ex.rows.map((r, i) => r.sku ? { ...r, qty: _exQty[id]?.[i] ?? r.qty } : r) : []; }
+function addExampleToProjectBOM(id) {
+  const ex = _examples[id]; if (!ex) return false;
+  const rows = cartRowsFrom(readExampleRows(id)).filter(r => r.qty > 0);
+  if (!rows.length) { announce('Set at least one quantity above zero.'); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:`${PRODUCT} · ${ex.title}`, rows, meta:{ buildId:BUILD_ID, source:'example', exampleId:id } });
+  flashAdded(document.querySelector(`[data-fb-role=add-example][data-example-id="${id}"]`));
+  announce(`Added ${ex.title} to your BOM.`);
+  return true;
+}
+function resetExample(id) { delete _exQty[id]; if (_examples[id]) renderLines($('ex-' + id), _examples[id].rows, { edit:id }); }
+
+// Build report (?qa=1): one entry per part number, from the same table the page orders from.
+const BUILD_REPORT = Object.entries(PN).map(([base, p]) => ({ sku: base + p[0], r: p[2] ? '⚠ ' + p[2] : '✓ exact', note: p[1] }));
+if (new URLSearchParams(location.search).get('qa') === '1') {
+  $('tab-buildreport').hidden = false;
+  $('br-list').innerHTML = BUILD_REPORT.map(x =>
+    `<li class="ln"><div class="ln-main"><span class="sk">${esc(x.sku)}</span><span class="ln-note">${esc(x.note)}</span><span class="ln-m"><span class="tag ${x.r[0] === '✓' ? 'k-ok' : 'k-warn'}">${esc(x.r)}</span></span></div></li>`).join('');
+}
+
+// For agents and tests: read the page and drive it without clicking.
+window.fabricbomPage = Object.freeze({
+  schemaVersion: '2.0.2',
+  product: PRODUCT,
+  buildId: BUILD_ID,
+  getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
+  getState() {
+    const r = buildRows();
+    return {
+      activeTab: document.querySelector('[role="tab"][aria-selected="true"]')?.dataset.panel || null,
+      fields: Object.fromEntries(Object.keys(this.getMeta().form).map(id => {
+        const el = $(id);
+        return [id, el.matches('[role=radiogroup]') ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null : el.type === 'checkbox' ? el.checked : el.value];
+      })),
+      label: r.label, rows: r.rows.map(x => ({ ...x })), problems: { ...r.errors },
+    };
+  },
+  setTab(id) { switchTab(id); },
+  setField(id, value) {
+    const el = $(id); if (!el || el.getAttribute('aria-disabled') === 'true' || el.disabled) return false;
+    if (el.matches('[role=radiogroup]')) { const b = el.querySelector(`[role=radio][data-value="${value}"]:not([aria-disabled="true"])`); if (!b) return false; b.click(); return true; }
+    if (el.type === 'checkbox') el.checked = !!value; else el.value = String(value);
+    el.dispatchEvent(new Event(el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'input', { bubbles:true }));
+    return true;
+  },
+  setModel(id) { return this.setField(MODEL_FIELD, id); },
+  setQuantity(n) { return this.setField(QTY_FIELD, n); },
+  setAddon(id, on) { return this.setField('addon-' + id, on); },
+  preview() { return generateBOM(); },
+  addToProject() { return addToProjectBOM(); },
+  reset() { resetForm(); },
+  listExamples() { return Object.keys(_examples); },
+  addExample(id) { return addExampleToProjectBOM(id); },
+});
+
+renderExamples();
+refresh();
+</script>
+</body>
+</html>
