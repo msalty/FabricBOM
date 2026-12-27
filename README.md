@@ -148,8 +148,10 @@ FabricBOM/
 │   ├── help-faq.html       # Built-in help documentation
 │   └── screenshots/
 ├── forti-icons/            # SVG product icons
-└── js/
-    └── xlsx.mini.min.js    # Bundled SheetJS for Excel export
+├── js/
+│   └── xlsx.mini.min.js    # Bundled SheetJS for Excel export
+└── tools/
+    └── ordering-guides/    # Checks product pages against Fortinet's current ordering guides
 ```
 
 - **`index.html`** hosts the sidebar navigation, project metadata form, BOM cart, saved projects manager, and all export/share/import logic
