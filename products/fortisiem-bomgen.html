@@ -1,1243 +1,1696 @@
 <!DOCTYPE html>
+<!--
+  FabricBOM Build Report
+  Product: FortiSIEM
+  Spec: fabricbom-bomgen-spec-v2.0.2
+  Source ordering guide: FSM-OG-R29-20260721
+  Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
+  Generated: 2026-12-27
+
+  SKU Reconciliation:
+  ✓  exact                           FC-10-FM22G-210-02-DD
+  ✓  exact                           FC-10-FM22G-211-02-DD
+  ✓  exact                           FC-10-FM22G-212-02-DD
+  ✓  exact                           FC-10-FM22G-247-02-DD
+  ✓  exact                           FC-10-FM22G-301-02-DD
+  ✓  exact                           FC-10-FM36G-210-02-DD
+  ✓  exact                           FC-10-FM36G-211-02-DD
+  ✓  exact                           FC-10-FM36G-212-02-DD
+  ✓  exact                           FC-10-FM36G-247-02-DD
+  ✓  exact                           FC-10-FM36G-301-02-DD
+  ✓  exact                           FC-10-FSM5G-210-02-DD
+  ✓  exact                           FC-10-FSM5G-211-02-DD
+  ✓  exact                           FC-10-FSM5G-212-02-DD
+  ✓  exact                           FC-10-FSM5G-247-02-DD
+  ✓  exact                           FC-10-FSM5G-301-02-DD
+  ✓  exact                           FC-10-SMCLB-541-02-DD
+  ✓  exact                           FC-10-SMCLB-542-02-DD
+  ✓  exact                           FC-10-SMCLD-541-02-DD
+  ✓  exact                           FC-10-SMCLD-542-02-DD
+  ✓  exact                           FC1-10-FSM97-248-02-DD
+  ✓  exact                           FC1-10-FSM98-149-02-DD
+  ✓  exact                           FC1-10-FSM98-180-02-DD
+  ✓  exact                           FC1-10-FSM98-182-02-DD
+  ✓  exact                           FC1-10-FSM98-183-02-DD
+  ✓  exact                           FC1-10-FSM98-184-02-DD
+  ✓  exact                           FC1-10-FSM98-334-02-DD
+  ✓  exact                           FC1-10-FSM98-593-02-DD
+  ✓  exact                           FC1-10-SIMPC-1055-02-DD
+  ✓  exact                           FC1-10-SMGS1-1026-02-DD
+  ✓  exact                           FC1-10-SMGS1-149-02-DD
+  ✓  exact                           FC1-10-SMGS1-182-02-DD
+  ✓  exact                           FC1-10-SMGS1-334-02-DD
+  ✓  exact                           FC1-10-SMMGR-574-02-DD
+  ✓  exact                           FC2-10-FSM97-248-02-DD
+  ✓  exact                           FC2-10-FSM98-149-02-DD
+  ✓  exact                           FC2-10-FSM98-180-02-DD
+  ✓  exact                           FC2-10-FSM98-182-02-DD
+  ✓  exact                           FC2-10-FSM98-184-02-DD
+  ✓  exact                           FC2-10-FSM98-593-02-DD
+  ✓  exact                           FC2-10-FSM99-240-02-DD
+  ✓  exact                           FC2-10-SMCLB-543-02-DD
+  ✓  exact                           FC2-10-SMCLD-543-02-DD
+  ✓  exact                           FC2-10-SMGS1-1026-02-DD
+  ✓  exact                           FC2-10-SMGS1-149-02-DD
+  ✓  exact                           FC2-10-SMGS1-182-02-DD
+  ✓  exact                           FC2-10-SMGS1-334-02-DD
+  ✓  exact                           FC3-10-FSM97-248-02-DD
+  ✓  exact                           FC3-10-FSM98-149-02-DD
+  ✓  exact                           FC3-10-FSM98-180-02-DD
+  ✓  exact                           FC3-10-FSM98-182-02-DD
+  ✓  exact                           FC3-10-FSM98-184-02-DD
+  ✓  exact                           FC3-10-FSM98-593-02-DD
+  ✓  exact                           FC3-10-FSM99-240-02-DD
+  ✓  exact                           FC3-10-SMCLB-543-02-DD
+  ✓  exact                           FC3-10-SMCLD-543-02-DD
+  ✓  exact                           FC3-10-SMGS1-1026-02-DD
+  ✓  exact                           FC3-10-SMGS1-149-02-DD
+  ✓  exact                           FC3-10-SMGS1-182-02-DD
+  ✓  exact                           FC3-10-SMGS1-334-02-DD
+  ✓  exact                           FC4-10-FSM97-248-02-DD
+  ✓  exact                           FC4-10-FSM98-149-02-DD
+  ✓  exact                           FC4-10-FSM98-180-02-DD
+  ✓  exact                           FC4-10-FSM98-182-02-DD
+  ✓  exact                           FC4-10-FSM98-184-02-DD
+  ✓  exact                           FC4-10-FSM98-334-02-DD
+  ✓  exact                           FC4-10-FSM98-593-02-DD
+  ✓  exact                           FC4-10-FSM99-240-02-DD
+  ✓  exact                           FC4-10-SMCLB-543-02-DD
+  ✓  exact                           FC4-10-SMCLD-543-02-DD
+  ✓  exact                           FC4-10-SMGS1-1026-02-DD
+  ✓  exact                           FC4-10-SMGS1-149-02-DD
+  ✓  exact                           FC5-10-FSM97-248-02-DD
+  ✓  exact                           FC5-10-FSM98-149-02-DD
+  ✓  exact                           FC5-10-FSM98-180-02-DD
+  ✓  exact                           FC5-10-FSM98-182-02-DD
+  ✓  exact                           FC5-10-FSM98-184-02-DD
+  ✓  exact                           FC5-10-FSM98-593-02-DD
+  ✓  exact                           FC5-10-FSM99-240-02-DD
+  ✓  exact                           FC5-10-SMGS1-1026-02-DD
+  ✓  exact                           FC5-10-SMGS1-149-02-DD
+  ✓  exact                           FC6-10-FSM97-248-02-DD
+  ✓  exact                           FC6-10-FSM98-149-02-DD
+  ✓  exact                           FC6-10-FSM98-180-02-DD
+  ✓  exact                           FC6-10-FSM98-182-02-DD
+  ✓  exact                           FC6-10-FSM98-184-02-DD
+  ✓  exact                           FC6-10-FSM98-593-02-DD
+  ✓  exact                           FC6-10-FSM99-240-02-DD
+  ✓  exact                           FC6-10-SMGS1-1026-02-DD
+  ✓  exact                           FC6-10-SMGS1-149-02-DD
+  ✓  exact                           FC7-10-FSM97-248-02-DD
+  ✓  exact                           FC7-10-FSM98-149-02-DD
+  ✓  exact                           FC7-10-FSM98-180-02-DD
+  ✓  exact                           FC7-10-FSM98-182-02-DD
+  ✓  exact                           FC7-10-FSM98-184-02-DD
+  ✓  exact                           FC7-10-FSM98-593-02-DD
+  ✓  exact                           FC7-10-FSM99-240-02-DD
+  ✓  exact                           FC7-10-SMGS1-149-02-DD
+  ✓  exact                           FC8-10-FSM97-248-02-DD
+  ✓  exact                           FC8-10-FSM98-149-02-DD
+  ✓  exact                           FC8-10-FSM98-180-02-DD
+  ✓  exact                           FC8-10-FSM98-182-02-DD
+  ✓  exact                           FC8-10-FSM98-184-02-DD
+  ✓  exact                           FC8-10-FSM98-593-02-DD
+  ✓  exact                           FC8-10-FSM99-240-02-DD
+  ✓  exact                           FC8-10-SMGS1-149-02-DD
+  ✓  exact                           FC9-10-FSM97-248-02-DD
+  ✓  exact                           FC9-10-FSM98-149-02-DD
+  ✓  exact                           FC9-10-FSM98-334-02-DD
+  ✓  exact                           FC9-10-FSM98-593-02-DD
+  ✓  exact                           FC9-10-FSM99-240-02-DD
+  ✓  exact                           FC9-10-SMGS1-149-02-DD
+  ✓  exact                           FCA-10-FSM97-248-02-DD
+  ✓  exact                           FCA-10-FSM98-149-02-DD
+  ✓  exact                           FCA-10-FSM98-593-02-DD
+  ✓  exact                           FCA-10-FSM99-240-02-DD
+  ✓  exact                           FCA-10-SMGS1-149-02-DD
+  ✓  exact                           FCB-10-FSM97-248-02-DD
+  ✓  exact                           FCB-10-FSM98-149-02-DD
+  ✓  exact                           FCB-10-FSM98-593-02-DD
+  ✓  exact                           FCB-10-FSM99-240-02-DD
+  ✓  exact                           FCB-10-SMGS1-149-02-DD
+  ✓  exact                           FCC-10-FSM97-248-02-DD
+  ✓  exact                           FCC-10-FSM98-149-02-DD
+  ✓  exact                           FCC-10-FSM98-593-02-DD
+  ✓  exact                           FCC-10-FSM99-240-02-DD
+  ✓  exact                           FCC-10-SMGS1-149-02-DD
+  ✓  exact                           FCD-10-FSM97-248-02-DD
+  ✓  exact                           FCD-10-FSM98-149-02-DD
+  ✓  exact                           FCD-10-FSM98-593-02-DD
+  ✓  exact                           FCD-10-FSM99-240-02-DD
+  ✓  exact                           FCD-10-SMGS1-149-02-DD
+  ✓  exact                           FCE-10-FSM97-248-02-DD
+  ✓  exact                           FCE-10-FSM98-149-02-DD
+  ✓  exact                           FCE-10-FSM98-593-02-DD
+  ✓  exact                           FCE-10-FSM99-240-02-DD
+  ✓  exact                           FCE-10-SMGS1-149-02-DD
+  ✓  exact                           FCF-10-FSM97-248-02-DD
+  ✓  exact                           FCF-10-FSM98-149-02-DD
+  ✓  exact                           FCF-10-FSM98-593-02-DD
+  ✓  exact                           FCF-10-FSM99-240-02-DD
+  ✓  exact                           FCF-10-SMGS1-149-02-DD
+  ✓  exact                           FCG-10-FSM97-248-02-DD
+  ✓  exact                           FCG-10-FSM98-149-02-DD
+  ✓  exact                           FCG-10-FSM98-593-02-DD
+  ✓  exact                           FCG-10-FSM99-240-02-DD
+  ✓  exact                           FCG-10-SMGS1-149-02-DD
+  ✓  exact                           FCH-10-SMGS1-149-02-DD
+  ✓  exact                           FCI-10-SMGS1-149-02-DD
+  ✓  exact                           FCJ-10-SMGS1-149-02-DD
+  ✓  exact                           FCK-10-FSM97-248-02-DD
+  ✓  exact                           FCK-10-FSM98-149-02-DD
+  ✓  exact                           FCK-10-FSM98-593-02-DD
+  ✓  exact                           FCK-10-FSM99-240-02-DD
+  ✓  exact                           FCK-10-SMGS1-149-02-DD
+  ✓  exact                           FCL-10-SMGS1-149-02-DD
+  ✓  exact                           FCP-10-FSM97-248-02-DD
+  ✓  exact                           FCP-10-FSM98-149-02-DD
+  ✓  exact                           FCP-10-FSM98-593-02-DD
+  ✓  exact                           FCP-10-FSM99-240-02-DD
+  ✓  exact                           FCU-10-FSM97-248-02-DD
+  ✓  exact                           FCU-10-FSM98-149-02-DD
+  ✓  exact                           FCU-10-FSM98-593-02-DD
+  ✓  exact                           FCU-10-FSM99-240-02-DD
+  ✓  exact                           FCY-10-FSM97-248-02-DD
+  ✓  exact                           FCY-10-FSM98-149-02-DD
+  ✓  exact                           FCY-10-FSM98-593-02-DD
+  ✓  exact                           FCY-10-FSM99-240-02-DD
+  ✓  exact                           FSM-2200G
+  ✓  exact                           FSM-3600G
+  ✓  exact                           FSM-500G
+  ✓  exact                           FSM-AGT-ADV-100-UG
+  ✓  exact                           FSM-AGT-ADV-1000-UG
+  ✓  exact                           FSM-AGT-ADV-200-UG
+  ✓  exact                           FSM-AGT-ADV-2000-UG
+  ✓  exact                           FSM-AGT-ADV-25-UG
+  ✓  exact                           FSM-AGT-ADV-300-UG
+  ✓  exact                           FSM-AGT-ADV-3000-UG
+  ✓  exact                           FSM-AGT-ADV-400-UG
+  ✓  exact                           FSM-AGT-ADV-4000-UG
+  ✓  exact                           FSM-AGT-ADV-50-UG
+  ✓  exact                           FSM-AGT-ADV-500-UG
+  ✓  exact                           FSM-AGT-ADV-5000-UG
+  ✓  exact                           FSM-AGT-ADV-750-UG
+  ✓  exact                           FSM-AIO-100-UG
+  ✓  exact                           FSM-AIO-1950-UG
+  ✓  exact                           FSM-AIO-2200-BASE
+  ✓  exact                           FSM-AIO-25-UG
+  ✓  exact                           FSM-AIO-250-UG
+  ✓  exact                           FSM-AIO-3600-BASE
+  ✓  exact                           FSM-AIO-3950-UG
+  ✓  exact                           FSM-AIO-450-UG
+  ✓  exact                           FSM-AIO-4950-UG
+  ✓  exact                           FSM-AIO-50-UG
+  ✓  exact                           FSM-AIO-950-UG
+  ✓  exact                           FSM-AIO-BASE
+  ✓  exact                           FSM-EPD-100-UG
+  ✓  exact                           FSM-EPD-1950-UG
+  ✓  exact                           FSM-EPD-25-UG
+  ✓  exact                           FSM-EPD-250-UG
+  ✓  exact                           FSM-EPD-3950-UG
+  ✓  exact                           FSM-EPD-450-UG
+  ✓  exact                           FSM-EPD-4950-UG
+  ✓  exact                           FSM-EPD-50-UG
+  ✓  exact                           FSM-EPD-950-UG
+  ✓  exact                           FSM-EPS-100-UG
+  ✓  exact                           FSM-UEBA-10000-UG
+  ✓  exact                           FSM-UEBA-25-UG
+  ✓  exact                           FSM-UEBA-500-UG
+
+  Open questions:
+  - 2000G and 3500G base licenses (FSM-AIO-2000-BASE, FSM-AIO-3500-BASE) are in guide R29 but not on the 2026Q4 price list. Left off; the list has only 12-month support renewals for those models.
+  - MSSP pay-as-you-go has no part numbers in the guide ("See MSSP agreement"), so it is a note, not an option.
+
+  Notes:
+  - Guide R29 prints the minimums of FC5 and FC6 endpoint subscriptions as 100 and 200. The price list says 1,000 and 2,000, which the page uses.
+  - Points bands above 5,000 for support and IOC come from the price list; the guide's tables stop at 5,000.
+  - FSM-EPS-100-UG adds 1 event per second per unit, despite its name (guide page 4 and its worked example).
+-->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FortiSIEM BOM Generator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FortiSIEM BOM builder — FabricBOM</title>
+<meta name="description" content="Build a FortiSIEM bill of materials: a deployment, size and add-ons, then add the part numbers to your FabricBOM BOM.">
+<meta name="robots" content="noindex">
+<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
+<meta name="build-id" content="fortisiem-bomgen-20261227-180000">
 <style>
-:root{
-  --forti-red:#EE3124;--forti-border:#DDE1E9;--forti-bg:#F2F4F7;--forti-white:#FFFFFF;
-  --forti-text:#2A2F3A;--forti-text-secondary:#6B7589;--forti-text-muted:#9BA5BA;
-  --forti-section-header:#F7F9FC;--forti-input-border:#C8CDD9;--forti-table-head:#EEF1F6;
-  --forti-table-stripe:#F7F9FC;--forti-info-bg:#EEF3FF;--forti-info-border:#B8CBF5;
-  --forti-info-text:#3557A5;--forti-warn-bg:#FFF8EE;--forti-warn-border:#F5D9A0;--forti-warn-text:#8A5800;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.5;background:var(--forti-bg);color:var(--forti-text);padding:20px}
-h2{font-size:18px;font-weight:700}h3{font-size:13px;font-weight:600}
-.page-header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
-.icon-box{width:44px;height:44px;background:var(--forti-red);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.icon-box svg{fill:#fff}
-.page-header h1{font-size:20px;font-weight:700;color:var(--forti-text)}
-.page-header p{font-size:11px;color:var(--forti-text-muted);margin-top:2px}
-.card{background:var(--forti-white);border:1px solid var(--forti-border);border-radius:4px;margin-bottom:14px;overflow:hidden}
-.card-header{background:var(--forti-section-header);border-bottom:1px solid var(--forti-border);padding:9px 18px;display:flex;align-items:center;justify-content:space-between}
-.card-body{padding:16px 18px}
-label{display:block;font-size:12px;font-weight:600;color:var(--forti-text-secondary);margin-bottom:4px}
-.req-star{color:var(--forti-red)}
-select,input[type=number]{background:#fff;border:1px solid var(--forti-input-border);border-radius:3px;padding:6px 9px;font-size:13px;width:100%;color:var(--forti-text)}
-select:focus,input[type=number]:focus{outline:none;border-color:var(--forti-red);box-shadow:0 0 0 2px rgba(238,49,36,.1)}
-select.invalid,input.invalid{border-color:var(--forti-red)}
-.err{color:var(--forti-red);font-size:11px;margin-top:3px;display:none}
-.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
-.field{margin-bottom:12px}
-.callout{border-radius:3px;padding:9px 12px;font-size:12px;line-height:1.6;display:flex;gap:8px;margin-bottom:10px}
-.info{background:var(--forti-info-bg);border:1px solid var(--forti-info-border);color:var(--forti-info-text)}
-.warn{background:var(--forti-warn-bg);border:1px solid var(--forti-warn-border);color:var(--forti-warn-text)}
-.band-ind{display:none;background:var(--forti-info-bg);border:1px solid var(--forti-info-border);border-radius:3px;padding:4px 10px;font-size:12px;color:var(--forti-info-text);margin-top:4px}
-/* licensing model tabs */
-.tab-bar{display:flex;gap:0;border-bottom:2px solid var(--forti-border);margin-bottom:16px}
-.tab{padding:8px 16px;font-size:12px;font-weight:600;color:var(--forti-text-secondary);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-2px;white-space:nowrap}
-.tab:hover{color:var(--forti-text)}
-.tab.active{color:var(--forti-red);border-bottom-color:var(--forti-red)}
-.tab-panel{display:none}.tab-panel.active{display:block}
-/* add-on checkboxes */
-.addon-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--forti-border)}
-.addon-row:last-child{border-bottom:none}
-.addon-row input[type=checkbox]{margin-top:2px;flex-shrink:0;accent-color:var(--forti-red)}
-.addon-label{font-size:12px;font-weight:600;color:var(--forti-text)}
-.addon-sub{font-size:11px;color:var(--forti-text-muted);margin-top:1px}
-.addon-qty-wrap{margin-top:6px;display:flex;align-items:center;gap:8px}
-.addon-qty-wrap input{width:80px}
-.disabled-addon{opacity:.4;pointer-events:none}
-/* hw model cards */
-.model-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:8px;margin-bottom:12px}
-.model-card{border:1px solid var(--forti-border);border-radius:4px;padding:10px 12px;cursor:pointer;background:#fff;transition:border-color .15s,background .15s}
-.model-card:hover{border-color:#b0b8cc;background:#fcfcfe}
-.model-card.selected{border:2px solid var(--forti-red);background:#FEF8F8}
-.model-card .mc-name{font-weight:700;font-size:13px}
-.model-card .mc-sub{font-size:11px;color:var(--forti-text-secondary);margin-top:2px}
-/* buttons */
-.btn-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px}
-button{padding:8px 18px;border:none;border-radius:3px;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
-.btn-primary{background:var(--forti-red);color:#fff}
-.btn-primary:hover{background:#c7271c}
-.btn-success{background:#2E7D32;color:#fff}
-.btn-success:hover{background:#1b5e20}
-.btn-default{background:#fff;color:var(--forti-text);border:1px solid var(--forti-input-border)}
-.btn-default:hover{background:var(--forti-bg)}
-#smsg{font-size:12px;color:#2E7D32;font-weight:600}
-/* BOM table */
-#bom-section{display:none;margin-top:16px}
-table{width:100%;border-collapse:collapse;font-size:12px}
-thead th{background:var(--forti-table-head);border:1px solid var(--forti-border);padding:7px 11px;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--forti-text-secondary);text-align:left}
-tbody td{border:1px solid var(--forti-border);padding:7px 11px;vertical-align:top}
-tbody tr:nth-child(even) td{background:var(--forti-table-stripe)}
-.section-row td{background:#EAECF3!important;font-weight:700;font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--forti-text-secondary);padding:5px 11px;border-top:2px solid #C5CAD9}
-.badge{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:2px;padding:1px 4px;display:inline-block}
-.badge-req{background:#FEF0EE;color:#C0392B;border:1px solid #F5C6C2}
-.badge-opt{background:#EEF3FF;color:#3557A5;border:1px solid #B8CBF5}
-.badge-mand{background:#FFF8EE;color:#8A5800;border:1px solid #F5D9A0}
-.badge-inc{background:#EEF3FF;color:#3557A5;border:1px solid #B8CBF5}
-.sku{font-family:'Courier New',monospace;font-size:11px;color:#1A4E82}
-.nc{color:var(--forti-text-muted);font-size:11px}
-.tbl-act{display:flex;gap:8px;margin-bottom:10px}
-/* overview table */
-.ov-table{width:100%;border-collapse:collapse;font-size:11px;margin-top:4px}
-.ov-table th{background:var(--forti-table-head);border:1px solid var(--forti-border);padding:5px 8px;text-align:center;font-size:10px;text-transform:uppercase;letter-spacing:.04em;color:var(--forti-text-secondary)}
-.ov-table td{border:1px solid var(--forti-border);padding:5px 8px;text-align:center;vertical-align:middle}
-.ov-table td.left{text-align:left;font-weight:600}
-.ov-table tr:nth-child(even) td{background:var(--forti-table-stripe)}
-.check{color:#2E7D32;font-weight:700}
-.addon-check{color:#E67E22;font-size:10px}
-.dash{color:#ccc}
-@media(max-width:600px){.grid-2,.grid-3{grid-template-columns:1fr}}
+  /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
+     Paste verbatim. Product-specific CSS goes in the block marked
+     "Product-specific" below it, and must use these tokens. */
+  :root{
+    --text:#2A2F3A; --label:#4A5168; --muted:#6B7589; --faint:#8C94A6; --icon:#AEB5C3;
+    --line:#E6E9EF; --line2:#EEF0F4; --input:#C8CDD9; --bg:#F2F4F7;
+    --red:#EE3124; --red-h:#D42A1E; --red-bg:#FDECEA; --link:#C0392B; --link-h:#962D22;
+    --blue:#1A4E82; --green:#1E7A45; --err:#B3261E;
+    --warn-bg:#FFF4E0; --warn-b:#F0D9A8; --warn-t:#8A5300; --warn-ink:#5C3A00;
+    --info-bg:#EEF3FB; --info-b:#CFDCEF; --info-ink:#1E3A5F;
+    --ring:0 0 0 3px rgba(238,49,36,.14);
+    --pad:32px; --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;}
+  [hidden]{display:none!important;}
+  button,input,select,textarea{font:inherit;color:inherit;}
+  fieldset{border:none;min-width:0;}
+  :focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  i[data-ic]{display:inline-block;width:14px;height:14px;flex-shrink:0;}   /* holds the space until drawIcons() runs */
+
+  /* Page frame */
+  .pg{width:100%;max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:28px var(--pad) 32px;display:flex;flex-direction:column;gap:20px;flex:1 0 auto;}
+  .tab-panel{display:flex;flex-direction:column;gap:20px;min-width:0;}
+
+  /* Header (the app's breadcrumb sits above it) */
+  .pg-head{display:flex;flex-direction:column;gap:6px;}
+  .pg-title{display:flex;align-items:center;gap:12px;min-width:0;}
+  /* product icon: the library's white file on Fortinet red, the same file the app's sidebar shows */
+  .pg-ic{width:40px;height:40px;border-radius:10px;flex-shrink:0;background:var(--red) var(--ic,none) center/62% no-repeat;}
+  .pg-head h1{font-size:26px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;}
+  .pg-sub{font-size:14px;color:var(--label);max-width:720px;}
+  .pg-src{display:flex;align-items:flex-start;gap:6px;font-size:13px;color:var(--muted);}
+  .pg-src svg{flex-shrink:0;margin-top:2px;color:var(--faint);}
+
+  /* Buttons and links */
+  .tb-btn{height:40px;padding:0 14px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;font-weight:600;color:var(--text);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s;}
+  .tb-btn:hover{background:#F7F8FA;border-color:var(--icon);}
+  .tb-btn:disabled{opacity:.45;cursor:default;}
+  .tb-btn svg{flex-shrink:0;}
+  .tb-primary{background:var(--red);border-color:var(--red);color:#fff;}
+  .tb-primary:hover{background:var(--red-h);border-color:var(--red-h);}
+  .tb-btn.is-done{background:var(--green);border-color:var(--green);color:#fff;}
+  .tb-sm{height:34px;padding:0 12px;font-size:13px;border-radius:6px;}
+  .lnk{background:none;border:none;padding:6px 2px;font-weight:600;color:var(--link);cursor:pointer;border-radius:4px;}
+  .lnk:hover{color:var(--link-h);text-decoration:underline;}
+
+  /* Tabs */
+  /* the bottom rule is an inset shadow so the row can scroll sideways on narrow phones without clipping the red underline */
+  .tabs{display:flex;align-items:flex-end;gap:4px;box-shadow:inset 0 -1px 0 var(--line);overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{flex-shrink:0;height:44px;padding:0 14px;border:none;border-bottom:2px solid transparent;background:none;font-size:15px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;}
+  .tab:hover{color:var(--text);}
+  .tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--red);}
+  .tab:focus-visible{outline-offset:-2px;}
+  .tab-n{min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#E6E9EF;color:var(--label);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;}
+  .tabs-end{flex-shrink:0;margin:0 4px 0 auto;align-self:center;white-space:nowrap;}
+
+  /* Cards */
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;min-width:0;}
+  .card-h{display:flex;align-items:center;gap:10px;min-width:0;}
+  .card-h h2{flex:1;min-width:0;font-size:17px;line-height:1.3;font-weight:700;overflow-wrap:anywhere;}
+  .card-m{font-size:13px;color:var(--muted);font-weight:400;}
+  .sn{width:26px;height:26px;border-radius:50%;background:var(--red-bg);color:var(--link);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .card > p:not([class]),.prose{font-size:14px;line-height:1.5;color:var(--label);}
+  .card > p:not([class]) strong{color:var(--text);}
+  .card-h + .hint{margin-top:-6px;}
+  .acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;}
+  .stack{display:flex;flex-direction:column;gap:inherit;}
+
+  /* Fields */
+  .fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px 20px;}
+  .fld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .fld > label,.fld > legend,.fld-l{padding:0;font-size:13px;font-weight:600;color:var(--label);}
+  .fld > legend{margin-bottom:6px;}
+  .req{color:var(--red);}
+  .hint{font-size:13px;color:var(--muted);line-height:1.4;}
+  .in{width:100%;min-width:0;height:40px;padding:0 12px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;color:var(--text);}
+  .in:hover{border-color:var(--icon);}
+  .in:focus{outline:none;border-color:var(--red);box-shadow:var(--ring);}
+  .in[aria-invalid="true"],.step:has(input[aria-invalid="true"]){border-color:var(--err);background:#FFF8F7;}
+  .sel{position:relative;display:flex;min-width:0;}
+  .sel select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;text-overflow:ellipsis;}
+  .sel > svg{position:absolute;right:11px;top:50%;margin-top:-7px;width:14px;height:14px;pointer-events:none;color:var(--label);}
+  .field-err{display:flex;align-items:flex-start;gap:6px;font-size:13px;font-weight:600;color:var(--err);line-height:1.4;}
+  .field-err svg{flex-shrink:0;margin-top:2px;}
+
+  /* Quantity stepper */
+  .step{display:inline-flex;width:148px;max-width:100%;height:40px;border:1px solid var(--input);border-radius:8px;background:#fff;overflow:hidden;}
+  .step button{width:40px;flex-shrink:0;border:none;background:#F4F6F9;font-size:20px;line-height:1;color:var(--label);cursor:pointer;}
+  .step button:hover{background:#E9ECF1;color:var(--text);}
+  .step button:disabled{background:#F8F9FB;color:var(--icon);cursor:default;}
+  .step button:focus-visible{outline-offset:-2px;}
+  .step input{flex:1;min-width:0;width:100%;border:none;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;background:transparent;-moz-appearance:textfield;}
+  .step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+  .step input:focus{outline:none;}
+  .step:focus-within{border-color:var(--red);box-shadow:var(--ring);}
+  .step.sm{width:112px;height:34px;border-radius:6px;}
+  .step.sm button{width:32px;font-size:17px;}
+  .step.sm input{font-size:14px;}
+
+  /* Choice cards (radio group) */
+  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;}
+  .opt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:12px 42px 12px 14px;border:1px solid var(--input);border-radius:10px;background:#fff;text-align:left;cursor:pointer;transition:border-color .12s,background .12s,box-shadow .12s;}
+  .opt:hover{border-color:var(--icon);background:#FAFBFC;}
+  .opt::after{content:'';position:absolute;top:13px;right:14px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--icon);background:#fff;box-sizing:border-box;}
+  .opt[aria-checked="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);background:#FFF8F7;}
+  .opt[aria-checked="true"]::after{border:5.5px solid var(--red);}
+  .opt[aria-disabled="true"]{opacity:.45;cursor:default;}
+  .opt-t{font-size:15px;font-weight:700;color:var(--text);}
+  .opt-s{font-size:13px;color:var(--muted);line-height:1.35;}
+  /* form-factor art from the Fortinet icon library (color version), only on form-factor choices */
+  .opt:has(.opt-ic){display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:2px;align-content:center;}
+  .opt:has(.opt-ic) > :not(.opt-ic){grid-column:2;}
+  .opt-ic{grid-row:1 / span 2;align-self:center;width:40px;height:40px;}
+
+  /* Checkbox rows */
+  .chk{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:10px 0;cursor:pointer;}
+  .chk input,.addon input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;flex-shrink:0;accent-color:var(--red);cursor:pointer;}
+  .chk-t{font-size:15px;font-weight:600;}
+  .chk-s{display:block;font-size:13px;font-weight:400;color:var(--muted);}
+
+  /* Callouts */
+  .callout{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border:1px solid;border-radius:10px;font-size:14px;line-height:1.45;}
+  .callout > svg{flex-shrink:0;width:16px;height:16px;margin-top:2px;}
+  .callout > div{flex:1;min-width:0;overflow-wrap:anywhere;}
+  .callout.info{background:var(--info-bg);border-color:var(--info-b);color:var(--info-ink);}
+  .callout.info > svg{color:var(--blue);}
+  .callout.warn{background:var(--warn-bg);border-color:var(--warn-b);color:var(--warn-ink);}
+  .callout.warn > svg{color:var(--warn-t);}
+
+  /* Comparison table */
+  .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  /* wide tables: a soft shadow on the right edge while there is more to scroll */
+  .cmp-wrap.wide{background:linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) 100% 0 / 40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(30,36,48,.16),transparent) 100% 0 / 14px 100% no-repeat scroll;}
+  .cmp-hint{display:none;}
+  .cmp-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 130px + 140px);}
+  .cmp-table th,.cmp-table td{padding:10px 12px;text-align:left;vertical-align:top;border-top:1px solid var(--line2);}
+  .cmp-table thead th{border-top:none;padding-top:0;font-size:13px;font-weight:600;color:var(--muted);}
+  .cmp-table th:first-child{padding-left:0;}
+  .cmp-table tbody th{width:30%;font-weight:600;color:var(--text);}
+  .cmp-table td{color:var(--label);}
+  .cmp-yes{color:var(--green);font-weight:600;}
+  .cmp-no{color:var(--faint);}
+  .cmp-wrap.wide th:first-child{position:sticky;left:0;z-index:1;background:#fff;}
+
+  /* Add-ons */
+  .addons{display:flex;flex-direction:column;}
+  .addon-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:6px;padding:16px 0;border-top:1px solid var(--line2);}
+  .addon-item:first-child{border-top:none;padding-top:0;}
+  .addon-item:last-child{padding-bottom:0;}
+  .addon-item > *{grid-column:1;}
+  .addon{display:flex;align-items:flex-start;gap:10px;cursor:pointer;}
+  .addon-label{font-size:15px;font-weight:600;color:var(--text);}
+  .addon-ctl{grid-column:2;grid-row:1 / span 4;align-self:start;}
+  .addon-ctl .sel{width:220px;max-width:100%;}
+  .addon-item:has(.addon input[type=checkbox]) > :is(.addon-desc,.addon-constraint,.addon-sku){margin-left:30px;}
+  .addon-desc{font-size:14px;line-height:1.45;color:var(--label);}
+  .addon-constraint{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.4;color:var(--warn-t);}
+  .addon-constraint svg{flex-shrink:0;margin-top:2px;}
+  .addon-sku{font-size:13px;color:var(--muted);}
+  .addon-item[aria-disabled="true"]{opacity:.45;}
+
+  /* Part numbers (click to open the app's part number card) */
+  .sk{font-family:'Courier New',monospace;font-size:14px;font-weight:700;line-height:20px;color:var(--blue);overflow-wrap:anywhere;}
+  button.sk{max-width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .12s;}
+  button.sk:hover{text-decoration-color:currentColor;}
+  .sk .dd{color:var(--faint);}
+  .addon-sku .sk{font-size:13px;}
+
+  /* Line items: what gets added, example BOMs */
+  .lines{list-style:none;display:flex;flex-direction:column;container:lines / inline-size;}
+  .ln-h,.ln{display:grid;grid-template-columns:minmax(0,1fr) 64px 116px;}
+  .lines.edit .ln-h,.lines.edit .ln{grid-template-columns:minmax(0,1fr) 128px 116px;}
+  .ln-h{padding-bottom:6px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);}
+  .ln-h > :nth-child(2){text-align:center;}
+  .ln{align-items:start;padding:12px 0;border-top:1px solid var(--line2);}
+  .ln-h + .ln,.ln-h + .ln-sec{border-top:none;}
+  .ln-main{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:16px;}
+  .ln-desc{font-size:14px;line-height:1.4;color:var(--label);overflow-wrap:anywhere;}
+  .ln-note{font-size:13px;line-height:1.4;color:var(--muted);}
+  .ln-qty{display:flex;justify-content:center;line-height:20px;font-weight:600;font-variant-numeric:tabular-nums;}
+  .ln-m{display:none;}
+  .ln-sec{padding:14px 0 2px;font-size:13px;font-weight:700;color:var(--label);border-top:1px solid var(--line2);}
+  .ln-call{padding:10px 0;border-top:1px solid var(--line2);}
+  .ln-empty{padding:18px 16px;border:1px dashed var(--input);border-radius:8px;text-align:center;color:var(--muted);}
+  .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;white-space:nowrap;}
+  .k-req{background:#fff;box-shadow:inset 0 0 0 1px #DDE1E9;color:var(--label);}
+  .k-opt,.k-inc{background:#EAF1FB;color:var(--blue);}
+  .k-mand{background:#FCEDEC;color:#A3271D;}
+  .k-excl{background:#F0F1F4;color:var(--muted);}
+  /* build report results (?qa=1 only) */
+  .k-ok{background:#E8F3EC;color:var(--green);}
+  .k-warn{background:var(--warn-bg);color:var(--warn-t);}
+  .k-bad{background:#FCEDEC;color:#A3271D;}
+  .lines > li:first-child{border-top:none;}
+  .lines.flat .ln{grid-template-columns:minmax(0,1fr);}
+  .lines.flat .ln-main{padding-right:0;}
+  .lines.flat .ln-m{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+  @container lines (max-width:560px){
+    .ln-h{display:none;}
+    .ln,.lines.edit .ln{grid-template-columns:minmax(0,1fr);}
+    .ln-main{padding-right:0;}
+    .ln > .ln-qty,.ln > .ln-type{display:none;}
+    .ln-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:4px;font-size:13px;color:var(--muted);}
+    .ln-m .k-req{display:none;}
+    .ln-m:empty{display:none;}
+    .lines.edit .ln > .ln-qty{display:flex;justify-content:flex-start;margin-top:8px;}
+    .ln-sec{padding-top:16px;}
+  }
+
+  /* Ordering notes */
+  .og-faq{background:#fff;border:1px solid var(--line);border-radius:10px;}
+  .og-faq summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;font-size:15px;font-weight:600;cursor:pointer;border-radius:10px;}
+  .og-faq summary::-webkit-details-marker{display:none;}
+  .og-faq summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--label);border-bottom:2px solid var(--label);transform:translateY(-2px) rotate(45deg);transition:transform .15s;}
+  .og-faq[open] summary::after{transform:translateY(2px) rotate(-135deg);}
+  .og-faq summary:focus-visible{outline-offset:-2px;}
+  .og-faq dl{display:flex;flex-direction:column;gap:12px;padding:14px 20px 18px;border-top:1px solid var(--line2);}
+  .og-faq dt{font-weight:600;}
+  .og-faq dd{margin-top:2px;color:var(--label);line-height:1.5;}
+
+  /* Build stamp */
+  .build-stamp{font-size:12px;line-height:1.5;color:var(--faint);overflow-wrap:anywhere;}
+  .build-stamp code{font-family:'Courier New',monospace;}
+
+  /* Add to BOM bar */
+  #foot{position:sticky;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E9;box-shadow:0 -4px 16px rgba(30,36,48,.06);}
+  .f-in{max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:12px var(--pad);display:flex;align-items:center;gap:12px 24px;min-height:64px;}
+  .f-sum{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;}
+  .f-t{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s.warn{color:var(--warn-t);font-weight:600;}
+  #add-btn{min-width:150px;}
+
+  /* Phones */
+  @media (max-width:600px){
+    :root{--pad:16px;}
+    .pg{padding-top:16px;padding-bottom:24px;gap:16px;}
+    .tab-panel{gap:16px;}
+    .pg-head h1{font-size:22px;line-height:1.25;}
+    .pg-ic{width:32px;height:32px;border-radius:8px;}
+    .card{padding:16px;gap:12px;}
+    .card-h h2{font-size:16px;}
+    .tab{padding:0 10px;}
+    .in,.step,.tb-btn{height:44px;}
+    .in,.step input{font-size:16px;}
+    .step button{width:44px;}
+    .step.sm{width:148px;height:44px;border-radius:8px;}
+    .step.sm button{width:44px;}
+    .step.sm input{font-size:16px;}
+    .cmp-wrap.wide + .cmp-hint{display:block;}
+    .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 120px + 112px);}
+    .cmp-wrap.wide th:first-child{width:112px;}
+    .addon-item{grid-template-columns:minmax(0,1fr);}
+    .addon-ctl{grid-column:1;grid-row:auto;margin-top:4px;}
+    .addon-ctl .sel{width:100%;}
+    .addon-item:has(.addon input[type=checkbox]) > .addon-ctl{margin-left:30px;}
+    .og-faq summary{padding:0 16px;}
+    .og-faq dl{padding:12px 16px 16px;}
+    .f-in{padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:12px;}
+    #add-btn{height:48px;min-width:0;padding:0 18px;font-size:15px;}
+  }
+  /* Smallest phones (320–360px): keep "Nothing to add yet" and the first problem whole.
+     The bar's button drops its glyph and keeps its width; the second line may wrap to two. */
+  @media (max-width:360px){
+    .f-in{gap:10px;}
+    #add-btn{flex-shrink:0;padding:0 14px;}
+    #add-btn svg{display:none;}
+    .f-s{white-space:normal;text-wrap:balance;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important;} }
+  @media print{ #foot,.tabs{display:none!important;} body{background:#fff;} }
+  /* ── end of kit ── */
+/* ── Product-specific ── */
+.fields:not(:has(> :not([hidden]))){display:none;}
 </style>
 </head>
 <body>
-
-<!-- PAGE HEADER -->
-<div class="page-header">
-  <div class="icon-box">
-    <svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
-  </div>
-  <div>
-    <h1>FortiSIEM</h1>
-    <p>BOM Generator · FSM-OG-R27-20260115 · Security Information &amp; Event Management</p>
-  </div>
+<script type="application/json" id="fabricbom-page-meta">
+{
+  "schemaVersion": "2.0.2",
+  "spec": "fabricbom-bomgen-spec-v2.0.2",
+  "product": "FortiSIEM",
+  "buildId": "fortisiem-bomgen-20261227-180000",
+  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "orderingGuide": "FSM-OG-R29-20260721",
+  "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
+  "tabs": [
+    {
+      "id": "builder",
+      "label": "Builder",
+      "default": true
+    },
+    {
+      "id": "examples",
+      "label": "Examples",
+      "default": false
+    },
+    {
+      "id": "buildreport",
+      "label": "Build report",
+      "default": false,
+      "qaOnly": true
+    }
+  ],
+  "actions": {
+    "addToProject": {
+      "selector": "[data-fb-role=add-to-project]",
+      "jsFn": "addToProjectBOM"
+    },
+    "resetForm": {
+      "selector": "[data-fb-role=reset-form]",
+      "jsFn": "resetForm"
+    },
+    "copyTsv": {
+      "selector": "[data-fb-role=copy-tsv]",
+      "jsFn": "copyTSV"
+    },
+    "addExample": {
+      "selector": "[data-fb-role=add-example]",
+      "jsFn": "addExampleToProjectBOM"
+    }
+  },
+  "form": {
+    "f-dep": {
+      "label": "Where it runs",
+      "kind": "radio-cards",
+      "values": [
+        "hw",
+        "vm",
+        "cloud"
+      ],
+      "required": true
+    },
+    "f-lic": {
+      "label": "License",
+      "kind": "radio-cards",
+      "values": [
+        "cap",
+        "sub",
+        "gb"
+      ],
+      "required": true,
+      "when": "v.dep==='vm'"
+    },
+    "f-model": {
+      "label": "Model",
+      "kind": "select",
+      "required": true,
+      "values": [
+        "2200",
+        "3600"
+      ],
+      "when": "v.dep==='hw'"
+    },
+    "f-devices": {
+      "label": "Devices",
+      "kind": "number",
+      "min": 50,
+      "max": 200000,
+      "when": "(v.dep==='hw' || v.lic==='cap' || v.lic==='sub')"
+    },
+    "f-endpoints": {
+      "label": "Endpoints",
+      "kind": "number",
+      "min": 0,
+      "max": 100000,
+      "when": "(v.dep==='hw' || v.lic==='cap' || v.lic==='sub')"
+    },
+    "f-eps": {
+      "label": "Extra events per second",
+      "kind": "number",
+      "min": 0,
+      "max": 200000,
+      "when": "(v.dep==='hw' || v.lic==='cap' || v.lic==='sub')"
+    },
+    "f-gb": {
+      "label": "Logs per day (GB)",
+      "kind": "number",
+      "min": 40,
+      "max": 100000,
+      "when": "v.lic==='gb'"
+    },
+    "f-agents": {
+      "label": "Log and file agents",
+      "kind": "number",
+      "min": 0,
+      "max": 50000,
+      "when": "(v.dep==='hw' || v.lic==='cap' || v.lic==='sub') || v.lic==='gb'"
+    },
+    "f-ueba": {
+      "label": "User behavior agents (UEBA)",
+      "kind": "number",
+      "min": 0,
+      "max": 50000,
+      "when": "(v.dep==='hw' || v.lic==='cap' || v.lic==='sub') || v.lic==='gb'"
+    },
+    "f-region": {
+      "label": "Region",
+      "kind": "select",
+      "required": true,
+      "values": [
+        "SMCLD",
+        "SMCLB"
+      ],
+      "when": "v.dep==='cloud'"
+    },
+    "f-ceps": {
+      "label": "Events per second",
+      "kind": "number",
+      "min": 1000,
+      "max": 60000,
+      "when": "v.dep==='cloud'"
+    },
+    "f-store": {
+      "label": "Online storage (500 GB)",
+      "kind": "number",
+      "min": 1,
+      "max": 120,
+      "when": "v.dep==='cloud'"
+    },
+    "addon-ha": {
+      "label": "High availability",
+      "kind": "checkbox"
+    },
+    "addon-ioc": {
+      "label": "Threat indicators (IOC)",
+      "kind": "checkbox"
+    },
+    "f-sas": {
+      "label": "Security Automation Service",
+      "kind": "number",
+      "min": 0,
+      "max": 10
+    },
+    "f-mgr": {
+      "label": "FortiSIEM Manager",
+      "kind": "number",
+      "min": 0,
+      "max": 50
+    },
+    "f-col": {
+      "label": "FortiSIEM 500G collector",
+      "kind": "number",
+      "min": 0,
+      "max": 99
+    },
+    "f-arch": {
+      "label": "Archive storage",
+      "kind": "number",
+      "min": 0,
+      "max": 999
+    },
+    "f-rma": {
+      "label": "Priority RMA",
+      "kind": "select",
+      "required": false
+    }
+  },
+  "postMessage": {
+    "addType": "FABRICBOM_ADD",
+    "skuCardType": "FABRICBOM_SKU_CARD",
+    "footType": "FABRICBOM_FOOT"
+  }
+}
+</script>
+<div class="pg">
+<header class="pg-head" role="banner">
+<div class="pg-title">
+<span class="pg-ic" role="img" aria-label="FortiSIEM" style="--ic:url('../forti-icons/FortiSIEM-white.svg')"></span>
+<h1>FortiSIEM</h1>
 </div>
-
-<!-- LICENSING MODEL OVERVIEW -->
-<div class="card">
-  <div class="card-header"><h3>Licensing Model Overview</h3></div>
-  <div class="card-body" style="padding:12px 18px">
-    <div class="callout info" style="margin-bottom:12px">
-      <span>ℹ</span>
-      <span>FortiSIEM licensing models are <strong>mutually exclusive</strong> — they cannot be combined. Select the appropriate model tab below.</span>
-    </div>
-    <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><table class="ov-table">
-      <thead>
-        <tr>
-          <th class="left" style="text-align:left">Feature</th>
-          <th>CAPEX<br>Device+EPS</th>
-          <th>OPEX<br>Device+EPS</th>
-          <th>OPEX<br>GB/Day</th>
-          <th>Cloud<br>SaaS</th>
-          <th>MSSP<br>PAYG</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td class="left">Deployment</td><td>VM/HW</td><td>VM</td><td>VM</td><td>Cloud</td><td>VM</td></tr>
-        <tr><td class="left">HA Super</td><td>Add-on</td><td>Add-on</td><td class="check">✓ Incl.</td><td>—</td><td class="check">✓ Incl.</td></tr>
-        <tr><td class="left">FortiCare Support</td><td>Add-on</td><td>Add-on</td><td class="check">✓ Incl.</td><td class="check">✓ Incl.</td><td class="check">✓ Incl.</td></tr>
-        <tr><td class="left">IOC Service</td><td>Add-on</td><td>Add-on</td><td>Add-on</td><td class="check">✓ Incl.</td><td class="check">✓ Incl.</td></tr>
-        <tr><td class="left">UEBA</td><td>Add-on</td><td>Add-on</td><td>Add-on</td><td class="check">✓ Incl.</td><td>Add-on</td></tr>
-        <tr><td class="left">Agents</td><td>Add-on</td><td>Add-on</td><td>Add-on</td><td class="check">✓ Incl.</td><td>Add-on</td></tr>
-        <tr><td class="left">EPS</td><td>10/device</td><td>10/device</td><td>Unlimited</td><td>Per FCU</td><td>Unlimited</td></tr>
-        <tr><td class="left">Min. Order</td><td>50 devices</td><td>50 devices</td><td>40 GB/day</td><td>10 FCU + 500GB</td><td>MSSP Agmt</td></tr>
-      </tbody>
-    </table></div>
-  </div>
+<p class="pg-sub">Pick a deployment, size and add-ons. The part numbers go to your BOM.</p>
+<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide FSM-OG-R29-20260721 · Checked against the 2026Q4 price list</span></p>
+</header>
+<nav class="tabs" role="tablist" aria-label="FortiSIEM BOM builder sections" data-fb-role="tablist">
+<button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
+<button type="button" role="tab" id="tab-examples" data-panel="examples" aria-selected="false" aria-controls="panel-examples" class="tab" data-fb-role="tab" tabindex="-1" onclick="switchTab('examples')">Examples <span class="tab-n" aria-label="3 examples">3</span></button>
+<button type="button" role="tab" id="tab-buildreport" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" data-fb-role="tab" tabindex="-1" hidden onclick="switchTab('buildreport')">Build report</button>
+<button type="button" class="lnk tabs-end" data-fb-role="reset-form" data-builder-only onclick="resetForm()">Start over</button>
+</nav>
+<main id="main-content">
+<section id="panel-builder" class="tab-panel active" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel">
+<section class="card" data-fb-role="product-intro" aria-labelledby="h-intro">
+<div class="card-h"><h2 id="h-intro">What is FortiSIEM?</h2></div>
+<p>FortiSIEM collects events from devices, applications and endpoints, spots threats and helps you respond. It runs on Fortinet appliances, on your own virtual machines or as a cloud service. You license it by devices and events per second, by gigabytes of logs per day, or by cloud compute units. License types can't be combined.</p>
+<div class="callout info" role="note"><i data-ic="info"></i><div><strong>Where to start:</strong> pick where it runs, then size it by what you monitor or how much you log.</div></div>
+</section>
+<section class="card" data-fb-role="comparison" aria-labelledby="h-cmp">
+<div class="card-h"><h2 id="h-cmp">Compare license types</h2></div>
+<div class="cmp-wrap wide" style="--cols:4">
+<table class="cmp-table" id="cmp">
+<caption class="visually-hidden">Compare license types</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">Perpetual, devices</th><th scope="col">Subscription, devices</th><th scope="col">Subscription, GB per day</th><th scope="col">Cloud</th></tr></thead>
+<tbody>
+<tr><th scope="row">Runs on</th><td>Appliance or VM</td><td>VM</td><td>VM</td><td>Fortinet cloud</td></tr>
+<tr><th scope="row">Smallest order</th><td>50 devices</td><td>50 devices</td><td>40 GB per day</td><td>1,000 events per second</td></tr>
+<tr><th scope="row">Events per second</th><td>10 per device, 2 per endpoint</td><td>10 per device, 2 per endpoint</td><td>No set limit</td><td>By compute units</td></tr>
+<tr><th scope="row">FortiCare Premium</th><td>Ordered separately</td><td>Ordered separately</td><td class="cmp-yes">Included</td><td class="cmp-yes">Included</td></tr>
+<tr><th scope="row">High availability</th><td>Add-on</td><td>Add-on</td><td class="cmp-yes">Included</td><td class="cmp-no">Not offered</td></tr>
+<tr><th scope="row">Threat indicators (IOC)</th><td>Add-on</td><td>Add-on</td><td>Add-on</td><td class="cmp-yes">Included</td></tr>
+<tr class="cmp-extra" hidden><th scope="row">Agents and user behavior (UEBA)</th><td>Add-on</td><td>Add-on</td><td>Add-on</td><td class="cmp-yes">Included</td></tr>
+</tbody>
+</table>
 </div>
-
-<!-- MAIN CONFIG CARD -->
-<div class="card">
-  <div class="card-header"><h3>Configuration</h3></div>
-  <div class="card-body">
-
-    <!-- Licensing Model Tabs -->
-    <div class="tab-bar">
-      <div class="tab active" onclick="switchTab('capex')" id="tab-capex">CAPEX / Perpetual</div>
-      <div class="tab" onclick="switchTab('opex-dev')" id="tab-opex-dev">OPEX Device+EPS</div>
-      <div class="tab" onclick="switchTab('opex-gb')" id="tab-opex-gb">OPEX GB/Day</div>
-      <div class="tab" onclick="switchTab('cloud')" id="tab-cloud">Cloud (SaaS)</div>
-    </div>
-
-    <!-- ===== TAB: CAPEX ===== -->
-    <div class="tab-panel active" id="panel-capex">
-      <div class="callout info" style="margin-bottom:12px">
-        <span>ℹ</span>
-        <span>CAPEX requires <strong>FSM-AIO-BASE</strong> (included automatically). HW appliances use model-specific base licenses. Support, IOC, and HA are add-ons priced by "points" (1 device = 1 pt · 2 endpoints = 1 pt · 3 agents = 1 pt · 10 UEBA = 1 pt).</span>
-      </div>
-
-      <h3 style="margin-bottom:10px">Deployment Type</h3>
-      <div class="model-grid" id="capex-deploy-grid">
-        <div class="model-card selected" onclick="selectCapexDeploy('vm')" id="cd-vm">
-          <div class="mc-name">VM / Software</div>
-          <div class="mc-sub">Any virtualization platform</div>
-        </div>
-        <div class="model-card" onclick="selectCapexDeploy('hw500')" id="cd-hw500">
-          <div class="mc-name">FSM-500G Collector</div>
-          <div class="mc-sub">5,000 EPS · Collector only</div>
-        </div>
-        <div class="model-card" onclick="selectCapexDeploy('hw2200')" id="cd-hw2200">
-          <div class="mc-name">FSM-2200G</div>
-          <div class="mc-sub">20,000 EPS · All-in-one</div>
-        </div>
-        <div class="model-card" onclick="selectCapexDeploy('hw3600')" id="cd-hw3600">
-          <div class="mc-name">FSM-3600G</div>
-          <div class="mc-sub">50,000 EPS · All-in-one</div>
-        </div>
-      </div>
-
-      <div id="capex-vm-fields">
-        <div class="grid-3">
-          <div class="field">
-            <label>Devices <span class="req-star">*</span></label>
-            <input type="number" id="cx-devices" min="50" step="1" value="50" oninput="updateCapexPoints()">
-            <div class="err" id="cx-devices-err">Minimum 50 devices required</div>
-          </div>
-          <div class="field">
-            <label>Endpoints</label>
-            <input type="number" id="cx-endpoints" min="0" step="50" value="0" oninput="updateCapexPoints()">
-          </div>
-          <div class="field">
-            <label>Agents (Log &amp; FIM)</label>
-            <input type="number" id="cx-agents" min="0" step="50" value="0" oninput="updateCapexPoints()">
-          </div>
-        </div>
-        <div class="grid-2">
-          <div class="field">
-            <label>UEBA Agent Telemetry</label>
-            <input type="number" id="cx-ueba" min="0" step="25" value="0" oninput="updateCapexPoints()">
-          </div>
-          <div class="field">
-            <label>Additional EPS (increments of 1)</label>
-            <input type="number" id="cx-eps" min="0" step="1" value="0" oninput="updateCapexPoints()">
-          </div>
-        </div>
-      </div>
-
-      <div id="capex-hw-fields" style="display:none">
-        <div class="callout warn">
-          <span>⚠</span>
-          <span id="capex-hw-note">Hardware appliance base license included automatically. Add device/endpoint/agent licenses as needed.</span>
-        </div>
-        <div class="grid-3">
-          <div class="field">
-            <label>Additional Devices (beyond base)</label>
-            <input type="number" id="cx-hw-devices" min="0" step="50" value="0" oninput="updateCapexPoints()">
-          </div>
-          <div class="field">
-            <label>Endpoints</label>
-            <input type="number" id="cx-hw-endpoints" min="0" step="50" value="0" oninput="updateCapexPoints()">
-          </div>
-          <div class="field">
-            <label>Agents (Log &amp; FIM)</label>
-            <input type="number" id="cx-hw-agents" min="0" step="50" value="0" oninput="updateCapexPoints()">
-          </div>
-        </div>
-        <div class="grid-2">
-          <div class="field">
-            <label>UEBA Agent Telemetry</label>
-            <input type="number" id="cx-hw-ueba" min="0" step="25" value="0" oninput="updateCapexPoints()">
-          </div>
-          <div class="field">
-            <label>Additional EPS</label>
-            <input type="number" id="cx-hw-eps" min="0" step="1" value="0" oninput="updateCapexPoints()">
-          </div>
-        </div>
-      </div>
-
-      <div class="band-ind" id="capex-pts-ind">
-        Total Points: <strong id="capex-pts-val">50</strong> · Support/IOC SKU band will be selected automatically
-      </div>
-    </div>
-
-    <!-- ===== TAB: OPEX DEVICE+EPS ===== -->
-    <div class="tab-panel" id="panel-opex-dev">
-      <div class="callout info" style="margin-bottom:12px">
-        <span>ℹ</span>
-        <span>Subscription SKUs are <strong>not stackable</strong>. Each SKU represents a minimum quantity tier. Minimum 50 devices. Support and IOC are add-ons priced by points.</span>
-      </div>
-      <div class="grid-3">
-        <div class="field">
-          <label>Devices <span class="req-star">*</span></label>
-          <input type="number" id="od-devices" min="50" step="1" value="50" oninput="updateOpexDevPoints()">
-          <div class="err" id="od-devices-err">Minimum 50 devices required</div>
-        </div>
-        <div class="field">
-          <label>Endpoints</label>
-          <input type="number" id="od-endpoints" min="0" step="50" value="0" oninput="updateOpexDevPoints()">
-        </div>
-        <div class="field">
-          <label>Agents (Log &amp; FIM)</label>
-          <input type="number" id="od-agents" min="0" step="50" value="0" oninput="updateOpexDevPoints()">
-        </div>
-      </div>
-      <div class="grid-2">
-        <div class="field">
-          <label>UEBA Agent Telemetry</label>
-          <input type="number" id="od-ueba" min="0" step="25" value="0" oninput="updateOpexDevPoints()">
-        </div>
-        <div class="field">
-          <label>Additional EPS (increments of 1)</label>
-          <input type="number" id="od-eps" min="0" step="1" value="0" oninput="updateOpexDevPoints()">
-        </div>
-      </div>
-      <div class="band-ind" id="opex-dev-pts-ind">
-        Total Points: <strong id="opex-dev-pts-val">50</strong> · Support/IOC SKU band selected automatically
-      </div>
-    </div>
-
-    <!-- ===== TAB: OPEX GB/DAY ===== -->
-    <div class="tab-panel" id="panel-opex-gb">
-      <div class="callout info" style="margin-bottom:12px">
-        <span>ℹ</span>
-        <span>GB/Day licensing is <strong>subscription only</strong> (no CAPEX/perpetual). HA Super and FortiCare Premium are included. Minimum 40 GB/day. Available on FortiSIEM v7.2.x+ (all versions 7.3.0+). <strong>Not supported on HW appliances.</strong></span>
-      </div>
-      <div class="grid-2">
-        <div class="field">
-          <label>Log Volume (GB per day) <span class="req-star">*</span></label>
-          <input type="number" id="gb-volume" min="40" step="1" value="40" oninput="updateGbBand()">
-          <div class="err" id="gb-volume-err">Minimum 40 GB/day required</div>
-          <div class="band-ind" id="gb-band-ind">Band: <code id="gb-band-text">FC1</code> · <span id="gb-band-range">40–99 GB/day</span></div>
-        </div>
-        <div class="field">
-          <label>UEBA Agents</label>
-          <input type="number" id="gb-ueba" min="0" step="25" value="0" oninput="updateGbBand()">
-          <div class="band-ind" id="gb-ueba-ind" style="display:flex;margin-top:4px">UEBA Band: <code id="gb-ueba-band" style="margin:0 4px">FC1</code> <span id="gb-ueba-range">25–499</span></div>
-        </div>
-      </div>
-      <div class="grid-2">
-        <div class="field">
-          <label>Advanced Agents (Log &amp; FIM)</label>
-          <input type="number" id="gb-agents" min="0" step="25" value="0" oninput="updateGbBand()">
-          <div class="band-ind" id="gb-agent-ind" style="display:flex;margin-top:4px">Agent Band: <code id="gb-agent-band" style="margin:0 4px">FC1</code> <span id="gb-agent-range">25–499</span></div>
-        </div>
-        <div class="field">
-          <label>IOC GB/Day Coverage</label>
-          <select id="gb-ioc">
-            <option value="0">No IOC Service</option>
-            <option value="50">Up to 50 GB/day</option>
-            <option value="100">Up to 100 GB/day</option>
-            <option value="200">Up to 200 GB/day</option>
-            <option value="300">Up to 300 GB/day</option>
-            <option value="400">Up to 400 GB/day</option>
-            <option value="500">Up to 500 GB/day</option>
-            <option value="700">Up to 700 GB/day</option>
-            <option value="1000">Up to 1,000 GB/day</option>
-            <option value="2000">Up to 2,000 GB/day</option>
-            <option value="3000">Up to 3,000 GB/day</option>
-            <option value="4000">Up to 4,000 GB/day</option>
-            <option value="5000">Up to 5,000 GB/day</option>
-            <option value="6000">Up to 6,000 GB/day</option>
-            <option value="7000">Up to 7,000 GB/day</option>
-            <option value="8000">Up to 8,000 GB/day</option>
-            <option value="9000">Up to 9,000 GB/day</option>
-            <option value="10000">Up to 10,000 GB/day</option>
-            <option value="15000">Up to 15,000 GB/day</option>
-            <option value="20000">Up to 20,000 GB/day</option>
-            <option value="25000">Up to 25,000 GB/day</option>
-            <option value="99999">Unlimited GB/day</option>
-          </select>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== TAB: CLOUD ===== -->
-    <div class="tab-panel" id="panel-cloud">
-      <div class="callout info" style="margin-bottom:12px">
-        <span>ℹ</span>
-        <span>FortiSIEM Cloud is a hosted, dedicated cluster managed by Fortinet. Licensed by <strong>FortiSIEM Compute Units (FCU)</strong> — 10 FCU = 1,000 EPS. Minimum: 1×FC2 (10 FCU) + 1×Online Storage. Max: 600 FCU total. FortiCare Premium included.</span>
-      </div>
-      <div class="grid-2">
-        <div class="field">
-          <label>Cloud Region <span class="req-star">*</span></label>
-          <select id="cl-region">
-            <option value="A">Region A (North America, Europe, Middle East, Asia Pacific)</option>
-            <option value="B">Region B (Brazil, South Africa, Zurich, Bahrain, Hong Kong)</option>
-          </select>
-        </div>
-        <div class="field">
-          <label>Deployment Size (FCU Tier) <span class="req-star">*</span></label>
-          <select id="cl-fcu-tier" onchange="updateCloudFCU()">
-            <option value="FC2">FC2 – 10 FCU (1,000 EPS) · Qty 1 only</option>
-            <option value="FC3">FC3 – 10 FCU each · Qty 2–4 (20–40 FCU / 2K–4K EPS)</option>
-            <option value="FC4" selected>FC4 – 10 FCU each · Qty 5–60 (50–600 FCU / 5K–60K EPS)</option>
-          </select>
-        </div>
-      </div>
-      <div id="cl-qty-row" class="grid-2">
-        <div class="field">
-          <label>Quantity (number of 10-FCU blocks) <span class="req-star">*</span></label>
-          <input type="number" id="cl-fcu-qty" min="5" max="60" value="5" oninput="updateCloudFCU()">
-          <div class="err" id="cl-fcu-err">Quantity out of range for selected tier</div>
-          <div class="band-ind" id="cl-fcu-ind">10 × <strong id="cl-fcu-qty-val">5</strong> = <strong id="cl-fcu-total">50</strong> FCU = <strong id="cl-eps-total">5,000</strong> EPS</div>
-        </div>
-        <div class="field">
-          <label>Online Storage (500 GB blocks) <span class="req-star">*</span></label>
-          <input type="number" id="cl-storage" min="1" max="120" value="1" oninput="updateCloudFCU()">
-          <div class="err" id="cl-storage-err">Minimum 1 block required</div>
-          <div class="nc" style="margin-top:4px">Max 120 blocks (60 TB)</div>
-        </div>
-      </div>
-      <div class="field">
-        <label>Archive Storage (500 GB blocks, optional)</label>
-        <input type="number" id="cl-archive" min="0" value="0" oninput="updateCloudFCU()">
-      </div>
-    </div>
-
-  </div><!-- /card-body -->
-</div><!-- /card -->
-
-<!-- ADD-ONS CARD -->
-<div class="card">
-  <div class="card-header"><h3>Add-ons &amp; Optional Licenses</h3></div>
-  <div class="card-body">
-
-    <!-- FortiSIEM Manager -->
-    <div class="addon-row">
-      <input type="checkbox" id="ao-manager" onchange="toggleAddonQty('ao-manager-qty')">
-      <div style="flex:1">
-        <div class="addon-label">FortiSIEM Manager</div>
-        <div class="addon-sub">FC1-10-SMMGR-574-02-DD · Centralized multi-instance management. Min qty 5, max 50 instances. Requires FSM v6.5.0+.</div>
-        <div class="addon-qty-wrap" id="ao-manager-qty" style="display:none">
-          <label style="margin:0;white-space:nowrap">Instances:</label>
-          <input type="number" id="ao-manager-count" min="5" max="50" value="5" style="width:80px">
-        </div>
-      </div>
-    </div>
-
-    <!-- HA Super (CAPEX/OPEX-Dev only) -->
-    <div class="addon-row" id="ao-ha-row">
-      <input type="checkbox" id="ao-ha">
-      <div style="flex:1">
-        <div class="addon-label">High Availability (HA) Super</div>
-        <div class="addon-sub">Priced by points (same calculation as Support/IOC). Included in GB/Day and MSSP PAYG. N/A for Cloud.</div>
-      </div>
-    </div>
-
-    <!-- Security Automation Service -->
-    <div class="addon-row" id="ao-sas-row">
-      <input type="checkbox" id="ao-sas" onchange="toggleAddonQty('ao-sas-qty')">
-      <div style="flex:1">
-        <div class="addon-label">Security Automation Service</div>
-        <div class="addon-sub">FC1-10-SIMPC-1055-02-DD · One concurrent playbook execution capacity per unit (~3,000 playbooks/day). Max qty 10. Requires FSM v7.4.0+. Available on-prem &amp; Cloud (not FortiFlex).</div>
-        <div class="addon-qty-wrap" id="ao-sas-qty" style="display:none">
-          <label style="margin:0;white-space:nowrap">Concurrency:</label>
-          <input type="number" id="ao-sas-count" min="1" max="10" value="1" style="width:80px">
-        </div>
-      </div>
-    </div>
-
-    <!-- FortiCare Premium Support (CAPEX/OPEX-Dev) -->
-    <div class="addon-row" id="ao-support-row">
-      <input type="checkbox" id="ao-support" checked>
-      <div style="flex:1">
-        <div class="addon-label">FortiCare 24×7 Support Contract</div>
-        <div class="addon-sub">Priced by points. VM deployments: FSM97 series. HW deployments: FSM99 series. Included in GB/Day, Cloud, and MSSP PAYG.</div>
-      </div>
-    </div>
-
-    <!-- IOC Service (CAPEX/OPEX-Dev) -->
-    <div class="addon-row" id="ao-ioc-row">
-      <input type="checkbox" id="ao-ioc">
-      <div style="flex:1">
-        <div class="addon-label">FortiGuard IOC Service</div>
-        <div class="addon-sub">Indicators of Compromise threat intelligence. Priced by points for Device+EPS licensing. Included in Cloud and MSSP PAYG. Add-on for GB/Day (selected separately above).</div>
-      </div>
-    </div>
-
-    <!-- HW FortiCare (HW appliances only) -->
-    <div class="addon-row disabled-addon" id="ao-hw-care-row">
-      <input type="checkbox" id="ao-hw-care">
-      <div style="flex:1">
-        <div class="addon-label">Hardware Appliance FortiCare Premium</div>
-        <div class="addon-sub">Per-appliance FortiCare Premium support. FC-10-FSM[XX]-247-02-DD. Select hardware deployment above to enable.</div>
-      </div>
-    </div>
-
-  </div>
+<p class="hint cmp-hint">Swipe sideways to compare all 4.</p>
+<button type="button" class="lnk" data-more="Show all 7 rows" aria-expanded="false" onclick="toggleCmp(this)">Show all 7 rows</button>
+</section>
+<section class="card" aria-labelledby="h-s1" id="card-s1" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">1</span><h2 id="h-s1">Deployment</h2></div>
+<fieldset class="fld" id="w-dep" data-w>
+<legend class="visually-hidden">Where it runs</legend>
+<div class="opts" role="radiogroup" aria-label="Where it runs" id="f-dep">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="hw" data-fb-role="model-card" onclick="pick('dep','hw')"><img class="opt-ic" src="../forti-icons/Appliance.svg" alt=""><span class="opt-t">Hardware appliance</span><span class="opt-s">Perpetual license</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="vm" data-fb-role="model-card" onclick="pick('dep','vm')"><img class="opt-ic" src="../forti-icons/VM.svg" alt=""><span class="opt-t">Virtual machine</span><span class="opt-s">Perpetual or subscription</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="cloud" data-fb-role="model-card" onclick="pick('dep','cloud')"><img class="opt-ic" src="../forti-icons/Cloud-P.svg" alt=""><span class="opt-t">FortiSIEM Cloud</span><span class="opt-s">Hosted by Fortinet</span></button>
 </div>
-
-<!-- ACTIONS -->
-<div class="card">
-  <div class="card-body">
-    <div class="btn-row">
-      <button class="btn-primary" onclick="generateBOM()">Preview BOM</button>
-      <button class="btn-success" onclick="addToProjectBOM()">Add to BOM</button>
-      <button class="btn-default" onclick="resetForm()">Reset</button>
-      <span id="smsg"></span>
-    </div>
-  </div>
+<p class="field-err" data-err-for="f-dep" role="alert" hidden></p>
+</fieldset>
+</section>
+<section class="card" aria-labelledby="h-s2" id="card-s2" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">2</span><h2 id="h-s2">Size</h2></div>
+<p class="hint" data-wait>Choose where it runs first.</p>
+<fieldset class="fld" id="w-lic" data-w hidden>
+<legend class="visually-hidden">License</legend>
+<div class="opts" role="radiogroup" aria-label="License" id="f-lic">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="cap" data-fb-role="model-card" onclick="pick('lic','cap')"><span class="opt-t">Perpetual</span><span class="opt-s">By device</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="sub" data-fb-role="model-card" onclick="pick('lic','sub')"><span class="opt-t">Subscription</span><span class="opt-s">By device</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="gb" data-fb-role="model-card" onclick="pick('lic','gb')"><span class="opt-t">Subscription</span><span class="opt-s">By GB of logs per day</span></button>
 </div>
-
-<!-- BOM PREVIEW -->
-<div id="bom-section">
-  <div class="card">
-    <div class="card-header">
-      <h3>BOM Preview</h3>
-      <div class="tbl-act" style="margin:0">
-        <button class="btn-default" style="padding:4px 10px;font-size:11px" onclick="copyTSV()">Copy TSV</button>
-        <button class="btn-default" style="padding:4px 10px;font-size:11px" onclick="window.print()">Print</button>
-      </div>
-    </div>
-    <div class="card-body" style="padding:0;overflow-x:auto;-webkit-overflow-scrolling:touch;">
-      <table>
-        <thead><tr><th style="width:200px">Part Number</th><th>Description</th><th style="width:50px;text-align:center">Qty</th><th style="width:80px;text-align:center">Type</th><th style="width:160px">Notes</th></tr></thead>
-        <tbody id="bom-tbody"></tbody>
-      </table>
-    </div>
-  </div>
+<p class="field-err" data-err-for="f-lic" role="alert" hidden></p>
+</fieldset>
+<div class="fields">
+<div class="fld" id="w-model" data-w hidden>
+<label for="f-model">Model<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-model" required aria-required="true" onchange="refresh()"><option value="">Choose a model</option><option value="2200">FortiSIEM 2200G · 20,000 events per second</option><option value="3600">FortiSIEM 3600G · 50,000 events per second</option></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-model" role="alert" hidden></p>
 </div>
-
+<div class="fld" id="w-devices" data-w hidden>
+<label for="f-devices">Devices</label>
+<div class="step"><button type="button" aria-label="Fewer devices" onclick="stepQty('f-devices',-50)">−</button><input id="f-devices" type="number" inputmode="numeric" min="50" max="200000" value="50" data-fb-role="quantity-input" oninput="refresh()"><button type="button" aria-label="More devices" onclick="stepQty('f-devices',50)">+</button></div>
+<p class="hint" id="h-devices" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-devices" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-endpoints" data-w hidden>
+<label for="f-endpoints">Endpoints</label>
+<div class="step"><button type="button" aria-label="Fewer endpoints" onclick="stepQty('f-endpoints',-50)">−</button><input id="f-endpoints" type="number" inputmode="numeric" min="0" max="100000" value="0" oninput="refresh()"><button type="button" aria-label="More endpoints" onclick="stepQty('f-endpoints',50)">+</button></div>
+<p class="hint" id="h-endpoints" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-endpoints" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-eps" data-w hidden>
+<label for="f-eps">Extra events per second</label>
+<div class="step"><button type="button" aria-label="Fewer extra events per second" onclick="stepQty('f-eps',-100)">−</button><input id="f-eps" type="number" inputmode="numeric" min="0" max="200000" value="0" oninput="refresh()"><button type="button" aria-label="More extra events per second" onclick="stepQty('f-eps',100)">+</button></div>
+<p class="hint" id="h-eps" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-eps" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-gb" data-w hidden>
+<label for="f-gb">Logs per day (GB)</label>
+<div class="step"><button type="button" aria-label="Fewer logs per day (GB)" onclick="stepQty('f-gb',-10)">−</button><input id="f-gb" type="number" inputmode="numeric" min="40" max="100000" value="40" oninput="refresh()"><button type="button" aria-label="More logs per day (GB)" onclick="stepQty('f-gb',10)">+</button></div>
+<p class="hint" id="h-gb" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-gb" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-agents" data-w hidden>
+<label for="f-agents">Log and file agents</label>
+<div class="step"><button type="button" aria-label="Fewer log and file agents" onclick="stepQty('f-agents',-25)">−</button><input id="f-agents" type="number" inputmode="numeric" min="0" max="50000" value="0" oninput="refresh()"><button type="button" aria-label="More log and file agents" onclick="stepQty('f-agents',25)">+</button></div>
+<p class="hint" id="h-agents" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-agents" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-ueba" data-w hidden>
+<label for="f-ueba">User behavior agents (UEBA)</label>
+<div class="step"><button type="button" aria-label="Fewer user behavior agents (UEBA)" onclick="stepQty('f-ueba',-25)">−</button><input id="f-ueba" type="number" inputmode="numeric" min="0" max="50000" value="0" oninput="refresh()"><button type="button" aria-label="More user behavior agents (UEBA)" onclick="stepQty('f-ueba',25)">+</button></div>
+<p class="hint" id="h-ueba" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-ueba" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-region" data-w hidden>
+<label for="f-region">Region<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-region" required aria-required="true" onchange="refresh()"><option value="">Choose a region</option><option value="SMCLD">A: Americas, Europe, Middle East, Asia Pacific</option><option value="SMCLB">B: Brazil, South Africa, Zurich, Bahrain, Hong Kong</option></select><i data-ic="chev"></i></div>
+<p class="hint" id="h-region" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-region" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-ceps" data-w hidden>
+<label for="f-ceps">Events per second</label>
+<div class="step"><button type="button" aria-label="Fewer events per second" onclick="stepQty('f-ceps',-1000)">−</button><input id="f-ceps" type="number" inputmode="numeric" min="1000" max="60000" value="1000" oninput="refresh()"><button type="button" aria-label="More events per second" onclick="stepQty('f-ceps',1000)">+</button></div>
+<p class="hint" id="h-ceps" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-ceps" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-store" data-w hidden>
+<label for="f-store">Online storage (500 GB)</label>
+<div class="step"><button type="button" aria-label="Fewer online storage (500 GB)" onclick="stepQty('f-store',-1)">−</button><input id="f-store" type="number" inputmode="numeric" min="1" max="120" value="1" oninput="refresh()"><button type="button" aria-label="More online storage (500 GB)" onclick="stepQty('f-store',1)">+</button></div>
+<p class="hint" id="h-store" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-store" role="alert" hidden></p>
+</div>
+</div>
+<div class="callout info" role="note" aria-live="polite" id="c1" hidden><i data-ic="info"></i><div><strong>Agents also need a device or endpoint license.</strong> For example, one Windows server with file monitoring uses one device and one agent.</div></div>
+<div class="callout info" role="note" aria-live="polite" id="c2" hidden><i data-ic="info"></i><div><strong>20 compute units or more is recommended.</strong> 10 is the minimum, enough for about 1,000 events per second.</div></div>
+</section>
+<section class="card" aria-labelledby="h-s3" id="card-s3" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">3</span><h2 id="h-s3">Add-ons<span class="card-m"> · optional</span></h2></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="ha" id="w-ha" data-w>
+<label class="addon"><input type="checkbox" id="addon-ha" data-fb-role="addon" data-addon-id="ha" onchange="refresh()"><span class="addon-label">High availability</span></label>
+<p class="addon-desc">Clusters the Supervisor node, the core of FortiSIEM.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>For device licenses. GB per day includes it.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-ha">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="ioc" id="w-ioc" data-w>
+<label class="addon"><input type="checkbox" id="addon-ioc" data-fb-role="addon" data-addon-id="ioc" onchange="refresh()"><span class="addon-label">Threat indicators (IOC)</span></label>
+<p class="addon-desc">FortiGuard feed of known bad addresses, domains and files.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Not for Cloud, which includes it.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-ioc">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="sas" id="w-sas" data-w>
+<label class="addon" for="f-sas"><span class="addon-label">Security Automation Service</span></label>
+<p class="addon-desc">One playbook at a time per unit, about 3,000 a day.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Up to 10. FortiSIEM 7.4.0 or later. Not with high availability.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Security Automation Service" onclick="stepQty('f-sas',-1)">−</button><input id="f-sas" type="number" inputmode="numeric" min="0" max="10" value="0" data-fb-role="addon" data-addon-id="sas" oninput="refresh()"><button type="button" aria-label="More Security Automation Service" onclick="stepQty('f-sas',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-sas">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="mgr" id="w-mgr" data-w>
+<label class="addon" for="f-mgr"><span class="addon-label">FortiSIEM Manager</span></label>
+<p class="addon-desc">One view of incidents and status across separate FortiSIEM instances.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>5 to 50 instances, each on 6.5.0 or later.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer FortiSIEM Manager" onclick="stepQty('f-mgr',-1)">−</button><input id="f-mgr" type="number" inputmode="numeric" min="0" max="50" value="0" data-fb-role="addon" data-addon-id="mgr" oninput="refresh()"><button type="button" aria-label="More FortiSIEM Manager" onclick="stepQty('f-mgr',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-mgr">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="col" id="w-col" data-w>
+<label class="addon" for="f-col"><span class="addon-label">FortiSIEM 500G collector</span></label>
+<p class="addon-desc">Appliance that collects events at a site, up to 5,000 per second.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Needs no base license. Hardware support is added.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer FortiSIEM 500G collector" onclick="stepQty('f-col',-1)">−</button><input id="f-col" type="number" inputmode="numeric" min="0" max="99" value="0" data-fb-role="addon" data-addon-id="col" oninput="refresh()"><button type="button" aria-label="More FortiSIEM 500G collector" onclick="stepQty('f-col',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-col">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="arch" id="w-arch" data-w>
+<label class="addon" for="f-arch"><span class="addon-label">Archive storage</span></label>
+<p class="addon-desc">Lower tier storage for older logs, in 500 GB units.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>FortiSIEM Cloud only.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Archive storage" onclick="stepQty('f-arch',-1)">−</button><input id="f-arch" type="number" inputmode="numeric" min="0" max="999" value="0" data-fb-role="addon" data-addon-id="arch" oninput="refresh()"><button type="button" aria-label="More Archive storage" onclick="stepQty('f-arch',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-arch">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="rma" id="w-rma" data-w>
+<label class="addon" for="f-rma"><span class="addon-label">Priority RMA</span></label>
+<p class="addon-desc">Faster hardware replacement than standard support, or keep failed drives and units on site with Secure RMA.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>For the appliance and any collectors. Needs FortiCare Premium on the hardware.</span></p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-rma" data-fb-role="addon" data-addon-id="rma" onchange="refresh()"><option value="">None</option><option value="210">Next calendar day delivery</option><option value="211">4-hour hardware delivery</option><option value="212">4-hour hardware and onsite engineer</option><option value="301">Secure RMA (keep the failed unit)</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-rma">—</span></p>
+</div>
+</div>
+</section>
+<details class="og-faq" data-fb-role="og-faq">
+<summary>Ordering notes</summary>
+<dl>
+<dt>How are support, IOC and high availability priced?</dt>
+<dd>By points. One device is 1 point, and so are 2 endpoints, 3 log and file agents, or 10 user behavior agents. Extra events per second add no points.</dd>
+<dt>Can I combine license types?</dt>
+<dd>No. Device licenses, GB per day, Cloud and MSSP pay-as-you-go are separate and can't be mixed, and agents bought for one don't work with another.</dd>
+<dt>What about MSSP pay-as-you-go?</dt>
+<dd>Qualifying managed service providers pay an annual program fee and are billed for devices and agents in arrears. Talk to your Fortinet sales team.</dd>
+<dt>Which cities are in each cloud region?</dt>
+<dd>Region A: Canada Central, Northern Virginia, Ohio, Oregon, Paris, Frankfurt, Ireland, Milan, London, Stockholm, UAE, Sydney, Mumbai and Singapore. Region B: Sao Paulo, South Africa, Zurich, Bahrain and Hong Kong.</dd>
+<dt>Can I use a base license on a different appliance?</dt>
+<dd>No. Each base license works only with its own model, including in a high availability cluster.</dd>
+</dl>
+</details>
+<section class="card" aria-labelledby="h-out" id="card-out">
+<div class="card-h"><h2 id="h-out">What gets added</h2><button type="button" class="tb-btn tb-sm" data-fb-role="copy-tsv" onclick="copyTSV()">Copy</button></div>
+<p class="hint">Support and license terms follow your BOM's term. Prices show in your BOM.</p>
+<ul class="lines" id="out" data-fb-role="preview-lines" aria-label="Part numbers this adds to your BOM"></ul>
+</section>
+</section>
+<section id="panel-examples" class="tab-panel" role="tabpanel" aria-labelledby="tab-examples" data-fb-role="panel" hidden>
+<p class="prose">Starting points from the ordering guide. Change any quantity, then add the example to your BOM.</p>
+<div id="ex-list" class="stack"></div>
+</section>
+<section id="panel-buildreport" class="tab-panel" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" hidden>
+<section class="card" aria-labelledby="h-br">
+<div class="card-h"><h2 id="h-br">Build report</h2></div>
+<p class="hint">Ordering guide FSM-OG-R29-20260721 · Price list 2026Q4 Mid Price list AMER (effective 2026-12-07) · Generated 2026-12-27</p>
+<ul class="lines flat" id="br-list" aria-label="How each part number on this page was checked against the price list"></ul>
+</section>
+</section>
+</main>
+<footer class="build-stamp" role="contentinfo">Build <code>fortisiem-bomgen-20261227-180000</code> · Ordering guide FSM-OG-R29-20260721 · 2026Q4 price list</footer>
+</div>
+<div id="foot" role="region" aria-label="Add to BOM">
+<div class="f-in">
+<div class="f-sum"><span class="f-t" id="f-t">Nothing to add yet</span><span class="f-s" id="f-s"></span></div>
+<button type="button" class="tb-btn tb-primary" id="add-btn" data-fb-role="add-to-project" onclick="addToProjectBOM()"><i data-ic="plus"></i>Add to BOM</button>
+</div>
+</div>
+<p id="smsg" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-fb-role="status"></p>
 <script>
-// ─────────────────────────────────────────────
-// STATE
-// ─────────────────────────────────────────────
-let _currentTab = 'capex';
-let _capexDeploy = 'vm';
-let _lastRows = [];
-let _lastLabel = '';
-let _lastMeta  = {};
+// ── FabricBOM product page kit v2.0.1 (JS) ── paste verbatim ────────────────
+// Interface glyphs: the app's own set (same paths as index.html), so pages and app match.
+// Fortinet's icon library has no interface glyphs; product and form-factor art comes from it (§5.8).
+// In markup write <i data-ic="warn"></i>; drawIcons() swaps in the glyph. Never hand-write an <svg>.
+const IC = {
+  info: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.4v3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="5" r=".85" fill="currentColor"/></svg>',
+  warn: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5l6 10.5H2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 7v2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".8" fill="currentColor"/></svg>',
+  err:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.9v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10.9" r=".85" fill="currentColor"/></svg>',
+  plus: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  check:'<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  chev: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  doc:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.8h5.2l3 3v9.4H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 1.8v3h3.2M6 8.2h4.2M6 10.8h4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
+};
+function drawIcons(root = document) { root.querySelectorAll('i[data-ic]').forEach(i => { if (IC[i.dataset.ic]) i.outerHTML = IC[i.dataset.ic]; }); }
+const KIND_LABEL = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included', excl:'Excluded' };
 
-// ─────────────────────────────────────────────
-// TAB SWITCHING
-// ─────────────────────────────────────────────
-function switchTab(id){
-  _currentTab = id;
-  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
-  document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
-  document.getElementById('tab-'+id).classList.add('active');
-  document.getElementById('panel-'+id.replace('-','').replace('dev','dev').replace('gb','gb')).classList.add('active');
-  // Fix ID mapping
-  const panelMap={capex:'panel-capex','opex-dev':'panel-opex-dev','opex-gb':'panel-opex-gb',cloud:'panel-cloud'};
-  document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
-  document.getElementById(panelMap[id]).classList.add('active');
-  updateAddonsVisibility();
-  updateCapexPoints();
-  updateOpexDevPoints();
-  updateGbBand();
-  updateCloudFCU();
-}
+function toHub(msg) { if (window.parent && window.parent !== window) window.parent.postMessage(msg, '*'); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c])); }
 
-function updateAddonsVisibility(){
-  const tab = _currentTab;
-  // HA: only relevant for CAPEX/OPEX-Dev
-  const haRow = document.getElementById('ao-ha-row');
-  if(tab==='opex-gb'||tab==='cloud'){
-    haRow.classList.add('disabled-addon');
-    document.getElementById('ao-ha').checked=false;
-  } else {
-    haRow.classList.remove('disabled-addon');
-  }
-  // Support row: hidden for gb/cloud (included)
-  const supRow = document.getElementById('ao-support-row');
-  if(tab==='opex-gb'||tab==='cloud'){
-    supRow.classList.add('disabled-addon');
-  } else {
-    supRow.classList.remove('disabled-addon');
-  }
-  // IOC row: for gb/cloud it's handled differently
-  const iocRow = document.getElementById('ao-ioc-row');
-  if(tab==='cloud'){
-    iocRow.classList.add('disabled-addon');
-    document.getElementById('ao-ioc').checked=false;
-  } else {
-    iocRow.classList.remove('disabled-addon');
-  }
-  // HW FortiCare
-  const hwCareRow = document.getElementById('ao-hw-care-row');
-  if(tab==='capex' && (_capexDeploy==='hw500'||_capexDeploy==='hw2200'||_capexDeploy==='hw3600')){
-    hwCareRow.classList.remove('disabled-addon');
-  } else {
-    hwCareRow.classList.add('disabled-addon');
-    document.getElementById('ao-hw-care').checked=false;
-  }
-}
-
-// ─────────────────────────────────────────────
-// CAPEX DEPLOY SELECTION
-// ─────────────────────────────────────────────
-function selectCapexDeploy(type){
-  _capexDeploy = type;
-  ['vm','hw500','hw2200','hw3600'].forEach(t=>{
-    document.getElementById('cd-'+t).classList.remove('selected');
+// Only rows with a real part number go to the BOM (see Cart filtering rule).
+function cartRowsFrom(rows) {
+  return rows.filter(r => {
+    if (r.section) return false;
+    if (!r.sku || typeof r.sku !== 'string') return false;
+    const s = r.sku.trim();
+    if (!s) return false;
+    if (/^[⚠!—\-?]+$/.test(s)) return false;
+    return true;
   });
-  document.getElementById('cd-'+type).classList.add('selected');
-  const isHW = type!=='vm';
-  document.getElementById('capex-vm-fields').style.display = isHW?'none':'block';
-  document.getElementById('capex-hw-fields').style.display = isHW?'block':'none';
-  if(type==='hw2200') document.getElementById('capex-hw-note').textContent='FSM-AIO-2200-BASE included (100 devices, 1,000 EPS). Add more as needed.';
-  else if(type==='hw3600') document.getElementById('capex-hw-note').textContent='FSM-AIO-3600-BASE included (500 devices, 5,000 EPS). Add more as needed.';
-  else if(type==='hw500') document.getElementById('capex-hw-note').textContent='FSM-500G Collector — no base license SKU required. Add device/agent licenses.';
-  updateAddonsVisibility();
-  updateCapexPoints();
+}
+function lineCounts(rows) {
+  const items = cartRowsFrom(rows).filter(r => r.kind !== 'excl' && r.qty > 0);
+  return { lines: items.length, units: items.reduce((n, r) => n + r.qty, 0) };
+}
+function plural(n, one, many) { return `${n.toLocaleString()} ${n === 1 ? one : many}`; }
+
+function setDisabled(el, off) {
+  el.setAttribute('aria-disabled', String(off));
+  if ('disabled' in el) el.disabled = off;
+  if (off) el.setAttribute('tabindex', '-1'); else if (!el.matches('[role=radio]')) el.removeAttribute('tabindex');
 }
 
-// ─────────────────────────────────────────────
-// POINTS CALCULATORS
-// ─────────────────────────────────────────────
-function calcPoints(devices, endpoints, agents, ueba){
-  return Math.ceil(devices*1) + Math.ceil(endpoints/2) + Math.ceil(agents/3) + Math.ceil(ueba/10);
+// A part number as a button: the app opens its part number card (price, history, goes-with).
+function skuHtml(sku) {
+  const m = /^(.*?)(-DD)$/.exec(sku);
+  const txt = m ? `${esc(m[1])}<span class="dd" title="Term follows your BOM">${m[2]}</span>` : esc(sku);
+  return `<button type="button" class="sk" data-sku="${esc(sku)}" title="Show ${esc(sku)} details">${txt}</button>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-sku]');
+  if (b) toHub({ type: 'FABRICBOM_SKU_CARD', sku: b.dataset.sku });
+});
+
+// rows → line items. opts.edit = example id: quantities become steppers.
+function renderLines(el, rows, opts = {}) {
+  const ed = opts.edit;
+  const head = `<li class="ln-h" aria-hidden="true"><span>Part number</span><span>Qty</span><span>Type</span></li>`;
+  let html = '', n = 0;
+  rows.forEach((r, i) => {
+    if (r.section) { html += `<li class="ln-sec">${esc(r.section)}</li>`; return; }
+    if (!cartRowsFrom([r]).length) {   // warning / note pseudo-row: shown, never added
+      html += `<li class="ln-call"><div class="callout warn" role="note">${IC.warn}<div>${esc(r.desc)}</div></div></li>`; return;
+    }
+    n++;
+    const tag = KIND_LABEL[r.kind] ? `<span class="tag k-${r.kind}">${KIND_LABEL[r.kind]}</span>` : '';
+    const qty = ed
+      ? `<div class="step sm"><button type="button" aria-label="Fewer ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',-1)">−</button><input id="q-${ed}-${i}" type="number" inputmode="numeric" min="0" value="${r.qty}" aria-label="Quantity of ${esc(r.sku)}" data-ex="${esc(ed)}" data-i="${i}" oninput="onExampleQty(this)"><button type="button" aria-label="More ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',1)">+</button></div>`
+      : `<span>${r.qty.toLocaleString()}</span>`;
+    html += `<li class="ln"><div class="ln-main">${skuHtml(r.sku)}` +
+      (r.desc ? `<span class="ln-desc">${esc(r.desc)}</span>` : '') +
+      (r.note ? `<span class="ln-note">${esc(r.note)}</span>` : '') +
+      `<span class="ln-m">${ed ? '' : `<span>Qty ${r.qty.toLocaleString()}</span>`}${tag}</span></div>` +
+      `<div class="ln-qty">${qty}</div><div class="ln-type">${tag}</div></li>`;
+  });
+  el.innerHTML = n ? head + html : `<li class="ln-empty">${esc(opts.empty || 'Nothing to add yet.')}</li>`;
 }
 
-function updateCapexPoints(){
-  if(_currentTab!=='capex') return;
-  let pts;
-  if(_capexDeploy==='vm'){
-    const d=iv('cx-devices'),e=iv('cx-endpoints'),a=iv('cx-agents'),u=iv('cx-ueba');
-    pts=calcPoints(d,e,a,u);
-  } else {
-    const baseDevices=_capexDeploy==='hw2200'?100:_capexDeploy==='hw3600'?500:0;
-    const d=baseDevices+iv('cx-hw-devices'),e=iv('cx-hw-endpoints'),a=iv('cx-hw-agents'),u=iv('cx-hw-ueba');
-    pts=calcPoints(d,e,a,u);
+function stepQty(id, d) {
+  const el = document.getElementById(id); if (!el) return;
+  const min = el.min === '' ? 0 : +el.min, max = el.max === '' ? Infinity : +el.max;
+  el.value = String(Math.min(max, Math.max(min, (parseInt(el.value, 10) || 0) + d)));
+  el.dispatchEvent(new Event('input', { bubbles: true }));
+}
+
+function switchTab(id) {
+  document.querySelectorAll('[role="tab"]').forEach(t => {
+    const on = t.dataset.panel === id;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+  });
+  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
+    const on = p.id === 'panel-' + id;
+    p.classList.toggle('active', on);
+    p.hidden = !on;
+  });
+  const foot = document.getElementById('foot');
+  if (foot) foot.hidden = id !== 'builder';
+  document.querySelectorAll('[data-builder-only]').forEach(el => { el.hidden = id !== 'builder'; });
+  postFootHeight();
+}
+// Left/Right/Home/End move between tabs (WAI-ARIA tabs pattern).
+document.addEventListener('keydown', e => {
+  const t = e.target.closest('[role="tab"]'); if (!t) return;
+  const tabs = [...document.querySelectorAll('[role="tab"]:not([hidden])')];
+  let i = tabs.indexOf(t);
+  if (e.key === 'ArrowRight') i = (i + 1) % tabs.length; else if (e.key === 'ArrowLeft') i = (i - 1 + tabs.length) % tabs.length;
+  else if (e.key === 'Home') i = 0; else if (e.key === 'End') i = tabs.length - 1; else return;
+  e.preventDefault(); tabs[i].focus(); switchTab(tabs[i].dataset.panel);
+});
+
+// Radio cards: one role="radiogroup" of <button role="radio">; arrows move the choice.
+function selectRadio(groupEl, value) {
+  groupEl.querySelectorAll('[role="radio"]').forEach(b => {
+    const on = b.dataset.value === value;
+    b.setAttribute('aria-checked', String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  if (!groupEl.querySelector('[aria-checked="true"]')) {
+    const first = groupEl.querySelector('[role="radio"]:not([aria-disabled="true"])'); if (first) first.tabIndex = 0;
   }
-  const el=document.getElementById('capex-pts-ind');el.style.display='flex';
-  document.getElementById('capex-pts-val').textContent=pts;
+}
+document.addEventListener('keydown', e => {
+  const r = e.target.closest('[role="radio"]'); if (!r || !['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)) return;
+  const all = [...r.closest('[role="radiogroup"]').querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+  const i = all.indexOf(r) + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1);
+  const next = all[(i + all.length) % all.length];
+  e.preventDefault(); next.focus(); next.click();
+});
+
+// Inline errors: errors = { fieldId: 'message' }. Fields without one are cleared.
+function showErrors(errors) {
+  document.querySelectorAll('[data-err-for]').forEach(p => {
+    const id = p.dataset.errFor, msg = errors[id];
+    const field = document.getElementById(id);
+    p.hidden = !msg;
+    if (msg) p.innerHTML = IC.err + `<span>${esc(msg)}</span>`;
+    if (field) { if (msg) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid'); }
+  });
+}
+function focusFirstError() {
+  const f = document.querySelector('.tab-panel:not([hidden]) [aria-invalid="true"]'); if (!f) return;
+  const target = f.matches('[role="radiogroup"]') ? f.querySelector('[role="radio"]:not([aria-disabled="true"])') : f;
+  target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  target.focus({ preventScroll: true });
 }
 
-function updateOpexDevPoints(){
-  if(_currentTab!=='opex-dev') return;
-  const d=iv('od-devices'),e=iv('od-endpoints'),a=iv('od-agents'),u=iv('od-ueba');
-  const pts=calcPoints(d,e,a,u);
-  const el=document.getElementById('opex-dev-pts-ind');el.style.display='flex';
-  document.getElementById('opex-dev-pts-val').textContent=pts;
+// The sticky bar: summary on the left, Add to BOM on the right.
+// The label names the product (it travels alone into exports); the bar drops that, the header already says it.
+function renderFoot(label, rows, problem) {
+  const c = lineCounts(rows);
+  const short = label.startsWith(PRODUCT + ' ') ? label.slice(PRODUCT.length + 1).replace(/^·\s*/, '') : label;
+  document.getElementById('f-t').textContent = problem && !c.lines ? 'Nothing to add yet' : short;
+  const s = document.getElementById('f-s');
+  s.textContent = problem || `${plural(c.lines, 'line item', 'line items')} · ${plural(c.units, 'unit', 'units')}`;
+  s.classList.toggle('warn', !!problem);
 }
+function flashAdded(btn) {
+  if (!btn.dataset.html) btn.dataset.html = btn.innerHTML;
+  btn.classList.add('is-done');
+  btn.innerHTML = IC.check + 'Added';
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.classList.remove('is-done'); btn.innerHTML = btn.dataset.html; }, 1600);
+}
+function announce(msg) { const s = document.getElementById('smsg'); s.textContent = ''; setTimeout(() => { s.textContent = msg; }, 30); }
 
-function updateGbBand(){
-  if(_currentTab!=='opex-gb') return;
-  const vol=iv('gb-volume');
-  const band=getGbBand(vol);
-  const ind=document.getElementById('gb-band-ind');ind.style.display='flex';
-  document.getElementById('gb-band-text').textContent=band.fc;
-  document.getElementById('gb-band-range').textContent=band.range;
+// Tell the app how tall the bar is, so its "Added to BOM" toast sits above it.
+function postFootHeight() {
+  const f = document.getElementById('foot');
+  toHub({ type: 'FABRICBOM_FOOT', height: f && !f.hidden ? Math.round(f.getBoundingClientRect().height) : 0 });
+}
+addEventListener('load', () => {
+  postFootHeight();
+  const f = document.getElementById('foot');
+  if (f && 'ResizeObserver' in window) new ResizeObserver(postFootHeight).observe(f);
+});
 
-  const ueba=iv('gb-ueba');
-  const uebaBand=getUebaBand(ueba,'smgs1');
-  if(ueba>0){
-    document.getElementById('gb-ueba-ind').style.display='flex';
-    document.getElementById('gb-ueba-band').textContent=uebaBand.fc;
-    document.getElementById('gb-ueba-range').textContent=uebaBand.range;
-  } else { document.getElementById('gb-ueba-ind').style.display='none'; }
+function copyTSV() {
+  const rows = cartRowsFrom(_lastRows.length ? _lastRows : buildRows().rows);
+  if (!rows.length) return;
+  const tsv = ['Part number\tDescription\tQty\tType', ...rows.map(r => [r.sku, r.desc, r.qty, KIND_LABEL[r.kind] || ''].join('\t'))].join('\n');
+  navigator.clipboard?.writeText(tsv).then(() => announce('Copied ' + plural(rows.length, 'line item', 'line items') + '.'), () => {});
+}
+drawIcons();
+// ── end of kit JS ──
 
-  const agents=iv('gb-agents');
-  const agentBand=getAgentBand(agents,'smgs1');
-  if(agents>0){
-    document.getElementById('gb-agent-ind').style.display='flex';
-    document.getElementById('gb-agent-band').textContent=agentBand.fc;
-    document.getElementById('gb-agent-range').textContent=agentBand.range;
-  } else { document.getElementById('gb-agent-ind').style.display='none'; }
-}
+// ── Product-specific ────────────────────────────────────────────────────────
+const PRODUCT = "FortiSIEM";
+const BUILD_ID = 'fortisiem-bomgen-20261227-180000';
+const MODEL_FIELD = 'f-model', QTY_FIELD = 'f-devices';
 
-function updateCloudFCU(){
-  if(_currentTab!=='cloud') return;
-  const tier=sv('cl-fcu-tier');
-  const qty=iv('cl-fcu-qty');
-  // Adjust min/max based on tier
-  const qtyInput=document.getElementById('cl-fcu-qty');
-  if(tier==='FC2'){qtyInput.min=1;qtyInput.max=1;}
-  else if(tier==='FC3'){qtyInput.min=2;qtyInput.max=4;}
-  else{qtyInput.min=5;qtyInput.max=60;}
-  const total=qty*10;const eps=total*100;
-  const ind=document.getElementById('cl-fcu-ind');ind.style.display='flex';
-  document.getElementById('cl-fcu-qty-val').textContent=qty;
-  document.getElementById('cl-fcu-total').textContent=total;
-  document.getElementById('cl-eps-total').textContent=(eps).toLocaleString();
+// Every part number this page can order: base → [term suffix, price list description, flag].
+// -DD follows the BOM's term; a literal suffix means the price list has only that term.
+const PN = {
+  "FC-10-FM22G-210-02": ["-DD", "FortiSIEM-2200G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FM22G-211-02": ["-DD", "FortiSIEM-2200G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FM22G-212-02": ["-DD", "FortiSIEM-2200G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FM22G-247-02": ["-DD", "FortiSIEM-2200G 1 Year FortiCare Premium Support - Hardware Appliance only - product support required separately."],
+  "FC-10-FM22G-301-02": ["-DD", "FortiSIEM-2200G 1 Year Secure RMA Service"],
+  "FC-10-FM36G-210-02": ["-DD", "FortiSIEM-3600G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FM36G-211-02": ["-DD", "FortiSIEM-3600G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FM36G-212-02": ["-DD", "FortiSIEM-3600G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FM36G-247-02": ["-DD", "FortiSIEM-3600G 1 Year FortiCare Premium Support - Hardware Appliance only - product support required separately."],
+  "FC-10-FM36G-301-02": ["-DD", "FortiSIEM-3600G 1 Year Secure RMA Service"],
+  "FC-10-FSM5G-210-02": ["-DD", "FortiSIEM-500G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FSM5G-211-02": ["-DD", "FortiSIEM-500G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FSM5G-212-02": ["-DD", "FortiSIEM-500G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FSM5G-247-02": ["-DD", "FortiSIEM-500G 1 Year FortiCare Premium Support - Hardware Appliance only - product support required separately."],
+  "FC-10-FSM5G-301-02": ["-DD", "FortiSIEM-500G 1 Year Secure RMA Service"],
+  "FC-10-SMCLB-541-02": ["-DD", "FortiSIEM Cloud - Region B 1 Year 500GB online storage. Deployment regions B, refer to datasheet for region locations. Requires minimum quantity of 1 with initial FortiSIEM Compute Unit order. Annual Subscription."],
+  "FC-10-SMCLB-542-02": ["-DD", "FortiSIEM Cloud - Region B 1 Year Archive 500GB storage. Deployment regions B, refer to datasheet for region locations. Annual Subscription."],
+  "FC-10-SMCLD-541-02": ["-DD", "FortiSIEM Cloud - Region A 1 Year 500GB Online storage. Deployment regions A, refer to datasheet for region locations. Requires minimum quantity of 1 with initial FortiSIEM Compute Unit order. Annual Subscription."],
+  "FC-10-SMCLD-542-02": ["-DD", "FortiSIEM Cloud - Region A 1 Year Optional Archive storage. 500GB of Archive storage per unit. Deployment regions A, refer to datasheet for region locations. Annual Subscription."],
+  "FC1-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 50 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC1-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 50 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FC1-10-FSM98-180-02": ["-DD", "FortiSIEM All-In-One Subscription License 1 Year Per Device Subscription License that manages minimum 50 devices, 10 EPS/Device. Does not include Maintenance & Support"],
+  "FC1-10-FSM98-182-02": ["-DD", "FortiSIEM Subscription License for Advanced Agents 1 Year Per Agent Subscription License - Log & FIM - minimum 50 Advanced Agents.Does not include Maintenance & Support."],
+  "FC1-10-FSM98-183-02": ["-DD", "Add EPS - subscription 1 Year Add 1 EPS subscription"],
+  "FC1-10-FSM98-184-02": ["-DD", "FortiSIEM End-Point Device Subscription License 1 Year Per End-Point Subscription License for minimum 50 End-Points, 2 EPS/End-Point . Does not include Maintenance & Support"],
+  "FC1-10-FSM98-334-02": ["-DD", "FortiSIEM-UEBA Subscription License 1 Year Per Advanced Agent - UEBA Telemetry Subscription License, a minimum of 25 Agents. Does not include Maintenance & Support. See Datasheet for support on F Series hardware. Powered by FortiInsight AI"],
+  "FC1-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 50 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FC1-10-SIMPC-1055-02": ["-DD", "Security Automation Service 1 Year FortiSIEM Automation Service providing one concurrent playbook execution capacity. Increase quantity to enable additional concurrent playbook processing. Maximum quantity of 10."],
+  "FC1-10-SMGS1-1026-02": ["-DD", "FortiSIEM GB Subscription License 1 Year FortiSIEM Subscription license for 40GB - 99GB Logs per day. Increments of additional 1GB Logs per day. Includes HA Super, FortiCare Premium support."],
+  "FC1-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 50GB/Day of Logs)"],
+  "FC1-10-SMGS1-182-02": ["-DD", "FortiSIEM GB Advanced Agent Subscription License 1 Year Per Agent Subscription License for 25 - 499 Agents. Providing File Integrity Monitoring (Windows, Linux), log & performance monitoring"],
+  "FC1-10-SMGS1-334-02": ["-DD", "FortiSIEM GB UEBA Subscription License 1 Year Per UEBA Agent based telemetry Subscription License for 25 - 499 Agents"],
+  "FC1-10-SMMGR-574-02": ["-DD", "FortiSIEM Manager 1 Year Subscription license for FortiSIEM Manager providing centralised incident, management and status of independent FortiSIEM instances. Requires a Minimum Qty. of 5 to monitor 5 separate FortiSIEM Instances, max of 50 Instances. Includes Maintenance & Support."],
+  "FC2-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 100 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC2-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 100 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FC2-10-FSM98-180-02": ["-DD", "FortiSIEM All-In-One Subscription License 1 Year Per Device Subscription License that manages minimum 150 devices, 10 EPS/Device. Does not include Maintenance & Support"],
+  "FC2-10-FSM98-182-02": ["-DD", "FortiSIEM Subscription License for Advanced Agents 1 Year Per Agent Subscription License - Log & FIM - minimum 100 Advanced Agents.Does not include Maintenance & Support."],
+  "FC2-10-FSM98-184-02": ["-DD", "FortiSIEM End-Point Device Subscription License 1 Year Per End-Point Subscription License for minimum 150 End-Points, 2 EPS/End-Point. Does not include Maintenance & Support"],
+  "FC2-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 100 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FC2-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support (1 - 100 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC2-10-SMCLB-543-02": ["-DD", "FortiSIEM Cloud - Region B 1 Year 10 FortiSIEM Compute Units (FCU). Deployment regions B, refer to datasheet for region locations. Quantity 1 only. Annual Subscription. Includes FortiCare Premium Support."],
+  "FC2-10-SMCLD-543-02": ["-DD", "FortiSIEM Cloud - Region A 1 Year 10 FortiSIEM Compute Units (FCU). Quantity 1 only. Deployment regions A, refer to datasheet for region locations. Annual Subscription. Includes FortiCare Premium Support."],
+  "FC2-10-SMGS1-1026-02": ["-DD", "FortiSIEM GB Subscription License 1 Year FortiSIEM Subscription license for 100GB - 249GB Logs per day. Increments of additional 1GB Logs per day. Includes HA Super, FortiCare Premium support."],
+  "FC2-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 100GB/Day of Logs)"],
+  "FC2-10-SMGS1-182-02": ["-DD", "FortiSIEM GB Advanced Agent Subscription License 1 Year Per Agent Subscription License for 500 - 999 Agents. Providing File Integrity Monitoring (Windows, Linux), log & performance monitoring"],
+  "FC2-10-SMGS1-334-02": ["-DD", "FortiSIEM GB UEBA Subscription License 1 Year Per UEBA Agent based telemetry Subscription License for 500-999 Agents"],
+  "FC3-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 200 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC3-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 200 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FC3-10-FSM98-180-02": ["-DD", "FortiSIEM All-In-One Subscription License 1 Year Per Device Subscription License that manages minimum 300 devices, 10 EPS/Device. Does not include Maintenance & Support"],
+  "FC3-10-FSM98-182-02": ["-DD", "FortiSIEM Subscription License for Advanced Agents 1 Year Per Agent Subscription License - Log & FIM - minimum 200 Advanced Agents.Does not include Maintenance & Support."],
+  "FC3-10-FSM98-184-02": ["-DD", "FortiSIEM End-Point Device Subscription License 1 Year Per End-Point Subscription License for minimum 300 End-Points, 2 EPS/End-Point . Does not include Maintenance & Support"],
+  "FC3-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 200 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FC3-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support (1 - 200 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC3-10-SMCLB-543-02": ["-DD", "FortiSIEM Cloud - Region B 1 Year 10 FortiSIEM Compute Units (FCU). Deployment regions B, refer to datasheet for region locations. Minimum quantity of 2 and maximum 4. Annual Subscription. Includes FortiCare Premium Support."],
+  "FC3-10-SMCLD-543-02": ["-DD", "FortiSIEM Cloud - Region A 1 Year 10 FortiSIEM Compute Units (FCU). Minimum quantity of 2 and maximum 4. Deployment regions A, refer to datasheet for region locations. Region A Annual Subscription. Includes FortiCare Premium Support."],
+  "FC3-10-SMGS1-1026-02": ["-DD", "FortiSIEM GB Subscription License 1 Year FortiSIEM Subscription license for 250GB - 499GB Logs per day. Increments of additional 1GB Logs per day. Includes HA Super, FortiCare Premium support."],
+  "FC3-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 200GB/Day of Logs)"],
+  "FC3-10-SMGS1-182-02": ["-DD", "FortiSIEM GB Advanced Agent Subscription License 1 Year Per Agent Subscription License for 1000+ Agents. Providing File Integrity Monitoring (Windows, Linux), log & performance monitoring"],
+  "FC3-10-SMGS1-334-02": ["-DD", "FortiSIEM GB UEBA Subscription License 1 Year Per UEBA Agent based telemetry Subscription License for 1000+ Agents"],
+  "FC4-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 300 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC4-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 300 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FC4-10-FSM98-180-02": ["-DD", "FortiSIEM All-In-One Subscription License 1 Year Per Device Subscription License that manages minimum 500 devices, 10 EPS/Device. Does not include Maintenance & Support"],
+  "FC4-10-FSM98-182-02": ["-DD", "FortiSIEM Subscription License for Advanced Agents 1 Year Per Agent Subscription License - Log & FIM - minimum 500 Advanced Agents.Does not include Maintenance & Support."],
+  "FC4-10-FSM98-184-02": ["-DD", "FortiSIEM End-Point Device Subscription License 1 Year Per End-Point Subscription License for minimum 500 End-Points, 2 EPS/End-Point . Does not include Maintenance & Support"],
+  "FC4-10-FSM98-334-02": ["-DD", "FortiSIEM-UEBA Subscription License 1 Year Per Advanced Agent - UEBA Telemetry Subscription License, a minimum of 500 Agents. Does not include Maintenance & Support. See Datasheet for support on F Series hardware. Powered by FortiInsight AI"],
+  "FC4-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 300 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FC4-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support (1 - 300 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC4-10-SMCLB-543-02": ["-DD", "FortiSIEM Cloud - Region B 1 Year 10 FortiSIEM Compute Units (FCU). Deployment regions B, refer to datasheet for region locations. Minimum quantity of 5 and maximum 60. Annual Subscription. Includes FortiCare Premium Support."],
+  "FC4-10-SMCLD-543-02": ["-DD", "FortiSIEM Cloud - Region A 1 Year 10 FortiSIEM Compute Units (FCU). Minimum quantity of 5 and maximum 60. Deployment regions A, refer to datasheet for region locations. Annual Subscription. Includes FortiCare Premium Support."],
+  "FC4-10-SMGS1-1026-02": ["-DD", "FortiSIEM GB Subscription License 1 Year FortiSIEM Subscription license for 500GB - 999GB Logs per day. Increments of additional 1GB Logs per day. Includes HA Super, FortiCare Premium support."],
+  "FC4-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 300GB/Day of Logs)"],
+  "FC5-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 400 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC5-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 400 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FC5-10-FSM98-180-02": ["-DD", "FortiSIEM All-In-One Subscription License 1 Year Per Device Subscription License that manages minimum 1000 devices, 10 EPS/Device. Does not include Maintenance & Support"],
+  "FC5-10-FSM98-182-02": ["-DD", "FortiSIEM Subscription License for Advanced Agents 1 Year Per Agent Subscription License - Log & FIM - minimum 1000 Advanced Agents.Does not include Maintenance & Support."],
+  "FC5-10-FSM98-184-02": ["-DD", "FortiSIEM End-Point Device Subscription License 1 Year Per End-Point Subscription License for minimum 1000 End-Points, 2 EPS/End-Point. Does not include Maintenance & Support"],
+  "FC5-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 400 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FC5-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support (1 - 400 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC5-10-SMGS1-1026-02": ["-DD", "FortiSIEM GB Subscription License 1 Year FortiSIEM Subscription license for 1000GB - 1999 Logs per day. Increments of additional 1GB Logs per day. Includes HA Super, FortiCare Premium support."],
+  "FC5-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 400GB/Day of Logs)"],
+  "FC6-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 500 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC6-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 500 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FC6-10-FSM98-180-02": ["-DD", "FortiSIEM All-In-One Subscription License 1 Year Per Device Subscription License that manages minimum 2000 devices, 10 EPS/Device. Does not include Maintenance & Support"],
+  "FC6-10-FSM98-182-02": ["-DD", "FortiSIEM Subscription License for Advanced Agents 1 Year Per Agent Subscription License - Log & FIM - minimum 2000 Advanced Agents.Does not include Maintenance & Support."],
+  "FC6-10-FSM98-184-02": ["-DD", "FortiSIEM End-Point Device Subscription License 1 Year Per End-Point Subscription License for minimum 2000 End-Points, 2 EPS/End-Point. Does not include Maintenance & Support"],
+  "FC6-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 500 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FC6-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support (1 - 500 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC6-10-SMGS1-1026-02": ["-DD", "FortiSIEM GB Subscription License 1 Year FortiSIEM Subscription license for minimum 2000GB+ Logs per day. Increments of additional 1GB Logs per day. Includes HA Super, FortiCare Premium support."],
+  "FC6-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 500GB/Day of Logs)"],
+  "FC7-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 750 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC7-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 750 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FC7-10-FSM98-180-02": ["-DD", "FortiSIEM All-In-One Subscription License 1 Year Per Device Subscription License that manages minimum 4000 devices, 10 EPS/Device. Does not include Maintenance & Support"],
+  "FC7-10-FSM98-182-02": ["-DD", "FortiSIEM Subscription License for Advanced Agents 1 Year Per Agent Subscription License - Log & FIM - minimum 4000 Advanced Agents.Does not include Maintenance & Support."],
+  "FC7-10-FSM98-184-02": ["-DD", "FortiSIEM End-Point Device Subscription License 1 Year Per End-Point Subscription License for minimum 4000 End-Points, 2 EPS/End-Point. Does not include Maintenance & Support"],
+  "FC7-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 750 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FC7-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support (1 - 750 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC7-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 700GB/Day of Logs)"],
+  "FC8-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 1000 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC8-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 1000 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FC8-10-FSM98-180-02": ["-DD", "FortiSIEM All-In-One Subscription License 1 Year Per Device Subscription License that manages minimum 5000 devices, 10 EPS/Device. Does not include Maintenance & Support"],
+  "FC8-10-FSM98-182-02": ["-DD", "FortiSIEM Subscription License for Advanced Agents 1 Year Per Agent Subscription License - Log & FIM - minimum 5000 Advanced Agents.Does not include Maintenance & Support."],
+  "FC8-10-FSM98-184-02": ["-DD", "FortiSIEM End-Point Device Subscription License 1 Year Per End-Point Subscription License for minimum 5000 End-Points, 2 EPS/End-Point. Does not include Maintenance & Support"],
+  "FC8-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 1000 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FC8-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support (1 - 1,000 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC8-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 1000GB/Day of Logs)"],
+  "FC9-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 1500 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC9-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 1500 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FC9-10-FSM98-334-02": ["-DD", "FortiSIEM-UEBA Subscription License 1 Year Per Advanced Agent - UEBA Telemetry Subscription License, a minimum of 10000 Agents. Does not include Maintenance & Support. See Datasheet for support on F Series hardware. Powered by FortiInsight AI"],
+  "FC9-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 1500 Points) FortiSIEM High Availability Cluster Subscription."],
+  "FC9-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support Contract (1 - 1500 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FC9-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 2000GB/Day of Logs)"],
+  "FCA-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 2,000 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCA-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 2000 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FCA-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 2000 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FCA-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support Contract (1 - 2,000 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCA-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 3000GB/Day of Logs)"],
+  "FCB-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 3,000 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCB-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 3000 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FCB-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 3000 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FCB-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support Contract (1 - 3,000 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCB-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 4000GB/Day of Logs)"],
+  "FCC-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 4,000 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCC-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 4000 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FCC-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 4000 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FCC-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support Contract (1 - 4,000 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCC-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 5000GB/Day of Logs)"],
+  "FCD-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 4500 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCD-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 4500 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FCD-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1- 4500 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FCD-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support Contract (1 - 4500 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCD-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 6000GB/Day of Logs)"],
+  "FCE-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 5,000 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCE-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 5000 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FCE-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 5000 Points) FortiSIEM High Availability Cluster Subscription."],
+  "FCE-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support Contract (1 - 5,000 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCE-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 7000GB/Day of Logs)"],
+  "FCF-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 7500 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCF-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 7500 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FCF-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 7500 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FCF-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support Contract (1 - 7500 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCF-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 8000GB/Day of Logs)"],
+  "FCG-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 10000 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCG-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 10000 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FCG-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 10000 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FCG-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium License Support Contract (1 - 10000 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCG-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 9000GB/Day of Logs)"],
+  "FCH-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 10000GB/Day of Logs)"],
+  "FCI-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 15000GB/Day of Logs)"],
+  "FCJ-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 20000GB/Day of Logs)"],
+  "FCK-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 20000 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCK-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 20000 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FCK-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 20000 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FCK-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 20000 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCK-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - 25000GB/Day of Logs)"],
+  "FCL-10-SMGS1-149-02": ["-DD", "FortiSIEM GB Indicators of Compromise (IOC) Service 1 Year FortiGuard Indicators of Compromise (IOC) Service (for 1 - Unlimited GB/Day of Logs)"],
+  "FCP-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 50000 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCP-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 50000 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FCP-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1 - 50000 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FCP-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 50000 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCU-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 100000 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCU-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (1 - 100000 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FCU-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (1- 100000 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FCU-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium Support (1 - 100000 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCY-10-FSM97-248-02": ["-DD", "FortiCare Support for Software based FortiSIEM deployments 1 Year FortiCare Premium Support (More than 100000 points) for FortiSIEM Software deployments. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FCY-10-FSM98-149-02": ["-DD", "IOC Service for FortiSIEM deployments 1 Year (Above 100000 Points) FortiSIEM Indicators of Compromise (IOC) Service"],
+  "FCY-10-FSM98-593-02": ["-DD", "FortiSIEM High Availability - Subscription 1 Year (Above 100000 Points) FortiSIEM High Availability Cluster Subscription"],
+  "FCY-10-FSM99-240-02": ["-DD", "FortiCare Support for Hardware based FortiSIEM deployments 1 Year FortiCare Premium Support (More than 100000 points) for FortiSIEM hardware appliance. 1 \"Device\" or 2 \"End points\" or 3 \"Advanced Agents - Log & FIM\" or 10 \"Advanced Agents - UEBA Telemetry\" equals 1 point."],
+  "FSM-2200G": ["", "FortiSIEM-2200G"],
+  "FSM-3600G": ["", "FortiSIEM-3600G"],
+  "FSM-500G": ["", "FortiSIEM-500G"],
+  "FSM-AGT-ADV-100-UG": ["", "FortiSIEM Perpetual License for Advanced Agents 100 Advanced Agents - Log & FIM - perpetual license. Each Agent requires a device license. Does not include Maintenance & Support"],
+  "FSM-AGT-ADV-1000-UG": ["", "FortiSIEM Perpetual License for Advanced Agents 1000 Advanced Agents - Log & FIM - perpetual license. Each Agent requires a device license. Does not include Maintenance & Support"],
+  "FSM-AGT-ADV-200-UG": ["", "FortiSIEM Perpetual License for Advanced Agents 200 Advanced Agents - Log & FIM - perpetual license. Each Agent requires a device license. Does not include Maintenance & Support"],
+  "FSM-AGT-ADV-2000-UG": ["", "FortiSIEM Perpetual License for Advanced Agents 2000 Advanced Agents - Log & FIM - perpetual license. Each Agent requires a device license. Does not include Maintenance & Support"],
+  "FSM-AGT-ADV-25-UG": ["", "FortiSIEM Perpetual License for Advanced Agents 25 Advanced Agents - Log & FIM - perpetual license. Each Agent requires a device license. Does not include Maintenance & Support"],
+  "FSM-AGT-ADV-300-UG": ["", "FortiSIEM Perpetual License for Advanced Agents 300 Advanced Agents - Log & FIM - perpetual license. Each Agent requires a device license. Does not include Maintenance & Support"],
+  "FSM-AGT-ADV-3000-UG": ["", "FortiSIEM Perpetual License for Advanced Agents 3000 Advanced Agents - Log & FIM - perpetual license. Each Agent requires a device license. Does not include Maintenance & Support"],
+  "FSM-AGT-ADV-400-UG": ["", "FortiSIEM Perpetual License for Advanced Agents 400 Advanced Agents - Log & FIM - perpetual license. Each Agent requires a device license. Does not include Maintenance & Support"],
+  "FSM-AGT-ADV-4000-UG": ["", "FortiSIEM Perpetual License for Advanced Agents 4000 Advanced Agents - Log & FIM - perpetual license. Each Agent requires a device license. Does not include Maintenance & Support"],
+  "FSM-AGT-ADV-50-UG": ["", "FortiSIEM Perpetual License for Advanced Agents 50 Advanced Agents - Log & FIM - perpetual license. Each Agent requires a device license. Does not include Maintenance & Support"],
+  "FSM-AGT-ADV-500-UG": ["", "FortiSIEM Perpetual License for Advanced Agents 500 Advanced Agents - Log & FIM - perpetual license. Each Agent requires a device license. Does not include Maintenance & Support"],
+  "FSM-AGT-ADV-5000-UG": ["", "FortiSIEM Perpetual License for Advanced Agents 5000 Advanced Agents - Log & FIM - perpetual license. Each Agent requires a device license. Does not include Maintenance & Support"],
+  "FSM-AGT-ADV-750-UG": ["", "FortiSIEM Perpetual License for Advanced Agents 750 Advanced Agents - Log & FIM - perpetual license. Each Agent requires a device license. Does not include Maintenance & Support"],
+  "FSM-AIO-100-UG": ["", "FortiSIEM All-In-One Perpetual License Add 100 devices and 1000 EPS all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-AIO-1950-UG": ["", "FortiSIEM All-In-One Perpetual License Add 1950 devices and 19500 EPS all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-AIO-2200-BASE": ["", "FortiSIEM All-In-One Perpetual License for FSM-2200"],
+  "FSM-AIO-25-UG": ["", "FortiSIEM All-In-One Perpetual License Add 25 devices and 250 EPS all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-AIO-250-UG": ["", "FortiSIEM All-In-One Perpetual License Add 250 devices and 2500 EPS all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-AIO-3600-BASE": ["", "FortiSIEM All-In-One Perpetual License for FSM-3600"],
+  "FSM-AIO-3950-UG": ["", "FortiSIEM All-In-One Perpetual License Add 3950 devices and 39500 EPS all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-AIO-450-UG": ["", "FortiSIEM All-In-One Perpetual License Add 450 devices and 4500 EPS all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-AIO-4950-UG": ["", "FortiSIEM All-In-One Perpetual License Add 4950 devices and 49500 EPS all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-AIO-50-UG": ["", "FortiSIEM All-In-One Perpetual License Add 50 devices and 500 EPS all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-AIO-950-UG": ["", "FortiSIEM All-In-One Perpetual License Add 950 devices and 9500 EPS all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-AIO-BASE": ["", "FortiSIEM All-In-One Perpetual License 50 devices and 500 EPS all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-EPD-100-UG": ["", "FortiSIEM End-Point Device Perpetual License Add 100 End-Points and 200 EPS for all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-EPD-1950-UG": ["", "FortiSIEM End-Point Device Perpetual License Add 1950 End-Points and 3900 EPS for all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-EPD-25-UG": ["", "FortiSIEM End-Point Device Perpetual License Add 25 End-Points and 50 EPS for all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-EPD-250-UG": ["", "FortiSIEM End-Point Device Perpetual License Add 250 End-Points and 500 EPS for all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-EPD-3950-UG": ["", "FortiSIEM End-Point Device Perpetual License Add 3950 End-Points and 7900 EPS for all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-EPD-450-UG": ["", "FortiSIEM End-Point Device Perpetual License Add 450 End-Points and 900 EPS for all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-EPD-4950-UG": ["", "FortiSIEM End-Point Device Perpetual License Add 4950 End-Points and 9900 EPS for all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-EPD-50-UG": ["", "FortiSIEM End-Point Device Perpetual License Add 50 End-Points and 100 EPS for all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-EPD-950-UG": ["", "FortiSIEM End-Point Device Perpetual License Add 950 End-Points and 1900 EPS for all-in-one perpetual license . Does not include Maintenance & Support"],
+  "FSM-EPS-100-UG": ["", "Add EPS - Perpetual"],
+  "FSM-UEBA-10000-UG": ["", "FortiSIEM-UEBA Perpetual License 10000 Advanced Agents - UEBA Telemetry Perpetual Licenses. Does not include Maintenance & Support. See Datasheet for support on F Series hardware. Powered by FortiInsight AI"],
+  "FSM-UEBA-25-UG": ["", "FortiSIEM-UEBA Perpetual License 25 Advanced Agents - UEBA Telemetry Perpetual Licenses. Does not include Maintenance & Support. See Datasheet for support on F Series hardware. Powered by FortiInsight AI"],
+  "FSM-UEBA-500-UG": ["", "FortiSIEM-UEBA Perpetual License 500 Advanced Agents - UEBA Telemetry Perpetual Licenses. Does not include Maintenance & Support. See Datasheet for support on F Series hardware. Powered by FortiInsight AI"],
+};
+// Fill the largest pack first; round the remainder up with the smallest.
+function pack(total, tiers) {
+  let left = total; const out = [];
+  for (const [size, base] of tiers) { const n = Math.floor(left / size); if (n) { out.push([base, n]); left -= n * size; } }
+  if (left > 0) { const s = tiers[tiers.length - 1][1], hit = out.find(o => o[0] === s); if (hit) hit[1]++; else out.push([s, 1]); }
+  return out;
 }
-
-// ─────────────────────────────────────────────
-// SKU BAND HELPERS
-// ─────────────────────────────────────────────
-// GB per day main tiers
-function getGbBand(vol){
-  if(vol>=2000) return {fc:'FC6',sku:'FC6-10-SMGS1-1026-02-DD',range:'2000+ GB/day'};
-  if(vol>=1000) return {fc:'FC5',sku:'FC5-10-SMGS1-1026-02-DD',range:'1000–1999 GB/day'};
-  if(vol>=500)  return {fc:'FC4',sku:'FC4-10-SMGS1-1026-02-DD',range:'500–999 GB/day'};
-  if(vol>=250)  return {fc:'FC3',sku:'FC3-10-SMGS1-1026-02-DD',range:'250–499 GB/day'};
-  if(vol>=100)  return {fc:'FC2',sku:'FC2-10-SMGS1-1026-02-DD',range:'100–249 GB/day'};
-  return          {fc:'FC1',sku:'FC1-10-SMGS1-1026-02-DD',range:'40–99 GB/day'};
+// Band for a count: bands = [[lowest count, band], ...], lowest first.
+function band(n, bands) { let b = bands[0][1]; for (const [min, x] of bands) if (n >= min) b = x; return b; }
+const HW = { 2200: ['FM22G', 100], 3600: ['FM36G', 500] };   // code, devices in the base license
+const POINTS = [[50, '1'], [100, '2'], [200, '3'], [300, '4'], [400, '5'], [500, '6'], [750, '7'], [1000, '8'], [1500, '9'], [2000, 'A'], [3000, 'B'], [4000, 'C'], [4500, 'D'], [5000, 'E'], [7500, 'F'], [10000, 'G'], [20000, 'K'], [50000, 'P'], [100000, 'U']];   // [up to, band]
+const pointBand = n => (POINTS.find(([max]) => n <= max) || [0, 'Y'])[1];
+const GB = [[40, 1], [100, 2], [250, 3], [500, 4], [1000, 5], [2000, 6]], GBA = [[25, 1], [500, 2], [1000, 3]];
+const GBIOC = [[50, 1], [100, 2], [200, 3], [300, 4], [400, 5], [500, 6], [700, 7], [1000, 8], [2000, 9], [3000, 'A'], [4000, 'B'], [5000, 'C'], [6000, 'D'], [7000, 'E'], [8000, 'F'], [9000, 'G'], [10000, 'H'], [15000, 'I'], [20000, 'J'], [25000, 'K']];
+const SUB = { 180: [[50, 1], [150, 2], [300, 3], [500, 4], [1000, 5], [2000, 6], [4000, 7], [5000, 8]], 182: [[50, 1], [100, 2], [200, 3], [500, 4], [1000, 5], [2000, 6], [4000, 7], [5000, 8]], 334: [[25, 1], [500, 4], [10000, 9]] };
+SUB[184] = SUB[180];
+const packs = (stem, sizes) => sizes.map(n => [n, `${stem}-${n}-UG`]);
+const DEV = packs('FSM-AIO', [4950, 3950, 1950, 950, 450, 250, 100, 50, 25]), EPD = packs('FSM-EPD', [4950, 3950, 1950, 950, 450, 250, 100, 50, 25]);
+const AGT = packs('FSM-AGT-ADV', [5000, 4000, 3000, 2000, 1000, 750, 500, 400, 300, 200, 100, 50, 25]), UEB = packs('FSM-UEBA', [10000, 500, 25]);
+const baseDevices = v => v.dep === 'hw' ? HW[v.model]?.[1] || 100 : 50;
+const perpetual = v => v.dep === 'hw' || v.lic === 'cap';
+const up = n => Math.ceil(n / 25) * 25;   // perpetual packs come in 25s
+const deviceHint = v => perpetual(v) ? `${baseDevices(v)} included in the base license` : `Band FC${band(v.devices, SUB[180])}`;
+const includedEps = v => `On top of ${(Math.max(v.devices, perpetual(v) ? baseDevices(v) : 0) * 10 + v.endpoints * 2).toLocaleString()} included`;
+// Points set the support, IOC and high availability bands. Count what is licensed, not what was typed.
+function points(v) {
+  const p = perpetual(v), d = p ? baseDevices(v) + up(Math.max(0, v.devices - baseDevices(v))) : v.devices, r = p ? up : n => n;
+  return d + Math.ceil(r(v.endpoints) / 2) + Math.ceil(r(v.agents) / 3) + Math.ceil(r(v.ueba) / 10);
 }
-// GB UEBA
-function getUebaBand(qty,prefix){
-  if(qty>=1000) return {fc:'FC3',sku:'FC3-10-'+prefix+'-334-02-DD',range:'1000+ Agents'};
-  if(qty>=500)  return {fc:'FC2',sku:'FC2-10-'+prefix+'-334-02-DD',range:'500–999 Agents'};
-  return          {fc:'FC1',sku:'FC1-10-'+prefix+'-334-02-DD',range:'25–499 Agents'};
+function rules(v) {
+  const e = {}, few = (id, min, what) => { if (v[id] && v[id] < min) e['f-' + id] = `Enter 0, or at least ${min} ${what}`; };
+  if (v.lic === 'sub') { few('endpoints', 50, 'endpoints'); few('agents', 50, 'agents'); }
+  if (v.lic) { few('agents', 25, 'agents'); few('ueba', 25, 'agents'); }
+  few('mgr', 5, 'instances');
+  return e;
 }
-// GB Advanced Agent
-function getAgentBand(qty,prefix){
-  if(qty>=1000) return {fc:'FC3',sku:'FC3-10-'+prefix+'-182-02-DD',range:'1000+ Agents'};
-  if(qty>=500)  return {fc:'FC2',sku:'FC2-10-'+prefix+'-182-02-DD',range:'500–999 Agents'};
-  return          {fc:'FC1',sku:'FC1-10-'+prefix+'-182-02-DD',range:'25–499 Agents'};
-}
-// GB IOC
-function getGbIocSku(gb){
-  const map=[
-    [99999,'FCL-10-SMGS1-149-02-DD','Unlimited GB/day IOC'],
-    [25000,'FCK-10-SMGS1-149-02-DD','Up to 25,000 GB/day IOC'],
-    [20000,'FCJ-10-SMGS1-149-02-DD','Up to 20,000 GB/day IOC'],
-    [15000,'FCI-10-SMGS1-149-02-DD','Up to 15,000 GB/day IOC'],
-    [10000,'FCH-10-SMGS1-149-02-DD','Up to 10,000 GB/day IOC'],
-    [9000,'FCG-10-SMGS1-149-02-DD','Up to 9,000 GB/day IOC'],
-    [8000,'FCF-10-SMGS1-149-02-DD','Up to 8,000 GB/day IOC'],
-    [7000,'FCE-10-SMGS1-149-02-DD','Up to 7,000 GB/day IOC'],
-    [6000,'FCD-10-SMGS1-149-02-DD','Up to 6,000 GB/day IOC'],
-    [5000,'FCC-10-SMGS1-149-02-DD','Up to 5,000 GB/day IOC'],
-    [4000,'FCB-10-SMGS1-149-02-DD','Up to 4,000 GB/day IOC'],
-    [3000,'FCA-10-SMGS1-149-02-DD','Up to 3,000 GB/day IOC'],
-    [2000,'FC9-10-SMGS1-149-02-DD','Up to 2,000 GB/day IOC'],
-    [1000,'FC8-10-SMGS1-149-02-DD','Up to 1,000 GB/day IOC'],
-    [700,'FC7-10-SMGS1-149-02-DD','Up to 700 GB/day IOC'],
-    [500,'FC6-10-SMGS1-149-02-DD','Up to 500 GB/day IOC'],
-    [400,'FC5-10-SMGS1-149-02-DD','Up to 400 GB/day IOC'],
-    [300,'FC4-10-SMGS1-149-02-DD','Up to 300 GB/day IOC'],
-    [200,'FC3-10-SMGS1-149-02-DD','Up to 200 GB/day IOC'],
-    [100,'FC2-10-SMGS1-149-02-DD','Up to 100 GB/day IOC'],
-    [50,'FC1-10-SMGS1-149-02-DD','Up to 50 GB/day IOC'],
-  ];
-  for(const [limit,sku,desc] of map){ if(gb<=limit) return {sku,desc}; }
-  return {sku:'FCL-10-SMGS1-149-02-DD',desc:'Unlimited GB/day IOC'};
-}
-
-// Device+EPS points → Support/IOC SKU
-function getSupportSkuByPoints(pts, isHW){
-  const code = isHW ? 'FSM99-240' : 'FSM97-248';
-  const tiers=[
-    [5000,'FCE-10-'+code+'-02-DD','1–5,000 pts'],
-    [4500,'FCD-10-'+code+'-02-DD','1–4,500 pts'],
-    [4000,'FCC-10-'+code+'-02-DD','1–4,000 pts'],
-    [3000,'FCB-10-'+code+'-02-DD','1–3,000 pts'],
-    [2000,'FCA-10-'+code+'-02-DD','1–2,000 pts'],
-    [1500,'FC9-10-'+code+'-02-DD','1–1,500 pts'],
-    [1000,'FC8-10-'+code+'-02-DD','1–1,000 pts'],
-    [750,'FC7-10-'+code+'-02-DD','1–750 pts'],
-    [500,'FC6-10-'+code+'-02-DD','1–500 pts'],
-    [400,'FC5-10-'+code+'-02-DD','1–400 pts'],
-    [300,'FC4-10-'+code+'-02-DD','1–300 pts'],
-    [200,'FC3-10-'+code+'-02-DD','1–200 pts'],
-    [100,'FC2-10-'+code+'-02-DD','1–100 pts'],
-    [50,'FC1-10-'+code+'-02-DD','1–50 pts'],
-  ];
-  for(const [limit,sku,range] of tiers){ if(pts<=limit) return {sku,range}; }
-  return tiers[0];
-}
-function getIocSkuByPoints(pts, prefix){
-  const code = prefix+'-149';
-  const tiers=[
-    [5000,'FCE-10-'+code+'-02-DD','1–5,000 pts'],
-    [4500,'FCD-10-'+code+'-02-DD','1–4,500 pts'],
-    [4000,'FCC-10-'+code+'-02-DD','1–4,000 pts'],
-    [3000,'FCB-10-'+code+'-02-DD','1–3,000 pts'],
-    [2000,'FCA-10-'+code+'-02-DD','1–2,000 pts'],
-    [1500,'FC9-10-'+code+'-02-DD','1–1,500 pts'],
-    [1000,'FC8-10-'+code+'-02-DD','1–1,000 pts'],
-    [750,'FC7-10-'+code+'-02-DD','1–750 pts'],
-    [500,'FC6-10-'+code+'-02-DD','1–500 pts'],
-    [400,'FC5-10-'+code+'-02-DD','1–400 pts'],
-    [300,'FC4-10-'+code+'-02-DD','1–300 pts'],
-    [200,'FC3-10-'+code+'-02-DD','1–200 pts'],
-    [100,'FC2-10-'+code+'-02-DD','1–100 pts'],
-    [50,'FC1-10-'+code+'-02-DD','1–50 pts'],
-  ];
-  for(const [limit,sku,range] of tiers){ if(pts<=limit) return {sku,range}; }
-  return tiers[0];
-}
-function getHaSkuByPoints(pts){
-  const code='FSM98-593';
-  const tiers=[
-    [999999,'FCY-10-'+code+'-02-DD','100,000+ pts'],
-    [100000,'FCU-10-'+code+'-02-DD','1–100,000 pts'],
-    [50000,'FCP-10-'+code+'-02-DD','1–50,000 pts'],
-    [20000,'FCK-10-'+code+'-02-DD','1–20,000 pts'],
-    [10000,'FCG-10-'+code+'-02-DD','1–10,000 pts'],
-    [7500,'FCF-10-'+code+'-02-DD','1–7,500 pts'],
-    [5000,'FCE-10-'+code+'-02-DD','1–5,000 pts'],
-    [4500,'FCD-10-'+code+'-02-DD','1–4,500 pts'],
-    [4000,'FCC-10-'+code+'-02-DD','1–4,000 pts'],
-    [3000,'FCB-10-'+code+'-02-DD','1–3,000 pts'],
-    [2000,'FCA-10-'+code+'-02-DD','1–2,000 pts'],
-    [1500,'FC9-10-'+code+'-02-DD','1–1,500 pts'],
-    [1000,'FC8-10-'+code+'-02-DD','1–1,000 pts'],
-    [750,'FC7-10-'+code+'-02-DD','1–750 pts'],
-    [500,'FC6-10-'+code+'-02-DD','1–500 pts'],
-    [400,'FC5-10-'+code+'-02-DD','1–400 pts'],
-    [300,'FC4-10-'+code+'-02-DD','1–300 pts'],
-    [200,'FC3-10-'+code+'-02-DD','1–200 pts'],
-    [100,'FC2-10-'+code+'-02-DD','1–100 pts'],
-    [50,'FC1-10-'+code+'-02-DD','1–50 pts'],
-  ];
-  for(const [limit,sku,range] of tiers){ if(pts<=limit) return {sku,range}; }
-  return {sku:'FCY-10-'+code+'-02-DD',range:'100,000+ pts'};
-}
-
-// Device+EPS OPEX device tier SKUs
-function getOpexDeviceSku(qty){
-  if(qty>=4000) return {sku:'FC6-10-FSM98-180-02-DD',minQty:4000};
-  if(qty>=2000) return {sku:'FC5-10-FSM98-180-02-DD',minQty:2000};
-  if(qty>=1000) return {sku:'FC4-10-FSM98-180-02-DD',minQty:1000};
-  if(qty>=500)  return {sku:'FC3-10-FSM98-180-02-DD',minQty:500};
-  if(qty>=150)  return {sku:'FC2-10-FSM98-180-02-DD',minQty:150};
-  return          {sku:'FC1-10-FSM98-180-02-DD',minQty:50};
-}
-function getOpexEndpointSku(qty){
-  if(qty>=5000) return {sku:'FC8-10-FSM98-184-02-DD',minQty:5000};
-  if(qty>=4000) return {sku:'FC7-10-FSM98-184-02-DD',minQty:4000};
-  if(qty>=500)  return {sku:'FC4-10-FSM98-184-02-DD',minQty:500};
-  if(qty>=300)  return {sku:'FC3-10-FSM98-184-02-DD',minQty:300};
-  if(qty>=150)  return {sku:'FC2-10-FSM98-184-02-DD',minQty:150};
-  return          {sku:'FC1-10-FSM98-184-02-DD',minQty:50};
-}
-function getOpexAgentSku(qty){
-  if(qty>=1000) return {sku:'FC5-10-FSM98-182-02-DD',minQty:1000};
-  if(qty>=500)  return {sku:'FC4-10-FSM98-182-02-DD',minQty:500};
-  if(qty>=200)  return {sku:'FC3-10-FSM98-182-02-DD',minQty:200};
-  if(qty>=100)  return {sku:'FC2-10-FSM98-182-02-DD',minQty:100};
-  return          {sku:'FC1-10-FSM98-182-02-DD',minQty:50};
-}
-function getOpexUebaSku(qty){
-  if(qty>=10000) return {sku:'FC9-10-FSM98-334-02-DD',minQty:10000};
-  if(qty>=500)   return {sku:'FC4-10-FSM98-334-02-DD',minQty:500};
-  return           {sku:'FC1-10-FSM98-334-02-DD',minQty:25};
-}
-
-// CAPEX packing
-function packCapexDevices(qty){
-  // Tiers: 50-base, then upgrade SKUs
-  const upgrades=[[3950,'FSM-AIO-3950-UG'],[1950,'FSM-AIO-1950-UG'],[950,'FSM-AIO-950-UG'],[450,'FSM-AIO-450-UG'],[250,'FSM-AIO-250-UG'],[100,'FSM-AIO-100-UG']];
-  const result=[];
-  let rem=qty;
-  for(const [size,sku] of upgrades){
-    const cnt=Math.floor(rem/size);
-    if(cnt>0){result.push({sku,qty:cnt,devices:size*cnt});rem-=size*cnt;}
+function mainRows(v, add) {
+  if (v.dep === 'cloud') {
+    const n = Math.ceil(v.ceps / 1000);
+    add('Subscriptions', `FC${n < 2 ? 2 : n < 5 ? 3 : 4}-10-${v.region}-543-02`, n, 'req');
+    add('Subscriptions', `FC-10-${v.region}-541-02`, v.store, 'req');
+    return;
   }
-  return result;
-}
-function packCapexEndpoints(qty){
-  const upgrades=[[4950,'FSM-EPD-4950-UG'],[3950,'FSM-EPD-3950-UG'],[1950,'FSM-EPD-1950-UG'],[950,'FSM-EPD-950-UG'],[450,'FSM-EPD-450-UG'],[250,'FSM-EPD-250-UG'],[100,'FSM-EPD-100-UG'],[50,'FSM-EPD-50-UG']];
-  return packGeneric(qty,upgrades);
-}
-function packCapexAgents(qty){
-  const upgrades=[[1000,'FSM-AGT-ADV-1000-UG'],[500,'FSM-AGT-ADV-500-UG'],[200,'FSM-AGT-ADV-200-UG'],[100,'FSM-AGT-ADV-100-UG'],[50,'FSM-AGT-ADV-50-UG']];
-  return packGeneric(qty,upgrades);
-}
-function packCapexUeba(qty){
-  const upgrades=[[10000,'FSM-UEBA-10000-UG'],[500,'FSM-UEBA-500-UG'],[25,'FSM-UEBA-25-UG']];
-  return packGeneric(qty,upgrades);
-}
-function packGeneric(total,tiers){
-  const result=[];let rem=total;
-  for(const [size,sku] of tiers){
-    const cnt=Math.floor(rem/size);
-    if(cnt>0){result.push({sku,qty:cnt,size});rem-=size*cnt;}
+  if (v.lic === 'gb') {
+    add('Subscriptions', `FC${band(v.gb, GB)}-10-SMGS1-1026-02`, v.gb, 'req');
+    add('Subscriptions', `FC${band(v.agents, GBA)}-10-SMGS1-182-02`, v.agents, 'req');
+    add('Subscriptions', `FC${band(v.ueba, GBA)}-10-SMGS1-334-02`, v.ueba, 'req');
+    return;
   }
-  if(rem>0&&tiers.length){result.push({sku:tiers[tiers.length-1][1],qty:1,size:tiers[tiers.length-1][0]});}
-  return result;
-}
-
-// ─────────────────────────────────────────────
-// UTILITY
-// ─────────────────────────────────────────────
-function iv(id){return parseInt(document.getElementById(id).value)||0;}
-function sv(id){return document.getElementById(id).value;}
-function cb(id){return document.getElementById(id).checked;}
-function toggleAddonQty(wrapId){
-  const chk=document.getElementById(wrapId.replace('-qty',''));
-  const wrap=document.getElementById(wrapId);
-  if(wrap) wrap.style.display=chk.checked?'flex':'none';
-}
-function row(sku,desc,qty,kind,note=''){return {sku,desc,qty,kind,note};}
-function sec(label){return {section:label};}
-
-// ─────────────────────────────────────────────
-// GENERATE BOM
-// ─────────────────────────────────────────────
-function generateBOM(){
-  clearErrors();
-  let valid=true;
-  const rows=[];
-
-  if(_currentTab==='capex'){
-    valid = buildCapexRows(rows);
-  } else if(_currentTab==='opex-dev'){
-    valid = buildOpexDevRows(rows);
-  } else if(_currentTab==='opex-gb'){
-    valid = buildGbRows(rows);
-  } else if(_currentTab==='cloud'){
-    valid = buildCloudRows(rows);
+  const pts = points(v), note = `For ${pts.toLocaleString()} points`;
+  if (v.dep === 'hw') {
+    add('Hardware', `FSM-${v.model}G`, 1, 'req');
+    add('Support', `FC-10-${HW[v.model][0]}-247-02`, 1, 'mand', 'Covers the hardware');
   }
-
-  if(!valid) return false;
-
-  // Add-ons
-  buildAddonRows(rows);
-
-  _lastRows = rows;
-  _lastLabel = buildLabel();
-  _lastMeta  = buildMeta();
-
-  renderBOM(rows);
-  document.getElementById('bom-section').style.display='block';
-  document.getElementById('bom-section').scrollIntoView({behavior:'smooth'});
-  document.getElementById('smsg').textContent='';
-  return true;
+  add('Support', v.dep === 'hw' ? `FC${pointBand(pts)}-10-FSM99-240-02` : `FC${pointBand(pts)}-10-FSM97-248-02`, 1, 'mand', note);
+  if (perpetual(v)) {
+    add('Licenses', v.dep === 'hw' ? `FSM-AIO-${v.model}-BASE` : 'FSM-AIO-BASE', 1, 'req');
+    for (const [n, tiers] of [[Math.max(0, v.devices - baseDevices(v)), DEV], [v.endpoints, EPD], [v.agents, AGT], [v.ueba, UEB]])
+      pack(n, tiers).forEach(([b, q]) => add('Licenses', b, q, 'req'));
+    add('Licenses', 'FSM-EPS-100-UG', v.eps, 'req', 'One per event per second');
+    return;
+  }
+  for (const [n, s] of [[v.devices, 180], [v.endpoints, 184], [v.agents, 182], [v.ueba, 334]]) add('Subscriptions', `FC${band(n, SUB[s])}-10-FSM98-${s}-02`, n, 'req');
+  add('Subscriptions', 'FC1-10-FSM98-183-02', v.eps, 'req');
+}
+const ADDONS = {
+  ha: (v, add) => add('Subscriptions', `FC${pointBand(points(v))}-10-FSM98-593-02`, 1, 'opt', `For ${points(v).toLocaleString()} points`),
+  ioc: (v, add) => v.lic === 'gb' ? add('Subscriptions', `FC${(GBIOC.find(([max]) => v.gb <= max) || [0, 'L'])[1]}-10-SMGS1-149-02`, 1, 'opt')
+    : add('Subscriptions', `FC${pointBand(points(v))}-10-FSM98-149-02`, 1, 'opt', `For ${points(v).toLocaleString()} points`),
+  sas: (v, add) => add('Add-ons', 'FC1-10-SIMPC-1055-02', v.sas, 'opt'),
+  mgr: (v, add) => add('Add-ons', 'FC1-10-SMMGR-574-02', v.mgr, 'opt'),
+  col: (v, add) => { add('Hardware', 'FSM-500G', v.col, 'opt'); add('Support', 'FC-10-FSM5G-247-02', v.col, 'opt', 'One per collector'); },
+  arch: (v, add) => add('Subscriptions', `FC-10-${v.region}-542-02`, v.arch, 'opt'),
+  rma: (v, add) => {
+    if (!v.rma) return;
+    if (v.dep === 'hw') add('Support', `FC-10-${HW[v.model][0]}-${v.rma}-02`, 1, 'opt', 'Appliance');
+    add('Support', `FC-10-FSM5G-${v.rma}-02`, v.col, 'opt', 'One per collector');
+  },
+};
+function labelOf(v) {
+  if (v.dep === 'cloud') return `Cloud · ${v.ceps.toLocaleString()} EPS`;
+  if (v.lic === 'gb') return `VM · ${v.gb.toLocaleString()} GB/day`;
+  return `${v.dep === 'hw' ? v.model + 'G' : 'VM'} · ${v.devices.toLocaleString()} devices`;
 }
 
-// ──── CAPEX BOM BUILDER ────
-function buildCapexRows(rows){
-  const deploy = _capexDeploy;
-  rows.push(sec('CAPEX / Perpetual Licensing'));
+// Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
+const FIELDS = [
+  { id:'dep', t:'radio', err:"Choose where it runs" },
+  { id:'lic', t:'radio', err:"Choose a license", when: v => v.dep==='vm' },
+  { id:'model', t:'sel', err:"Choose a model", val:"", req:true, ph:"Choose a model", when: v => v.dep==='hw' },
+  { id:'devices', t:'num', unit:"devices", min:50, max:200000, val:50, when: v => (v.dep==='hw' || v.lic==='cap' || v.lic==='sub'), hint: v => deviceHint(v) },
+  { id:'endpoints', t:'num', unit:"endpoints", min:0, max:100000, val:0, when: v => (v.dep==='hw' || v.lic==='cap' || v.lic==='sub'), hint: v => '2 events per second each' },
+  { id:'eps', t:'num', unit:"events", min:0, max:200000, val:0, when: v => (v.dep==='hw' || v.lic==='cap' || v.lic==='sub'), hint: v => includedEps(v) },
+  { id:'gb', t:'num', unit:"GB", min:40, max:100000, val:40, when: v => v.lic==='gb', hint: v => `Band FC${band(v.gb, GB)} · raw, uncompressed logs` },
+  { id:'agents', t:'num', unit:"agents", min:0, max:50000, val:0, when: v => (v.dep==='hw' || v.lic==='cap' || v.lic==='sub') || v.lic==='gb', hint: v => v.agents ? 'Windows and Linux' : '' },
+  { id:'ueba', t:'num', unit:"agents", min:0, max:50000, val:0, when: v => (v.dep==='hw' || v.lic==='cap' || v.lic==='sub') || v.lic==='gb', hint: v => v.ueba ? 'Endpoint telemetry' : '' },
+  { id:'region', t:'sel', err:"Choose a region", val:"", req:true, ph:"Choose a region", when: v => v.dep==='cloud', hint: v => v.region ? 'See the ordering notes for the cities' : '' },
+  { id:'ceps', t:'num', unit:"events", min:1000, max:60000, val:1000, when: v => v.dep==='cloud', hint: v => `${Math.ceil(v.ceps / 1000) * 10} FortiSIEM Compute Units` },
+  { id:'store', t:'num', unit:"unit", min:1, max:120, val:1, when: v => v.dep==='cloud', hint: v => `${(v.store * 500).toLocaleString()} GB` },
+  { id:'ha', t:'chk', addon:true, avail: v => (v.dep==='hw' || v.lic==='cap' || v.lic==='sub') },
+  { id:'ioc', t:'chk', addon:true, avail: v => v.dep==='hw' || v.lic },
+  { id:'sas', t:'num', unit:"unit", min:0, max:10, val:0, avail: v => v.dep && !v.ha },
+  { id:'mgr', t:'num', unit:"instance", min:0, max:50, val:0, avail: v => v.dep },
+  { id:'col', t:'num', unit:"collector", min:0, max:99, val:0, avail: v => v.dep && v.dep!=='cloud' },
+  { id:'arch', t:'num', unit:"unit", min:0, max:999, val:0, avail: v => v.dep==='cloud' },
+  { id:'rma', t:'sel', val:"", req:false, ph:"None", avail: v => v.dep==='hw' || v.col },
+];
+const CALLOUTS = [['c1', v => v.agents && v.lic!=='gb'], ['c2', v => v.dep==='cloud' && v.ceps < 2000]];
 
-  if(deploy==='vm'){
-    const devices=iv('cx-devices');
-    if(devices<50){showError('cx-devices','cx-devices-err');return false;}
+// ── Shared page behavior ────────────────────────────────────────────────────
+let _lastRows = [], _lastLabel = '', _lastMeta = {}, _tried = false;
+const $ = id => document.getElementById(id);
+const fid = f => (f.t === 'chk' && f.addon ? 'addon-' : 'f-') + f.id;
+const EMPTY = { radio: null, sel: '', num: 0, chk: false };
 
-    rows.push(row('FSM-AIO-BASE','FortiSIEM All-in-One Base License (50 devices, 500 EPS). Required with all CAPEX VM licenses.',1,'req','Required base'));
+// A part number by its base (no term). PN holds only part numbers found in the price list.
+function part(base, qty, kind, note) {
+  const p = PN[base];
+  if (!p) throw new Error('Not in the price list: ' + base);
+  const row = { sku: base + p[0], desc: p[1], qty, kind };
+  if (note) row.note = note;
+  if (/^-\d\d$/.test(p[0])) row.keepTerm = true;   // sold in one term only
+  return row;
+}
 
-    // Pack additional devices
-    if(devices>50){
-      const packs=packCapexDevices(devices-50);
-      for(const p of packs){
-        rows.push(row(p.sku,'FortiSIEM CAPEX Device Upgrade License ('+p.size+' devices)',p.qty,'req','Device upgrade'));
+// Values → rows, label and problems. Everything the page shows or sends comes from here.
+const SECTIONS = ['Hardware', 'Support', 'Subscriptions', 'Licenses', 'Add-ons', 'Accessories'];
+function calc(v) {
+  const errors = {};
+  for (const f of FIELDS) {
+    if (f.when && !f.when(v)) continue;
+    if ((f.t === 'radio' || (f.t === 'sel' && f.req)) && !v[f.id]) errors[fid(f)] = f.err;
+    if (f.t === 'num' && !(v[f.id] >= f.min)) errors[fid(f)] = `Enter at least ${f.min.toLocaleString()} ${f.unit}`;
+    if (f.t === 'num' && v[f.id] > f.max) errors[fid(f)] = `Enter ${f.max.toLocaleString()} or fewer`;
+  }
+  Object.entries(rules(v)).forEach(([id, msg]) => { errors[id] ||= msg; });
+  const addonParts = {}, by = {};
+  let rows = [], label = PRODUCT;
+  if (!Object.keys(errors).length) {
+    const add = (section, base, qty, kind, note) => { if (qty > 0) (by[section] ||= []).push(part(base, qty, kind, note)); };
+    const warnings = [];
+    mainRows(v, add, text => warnings.push({ sku: '⚠', desc: text, qty: null, kind: 'note' }));
+    for (const [id, fn] of Object.entries(ADDONS)) {
+      const f = FIELDS.find(x => x.id === id);
+      if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) continue;
+      const out = [];
+      fn(v, (section, base, qty, kind, note) => { if (qty > 0) out.push([section, base, qty, kind, note]); });
+      addonParts[id] = out.map(o => part(o[1], o[2], o[3], o[4]));
+      if (v[id]) out.forEach(o => add(...o));
+    }
+    rows = [...SECTIONS.filter(s => by[s]).flatMap(s => [{ section: s }, ...by[s]]), ...warnings];
+    label = `${PRODUCT} ${labelOf(v)}`;
+  }
+  const meta = { buildId: BUILD_ID, ...Object.fromEntries(Object.entries(v).filter(([, x]) => x)) };
+  return { rows, label, meta, errors, addonParts };
+}
+
+function readValues() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) { v[f.id] = EMPTY[f.t]; continue; }
+    v[f.id] = f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+  }
+  return v;
+}
+function buildRows() { return calc(readValues()); }
+
+// Show, hide and refill controls to match the choices so far.
+function syncForm() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f)), on = !f.when || f.when(v), usable = on && (!f.avail || f.avail(v));
+    $('w-' + f.id).hidden = !on;
+    if (f.avail) { setDisabled(el, !usable); $('w-' + f.id).setAttribute('aria-disabled', String(!usable)); if (!usable && f.t === 'chk') el.checked = false; }
+    if (on && f.opts) {
+      const list = f.opts(v), key = JSON.stringify(list);
+      if (el.dataset.key !== key) {
+        const was = el.value;
+        el.innerHTML = (f.ph ? `<option value="">${esc(f.ph)}</option>` : '') + list.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');
+        el.dataset.key = key;
+        el.value = list.some(o => o[0] === was) ? was : f.ph ? '' : list[0]?.[0] ?? '';
       }
     }
-
-    // Endpoints
-    const eps=iv('cx-endpoints');
-    if(eps>0){
-      const packs=packCapexEndpoints(eps);
-      for(const p of packs){rows.push(row(p.sku,'FortiSIEM CAPEX Endpoint License ('+p.size+' endpoints)',p.qty,'opt','Endpoint'));}
-    }
-    // Agents
-    const agents=iv('cx-agents');
-    if(agents>0){
-      const packs=packCapexAgents(agents);
-      for(const p of packs){rows.push(row(p.sku,'FortiSIEM CAPEX Advanced Agent License ('+p.size+' agents)',p.qty,'opt','Log & FIM'));}
-    }
-    // UEBA
-    const ueba=iv('cx-ueba');
-    if(ueba>0){
-      const packs=packCapexUeba(ueba);
-      for(const p of packs){rows.push(row(p.sku,'FortiSIEM CAPEX UEBA Agent Telemetry ('+p.size+' agents)',p.qty,'opt','UEBA'));}
-    }
-    // Extra EPS
-    const extraEps=iv('cx-eps');
-    if(extraEps>0){
-      rows.push(row('FSM-EPS-100-UG','FortiSIEM Additional Events per Second (1 EPS per unit)',extraEps,'opt','Additional EPS'));
-    }
-
-    // Support / IOC
-    const pts=calcPoints(devices,eps,agents,ueba);
-    if(cb('ao-support')){
-      const s=getSupportSkuByPoints(pts,false);
-      rows.push(sec('Support & Services'));
-      rows.push(row(s.sku,'FortiSIEM 24×7 FortiCare Contract – VM Deployment ('+s.range+' points)',1,'req','24×7 support'));
-    }
-    if(cb('ao-ioc')){
-      const s=getIocSkuByPoints(pts,'FSM98');
-      if(!rows.find(r=>r.section==='Support & Services')) rows.push(sec('Support & Services'));
-      rows.push(row(s.sku,'FortiGuard IOC Service for FortiSIEM ('+s.range+' points)',1,'opt','Threat intel'));
-    }
-    if(cb('ao-ha')){
-      const s=getHaSkuByPoints(pts);
-      if(!rows.find(r=>r.section==='Support & Services')) rows.push(sec('Support & Services'));
-      rows.push(row(s.sku,'FortiSIEM High Availability Super ('+s.range+' points)',1,'opt','HA Super'));
-    }
-
-  } else {
-    // Hardware
-    const hwSkuMap={hw500:'FSM-500G',hw2200:'FSM-2200G',hw3600:'FSM-3600G'};
-    const hwCareMap={hw500:'FC-10-FSM5G-247-02-DD',hw2200:'FC-10-FM22G-247-02-DD',hw3600:'FC-10-FM36G-247-02-DD'};
-    const hwBaseMap={hw500:null,hw2200:'FSM-AIO-2200-BASE',hw3600:'FSM-AIO-3600-BASE'};
-    const hwBaseDescMap={hw2200:'FSM-AIO-2200-BASE – 100 devices/1,000 EPS perpetual base for FSM-2200G',hw3600:'FSM-AIO-3600-BASE – 500 devices/5,000 EPS perpetual base for FSM-3600G'};
-    const hwDescMap={hw500:'FSM-500G Collector Hardware Appliance (5,000 EPS)',hw2200:'FSM-2200G Hardware Appliance (20,000 EPS)',hw3600:'FSM-3600G Hardware Appliance (50,000 EPS)'};
-
-    rows.push(row(hwSkuMap[deploy],hwDescMap[deploy],1,'req','Hardware appliance'));
-    if(hwBaseMap[deploy]){
-      rows.push(row(hwBaseMap[deploy],hwBaseDescMap[deploy],1,'req','Perpetual base license'));
-    }
-
-    const baseDevices=deploy==='hw2200'?100:deploy==='hw3600'?500:0;
-    const addDevices=iv('cx-hw-devices');
-    const addEndpoints=iv('cx-hw-endpoints');
-    const addAgents=iv('cx-hw-agents');
-    const addUeba=iv('cx-hw-ueba');
-    const addEps=iv('cx-hw-eps');
-
-    if(addDevices>0){
-      const packs=packCapexDevices(addDevices);
-      for(const p of packs){rows.push(row(p.sku,'FortiSIEM CAPEX Device Upgrade ('+p.size+' devices)',p.qty,'opt','Additional devices'));}
-    }
-    if(addEndpoints>0){const packs=packCapexEndpoints(addEndpoints);for(const p of packs){rows.push(row(p.sku,'FortiSIEM CAPEX Endpoint License ('+p.size+')',p.qty,'opt',''));}}
-    if(addAgents>0){const packs=packCapexAgents(addAgents);for(const p of packs){rows.push(row(p.sku,'FortiSIEM CAPEX Advanced Agent License ('+p.size+')',p.qty,'opt',''));}}
-    if(addUeba>0){const packs=packCapexUeba(addUeba);for(const p of packs){rows.push(row(p.sku,'FortiSIEM CAPEX UEBA Telemetry ('+p.size+')',p.qty,'opt',''));}}
-    if(addEps>0){rows.push(row('FSM-EPS-100-UG','Additional EPS',addEps,'opt',''));}
-
-    const totalDevices=baseDevices+addDevices;
-    const pts=calcPoints(totalDevices,addEndpoints,addAgents,addUeba);
-
-    if(cb('ao-hw-care')){
-      rows.push(sec('Hardware FortiCare'));
-      rows.push(row(hwCareMap[deploy],'FortiCare Premium Support for '+hwSkuMap[deploy]+' Hardware Appliance',1,'req','HW FortiCare — does NOT include product support'));
-    }
-    if(cb('ao-support')){
-      rows.push(sec('Product Support & Services'));
-      const s=getSupportSkuByPoints(pts,true);
-      rows.push(row(s.sku,'FortiSIEM 24×7 FortiCare Contract – HW Deployment ('+s.range+' points)',1,'req','HW product support'));
-    }
-    if(cb('ao-ioc')){
-      const s=getIocSkuByPoints(pts,'FSM98');
-      rows.push(row(s.sku,'FortiGuard IOC Service ('+s.range+' points)',1,'opt',''));
-    }
-    if(cb('ao-ha')){
-      const s=getHaSkuByPoints(pts);
-      rows.push(row(s.sku,'FortiSIEM High Availability Super ('+s.range+' points)',1,'opt',''));
-    }
+    if (on && f.off) el.querySelectorAll('[role=radio]').forEach(b => {
+      const off = f.off(v, b.dataset.value); setDisabled(b, off);
+      if (off && b.getAttribute('aria-checked') === 'true') selectRadio(el, null);
+    });
+    v[f.id] = !usable ? EMPTY[f.t] : f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+    if (f.hint) $('h-' + f.id).textContent = usable ? f.hint(v) || '' : '';
   }
-  return true;
-}
-
-// ──── OPEX DEVICE+EPS BOM BUILDER ────
-function buildOpexDevRows(rows){
-  const devices=iv('od-devices');
-  if(devices<50){showError('od-devices','od-devices-err');return false;}
-  const endpoints=iv('od-endpoints');
-  const agents=iv('od-agents');
-  const ueba=iv('od-ueba');
-  const extraEps=iv('od-eps');
-
-  rows.push(sec('OPEX / Subscription — Device + EPS Licensing'));
-
-  const dSku=getOpexDeviceSku(devices);
-  rows.push(row(dSku.sku,'FortiSIEM Subscription – Devices (min qty '+dSku.minQty+', 10 EPS each)',devices,'req','1 unit = 1 device'));
-
-  if(endpoints>0){
-    const eSku=getOpexEndpointSku(endpoints);
-    rows.push(row(eSku.sku,'FortiSIEM Subscription – Endpoints (min qty '+eSku.minQty+', 2 EPS each)',endpoints,'opt','1 unit = 1 endpoint'));
-  }
-  if(agents>0){
-    const aSku=getOpexAgentSku(agents);
-    rows.push(row(aSku.sku,'FortiSIEM Subscription – Advanced Agents (Log & FIM)',agents,'opt','Requires device/endpoint license'));
-  }
-  if(ueba>0){
-    const uSku=getOpexUebaSku(ueba);
-    rows.push(row(uSku.sku,'FortiSIEM Subscription – UEBA Agent Telemetry',ueba,'opt','Agent-based UEBA'));
-  }
-  if(extraEps>0){
-    rows.push(row('FC1-10-FSM98-183-02-DD','FortiSIEM Subscription – Additional EPS (1 unit = 1 EPS)',extraEps,'opt','Additional EPS'));
-  }
-
-  const pts=calcPoints(devices,endpoints,agents,ueba);
-  rows.push(sec('Support & Services'));
-  if(cb('ao-support')){
-    const s=getSupportSkuByPoints(pts,false);
-    rows.push(row(s.sku,'FortiSIEM 24×7 FortiCare Contract – VM Deployment ('+s.range+' points)',1,'req','Required support'));
-  }
-  if(cb('ao-ioc')){
-    const s=getIocSkuByPoints(pts,'FSM98');
-    rows.push(row(s.sku,'FortiGuard IOC Service ('+s.range+' points)',1,'opt',''));
-  }
-  if(cb('ao-ha')){
-    const s=getHaSkuByPoints(pts);
-    rows.push(row(s.sku,'FortiSIEM High Availability Super ('+s.range+' points)',1,'opt','HA Super'));
-  }
-  return true;
-}
-
-// ──── OPEX GB/DAY BOM BUILDER ────
-function buildGbRows(rows){
-  const vol=iv('gb-volume');
-  if(vol<40){showError('gb-volume','gb-volume-err');return false;}
-
-  rows.push(sec('OPEX / Subscription — GB Per Day Licensing'));
-  const band=getGbBand(vol);
-  rows.push(row(band.sku,'FortiSIEM Subscription – '+band.range+' logs/day ('+vol+' GB/day). Includes HA Super, FortiCare Premium.',1,'req','Price by tier; 1 GB/day increments'));
-  rows.push({sku:'ℹ',desc:'GB/Day calculation based on uncompressed raw log size. HA Super and FortiCare Premium are included.',qty:null,kind:'note',note:''});
-
-  const ueba=iv('gb-ueba');
-  if(ueba>0){
-    const b=getUebaBand(ueba,'SMGS1');
-    rows.push(row(b.sku,'FortiSIEM GB UEBA Agent Telemetry Subscription ('+b.range+')',ueba,'opt','UEBA add-on'));
-  }
-  const agents=iv('gb-agents');
-  if(agents>0){
-    const b=getAgentBand(agents,'SMGS1');
-    rows.push(row(b.sku,'FortiSIEM GB Advanced Agent Subscription ('+b.range+'). FIM, advanced monitoring.',agents,'opt','Agent add-on'));
-  }
-  const iocVal=sv('gb-ioc');
-  if(iocVal!=='0'){
-    const ioc=getGbIocSku(parseInt(iocVal));
-    rows.push(row(ioc.sku,'FortiGuard IOC Service – '+ioc.desc,1,'opt','IOC add-on'));
-  }
-  return true;
-}
-
-// ──── CLOUD BOM BUILDER ────
-function buildCloudRows(rows){
-  const region=sv('cl-region');
-  const tier=sv('cl-fcu-tier');
-  const qty=iv('cl-fcu-qty');
-  const storage=iv('cl-storage');
-  const archive=iv('cl-archive');
-
-  // Validate qty for tier
-  if(tier==='FC2'&&qty!==1){showError('cl-fcu-qty','cl-fcu-err');return false;}
-  if(tier==='FC3'&&(qty<2||qty>4)){showError('cl-fcu-qty','cl-fcu-err');return false;}
-  if(tier==='FC4'&&(qty<5||qty>60)){showError('cl-fcu-qty','cl-fcu-err');return false;}
-  if(storage<1){showError('cl-storage','cl-storage-err');return false;}
-
-  const regionCode = region==='A'?'SMCLD':'SMCLB';
-  const regionLabel = region==='A'?'Region A':'Region B';
-  const fcuSku=tier+'-10-'+regionCode+'-543-02-DD';
-  const storageSku='FC-10-'+regionCode+'-541-02-DD';
-  const archiveSku='FC-10-'+regionCode+'-542-02-DD';
-
-  const totalFcu=qty*10;
-  const eps=(totalFcu*100).toLocaleString();
-
-  rows.push(sec('FortiSIEM Cloud (SaaS) — '+regionLabel));
-  rows.push(row(fcuSku,'FortiSIEM Compute Units (FCU) – 10 FCU per unit. '+regionLabel+'. Annual Subscription. Includes FortiCare Premium.',qty,'req',totalFcu+' FCU = '+eps+' EPS'));
-  rows.push(row(storageSku,'FortiSIEM Cloud Online Storage – 500 GB per unit. '+regionLabel+'. Annual Subscription.',storage,'req','Min 1 block required'));
-  if(archive>0){
-    rows.push(row(archiveSku,'FortiSIEM Cloud Archive Storage – 500 GB per unit. '+regionLabel+'.',archive,'opt','Optional archive'));
-  }
-  rows.push({sku:'ℹ',desc:'FortiSIEM Cloud includes all device/endpoint/agent/EPS/UEBA/IOC/FortiCare in the FCU license. No separate licensing required.',qty:null,kind:'note',note:''});
-  return true;
-}
-
-// ──── ADD-ONS ────
-function buildAddonRows(rows){
-  let hasAddon=false;
-  const ao=[];
-
-  if(cb('ao-manager')){
-    const cnt=iv('ao-manager-count');
-    if(cnt>=5&&cnt<=50){
-      ao.push(row('FC1-10-SMMGR-574-02-DD','FortiSIEM Manager – Centralized multi-instance management ('+cnt+' instances). Requires FSM v6.5.0+. Includes M&S.',cnt,'opt','Min 5 / max 50 instances'));
-    }
-  }
-  if(cb('ao-sas')){
-    const cnt=iv('ao-sas-count');
-    if(cnt>=1&&cnt<=10){
-      ao.push(row('FC1-10-SIMPC-1055-02-DD','FortiSIEM Security Automation Service – '+cnt+' concurrent playbook execution(s). ~3,000 playbooks/day each. Requires v7.4.0+.',cnt,'opt','Max qty 10'));
-    }
-  }
-
-  if(ao.length>0){
-    rows.push(sec('Add-on Licenses'));
-    rows.push(...ao);
-  }
-}
-
-// ─────────────────────────────────────────────
-// LABEL / META
-// ─────────────────────────────────────────────
-function buildLabel(){
-  if(_currentTab==='capex'){
-    if(_capexDeploy==='vm') return 'FortiSIEM CAPEX VM – '+iv('cx-devices')+' devices';
-    const map={hw500:'FSM-500G Collector',hw2200:'FSM-2200G',hw3600:'FSM-3600G'};
-    return 'FortiSIEM CAPEX '+map[_capexDeploy];
-  }
-  if(_currentTab==='opex-dev') return 'FortiSIEM OPEX – '+iv('od-devices')+' devices';
-  if(_currentTab==='opex-gb') return 'FortiSIEM GB/Day – '+iv('gb-volume')+' GB/day';
-  const fcu=iv('cl-fcu-qty')*10;
-  return 'FortiSIEM Cloud – '+fcu+' FCU – Region '+sv('cl-region');
-}
-function buildMeta(){
-  const m={model:'FortiSIEM',licenseModel:_currentTab.toUpperCase()};
-  if(_currentTab==='capex'){m.deployment=_capexDeploy;m.devices=iv('cx-devices');}
-  else if(_currentTab==='opex-dev'){m.devices=iv('od-devices');}
-  else if(_currentTab==='opex-gb'){m.gbPerDay=iv('gb-volume');}
-  else{m.fcu=iv('cl-fcu-qty')*10;m.region='Region '+sv('cl-region');}
-  return m;
-}
-
-// ─────────────────────────────────────────────
-// RENDER BOM TABLE
-// ─────────────────────────────────────────────
-function renderBOM(rows){
-  const tbody=document.getElementById('bom-tbody');
-  tbody.innerHTML='';
-  rows.forEach(r=>{
-    if(r.section!==undefined){
-      tbody.innerHTML+=`<tr class="section-row"><td colspan="5">${r.section}</td></tr>`;
-      return;
-    }
-    const kindMap={req:'badge-req',opt:'badge-opt',mand:'badge-mand',inc:'badge-inc',note:''};
-    const labelMap={req:'Required',opt:'Optional',mand:'Mandatory',inc:'Included',note:''};
-    const badge=r.kind&&r.kind!=='note'?`<span class="badge ${kindMap[r.kind]}">${labelMap[r.kind]}</span>`:'';
-    tbody.innerHTML+=`<tr>
-      <td><span class="sku">${r.sku}</span></td>
-      <td>${r.desc}</td>
-      <td style="text-align:center">${r.qty!==null?r.qty:''}</td>
-      <td style="text-align:center">${badge}</td>
-      <td class="nc">${r.note||''}</td>
-    </tr>`;
+  CALLOUTS.forEach(([id, when]) => { $(id).hidden = !when(v); });
+  document.querySelectorAll('[data-step]').forEach(card => {
+    const wait = card.querySelector('[data-wait]');
+    if (wait) wait.hidden = [...card.querySelectorAll('[data-w]')].some(w => !w.hidden);
   });
 }
 
-// ─────────────────────────────────────────────
-// ADD TO PROJECT BOM
-// ─────────────────────────────────────────────
-function addToProjectBOM(){
-  if(!generateBOM()) return;
-  window.parent.postMessage({
-    type:'FORTIBOM_ADD',
-    product:'FortiSIEM',
-    label:_lastLabel,
-    rows:_lastRows,
-    meta:_lastMeta
-  },'*');
-  const msg=document.getElementById('smsg');
-  msg.textContent='✓ Added to BOM';
-  msg.style.color='#2E7D32';
-  setTimeout(()=>{msg.textContent='';},3000);
+function pick(group, v) { selectRadio($('f-' + group), v); refresh(); }
+
+function generateBOM() {
+  _tried = true;
+  const r = buildRows();
+  showErrors(r.errors);
+  if (Object.keys(r.errors).length) return false;
+  _lastRows = r.rows; _lastLabel = r.label; _lastMeta = r.meta;
+  return true;
 }
 
-// ─────────────────────────────────────────────
-// VALIDATION HELPERS
-// ─────────────────────────────────────────────
-function showError(fieldId,errId){
-  document.getElementById(fieldId).classList.add('invalid');
-  document.getElementById(errId).style.display='block';
-}
-function clearErrors(){
-  document.querySelectorAll('.invalid').forEach(e=>e.classList.remove('invalid'));
-  document.querySelectorAll('.err').forEach(e=>e.style.display='none');
-}
-
-// ─────────────────────────────────────────────
-// COPY TSV
-// ─────────────────────────────────────────────
-function copyTSV(){
-  const lines=['Part Number\tDescription\tQty\tType\tNotes'];
-  _lastRows.forEach(r=>{
-    if(r.section){lines.push('\t'+r.section+'\t\t\t');}
-    else{lines.push([r.sku,r.desc,r.qty??'',r.kind||'',r.note||''].join('\t'));}
-  });
-  navigator.clipboard.writeText(lines.join('\n')).then(()=>{
-    const msg=document.getElementById('smsg');msg.textContent='✓ TSV copied';
-    setTimeout(()=>{msg.textContent='';},2000);
+function refresh() {
+  syncForm();
+  const r = buildRows();
+  _lastRows = r.rows;
+  if (_tried) showErrors(r.errors);
+  const first = Object.values(r.errors)[0];
+  renderLines($('out'), r.rows, { empty: first ? first + ' to see the part numbers.' : 'Nothing to add yet.' });
+  renderFoot(r.label, r.rows, first);
+  Object.keys(ADDONS).forEach(id => {
+    const parts = r.addonParts[id] || [];
+    $('sku-' + id).innerHTML = parts.length ? parts.map(p => skuHtml(p.sku) + (p.qty > 1 ? ` ×${p.qty.toLocaleString()}` : '')).join(', ') : '—';
   });
 }
 
-// ─────────────────────────────────────────────
-// RESET
-// ─────────────────────────────────────────────
-function resetForm(){
-  clearErrors();
-  // Reset all inputs to defaults
-  document.querySelectorAll('input[type=number]').forEach(el=>{el.value=el.defaultValue||0;});
-  document.querySelectorAll('select').forEach(el=>{el.selectedIndex=0;});
-  document.querySelectorAll('input[type=checkbox]').forEach(el=>{
-    el.checked = el.id==='ao-support'; // keep support checked by default
-  });
-  document.querySelectorAll('.addon-qty-wrap').forEach(el=>{el.style.display='none';});
-  // Reset capex deploy
-  selectCapexDeploy('vm');
-  // Reset tabs to capex
-  switchTab('capex');
-  document.getElementById('bom-section').style.display='none';
-  _lastRows=[];_lastLabel='';_lastMeta={};
-  document.getElementById('smsg').textContent='';
+function addToProjectBOM() {
+  if (!generateBOM()) { focusFirstError(); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:_lastLabel, rows:cartRowsFrom(_lastRows), meta:_lastMeta });
+  flashAdded($('add-btn'));
+  announce(`Added ${_lastLabel} to your BOM.`);
+  return true;
 }
 
-// ─────────────────────────────────────────────
-// INIT
-// ─────────────────────────────────────────────
-updateCapexPoints();
-updateCloudFCU();
+function resetForm() {
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if (f.t === 'radio') selectRadio(el, null); else if (f.t === 'chk') el.checked = false; else el.value = f.val;
+  }
+  _tried = false; showErrors({});
+  refresh();
+}
+
+function toggleCmp(btn) {
+  const rows = document.querySelectorAll('#cmp .cmp-extra'), show = rows[0].hidden;
+  rows.forEach(r => { r.hidden = !show; });
+  btn.textContent = show ? 'Show fewer rows' : btn.dataset.more;
+  btn.setAttribute('aria-expanded', String(show));
+}
+
+const _examples = {
+  "perp": { title:"150 devices, perpetual", scenario:"150 devices, 200 endpoints, 100 log agents and 550 user behavior agents at 5,000 events per second. That is 339 points.", rows:[
+    { section:"Support" },
+    part("FC5-10-FSM97-248-02", 1, "mand", "Up to 400 points"),
+    { section:"Subscriptions" },
+    part("FC5-10-FSM98-149-02", 1, "opt", "Up to 400 points"),
+    { section:"Licenses" },
+    part("FSM-AIO-BASE", 1, "req"),
+    part("FSM-AIO-100-UG", 1, "req"),
+    part("FSM-EPD-50-UG", 2, "req"),
+    part("FSM-EPD-100-UG", 1, "req"),
+    part("FSM-AGT-ADV-100-UG", 1, "req"),
+    part("FSM-UEBA-25-UG", 2, "req"),
+    part("FSM-UEBA-500-UG", 1, "req"),
+    part("FSM-EPS-100-UG", 3100, "req"),
+  ] },
+  "sub": { title:"150 devices, subscription", scenario:"The same 339-point deployment, licensed by subscription.", rows:[
+    { section:"Support" },
+    part("FC5-10-FSM97-248-02", 1, "mand", "Up to 400 points"),
+    { section:"Subscriptions" },
+    part("FC2-10-FSM98-180-02", 150, "req"),
+    part("FC2-10-FSM98-184-02", 200, "req"),
+    part("FC2-10-FSM98-182-02", 100, "req"),
+    part("FC4-10-FSM98-334-02", 550, "req"),
+    part("FC1-10-FSM98-183-02", 3100, "req"),
+    part("FC5-10-FSM98-149-02", 1, "opt", "Up to 400 points"),
+  ] },
+  "cloud": { title:"Smallest FortiSIEM Cloud", scenario:"1,000 events per second with 500 GB of online storage in region A.", rows:[
+    { section:"Subscriptions" },
+    part("FC2-10-SMCLD-543-02", 1, "req"),
+    part("FC-10-SMCLD-541-02", 1, "req"),
+  ] },
+};
+const _exQty = {};
+function renderExamples() {
+  const el = $('ex-list'); if (!el) return;
+  el.innerHTML = Object.entries(_examples).map(([id, ex]) => {
+    const c = lineCounts(ex.rows);
+    return `<section class="card example-card" data-fb-role="example-card" data-example-id="${id}" aria-labelledby="h-ex-${id}">
+      <div class="card-h"><h2 id="h-ex-${id}">${esc(ex.title)}</h2><span class="card-m">${plural(c.lines, 'line item', 'line items')}</span></div>
+      <p>${esc(ex.scenario)}</p>
+      <ul class="lines edit" id="ex-${id}" aria-label="Part numbers in ${esc(ex.title)}"></ul>
+      <div class="acts">
+        <button type="button" class="tb-btn" data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')">${IC.plus}Add to BOM</button>
+        <button type="button" class="lnk" data-fb-role="reset-example" data-example-id="${id}" onclick="resetExample('${id}')">Reset quantities</button>
+      </div>
+    </section>`;
+  }).join('');
+  Object.entries(_examples).forEach(([id, ex]) => renderLines($('ex-' + id), ex.rows, { edit:id }));
+}
+function onExampleQty(inp) { (_exQty[inp.dataset.ex] ||= {})[inp.dataset.i] = Math.max(0, parseInt(inp.value, 10) || 0); }
+function readExampleRows(id) { const ex = _examples[id]; return ex ? ex.rows.map((r, i) => r.sku ? { ...r, qty: _exQty[id]?.[i] ?? r.qty } : r) : []; }
+function addExampleToProjectBOM(id) {
+  const ex = _examples[id]; if (!ex) return false;
+  const rows = cartRowsFrom(readExampleRows(id)).filter(r => r.qty > 0);
+  if (!rows.length) { announce('Set at least one quantity above zero.'); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:`${PRODUCT} · ${ex.title}`, rows, meta:{ buildId:BUILD_ID, source:'example', exampleId:id } });
+  flashAdded(document.querySelector(`[data-fb-role=add-example][data-example-id="${id}"]`));
+  announce(`Added ${ex.title} to your BOM.`);
+  return true;
+}
+function resetExample(id) { delete _exQty[id]; if (_examples[id]) renderLines($('ex-' + id), _examples[id].rows, { edit:id }); }
+
+// Build report (?qa=1): one entry per part number, from the same table the page orders from.
+const BUILD_REPORT = Object.entries(PN).map(([base, p]) => ({ sku: base + p[0], r: p[2] ? '⚠ ' + p[2] : '✓ exact', note: p[1] }));
+if (new URLSearchParams(location.search).get('qa') === '1') {
+  $('tab-buildreport').hidden = false;
+  $('br-list').innerHTML = BUILD_REPORT.map(x =>
+    `<li class="ln"><div class="ln-main"><span class="sk">${esc(x.sku)}</span><span class="ln-note">${esc(x.note)}</span><span class="ln-m"><span class="tag ${x.r[0] === '✓' ? 'k-ok' : 'k-warn'}">${esc(x.r)}</span></span></div></li>`).join('');
+}
+
+// For agents and tests: read the page and drive it without clicking.
+window.fabricbomPage = Object.freeze({
+  schemaVersion: '2.0.2',
+  product: PRODUCT,
+  buildId: BUILD_ID,
+  getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
+  getState() {
+    const r = buildRows();
+    return {
+      activeTab: document.querySelector('[role="tab"][aria-selected="true"]')?.dataset.panel || null,
+      fields: Object.fromEntries(Object.keys(this.getMeta().form).map(id => {
+        const el = $(id);
+        return [id, el.matches('[role=radiogroup]') ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null : el.type === 'checkbox' ? el.checked : el.value];
+      })),
+      label: r.label, rows: r.rows.map(x => ({ ...x })), problems: { ...r.errors },
+    };
+  },
+  setTab(id) { switchTab(id); },
+  setField(id, value) {
+    const el = $(id); if (!el || el.getAttribute('aria-disabled') === 'true' || el.disabled) return false;
+    if (el.matches('[role=radiogroup]')) { const b = el.querySelector(`[role=radio][data-value="${value}"]:not([aria-disabled="true"])`); if (!b) return false; b.click(); return true; }
+    if (el.type === 'checkbox') el.checked = !!value; else el.value = String(value);
+    el.dispatchEvent(new Event(el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'input', { bubbles:true }));
+    return true;
+  },
+  setModel(id) { return this.setField(MODEL_FIELD, id); },
+  setQuantity(n) { return this.setField(QTY_FIELD, n); },
+  setAddon(id, on) { return this.setField('addon-' + id, on); },
+  preview() { return generateBOM(); },
+  addToProject() { return addToProjectBOM(); },
+  reset() { resetForm(); },
+  listExamples() { return Object.keys(_examples); },
+  addExample(id) { return addExampleToProjectBOM(id); },
+});
+
+renderExamples();
+refresh();
 </script>
 </body>
 </html>

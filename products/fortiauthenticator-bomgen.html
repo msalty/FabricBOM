@@ -1,885 +1,731 @@
+<!DOCTYPE html>
 <!--
   FabricBOM Build Report
   Product: FortiAuthenticator
-  Source ordering guide: FAC-OG-R21-20260519
-  Price list verified against: 2026Q2_Null_Price_list_AMER_SLIMMED.csv
-  Generated: 2026-05-21
+  Spec: fabricbom-bomgen-spec-v2.0.2
+  Source ordering guide: FAC-OG-R26-20261103
+  Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
+  Generated: 2026-12-27
 
   SKU Reconciliation:
-  ✓  exact            FAC-300G                         (hardware, no term)
-  ✓  exact            FAC-800G                         (hardware, no term)
-  ✓  exact            FAC-3000F                        (hardware, no term)
-  ✓  exact            FAC-3000G                        (hardware, no term)
-  ✗  not-found        FAC-300F                         (OG F-series; not in 2026Q2 price list; FAC-300G used in builder)
-  ✗  not-found        FAC-800F                         (OG F-series; not in 2026Q2 price list; FAC-800G used in builder)
-  ✓  exact            FAC-HW-100UG                     (hardware, no term; desc references F-series but OG authorizes for F/G)
-  ✓  exact            FAC-HW-1000UG                    (hardware, no term)
-  ✓  exact            FAC-HW-10KUG                     (hardware, no term; 800G/3000F/G only)
-  ✓  exact            FAC-HW-100KUG                    (hardware, no term; 3000F/G only)
-  ✓  exact            FAC-VM-BASE                      (hardware/perpetual, no term; OG casing "FAC-VM-Base" matched as "FAC-VM-BASE")
-  ✓  exact            FAC-VM-100-UG                    (hardware, no term)
-  ✓  exact            FAC-VM-1000-UG                   (hardware, no term)
-  ✓  exact            FAC-VM-10000-UG                  (hardware, no term)
-  ✓  exact            FC-10-AC3HG-247-02-DD            (multi-term: -12, -36, -60 all present; FAC-300G FortiCare Premium)
-  ✓  exact            FC-10-AC8HG-247-02-DD            (multi-term: -12, -36, -60 all present; FAC-800G FortiCare Premium)
-  ✓  exact            FC-10-AC3KF-247-02-DD            (multi-term: -12, -36, -60 all present; FAC-3000F FortiCare Premium)
-  ✓  exact            FC-10-AC3KG-247-02-DD            (multi-term: -12, -36, -60 all present; FAC-3000G FortiCare Premium)
-  ⚠  single-term      FC-10-AC3HF-247-02-12            (only -12 in price list; FAC-300F FortiCare Premium; F-series, not used in builder)
-  ⚠  single-term      FC-10-AC8HF-247-02-12            (only -12 in price list; FAC-800F FortiCare Premium; F-series, not used in builder)
-  ✓  exact            FC1-10-ACVMS-1268-02-DD          (multi-term; VM Sub 100-999 users, Elite)
-  ✓  exact            FC2-10-ACVMS-1268-02-DD          (multi-term; VM Sub 1000-99,999 users, Elite)
-  ✓  exact            FC3-10-ACVMS-1268-02-DD          (multi-term; VM Sub 100,000+ users, Elite)
-  ✓  exact            FC1-10-0ACVM-248-02-DD           (multi-term; VM Perpetual support 1-500 users)
-  ✓  exact            FC2-10-0ACVM-248-02-DD           (multi-term; VM Perpetual support 1-1100 users)
-  ✓  exact            FC3-10-0ACVM-248-02-DD           (multi-term; VM Perpetual support 1-5100 users)
-  ✓  exact            FC4-10-0ACVM-248-02-DD           (multi-term; VM Perpetual support 1-10100 users)
-  ✓  exact            FC8-10-0ACVM-248-02-DD           (multi-term; VM Perpetual support 1-25100 users)
-  ✓  exact            FC5-10-0ACVM-248-02-DD           (multi-term; VM Perpetual support 1-50100 users)
-  ✓  exact            FC6-10-0ACVM-248-02-DD           (multi-term; VM Perpetual support 1-100100 users)
-  ✓  exact            FC9-10-0ACVM-248-02-DD           (multi-term; VM Perpetual support 1-500100 users)
-  ✓  exact            FC7-10-0ACVM-248-02-DD           (multi-term; VM Perpetual support 1-1M users)
-  ✓  exact            FCA-10-0ACVM-248-02-DD           (multi-term; VM Perpetual support 1M+ users)
-  ✓  exact            FC2-10-ACCLD-511-02-DD           (multi-term; Cloud 100-499 users)
-  ✓  exact            FC3-10-ACCLD-511-02-DD           (multi-term; Cloud 500-1,999 users)
-  ✓  exact            FC4-10-ACCLD-511-02-DD           (multi-term; Cloud 2,000-9,999 users)
-  ✓  exact            FC5-10-ACCLD-511-02-DD           (multi-term; Cloud 10,000+ users)
-  ✓  exact            FC-10-ACTCR-1343-02-DD           (multi-term; Carrier/Advance License)
-  ✓  exact            FCC-FAC2K-LIC                    (hardware/perpetual, no term; SSO Mobility 2K)
-  ✓  exact            FCC-FAC10K-LIC                   (hardware/perpetual, no term; SSO Mobility 10K)
-  ✓  exact            FCC-FACUNL-LIC                   (hardware/perpetual, no term; SSO Mobility Unlimited)
-  ✓  exact            SMS-ELIC-100                     (hardware/perpetual, no term; 100 SMS credits)
-  ✓  exact            FTM-ELIC-100                     (hardware/perpetual, no term; FortiToken Mobile 100)
-  ✓  exact            FTM-ELIC-200                     (hardware/perpetual, no term; FortiToken Mobile 200)
-  ✓  exact            FTM-ELIC-1000                    (hardware/perpetual, no term; FortiToken Mobile 1000)
-  ✓  exact            FTM-ELIC-2000                    (hardware/perpetual, no term; FortiToken Mobile 2000)
-  ✓  exact            FTM-ELIC-5000                    (hardware/perpetual, no term; FortiToken Mobile 5000)
-  ⚠  description-match FTK-210-500                    (OG had "FortiToken-200B" 500-pack; not in price list; matched FTK-210-500 "Five hundred pieces one-time password token... Compatible with FortiAuthenticator"; used in examples only)
-  ✗  not-found        FC1-10-AC8HF-247-03-12           (OG BOM Example 1 support for FAC-300F; base FC1-10-AC8HF-247-03 absent; likely OG typo combining wrong band prefix, wrong model code (AC8HF=800F not 300F), and wrong revision; example substituted FAC-300G + FC-10-AC3HG-247-02-DD)
+  ✓  exact                           FAC-3000F
+  ✓  exact                           FAC-3000G
+  ✓  exact                           FAC-300G
+  ✓  exact                           FAC-800G
+  ✓  exact                           FAC-HW-1000UG
+  ✓  exact                           FAC-HW-100KUG
+  ✓  exact                           FAC-HW-100UG
+  ✓  exact                           FAC-HW-10KUG
+  ✓  exact                           FAC-VM-100-UG
+  ✓  exact                           FAC-VM-1000-UG
+  ✓  exact                           FAC-VM-10000-UG
+  ✓  exact                           FAC-VM-BASE
+  ✓  exact                           FC-10-AC3HG-210-02-DD
+  ✓  exact                           FC-10-AC3HG-211-02-DD
+  ✓  exact                           FC-10-AC3HG-212-02-DD
+  ✓  exact                           FC-10-AC3HG-247-02-DD
+  ✓  exact                           FC-10-AC3HG-301-02-DD
+  ✓  exact                           FC-10-AC3KF-210-02-DD
+  ✓  exact                           FC-10-AC3KF-211-02-DD
+  ✓  exact                           FC-10-AC3KF-212-02-DD
+  ✓  exact                           FC-10-AC3KF-247-02-DD
+  ✓  exact                           FC-10-AC3KF-301-02-DD
+  ✓  exact                           FC-10-AC3KG-210-02-DD
+  ✓  exact                           FC-10-AC3KG-211-02-DD
+  ✓  exact                           FC-10-AC3KG-212-02-DD
+  ✓  exact                           FC-10-AC3KG-247-02-DD
+  ✓  exact                           FC-10-AC3KG-301-02-DD
+  ✓  exact                           FC-10-AC8HG-210-02-DD
+  ✓  exact                           FC-10-AC8HG-211-02-DD
+  ✓  exact                           FC-10-AC8HG-212-02-DD
+  ✓  exact                           FC-10-AC8HG-247-02-DD
+  ✓  exact                           FC-10-AC8HG-301-02-DD
+  ✓  exact                           FC-10-ACTCR-1343-02-DD
+  ✓  exact                           FC1-10-0ACVM-248-02-DD
+  ✓  exact                           FC1-10-ACVMH-1423-02-DD
+  ✓  exact                           FC1-10-ACVMS-1268-02-DD
+  ✓  exact                           FC2-10-0ACVM-248-02-DD
+  ✓  exact                           FC2-10-ACVMS-1268-02-DD
+  ✓  exact                           FC3-10-0ACVM-248-02-DD
+  ✓  exact                           FC3-10-ACVMS-1268-02-DD
+  ✓  exact                           FC4-10-0ACVM-248-02-DD
+  ✓  exact                           FC5-10-0ACVM-248-02-DD
+  ✓  exact                           FC6-10-0ACVM-248-02-DD
+  ✓  exact                           FC7-10-0ACVM-248-02-DD
+  ✓  exact                           FC8-10-0ACVM-248-02-DD
+  ✓  exact                           FC9-10-0ACVM-248-02-DD
+  ✓  exact                           FCA-10-0ACVM-248-02-DD
+  ✓  exact                           FCC-FAC10K-LIC
+  ✓  exact                           FCC-FAC2K-LIC
+  ✓  exact                           FCC-FACUNL-LIC
+  ✓  exact                           FTK-210-100
+  ✓  exact                           FTK-210-1000
+  ✓  exact                           FTK-210-20
+  ✓  exact                           FTK-210-5
+  ✓  exact                           FTK-210-500
+  ✓  exact                           FTK-310-100
+  ✓  exact                           FTK-310-20
+  ✓  exact                           FTK-310-5
+  ✓  exact                           FTK-411-100
+  ✓  exact                           FTK-411-20
+  ✓  exact                           FTK-411-5
+  ✓  exact                           FTM-ELIC-10
+  ✓  exact                           FTM-ELIC-100
+  ✓  exact                           FTM-ELIC-1000
+  ✓  exact                           FTM-ELIC-10000
+  ✓  exact                           FTM-ELIC-200
+  ✓  exact                           FTM-ELIC-2000
+  ✓  exact                           FTM-ELIC-25
+  ✓  exact                           FTM-ELIC-5
+  ✓  exact                           FTM-ELIC-50
+  ✓  exact                           FTM-ELIC-500
+  ✓  exact                           FTM-ELIC-5000
+  ✓  exact                           SMS-ELIC-100
+  ✓  exact                           SP-FAC300G-PS
 
-  Open questions auto-resolved during build:
-  - FAC-300F / FAC-800F not in price list: G-series equivalents used in builder; F-series present in examples only as substituted G-series SKUs
-  - OG Example 1 secondary support FC1-10-AC8HF-247-03-12: substituted FC-10-AC3HG-247-02-DD (FAC-300G support, multi-term) since we replaced FAC-300F with FAC-300G
-  - OG Example 2 secondary HA uses FC1-10-ACVMS-1268-02-12 for 6000 users which appears to be an OG error (FC1 band is 100-999 users); substituted FC2-10-ACVMS-1268-02-DD to match primary node band per Example 4 guidance
+  Open questions:
+  - Guide R26 says the 3000G is available in Q1 2027. The price list has it now with no availability note, so the page offers it.
+  - FortiToken 200B is in the guide's sample orders but not on the 2026Q4 price list. The page offers FortiToken 210, 310 and 411 instead.
+
+  Notes:
+  - Base users for the 3000F and 3000G are 40,000 (price list and the guide's limits table); the guide's hardware table says 240,000 and 1 million.
+  - The guide's sample orders cite FAC-300F and FAC-800F support; those models have only 12-month renewals now.
 -->
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
-<meta http-equiv="Pragma" content="no-cache"/>
-<meta http-equiv="Expires" content="0"/>
-<meta name="build-timestamp" content="2026-05-21T12:00:00Z"/>
-<meta name="build-id" content="fortiauthenticator-bomgen-20260521-180000"/>
-<title>FortiAuthenticator BOM Generator — FabricBOM</title>
-<meta name="description" content="Build a FortiAuthenticator Bill of Materials for FabricBOM. Configure deployment type, user count, and add-on licenses, then add the result to your BOM.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FortiAuthenticator BOM builder — FabricBOM</title>
+<meta name="description" content="Build a FortiAuthenticator bill of materials: a deployment, user count and tokens, then add the part numbers to your FabricBOM BOM.">
 <meta name="robots" content="noindex">
+<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
+<meta name="build-id" content="fortiauthenticator-bomgen-20261227-180000">
 <style>
-:root{--forti-red:#EE3124;--forti-border:#DDE1E9;--forti-bg:#F2F4F7;--forti-white:#FFFFFF;--forti-text:#2A2F3A;--forti-text-secondary:#6B7589;--forti-text-muted:#9BA5BA;--forti-section-header:#F7F9FC;--forti-input-border:#C8CDD9;--forti-table-head:#EEF1F6;--forti-table-stripe:#F7F9FC;--forti-info-bg:#EEF3FF;--forti-info-border:#B8CBF5;--forti-info-text:#3557A5;--forti-warn-bg:#FFF8EE;--forti-warn-border:#F5D9A0;--forti-warn-text:#8A5800}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.5;background:var(--forti-bg);color:var(--forti-text);padding:20px}
-.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-/* Header */
-.page-head{display:flex;align-items:center;gap:14px;margin-bottom:14px;padding:14px 18px;background:var(--forti-white);border:1px solid var(--forti-border);border-radius:4px}
-.page-icon{width:40px;height:40px;background-color:var(--forti-red);background-image:url('../forti-icons/FortiAuthenticator-white.svg');background-size:70%;background-position:center;background-repeat:no-repeat;border-radius:4px;flex-shrink:0}
-.page-title{font-size:16px;font-weight:700;color:var(--forti-text)}
-.page-sub{font-size:11px;color:var(--forti-text-muted);margin-top:2px}
-/* Tabs */
-.tabs{display:flex;gap:0;border-bottom:1px solid var(--forti-border);margin-bottom:14px}
-.tab{padding:9px 18px;cursor:pointer;background:transparent;border:none;font-size:13px;color:var(--forti-text-secondary);border-bottom:2px solid transparent;margin-bottom:-1px;font-family:inherit}
-.tab.active{color:var(--forti-text);border-bottom-color:var(--forti-red);font-weight:600}
-.tab-panel{display:none}
-.tab-panel.active{display:block}
-/* Cards */
-.card{background:var(--forti-white);border:1px solid var(--forti-border);border-radius:4px;margin-bottom:14px;overflow:hidden}
-.card-header{background:var(--forti-section-header);border-bottom:1px solid var(--forti-border);padding:9px 18px;font-size:12px;font-weight:700;color:var(--forti-text-secondary);text-transform:uppercase;letter-spacing:.04em}
-.card-body{padding:14px 18px}
-/* Form elements */
-label{display:block;font-size:12px;font-weight:600;color:var(--forti-text-secondary);margin-bottom:4px}
-input[type=text],input[type=number],select{background:white;border:1px solid var(--forti-input-border);border-radius:3px;padding:6px 9px;font-size:13px;width:100%;font-family:inherit}
-input[type=text]:focus,input[type=number]:focus,select:focus{border-color:var(--forti-red);box-shadow:0 0 0 2px rgba(238,49,36,.1);outline:none}
-input[type=number]{max-width:160px}
-input.invalid{border-color:#E53E3E}
-.field-err{font-size:11px;color:#C0392B;margin-top:3px}
-.r{color:var(--forti-red)}
-.form-row{margin-bottom:14px}
-.form-row-inline{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:14px}
-.form-row-inline>*{flex:1 1 auto}
-/* Buttons */
-button{font-family:inherit;font-size:13px;cursor:pointer;border-radius:3px;padding:7px 16px;border:1px solid var(--forti-border);background:var(--forti-white);color:var(--forti-text);transition:background .15s}
-button:hover{background:var(--forti-table-stripe)}
-.btn-primary{background:var(--forti-red);color:white;border-color:var(--forti-red)}
-.btn-primary:hover{background:#C9281D;border-color:#C9281D}
-.btn-green{background:#2E7D32;color:white;border-color:#2E7D32}
-.btn-green:hover{background:#255E27;border-color:#255E27}
-.btn-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:14px}
-.smsg{font-size:12px;font-weight:600}
-/* Deploy type cards */
-.deploy-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-bottom:4px}
-.deploy-card{border:2px solid var(--forti-border);border-radius:4px;padding:12px;cursor:pointer;background:var(--forti-white);transition:border-color .15s,background .15s;text-align:center}
-.deploy-card:hover{border-color:#B0B8CC}
-.deploy-card.selected{border-color:var(--forti-red);background:#FEF8F8}
-.deploy-card .dc-title{font-weight:700;font-size:13px;margin-bottom:3px}
-.deploy-card .dc-sub{font-size:11px;color:var(--forti-text-secondary)}
-/* Model cards */
-.model-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:8px}
-.model-card{border:2px solid var(--forti-border);border-radius:4px;padding:10px 12px;cursor:pointer;background:var(--forti-white);transition:border-color .15s,background .15s}
-.model-card:hover{border-color:#B0B8CC}
-.model-card.selected{border-color:var(--forti-red);background:#FEF8F8}
-.model-card .m-name{font-weight:700;font-size:13px}
-.model-card .m-sub{font-size:11px;color:var(--forti-text-secondary);margin-top:2px}
-/* Callouts */
-.callout{border-radius:3px;padding:9px 12px;font-size:12px;line-height:1.6;margin:10px 0}
-.info{background:var(--forti-info-bg);border:1px solid var(--forti-info-border);color:var(--forti-info-text)}
-.warn{background:var(--forti-warn-bg);border:1px solid var(--forti-warn-border);color:var(--forti-warn-text)}
-/* Band indicator */
-.band-indicator{background:var(--forti-info-bg);border:1px solid var(--forti-info-border);border-radius:3px;padding:4px 10px;font-size:12px;color:var(--forti-info-text);margin-top:6px;display:inline-block}
-/* BOM preview table */
-table{width:100%;border-collapse:collapse;font-size:12px}
-.bom-table thead th{background:var(--forti-table-head);border:1px solid var(--forti-border);padding:7px 11px;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--forti-text-secondary)}
-.bom-table tbody td{border:1px solid var(--forti-border);padding:7px 11px;vertical-align:top}
-.bom-table tbody tr:nth-child(even) td{background:var(--forti-table-stripe)}
-.section-row td{background:#EAECF3!important;font-weight:700;font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--forti-text-secondary);padding:5px 11px;border-top:2px solid #C5CAD9}
-.badge{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:2px;padding:1px 4px;display:inline-block;white-space:nowrap}
-.badge-req{background:#FEF0EE;color:#C0392B;border:1px solid #F5C6C2}
-.badge-opt{background:#EEF3FF;color:#3557A5;border:1px solid #B8CBF5}
-.badge-mand{background:#FFF8EE;color:#8A5800;border:1px solid #F5D9A0}
-.badge-inc{background:#EEF3FF;color:#3557A5;border:1px solid #B8CBF5}
-.sku-code{font-family:'Courier New',monospace;font-size:11px;color:#1A4E82}
-.nc{color:var(--forti-text-muted)}
-/* Add-on items */
-.addon-item{padding:10px 0;border-bottom:1px solid var(--forti-border)}
-.addon-item:last-child{border-bottom:none}
-.addon{display:flex;align-items:center;gap:8px;cursor:pointer}
-.addon input[type=checkbox]{margin:0;flex-shrink:0;width:auto}
-.addon-label{font-size:13px;font-weight:600;color:var(--forti-text)}
-.addon-desc{margin:5px 0 0 24px;font-size:12px;line-height:1.5;color:var(--forti-text-secondary)}
-.addon-constraint{margin:6px 0 0 24px;font-size:11px;color:var(--forti-warn-text);background:var(--forti-warn-bg);border:1px solid var(--forti-warn-border);border-radius:3px;padding:5px 9px;line-height:1.5}
-.addon-sku{margin:6px 0 0 24px;font-size:11px;color:var(--forti-text-muted)}
-.addon-item[aria-disabled="true"]{opacity:.4;pointer-events:none}
-/* Comparison table */
-.cmp-table{width:100%;border-collapse:collapse;font-size:12px;margin:4px 0}
-.cmp-table caption{text-align:left;padding-bottom:6px;font-weight:600;color:var(--forti-text-secondary)}
-.cmp-table thead th{background:var(--forti-table-head);border:1px solid var(--forti-border);padding:7px 11px;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--forti-text-secondary);text-align:left}
-.cmp-table tbody td{border:1px solid var(--forti-border);padding:7px 11px;vertical-align:top}
-.cmp-table tbody td:first-child{background:var(--forti-section-header);font-weight:600;color:var(--forti-text);width:22%}
-.cmp-table tbody tr:nth-child(even) td:not(:first-child){background:var(--forti-table-stripe)}
-.cmp-yes{color:#2E7D32;font-weight:600}
-.cmp-no{color:var(--forti-text-muted)}
-.cmp-addon{color:#8A5800;font-style:italic}
-/* FAQ */
-.og-faq{margin-top:18px;border:1px solid var(--forti-border);border-radius:3px;background:var(--forti-section-header)}
-.og-faq summary{padding:9px 14px;cursor:pointer;font-weight:600;font-size:12px;color:var(--forti-text-secondary);user-select:none;outline:none}
-.og-faq summary:hover{background:var(--forti-table-stripe)}
-.og-faq[open] summary{border-bottom:1px solid var(--forti-border)}
-.og-faq dl{padding:4px 14px 12px;margin:0;font-size:12px}
-.og-faq dt{font-weight:600;color:var(--forti-text);margin-top:10px}
-.og-faq dd{margin:4px 0 0 0;color:var(--forti-text-secondary);line-height:1.5}
-/* Example cards */
-.example-card{margin-bottom:14px}
-.example-table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:10px}
-.example-table thead th{background:var(--forti-table-head);border:1px solid var(--forti-border);padding:6px 10px;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--forti-text-secondary)}
-.example-table tbody td{border:1px solid var(--forti-border);padding:6px 10px;vertical-align:middle}
-.example-table tbody tr:nth-child(even) td{background:var(--forti-table-stripe)}
-.example-table .section-row td{background:#EAECF3!important}
-.example-qty{width:70px;font-size:12px;padding:3px 6px;border:1px solid var(--forti-input-border);border-radius:3px;font-family:inherit}
-/* Deploy sections */
-.deploy-section{display:none}
-.deploy-section.active{display:block}
-/* User cap warning */
-#hw-user-cap-warn{margin-top:6px}
-/* Build report table */
-.br-table{width:100%;border-collapse:collapse;font-size:12px}
-.br-table th{background:var(--forti-table-head);border:1px solid var(--forti-border);padding:7px 10px;font-size:10px;text-transform:uppercase;color:var(--forti-text-secondary);text-align:left}
-.br-table td{border:1px solid var(--forti-border);padding:6px 10px;vertical-align:top}
-.br-ok{color:#2E7D32;font-weight:700}
-.br-warn{color:#8A5800;font-weight:700}
-.br-err{color:#C0392B;font-weight:700}
-/* Stale banner */
-#stale-banner{background:#FEF0EE;color:#C0392B;border:1px solid #F5C6C2;border-radius:3px;padding:9px 12px;margin-bottom:14px;font-size:12px}
-/* Footer */
-.build-stamp{margin-top:18px;padding-top:10px;border-top:1px solid var(--forti-border);font-size:11px;color:var(--forti-text-muted);text-align:right}
+  /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
+     Paste verbatim. Product-specific CSS goes in the block marked
+     "Product-specific" below it, and must use these tokens. */
+  :root{
+    --text:#2A2F3A; --label:#4A5168; --muted:#6B7589; --faint:#8C94A6; --icon:#AEB5C3;
+    --line:#E6E9EF; --line2:#EEF0F4; --input:#C8CDD9; --bg:#F2F4F7;
+    --red:#EE3124; --red-h:#D42A1E; --red-bg:#FDECEA; --link:#C0392B; --link-h:#962D22;
+    --blue:#1A4E82; --green:#1E7A45; --err:#B3261E;
+    --warn-bg:#FFF4E0; --warn-b:#F0D9A8; --warn-t:#8A5300; --warn-ink:#5C3A00;
+    --info-bg:#EEF3FB; --info-b:#CFDCEF; --info-ink:#1E3A5F;
+    --ring:0 0 0 3px rgba(238,49,36,.14);
+    --pad:32px; --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;}
+  [hidden]{display:none!important;}
+  button,input,select,textarea{font:inherit;color:inherit;}
+  fieldset{border:none;min-width:0;}
+  :focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  i[data-ic]{display:inline-block;width:14px;height:14px;flex-shrink:0;}   /* holds the space until drawIcons() runs */
+
+  /* Page frame */
+  .pg{width:100%;max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:28px var(--pad) 32px;display:flex;flex-direction:column;gap:20px;flex:1 0 auto;}
+  .tab-panel{display:flex;flex-direction:column;gap:20px;min-width:0;}
+
+  /* Header (the app's breadcrumb sits above it) */
+  .pg-head{display:flex;flex-direction:column;gap:6px;}
+  .pg-title{display:flex;align-items:center;gap:12px;min-width:0;}
+  /* product icon: the library's white file on Fortinet red, the same file the app's sidebar shows */
+  .pg-ic{width:40px;height:40px;border-radius:10px;flex-shrink:0;background:var(--red) var(--ic,none) center/62% no-repeat;}
+  .pg-head h1{font-size:26px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;}
+  .pg-sub{font-size:14px;color:var(--label);max-width:720px;}
+  .pg-src{display:flex;align-items:flex-start;gap:6px;font-size:13px;color:var(--muted);}
+  .pg-src svg{flex-shrink:0;margin-top:2px;color:var(--faint);}
+
+  /* Buttons and links */
+  .tb-btn{height:40px;padding:0 14px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;font-weight:600;color:var(--text);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s;}
+  .tb-btn:hover{background:#F7F8FA;border-color:var(--icon);}
+  .tb-btn:disabled{opacity:.45;cursor:default;}
+  .tb-btn svg{flex-shrink:0;}
+  .tb-primary{background:var(--red);border-color:var(--red);color:#fff;}
+  .tb-primary:hover{background:var(--red-h);border-color:var(--red-h);}
+  .tb-btn.is-done{background:var(--green);border-color:var(--green);color:#fff;}
+  .tb-sm{height:34px;padding:0 12px;font-size:13px;border-radius:6px;}
+  .lnk{background:none;border:none;padding:6px 2px;font-weight:600;color:var(--link);cursor:pointer;border-radius:4px;}
+  .lnk:hover{color:var(--link-h);text-decoration:underline;}
+
+  /* Tabs */
+  /* the bottom rule is an inset shadow so the row can scroll sideways on narrow phones without clipping the red underline */
+  .tabs{display:flex;align-items:flex-end;gap:4px;box-shadow:inset 0 -1px 0 var(--line);overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{flex-shrink:0;height:44px;padding:0 14px;border:none;border-bottom:2px solid transparent;background:none;font-size:15px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;}
+  .tab:hover{color:var(--text);}
+  .tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--red);}
+  .tab:focus-visible{outline-offset:-2px;}
+  .tab-n{min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#E6E9EF;color:var(--label);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;}
+  .tabs-end{flex-shrink:0;margin:0 4px 0 auto;align-self:center;white-space:nowrap;}
+
+  /* Cards */
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;min-width:0;}
+  .card-h{display:flex;align-items:center;gap:10px;min-width:0;}
+  .card-h h2{flex:1;min-width:0;font-size:17px;line-height:1.3;font-weight:700;overflow-wrap:anywhere;}
+  .card-m{font-size:13px;color:var(--muted);font-weight:400;}
+  .sn{width:26px;height:26px;border-radius:50%;background:var(--red-bg);color:var(--link);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .card > p:not([class]),.prose{font-size:14px;line-height:1.5;color:var(--label);}
+  .card > p:not([class]) strong{color:var(--text);}
+  .card-h + .hint{margin-top:-6px;}
+  .acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;}
+  .stack{display:flex;flex-direction:column;gap:inherit;}
+
+  /* Fields */
+  .fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px 20px;}
+  .fld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .fld > label,.fld > legend,.fld-l{padding:0;font-size:13px;font-weight:600;color:var(--label);}
+  .fld > legend{margin-bottom:6px;}
+  .req{color:var(--red);}
+  .hint{font-size:13px;color:var(--muted);line-height:1.4;}
+  .in{width:100%;min-width:0;height:40px;padding:0 12px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;color:var(--text);}
+  .in:hover{border-color:var(--icon);}
+  .in:focus{outline:none;border-color:var(--red);box-shadow:var(--ring);}
+  .in[aria-invalid="true"],.step:has(input[aria-invalid="true"]){border-color:var(--err);background:#FFF8F7;}
+  .sel{position:relative;display:flex;min-width:0;}
+  .sel select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;text-overflow:ellipsis;}
+  .sel > svg{position:absolute;right:11px;top:50%;margin-top:-7px;width:14px;height:14px;pointer-events:none;color:var(--label);}
+  .field-err{display:flex;align-items:flex-start;gap:6px;font-size:13px;font-weight:600;color:var(--err);line-height:1.4;}
+  .field-err svg{flex-shrink:0;margin-top:2px;}
+
+  /* Quantity stepper */
+  .step{display:inline-flex;width:148px;max-width:100%;height:40px;border:1px solid var(--input);border-radius:8px;background:#fff;overflow:hidden;}
+  .step button{width:40px;flex-shrink:0;border:none;background:#F4F6F9;font-size:20px;line-height:1;color:var(--label);cursor:pointer;}
+  .step button:hover{background:#E9ECF1;color:var(--text);}
+  .step button:disabled{background:#F8F9FB;color:var(--icon);cursor:default;}
+  .step button:focus-visible{outline-offset:-2px;}
+  .step input{flex:1;min-width:0;width:100%;border:none;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;background:transparent;-moz-appearance:textfield;}
+  .step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+  .step input:focus{outline:none;}
+  .step:focus-within{border-color:var(--red);box-shadow:var(--ring);}
+  .step.sm{width:112px;height:34px;border-radius:6px;}
+  .step.sm button{width:32px;font-size:17px;}
+  .step.sm input{font-size:14px;}
+
+  /* Choice cards (radio group) */
+  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;}
+  .opt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:12px 42px 12px 14px;border:1px solid var(--input);border-radius:10px;background:#fff;text-align:left;cursor:pointer;transition:border-color .12s,background .12s,box-shadow .12s;}
+  .opt:hover{border-color:var(--icon);background:#FAFBFC;}
+  .opt::after{content:'';position:absolute;top:13px;right:14px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--icon);background:#fff;box-sizing:border-box;}
+  .opt[aria-checked="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);background:#FFF8F7;}
+  .opt[aria-checked="true"]::after{border:5.5px solid var(--red);}
+  .opt[aria-disabled="true"]{opacity:.45;cursor:default;}
+  .opt-t{font-size:15px;font-weight:700;color:var(--text);}
+  .opt-s{font-size:13px;color:var(--muted);line-height:1.35;}
+  /* form-factor art from the Fortinet icon library (color version), only on form-factor choices */
+  .opt:has(.opt-ic){display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:2px;align-content:center;}
+  .opt:has(.opt-ic) > :not(.opt-ic){grid-column:2;}
+  .opt-ic{grid-row:1 / span 2;align-self:center;width:40px;height:40px;}
+
+  /* Checkbox rows */
+  .chk{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:10px 0;cursor:pointer;}
+  .chk input,.addon input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;flex-shrink:0;accent-color:var(--red);cursor:pointer;}
+  .chk-t{font-size:15px;font-weight:600;}
+  .chk-s{display:block;font-size:13px;font-weight:400;color:var(--muted);}
+
+  /* Callouts */
+  .callout{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border:1px solid;border-radius:10px;font-size:14px;line-height:1.45;}
+  .callout > svg{flex-shrink:0;width:16px;height:16px;margin-top:2px;}
+  .callout > div{flex:1;min-width:0;overflow-wrap:anywhere;}
+  .callout.info{background:var(--info-bg);border-color:var(--info-b);color:var(--info-ink);}
+  .callout.info > svg{color:var(--blue);}
+  .callout.warn{background:var(--warn-bg);border-color:var(--warn-b);color:var(--warn-ink);}
+  .callout.warn > svg{color:var(--warn-t);}
+
+  /* Comparison table */
+  .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  /* wide tables: a soft shadow on the right edge while there is more to scroll */
+  .cmp-wrap.wide{background:linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) 100% 0 / 40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(30,36,48,.16),transparent) 100% 0 / 14px 100% no-repeat scroll;}
+  .cmp-hint{display:none;}
+  .cmp-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 130px + 140px);}
+  .cmp-table th,.cmp-table td{padding:10px 12px;text-align:left;vertical-align:top;border-top:1px solid var(--line2);}
+  .cmp-table thead th{border-top:none;padding-top:0;font-size:13px;font-weight:600;color:var(--muted);}
+  .cmp-table th:first-child{padding-left:0;}
+  .cmp-table tbody th{width:30%;font-weight:600;color:var(--text);}
+  .cmp-table td{color:var(--label);}
+  .cmp-yes{color:var(--green);font-weight:600;}
+  .cmp-no{color:var(--faint);}
+  .cmp-wrap.wide th:first-child{position:sticky;left:0;z-index:1;background:#fff;}
+
+  /* Add-ons */
+  .addons{display:flex;flex-direction:column;}
+  .addon-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:6px;padding:16px 0;border-top:1px solid var(--line2);}
+  .addon-item:first-child{border-top:none;padding-top:0;}
+  .addon-item:last-child{padding-bottom:0;}
+  .addon-item > *{grid-column:1;}
+  .addon{display:flex;align-items:flex-start;gap:10px;cursor:pointer;}
+  .addon-label{font-size:15px;font-weight:600;color:var(--text);}
+  .addon-ctl{grid-column:2;grid-row:1 / span 4;align-self:start;}
+  .addon-ctl .sel{width:220px;max-width:100%;}
+  .addon-item:has(.addon input[type=checkbox]) > :is(.addon-desc,.addon-constraint,.addon-sku){margin-left:30px;}
+  .addon-desc{font-size:14px;line-height:1.45;color:var(--label);}
+  .addon-constraint{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.4;color:var(--warn-t);}
+  .addon-constraint svg{flex-shrink:0;margin-top:2px;}
+  .addon-sku{font-size:13px;color:var(--muted);}
+  .addon-item[aria-disabled="true"]{opacity:.45;}
+
+  /* Part numbers (click to open the app's part number card) */
+  .sk{font-family:'Courier New',monospace;font-size:14px;font-weight:700;line-height:20px;color:var(--blue);overflow-wrap:anywhere;}
+  button.sk{max-width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .12s;}
+  button.sk:hover{text-decoration-color:currentColor;}
+  .sk .dd{color:var(--faint);}
+  .addon-sku .sk{font-size:13px;}
+
+  /* Line items: what gets added, example BOMs */
+  .lines{list-style:none;display:flex;flex-direction:column;container:lines / inline-size;}
+  .ln-h,.ln{display:grid;grid-template-columns:minmax(0,1fr) 64px 116px;}
+  .lines.edit .ln-h,.lines.edit .ln{grid-template-columns:minmax(0,1fr) 128px 116px;}
+  .ln-h{padding-bottom:6px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);}
+  .ln-h > :nth-child(2){text-align:center;}
+  .ln{align-items:start;padding:12px 0;border-top:1px solid var(--line2);}
+  .ln-h + .ln,.ln-h + .ln-sec{border-top:none;}
+  .ln-main{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:16px;}
+  .ln-desc{font-size:14px;line-height:1.4;color:var(--label);overflow-wrap:anywhere;}
+  .ln-note{font-size:13px;line-height:1.4;color:var(--muted);}
+  .ln-qty{display:flex;justify-content:center;line-height:20px;font-weight:600;font-variant-numeric:tabular-nums;}
+  .ln-m{display:none;}
+  .ln-sec{padding:14px 0 2px;font-size:13px;font-weight:700;color:var(--label);border-top:1px solid var(--line2);}
+  .ln-call{padding:10px 0;border-top:1px solid var(--line2);}
+  .ln-empty{padding:18px 16px;border:1px dashed var(--input);border-radius:8px;text-align:center;color:var(--muted);}
+  .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;white-space:nowrap;}
+  .k-req{background:#fff;box-shadow:inset 0 0 0 1px #DDE1E9;color:var(--label);}
+  .k-opt,.k-inc{background:#EAF1FB;color:var(--blue);}
+  .k-mand{background:#FCEDEC;color:#A3271D;}
+  .k-excl{background:#F0F1F4;color:var(--muted);}
+  /* build report results (?qa=1 only) */
+  .k-ok{background:#E8F3EC;color:var(--green);}
+  .k-warn{background:var(--warn-bg);color:var(--warn-t);}
+  .k-bad{background:#FCEDEC;color:#A3271D;}
+  .lines > li:first-child{border-top:none;}
+  .lines.flat .ln{grid-template-columns:minmax(0,1fr);}
+  .lines.flat .ln-main{padding-right:0;}
+  .lines.flat .ln-m{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+  @container lines (max-width:560px){
+    .ln-h{display:none;}
+    .ln,.lines.edit .ln{grid-template-columns:minmax(0,1fr);}
+    .ln-main{padding-right:0;}
+    .ln > .ln-qty,.ln > .ln-type{display:none;}
+    .ln-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:4px;font-size:13px;color:var(--muted);}
+    .ln-m .k-req{display:none;}
+    .ln-m:empty{display:none;}
+    .lines.edit .ln > .ln-qty{display:flex;justify-content:flex-start;margin-top:8px;}
+    .ln-sec{padding-top:16px;}
+  }
+
+  /* Ordering notes */
+  .og-faq{background:#fff;border:1px solid var(--line);border-radius:10px;}
+  .og-faq summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;font-size:15px;font-weight:600;cursor:pointer;border-radius:10px;}
+  .og-faq summary::-webkit-details-marker{display:none;}
+  .og-faq summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--label);border-bottom:2px solid var(--label);transform:translateY(-2px) rotate(45deg);transition:transform .15s;}
+  .og-faq[open] summary::after{transform:translateY(2px) rotate(-135deg);}
+  .og-faq summary:focus-visible{outline-offset:-2px;}
+  .og-faq dl{display:flex;flex-direction:column;gap:12px;padding:14px 20px 18px;border-top:1px solid var(--line2);}
+  .og-faq dt{font-weight:600;}
+  .og-faq dd{margin-top:2px;color:var(--label);line-height:1.5;}
+
+  /* Build stamp */
+  .build-stamp{font-size:12px;line-height:1.5;color:var(--faint);overflow-wrap:anywhere;}
+  .build-stamp code{font-family:'Courier New',monospace;}
+
+  /* Add to BOM bar */
+  #foot{position:sticky;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E9;box-shadow:0 -4px 16px rgba(30,36,48,.06);}
+  .f-in{max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:12px var(--pad);display:flex;align-items:center;gap:12px 24px;min-height:64px;}
+  .f-sum{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;}
+  .f-t{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s.warn{color:var(--warn-t);font-weight:600;}
+  #add-btn{min-width:150px;}
+
+  /* Phones */
+  @media (max-width:600px){
+    :root{--pad:16px;}
+    .pg{padding-top:16px;padding-bottom:24px;gap:16px;}
+    .tab-panel{gap:16px;}
+    .pg-head h1{font-size:22px;line-height:1.25;}
+    .pg-ic{width:32px;height:32px;border-radius:8px;}
+    .card{padding:16px;gap:12px;}
+    .card-h h2{font-size:16px;}
+    .tab{padding:0 10px;}
+    .in,.step,.tb-btn{height:44px;}
+    .in,.step input{font-size:16px;}
+    .step button{width:44px;}
+    .step.sm{width:148px;height:44px;border-radius:8px;}
+    .step.sm button{width:44px;}
+    .step.sm input{font-size:16px;}
+    .cmp-wrap.wide + .cmp-hint{display:block;}
+    .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 120px + 112px);}
+    .cmp-wrap.wide th:first-child{width:112px;}
+    .addon-item{grid-template-columns:minmax(0,1fr);}
+    .addon-ctl{grid-column:1;grid-row:auto;margin-top:4px;}
+    .addon-ctl .sel{width:100%;}
+    .addon-item:has(.addon input[type=checkbox]) > .addon-ctl{margin-left:30px;}
+    .og-faq summary{padding:0 16px;}
+    .og-faq dl{padding:12px 16px 16px;}
+    .f-in{padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:12px;}
+    #add-btn{height:48px;min-width:0;padding:0 18px;font-size:15px;}
+  }
+  /* Smallest phones (320–360px): keep "Nothing to add yet" and the first problem whole.
+     The bar's button drops its glyph and keeps its width; the second line may wrap to two. */
+  @media (max-width:360px){
+    .f-in{gap:10px;}
+    #add-btn{flex-shrink:0;padding:0 14px;}
+    #add-btn svg{display:none;}
+    .f-s{white-space:normal;text-wrap:balance;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important;} }
+  @media print{ #foot,.tabs{display:none!important;} body{background:#fff;} }
+  /* ── end of kit ── */
+/* ── Product-specific ── */
+.fields:not(:has(> :not([hidden]))){display:none;}
 </style>
 </head>
 <body>
-
 <script type="application/json" id="fabricbom-page-meta">
 {
-  "schemaVersion": "1.3.0",
-  "spec": "fabricbom-bomgen-spec-v1.3.0",
+  "schemaVersion": "2.0.2",
+  "spec": "fabricbom-bomgen-spec-v2.0.2",
   "product": "FortiAuthenticator",
-  "productDisplayName": "FortiAuthenticator",
-  "buildId": "fortiauthenticator-bomgen-20260521-180000",
-  "buildTimestamp": "2026-05-21T18:00:00Z",
-  "priceList": "2026Q2_Null_Price_list_AMER_SLIMMED.csv",
+  "buildId": "fortiauthenticator-bomgen-20261227-180000",
+  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "orderingGuide": "FAC-OG-R26-20261103",
+  "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
   "tabs": [
-    { "id": "builder",     "label": "Builder",      "default": true },
-    { "id": "examples",    "label": "Example BOMs", "default": false },
-    { "id": "buildreport", "label": "Build Report", "default": false, "qaOnly": true }
+    {
+      "id": "builder",
+      "label": "Builder",
+      "default": true
+    },
+    {
+      "id": "examples",
+      "label": "Examples",
+      "default": false
+    },
+    {
+      "id": "buildreport",
+      "label": "Build report",
+      "default": false,
+      "qaOnly": true
+    }
   ],
   "actions": {
-    "previewBom":   { "selector": "[data-fb-role=preview-bom]",    "jsFn": "generateBOM" },
-    "addToProject": { "selector": "[data-fb-role=add-to-project]", "jsFn": "addToProjectBOM" },
-    "resetForm":    { "selector": "[data-fb-role=reset-form]",     "jsFn": "resetForm" },
-    "copyTsv":      { "selector": "[data-fb-role=copy-tsv]",       "jsFn": "copyTSV" }
+    "addToProject": {
+      "selector": "[data-fb-role=add-to-project]",
+      "jsFn": "addToProjectBOM"
+    },
+    "resetForm": {
+      "selector": "[data-fb-role=reset-form]",
+      "jsFn": "resetForm"
+    },
+    "copyTsv": {
+      "selector": "[data-fb-role=copy-tsv]",
+      "jsFn": "copyTSV"
+    },
+    "addExample": {
+      "selector": "[data-fb-role=add-example]",
+      "jsFn": "addExampleToProjectBOM"
+    }
   },
   "form": {
-    "deployType": { "kind": "radio-cards", "selector": "[data-fb-role=deploy-card]", "values": ["hw","vms","vmp","cld"] },
-    "model":      { "kind": "radio-cards", "selector": "[data-fb-role=model-card]",  "values": ["300G","800G","3000F","3000G"] },
-    "quantity":   { "kind": "number",      "selector": "[data-fb-role=quantity-input]", "min": 1 },
-    "addons":     { "kind": "checkbox",    "selector": "[data-fb-role=addon]",
-                    "values": ["carrier","sso","ftm","sms"] }
+    "f-dep": {
+      "label": "Where it runs",
+      "kind": "radio-cards",
+      "values": [
+        "hw",
+        "vm"
+      ],
+      "required": true
+    },
+    "f-lic": {
+      "label": "License",
+      "kind": "radio-cards",
+      "values": [
+        "sub",
+        "perp"
+      ],
+      "required": true,
+      "when": "v.dep==='vm'"
+    },
+    "f-model": {
+      "label": "Model",
+      "kind": "select",
+      "required": true,
+      "values": [
+        "300G",
+        "800G",
+        "3000F",
+        "3000G"
+      ],
+      "when": "v.dep==='hw'"
+    },
+    "f-users": {
+      "label": "Active users",
+      "kind": "number",
+      "min": 1,
+      "max": 2000000,
+      "when": "v.dep==='hw' || v.lic"
+    },
+    "f-ha": {
+      "label": "High availability",
+      "kind": "checkbox",
+      "when": "v.dep==='hw' || v.lic"
+    },
+    "f-rma": {
+      "label": "Priority RMA",
+      "kind": "select",
+      "required": false
+    },
+    "f-ftm": {
+      "label": "FortiToken Mobile",
+      "kind": "number",
+      "min": 0,
+      "max": 100000
+    },
+    "f-ftk": {
+      "label": "Hardware tokens",
+      "kind": "select",
+      "required": false
+    },
+    "f-ftkq": {
+      "label": "More token packs",
+      "kind": "number",
+      "min": 0,
+      "max": 999
+    },
+    "f-sms": {
+      "label": "Text message codes",
+      "kind": "number",
+      "min": 0,
+      "max": 9999
+    },
+    "f-sso": {
+      "label": "FortiClient single sign-on",
+      "kind": "select",
+      "required": false
+    },
+    "addon-car": {
+      "label": "Carrier license",
+      "kind": "checkbox"
+    },
+    "f-psu": {
+      "label": "Replacement power supply",
+      "kind": "number",
+      "min": 0,
+      "max": 99
+    }
   },
   "postMessage": {
-    "addType":   "FABRICBOM_ADD",
-    "staleType": "FABRICBOM_STALE"
+    "addType": "FABRICBOM_ADD",
+    "skuCardType": "FABRICBOM_SKU_CARD",
+    "footType": "FABRICBOM_FOOT"
   }
 }
 </script>
-
-<div id="stale-banner" role="alert" hidden>
-  ⚠ A newer version of this page is available. <button onclick="location.reload(true)" data-fb-role="reload-stale" style="margin-left:8px;background:var(--forti-red);color:white;border:none;padding:3px 10px;border-radius:3px;cursor:pointer;font-family:inherit;font-size:12px">Reload</button>
+<div class="pg">
+<header class="pg-head" role="banner">
+<div class="pg-title">
+<span class="pg-ic" role="img" aria-label="FortiAuthenticator" style="--ic:url('../forti-icons/FortiAuthenticator-white.svg')"></span>
+<h1>FortiAuthenticator</h1>
 </div>
-
-<header class="page-head" role="banner">
-  <div class="page-icon" role="img" aria-label="FortiAuthenticator"></div>
-  <div>
-    <div class="page-title">FortiAuthenticator</div>
-    <div class="page-sub">BOM Generator · FAC-OG-R21-20260519 · Verified against 2026Q2 price list</div>
-  </div>
+<p class="pg-sub">Pick a deployment, user count and tokens. The part numbers go to your BOM.</p>
+<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide FAC-OG-R26-20261103 · Checked against the 2026Q4 price list</span></p>
 </header>
-
-<nav role="tablist" aria-label="FortiAuthenticator BOM sections" class="tabs" data-fb-role="tablist">
-  <button role="tab" id="tab-builder"     data-fb-role="tab" data-panel="builder"     aria-selected="true"  aria-controls="panel-builder"     class="tab active" onclick="switchTab('builder')">Builder</button>
-  <button role="tab" id="tab-examples"    data-fb-role="tab" data-panel="examples"    aria-selected="false" aria-controls="panel-examples"    class="tab"        onclick="switchTab('examples')">Example BOMs</button>
-  <button role="tab" id="tab-buildreport" data-fb-role="tab" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab"        onclick="switchTab('buildreport')" hidden>Build Report</button>
+<nav class="tabs" role="tablist" aria-label="FortiAuthenticator BOM builder sections" data-fb-role="tablist">
+<button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
+<button type="button" role="tab" id="tab-examples" data-panel="examples" aria-selected="false" aria-controls="panel-examples" class="tab" data-fb-role="tab" tabindex="-1" onclick="switchTab('examples')">Examples <span class="tab-n" aria-label="2 examples">2</span></button>
+<button type="button" role="tab" id="tab-buildreport" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" data-fb-role="tab" tabindex="-1" hidden onclick="switchTab('buildreport')">Build report</button>
+<button type="button" class="lnk tabs-end" data-fb-role="reset-form" data-builder-only onclick="resetForm()">Start over</button>
 </nav>
-
-<main id="main-content" role="main">
-
-<!-- ===== BUILDER TAB ===== -->
-<section id="panel-builder" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel" class="tab-panel active">
-
-  <!-- §3a Product Introduction Card -->
-  <section class="card" data-fb-role="product-intro">
-    <div class="card-header">What is FortiAuthenticator?</div>
-    <div class="card-body">
-      <p style="margin-bottom:10px">
-        FortiAuthenticator is Fortinet's centralized identity and access management platform. It enforces identity-driven security by verifying who is on the network and ensuring they're who they claim to be — supporting multi-factor authentication (MFA), Single Sign-On (SSO), RADIUS/TACACS+ authentication, PKI certificate management, and Fortinet Single Sign-On (FSSO). It is available as a hardware appliance, a virtual machine (perpetual or subscription), or as a fully managed SaaS service called FortiAuthenticator Cloud.
-      </p>
-      <div class="callout info" role="note">
-        <strong>Where to start:</strong> Choose a Deployment Type below — Hardware Appliance, VM Subscription, VM Perpetual, or FortiAuthenticator Cloud. Your choice drives the entire BOM structure, so make this decision first based on the customer's infrastructure preference and CapEx/OpEx model.
-      </div>
-    </div>
-  </section>
-
-  <!-- §3b Comparison Tables -->
-  <section class="card" data-fb-role="comparison">
-    <div class="card-header">Deployment Model Comparison</div>
-    <div class="card-body">
-      <table class="cmp-table">
-        <caption class="visually-hidden">Comparison of FortiAuthenticator deployment models: Hardware Appliance / VM vs. FortiAuthenticator Cloud, showing feature availability.</caption>
-        <thead>
-          <tr>
-            <th scope="col">Area / Feature</th>
-            <th scope="col">Appliance &amp; VM</th>
-            <th scope="col">FAC Cloud</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>RADIUS (VPN, Admin, 802.1X, Dynamic VLAN, CoA)</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-          <tr><td>TACACS+ (Admin Auth, Command Authorization)</td><td class="cmp-yes">✓ Included</td><td class="cmp-no">N/A</td></tr>
-          <tr><td>FSSO (Polling, Agent, Syslog, RSSO, WSSO)</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-          <tr><td>SAML IdP / IdP Proxy, SSLVPN SSO</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-          <tr><td>Google, AWS, Azure, O365 SSO Integration</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-          <tr><td>OAuth2/OIDC Provider, SCIM Provisioning</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-          <tr><td>FortiToken Mobile (FTM) MFA</td><td class="cmp-yes">✓ Included</td><td class="cmp-addon">Add-on purchase</td></tr>
-          <tr><td>FortiToken Hardware (FTK) MFA</td><td class="cmp-yes">✓ Included</td><td class="cmp-addon">Add-on purchase</td></tr>
-          <tr><td>SMS OTP</td><td class="cmp-addon">Add-on (or 3rd-party gateway)</td><td class="cmp-addon">Add-on (or 3rd-party gateway)</td></tr>
-          <tr><td>FIDO Passwordless, Adaptive Auth, Windows/OWA Agent</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-          <tr><td>Captive Portal, Guest &amp; Self-Registration Portals</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-          <tr><td>PKI Certificate Management (SCEP, ZTNA, CMPv2)</td><td class="cmp-yes">✓ Included</td><td class="cmp-yes">✓ Included</td></tr>
-          <tr><td>HA (Active/Passive) &amp; Load Balancing</td><td class="cmp-yes">✓ Supported (separate license per node)</td><td class="cmp-no">N/A — built-in redundancy by Fortinet</td></tr>
-          <tr><td>FortiCare Support Tier</td><td class="cmp-yes">Premium (HW/VM Perpetual) · Elite (VM Sub)</td><td class="cmp-yes">Premium — included in subscription</td></tr>
-          <tr><td>Infrastructure requirement</td><td>Customer-managed on-prem or private cloud</td><td>None — fully Fortinet-hosted SaaS</td></tr>
-        </tbody>
-      </table>
-      <div class="callout info" role="note" style="margin-top:10px">
-        <strong>Choosing a model:</strong> Use <strong>Hardware</strong> when the customer needs physical appliances or wants an on-prem root of trust. Use <strong>VM Subscription</strong> for OpEx deployments on existing hypervisors — Elite support is included. Use <strong>VM Perpetual</strong> for customers with CapEx-only purchase processes. Use <strong>FAC Cloud</strong> when the customer has no data-center and prefers fully managed SaaS with built-in redundancy.
-      </div>
-    </div>
-  </section>
-
-  <!-- §3c Configuration Form -->
-  <section class="card">
-    <div class="card-header">Step 1 — Deployment Type</div>
-    <div class="card-body">
-      <fieldset style="border:none;padding:0">
-        <legend class="visually-hidden">Deployment type</legend>
-        <div role="radiogroup" aria-label="Deployment type" class="deploy-grid">
-          <div role="radio" tabindex="0" aria-checked="true"  data-fb-role="deploy-card" data-deploy-type="hw"  class="deploy-card selected" onclick="selectDeployType('hw')"  onkeydown="if(event.key===' '||event.key==='Enter'){event.preventDefault();selectDeployType('hw');}">
-            <div class="dc-title">🖥 Hardware</div>
-            <div class="dc-sub">FAC-300G / 800G / 3000F / 3000G</div>
-          </div>
-          <div role="radio" tabindex="-1" aria-checked="false" data-fb-role="deploy-card" data-deploy-type="vms" class="deploy-card" onclick="selectDeployType('vms')" onkeydown="if(event.key===' '||event.key==='Enter'){event.preventDefault();selectDeployType('vms');}">
-            <div class="dc-title">☁ VM Subscription</div>
-            <div class="dc-sub">Per-user · Elite support included</div>
-          </div>
-          <div role="radio" tabindex="-1" aria-checked="false" data-fb-role="deploy-card" data-deploy-type="vmp" class="deploy-card" onclick="selectDeployType('vmp')" onkeydown="if(event.key===' '||event.key==='Enter'){event.preventDefault();selectDeployType('vmp');}">
-            <div class="dc-title">💾 VM Perpetual</div>
-            <div class="dc-sub">CapEx · Base + user upgrades</div>
-          </div>
-          <div role="radio" tabindex="-1" aria-checked="false" data-fb-role="deploy-card" data-deploy-type="cld" class="deploy-card" onclick="selectDeployType('cld')" onkeydown="if(event.key===' '||event.key==='Enter'){event.preventDefault();selectDeployType('cld');}">
-            <div class="dc-title">🌐 FAC Cloud</div>
-            <div class="dc-sub">SaaS · HA included · No infra needed</div>
-          </div>
-        </div>
-      </fieldset>
-    </div>
-  </section>
-
-  <!-- Hardware Section -->
-  <div id="section-hw" class="deploy-section active">
-    <section class="card">
-      <div class="card-header">Step 2 — Hardware Model &amp; Quantity</div>
-      <div class="card-body">
-        <fieldset class="model-group" style="border:none;padding:0;margin-bottom:14px">
-          <legend style="font-size:12px;font-weight:600;color:var(--forti-text-secondary);margin-bottom:8px">Hardware Model <span class="r" aria-hidden="true">*</span></legend>
-          <div role="radiogroup" aria-label="Hardware model" class="model-grid">
-            <div role="radio" tabindex="0"  aria-checked="true"  data-fb-role="model-card" data-model-id="300G"  class="model-card selected" onclick="selectModel('300G')"  onkeydown="if(event.key===' '||event.key==='Enter'){event.preventDefault();selectModel('300G');}">
-              <div class="m-name">FAC-300G</div>
-              <div class="m-sub">1,500 base · 3,500 max users</div>
-            </div>
-            <div role="radio" tabindex="-1" aria-checked="false" data-fb-role="model-card" data-model-id="800G"  class="model-card" onclick="selectModel('800G')"  onkeydown="if(event.key===' '||event.key==='Enter'){event.preventDefault();selectModel('800G');}">
-              <div class="m-name">FAC-800G</div>
-              <div class="m-sub">8,000 base · 18,000 max users</div>
-            </div>
-            <div role="radio" tabindex="-1" aria-checked="false" data-fb-role="model-card" data-model-id="3000F" class="model-card" onclick="selectModel('3000F')" onkeydown="if(event.key===' '||event.key==='Enter'){event.preventDefault();selectModel('3000F');}">
-              <div class="m-name">FAC-3000F</div>
-              <div class="m-sub">40,000 base · 240,000 max users</div>
-            </div>
-            <div role="radio" tabindex="-1" aria-checked="false" data-fb-role="model-card" data-model-id="3000G" class="model-card" onclick="selectModel('3000G')" onkeydown="if(event.key===' '||event.key==='Enter'){event.preventDefault();selectModel('3000G');}">
-              <div class="m-name">FAC-3000G</div>
-              <div class="m-sub">40,000 base · 1,000,000 max users</div>
-            </div>
-          </div>
-        </fieldset>
-
-        <div class="form-row-inline">
-          <div>
-            <label for="f-hw-qty">Number of Appliances <span class="r" aria-hidden="true">*</span></label>
-            <input type="number" id="f-hw-qty" data-fb-role="quantity-input" min="1" value="1" required aria-required="true" aria-describedby="f-hw-qty-err" oninput="onHwQtyChange()">
-            <span id="f-hw-qty-err" class="field-err" data-fb-role="field-error" role="alert" hidden>Enter at least 1 appliance.</span>
-          </div>
-          <div>
-            <label for="f-hw-expand-users">Expand to (total users, optional)</label>
-            <input type="number" id="f-hw-expand-users" min="0" value="" placeholder="Leave blank = base only" oninput="onHwExpandChange()" aria-describedby="hw-user-cap-warn">
-            <div id="hw-user-cap-warn" class="field-err" data-fb-role="field-error" role="alert" hidden></div>
-          </div>
-        </div>
-
-        <div class="callout info" role="note">
-          <strong>User upgrade licenses</strong> are stackable. Specify a total target user count above the base and the BOM will automatically pack 100UG / 1000UG / 10KUG / 100KUG licenses to reach it. Maximum expandable users per model: 300G→3,500 · 800G→18,000 · 3000F→240,000 · 3000G→1,000,000.
-        </div>
-
-        <div id="ha-hw-warn" class="callout warn" role="note" aria-live="polite" hidden>
-          <strong>HA pair:</strong> For High Availability, set quantity to 2 (Active/Passive). Both appliances must be the same model and run the same firmware version. Each appliance requires its own FortiCare Premium support contract. User upgrade licenses are also required per unit.
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <!-- VM Subscription Section -->
-  <div id="section-vms" class="deploy-section">
-    <section class="card">
-      <div class="card-header">Step 2 — VM Subscription User Count</div>
-      <div class="card-body">
-        <div class="callout info" role="note">
-          <strong>VM Subscription</strong> (available in FortiAuthenticator v8.0+) is a per-user annual or multi-year subscription that includes FortiCare Elite support. Available from 100 users up. Each HA node requires its own matching subscription.
-        </div>
-        <div class="form-row" style="margin-top:10px">
-          <label for="f-vms-users">Number of Users to License <span class="r" aria-hidden="true">*</span></label>
-          <input type="number" id="f-vms-users" data-fb-role="quantity-input" min="100" value="500" required aria-required="true" aria-describedby="vms-band-indicator f-vms-err" oninput="updateVmsBandIndicator()">
-          <span id="f-vms-err" class="field-err" data-fb-role="field-error" role="alert" hidden>Minimum 100 users.</span>
-          <div id="vms-band-indicator" role="status" aria-live="polite" class="band-indicator" style="margin-top:6px">
-            Band: <strong id="vms-band-text">FC1</strong> · <span id="vms-band-range">100–999 users</span> · <span id="vms-band-sku" class="sku-code">FC1-10-ACVMS-1268-02-DD</span>
-          </div>
-        </div>
-        <div class="form-row">
-          <label>
-            <input type="checkbox" id="f-vms-ha" onchange=""> &nbsp;Include HA node (second identical subscription license)
-          </label>
-          <div class="callout warn" role="note" style="margin-top:6px">
-            <strong>VM Sub HA:</strong> Each FortiAuthenticator VM in an HA cluster requires its own subscription license at the same user count and band as the primary. FortiToken Mobile licenses are replicated automatically and do NOT need to be purchased again for HA nodes.
-          </div>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <!-- VM Perpetual Section -->
-  <div id="section-vmp" class="deploy-section">
-    <section class="card">
-      <div class="card-header">Step 2 — VM Perpetual User Count</div>
-      <div class="card-body">
-        <div class="callout info" role="note">
-          <strong>VM Perpetual</strong> starts with a base license (100 users) and expands via stackable user upgrade licenses. A separate annual FortiCare Premium support contract is required, sized to the total user count. VM user licenses are stackable; support contracts are not — choose one support tier that covers your total users.
-        </div>
-        <div class="form-row" style="margin-top:10px">
-          <label for="f-vmp-users">Total Users to License <span class="r" aria-hidden="true">*</span></label>
-          <input type="number" id="f-vmp-users" data-fb-role="quantity-input" min="100" value="500" required aria-required="true" aria-describedby="vmp-support-indicator f-vmp-err" oninput="updateVmpBandIndicator()">
-          <span id="f-vmp-err" class="field-err" data-fb-role="field-error" role="alert" hidden>Minimum 100 users.</span>
-          <div id="vmp-support-indicator" role="status" aria-live="polite" class="band-indicator" style="margin-top:6px">
-            Support tier: <strong id="vmp-support-band">FC1</strong> · <span id="vmp-support-range">1–500 users</span> · <span id="vmp-support-sku" class="sku-code">FC1-10-0ACVM-248-02-DD</span>
-          </div>
-        </div>
-        <div class="form-row">
-          <label>
-            <input type="checkbox" id="f-vmp-ha" onchange=""> &nbsp;Include HA node (duplicate base + upgrades + separate support)
-          </label>
-          <div class="callout warn" role="note" style="margin-top:6px">
-            <strong>VM Perpetual HA:</strong> Each HA node requires its own base license, user upgrades, and support contract. User license counts must match between nodes. FortiToken Mobile licenses replicate across HA nodes automatically.
-          </div>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <!-- FAC Cloud Section -->
-  <div id="section-cld" class="deploy-section">
-    <section class="card">
-      <div class="card-header">Step 2 — FortiAuthenticator Cloud User Count</div>
-      <div class="card-body">
-        <div class="callout info" role="note">
-          <strong>FortiAuthenticator Cloud</strong> is a fully managed SaaS identity service hosted by Fortinet. FortiCare Premium support and built-in high availability are included — no secondary infrastructure is needed. TACACS+ is not available in the Cloud deployment.
-        </div>
-        <div class="callout warn" role="note" style="margin-top:6px">
-          <strong>TACACS+ not available in Cloud:</strong> If the customer requires TACACS+ for admin authentication or command authorization, choose a Hardware Appliance or VM deployment instead.
-        </div>
-        <div class="form-row" style="margin-top:10px">
-          <label for="f-cld-users">Number of Users to License <span class="r" aria-hidden="true">*</span></label>
-          <input type="number" id="f-cld-users" data-fb-role="quantity-input" min="100" value="500" required aria-required="true" aria-describedby="cld-band-indicator f-cld-err" oninput="updateCldBandIndicator()">
-          <span id="f-cld-err" class="field-err" data-fb-role="field-error" role="alert" hidden>Minimum 100 users for FAC Cloud.</span>
-          <div id="cld-band-indicator" role="status" aria-live="polite" class="band-indicator" style="margin-top:6px">
-            Tier: <strong id="cld-band-text">FC2</strong> · <span id="cld-band-range">100–499 users</span> · <span id="cld-band-sku" class="sku-code">FC2-10-ACCLD-511-02-DD</span>
-          </div>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <!-- §3d Add-on Licenses -->
-  <section class="card">
-    <div class="card-header">Step 3 — Add-on Licenses</div>
-    <div class="card-body">
-
-      <!-- Carrier License -->
-      <div class="addon-item" id="addon-row-carrier" data-fb-role="addon-row" data-addon-id="carrier">
-        <label class="addon">
-          <input type="checkbox" id="addon-carrier" data-fb-role="addon" data-addon-id="carrier" onchange="recomputeAddonSkus()">
-          <span class="addon-label">Carrier / Advance License</span>
-        </label>
-        <div class="addon-desc">Removes the default cap on RADIUS and TACACS+ client connections, providing unlimited authentication clients. Required for large-scale service-provider or carrier environments where the standard client limit is a bottleneck.</div>
-        <div class="addon-constraint">Only applicable to <strong>VM Subscription</strong> and <strong>hardware FAC-3000F/G</strong>. Not available for FAC-300G, FAC-800G, or FortiAuthenticator Cloud. This option will be greyed out for ineligible configurations.</div>
-        <div class="addon-sku">SKU: <code class="sku-code addon-sku-code" data-fb-role="addon-sku" data-addon-id="carrier">FC-10-ACTCR-1343-02-DD</code></div>
-      </div>
-
-      <!-- FortiClient SSO -->
-      <div class="addon-item" data-fb-role="addon-row" data-addon-id="sso">
-        <div style="margin-bottom:6px">
-          <label for="f-sso-tier" style="display:inline;margin-right:8px">FortiClient SSO Mobility Tier</label>
-          <select id="f-sso-tier" onchange="recomputeAddonSkus()" style="width:auto;display:inline-block">
-            <option value="none">None</option>
-            <option value="2k">2,000 connections — FCC-FAC2K-LIC</option>
-            <option value="10k">10,000 connections — FCC-FAC10K-LIC</option>
-            <option value="unl">Unlimited — FCC-FACUNL-LIC</option>
-          </select>
-        </div>
-        <div class="addon-desc">Enables FortiClient endpoints to report username-to-IP mappings to FortiAuthenticator in real time. This allows FortiGate to maintain continuous user-identity awareness as users move between Wi-Fi, LAN, and VPN — enabling persistent identity-based policies and seamless SSO without repeated login prompts.</div>
-        <div class="addon-constraint">Does not include FortiClient Endpoint Control (FortiGate) license. SSO Mobility licenses are stackable. Each HA node requires its own SSO license — buy the same tier again for each HA unit.</div>
-        <div class="addon-sku">SKU: <code class="sku-code addon-sku-code" data-fb-role="addon-sku" data-addon-id="sso">—</code></div>
-      </div>
-
-      <!-- FortiToken Mobile -->
-      <div class="addon-item" data-fb-role="addon-row" data-addon-id="ftm">
-        <div class="form-row-inline" style="align-items:flex-end;gap:10px;margin-bottom:0">
-          <div>
-            <label for="f-ftm-count">FortiToken Mobile Tokens (total count)</label>
-            <input type="number" id="f-ftm-count" min="0" value="0" oninput="recomputeAddonSkus()" style="max-width:120px" aria-describedby="ftm-sku-preview">
-          </div>
-        </div>
-        <div class="addon-desc">Provides mobile-based one-time-password (OTP) MFA using the FortiToken Mobile app on iOS, Android, or Windows. Licenses are registered to a single FortiAuthenticator appliance or VM (non-transferrable). Multiple pack sizes are available; the BOM packs your total count into the most efficient combination.</div>
-        <div class="callout info" role="note" style="margin-top:6px">
-          <strong>HA note:</strong> FortiToken Mobile licenses are replicated across all HA nodes automatically. You do <em>not</em> need additional FTM licenses for HA units — purchase once for the cluster.
-        </div>
-        <div class="addon-sku" id="ftm-sku-preview" aria-live="polite">Pack: <code class="sku-code addon-sku-code" data-fb-role="addon-sku" data-addon-id="ftm">—</code></div>
-      </div>
-
-      <!-- SMS Credits -->
-      <div class="addon-item" data-fb-role="addon-row" data-addon-id="sms">
-        <div>
-          <label for="f-sms-packs">FortiGuard SMS Credit Packs (each pack = 100 messages)</label>
-          <input type="number" id="f-sms-packs" min="0" value="0" oninput="recomputeAddonSkus()" style="max-width:120px">
-        </div>
-        <div class="addon-desc">Provides FortiGuard-delivered SMS one-time-password credits for use as a fallback MFA method when a user cannot access their hardware or mobile token. Credits are stackable. Alternatively, customers may use their own third-party SMS gateway at no additional Fortinet cost.</div>
-        <div class="addon-constraint">SMS SKUs for FortiIdentity Cloud cannot be applied to FortiAuthenticator SMS — these are separate pools. Each HA node requires separate SMS licensing. If purchasing FortiToken Mobile tokens, budget 2× the token count in SMS credits as a backup.</div>
-        <div class="addon-sku">SKU: <code class="sku-code addon-sku-code" data-fb-role="addon-sku" data-addon-id="sms">SMS-ELIC-100 × 0</code></div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- §3f Action Buttons -->
-  <div class="btn-row">
-    <button class="btn-primary" data-fb-role="preview-bom" onclick="generateBOM()">Preview BOM</button>
-    <button class="btn-green" data-fb-role="add-to-project" onclick="addToProjectBOM()">Add to BOM</button>
-    <button data-fb-role="reset-form" onclick="resetForm()">Reset</button>
-    <span id="smsg" class="smsg" data-fb-role="status" role="status" aria-live="polite" aria-atomic="true"></span>
-  </div>
-
-  <!-- §3g BOM Preview -->
-  <section id="bom-preview-section" style="margin-top:14px" hidden>
-    <div class="card">
-      <div class="card-header" style="display:flex;justify-content:space-between;align-items:center">
-        <span>BOM Preview</span>
-        <span style="display:flex;gap:6px">
-          <button data-fb-role="copy-tsv" onclick="copyTSV()" style="font-size:11px;padding:3px 10px">Copy TSV</button>
-          <button data-fb-role="print-preview" onclick="window.print()" style="font-size:11px;padding:3px 10px">Print</button>
-        </span>
-      </div>
-      <div class="card-body" style="padding:0;overflow-x:auto">
-        <table id="bom-preview-table" class="bom-table" data-fb-role="preview-table">
-          <caption class="visually-hidden">Preview of the FortiAuthenticator BOM rows that will be added to the BOM.</caption>
-          <thead><tr>
-            <th scope="col">Part Number</th>
-            <th scope="col">Description</th>
-            <th scope="col">Qty</th>
-            <th scope="col">Type</th>
-            <th scope="col">Notes</th>
-          </tr></thead>
-          <tbody id="bom-tbody"></tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <details class="og-faq" data-fb-role="og-faq">
-    <summary>Ordering process notes</summary>
-    <dl>
-      <dt>Can I split a license for 3,000 users across two FortiAuthenticators with 1,500 users each?</dt>
-      <dd>No. User licenses are tied to their respective FortiAuthenticator unit. Each appliance or VM must have its own license set sized for its full user capacity — sharing across units is not supported.</dd>
-      <dt>How does HA work for VM Perpetual deployments?</dt>
-      <dd>Each VM node in an HA cluster requires its own base license, user upgrade licenses, and support contract. VM user licenses are stackable but support contracts are not — each node needs its own support SKU. Add the full license set again for each HA node.</dd>
-      <dt>Do I need additional FortiToken Mobile licenses for HA nodes?</dt>
-      <dd>No. FortiToken Mobile licenses replicate automatically across all HA nodes (Active/Passive or Active-Active Load Balancing). Purchase FTM licenses once for the cluster, not once per node.</dd>
-      <dt>Can existing VM Perpetual users move to VM Subscription?</dt>
-      <dd>For upgrades or transitions, request a co-term quotation through your authorized Fortinet partner. New orders use the standard SKU structure; cross-model conversions require a partner-assisted quote.</dd>
-    </dl>
-  </details>
-
+<main id="main-content">
+<section id="panel-builder" class="tab-panel active" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel">
+<section class="card" data-fb-role="product-intro" aria-labelledby="h-intro">
+<div class="card-h"><h2 id="h-intro">What is FortiAuthenticator?</h2></div>
+<p>FortiAuthenticator checks who people are before they reach your network. It handles sign-in for VPN, Wi-Fi, administrators and cloud applications, with single sign-on and multi-factor authentication. It also manages certificates and guest access. It runs as an appliance or a virtual machine, sized by active users.</p>
+<div class="callout info" role="note"><i data-ic="info"></i><div><strong>Where to start:</strong> pick where it runs, then size it for the people who sign in each month.</div></div>
 </section>
-<!-- ===== END BUILDER TAB ===== -->
-
-<!-- ===== EXAMPLES TAB ===== -->
-<section id="panel-examples" role="tabpanel" aria-labelledby="tab-examples" data-fb-role="panel" class="tab-panel" hidden>
-
-  <div class="callout info" role="note" style="margin-bottom:14px">
-    These examples come directly from the FortiAuthenticator Ordering Guide (FAC-OG-R21-20260519). Adjust quantities as needed, then click <strong>Add Example to BOM</strong>. Examples do not affect the Builder form.
-  </div>
-
-  <!-- Example 1: Small Office Hardware -->
-  <section class="card example-card" data-example-id="ex1-hw" data-fb-role="example-card">
-    <div class="card-header">Example 1 — Small Office MFA + LDAP · Hardware (~750 users)</div>
-    <div class="card-body">
-      <p style="color:var(--forti-text-secondary);font-size:12px;margin-bottom:10px">Small organization (~750 users, ~1,500–2,000 endpoints) requiring centralized authentication, RADIUS for VPN/Wi-Fi, hardware MFA tokens for privileged users, FortiToken Mobile for the majority, and HA for 24×7 availability. Hardware option. <em>Note: FAC-300F is not in the current price list; FAC-300G is used as the current successor model.</em></p>
-      <table class="example-table" id="ex-table-ex1-hw">
-        <caption class="visually-hidden">Example BOM rows for Small Office MFA + LDAP — Hardware deployment</caption>
-        <thead><tr><th scope="col">Part Number</th><th scope="col">Description</th><th scope="col">Qty</th><th scope="col">Type</th></tr></thead>
-        <tbody id="ex-tbody-ex1-hw"></tbody>
-      </table>
-      <div style="margin-top:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <button class="btn-green" data-fb-role="add-example" data-example-id="ex1-hw" onclick="addExampleToProjectBOM('ex1-hw')">Add Example to BOM</button>
-        <button data-fb-role="reset-example" data-example-id="ex1-hw" onclick="resetExample('ex1-hw')">Reset Example</button>
-        <span class="smsg" id="emsg-ex1-hw" data-fb-role="status" role="status" aria-live="polite" aria-atomic="true"></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Example 2: Mid-Size VM Subscription + HA -->
-  <section class="card example-card" data-example-id="ex2-vms" data-fb-role="example-card">
-    <div class="card-header">Example 2 — Mid-Sized Organization VM Subscription + HA (~6,100 users)</div>
-    <div class="card-body">
-      <p style="color:var(--forti-text-secondary);font-size:12px;margin-bottom:10px">Mid-sized enterprise (~6,000 employees, OpEx model, 1 year) requiring HA for VPN, Wi-Fi RADIUS with third-party APs, and SAML auth to public cloud. VM Subscription with a secondary HA node. <em>Note: OG example 2 listed FC1 band for the secondary node (100–999 users) despite licensing 6,000 users — this appears to be an ordering guide typo; both nodes use FC2 (1,000–99,999 users) per OG Example 4 guidance.</em></p>
-      <table class="example-table" id="ex-table-ex2-vms">
-        <caption class="visually-hidden">Example BOM rows for Mid-Sized Organization VM Subscription with HA</caption>
-        <thead><tr><th scope="col">Part Number</th><th scope="col">Description</th><th scope="col">Qty</th><th scope="col">Type</th></tr></thead>
-        <tbody id="ex-tbody-ex2-vms"></tbody>
-      </table>
-      <div style="margin-top:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <button class="btn-green" data-fb-role="add-example" data-example-id="ex2-vms" onclick="addExampleToProjectBOM('ex2-vms')">Add Example to BOM</button>
-        <button data-fb-role="reset-example" data-example-id="ex2-vms" onclick="resetExample('ex2-vms')">Reset Example</button>
-        <span class="smsg" id="emsg-ex2-vms" data-fb-role="status" role="status" aria-live="polite" aria-atomic="true"></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Example 3: Cloud-First -->
-  <section class="card example-card" data-example-id="ex3-cld" data-fb-role="example-card">
-    <div class="card-header">Example 3 — Cloud-First IAM · FortiAuthenticator Cloud (~3,500 users)</div>
-    <div class="card-body">
-      <p style="color:var(--forti-text-secondary);font-size:12px;margin-bottom:10px">Organization preferring SaaS-delivered identity services with no on-premises infrastructure (~3,500 users, 5,000–7,000 endpoints, 1 year). HA and FortiCare Premium are included in the Cloud subscription.</p>
-      <table class="example-table" id="ex-table-ex3-cld">
-        <caption class="visually-hidden">Example BOM rows for Cloud-First IAM — FortiAuthenticator Cloud deployment</caption>
-        <thead><tr><th scope="col">Part Number</th><th scope="col">Description</th><th scope="col">Qty</th><th scope="col">Type</th></tr></thead>
-        <tbody id="ex-tbody-ex3-cld"></tbody>
-      </table>
-      <div style="margin-top:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <button class="btn-green" data-fb-role="add-example" data-example-id="ex3-cld" onclick="addExampleToProjectBOM('ex3-cld')">Add Example to BOM</button>
-        <button data-fb-role="reset-example" data-example-id="ex3-cld" onclick="resetExample('ex3-cld')">Reset Example</button>
-        <span class="smsg" id="emsg-ex3-cld" data-fb-role="status" role="status" aria-live="polite" aria-atomic="true"></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Example 1 VM variant (OG page 8) -->
-  <section class="card example-card" data-example-id="ex1-vms" data-fb-role="example-card">
-    <div class="card-header">Example 1 — Small Office MFA + LDAP · VM Subscription (~750 users)</div>
-    <div class="card-body">
-      <p style="color:var(--forti-text-secondary);font-size:12px;margin-bottom:10px">Same scenario as Example 1 but deployed as a VM subscription. ~750 users, 1 year, HA required. Sized at 1,000 users per node for growth headroom. FTM replicates to HA — purchase once for the cluster.</p>
-      <table class="example-table" id="ex-table-ex1-vms">
-        <caption class="visually-hidden">Example BOM rows for Small Office MFA + LDAP — VM Subscription deployment</caption>
-        <thead><tr><th scope="col">Part Number</th><th scope="col">Description</th><th scope="col">Qty</th><th scope="col">Type</th></tr></thead>
-        <tbody id="ex-tbody-ex1-vms"></tbody>
-      </table>
-      <div style="margin-top:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <button class="btn-green" data-fb-role="add-example" data-example-id="ex1-vms" onclick="addExampleToProjectBOM('ex1-vms')">Add Example to BOM</button>
-        <button data-fb-role="reset-example" data-example-id="ex1-vms" onclick="resetExample('ex1-vms')">Reset Example</button>
-        <span class="smsg" id="emsg-ex1-vms" data-fb-role="status" role="status" aria-live="polite" aria-atomic="true"></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Example 1 Cloud variant (OG page 8) -->
-  <section class="card example-card" data-example-id="ex1-cld" data-fb-role="example-card">
-    <div class="card-header">Example 1 — Small Office MFA + LDAP · FAC Cloud (~750 users)</div>
-    <div class="card-body">
-      <p style="color:var(--forti-text-secondary);font-size:12px;margin-bottom:10px">Same scenario as Example 1 but delivered as FortiAuthenticator Cloud (SaaS). ~750 users, 1 year. HA and FortiCare Premium are included in the Cloud subscription. FC2 band covers up to 499 users; sized at 1,000 to provide growth headroom.</p>
-      <table class="example-table" id="ex-table-ex1-cld">
-        <caption class="visually-hidden">Example BOM rows for Small Office MFA + LDAP — FortiAuthenticator Cloud deployment</caption>
-        <thead><tr><th scope="col">Part Number</th><th scope="col">Description</th><th scope="col">Qty</th><th scope="col">Type</th></tr></thead>
-        <tbody id="ex-tbody-ex1-cld"></tbody>
-      </table>
-      <div style="margin-top:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <button class="btn-green" data-fb-role="add-example" data-example-id="ex1-cld" onclick="addExampleToProjectBOM('ex1-cld')">Add Example to BOM</button>
-        <button data-fb-role="reset-example" data-example-id="ex1-cld" onclick="resetExample('ex1-cld')">Reset Example</button>
-        <span class="smsg" id="emsg-ex1-cld" data-fb-role="status" role="status" aria-live="polite" aria-atomic="true"></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Example 4 VM Subscription (OG page 11) -->
-  <section class="card example-card" data-example-id="ex4-vms" data-fb-role="example-card">
-    <div class="card-header">Example 4 — Mid-Size Enterprise MFA + SSO · VM Subscription + HA (~5,700 users)</div>
-    <div class="card-body">
-      <p style="color:var(--forti-text-secondary);font-size:12px;margin-bottom:10px">Mid-sized enterprise (~5,700 users, ~8,000–10,000 endpoints, 1 year). ~50% of users (2,850) need FortiToken Mobile MFA. Full FortiClient SSO Mobility for all users. Both primary and HA nodes require matching subscription quantities and separate SSO licenses. FTM replicates to HA — purchase once.</p>
-      <table class="example-table" id="ex-table-ex4-vms">
-        <caption class="visually-hidden">Example BOM rows for Mid-Size Enterprise MFA + SSO — VM Subscription with HA</caption>
-        <thead><tr><th scope="col">Part Number</th><th scope="col">Description</th><th scope="col">Qty</th><th scope="col">Type</th></tr></thead>
-        <tbody id="ex-tbody-ex4-vms"></tbody>
-      </table>
-      <div style="margin-top:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <button class="btn-green" data-fb-role="add-example" data-example-id="ex4-vms" onclick="addExampleToProjectBOM('ex4-vms')">Add Example to BOM</button>
-        <button data-fb-role="reset-example" data-example-id="ex4-vms" onclick="resetExample('ex4-vms')">Reset Example</button>
-        <span class="smsg" id="emsg-ex4-vms" data-fb-role="status" role="status" aria-live="polite" aria-atomic="true"></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Example 4 Hardware (OG page 11) -->
-  <section class="card example-card" data-example-id="ex4-hw" data-fb-role="example-card">
-    <div class="card-header">Example 4 — Mid-Size Enterprise MFA + SSO · Hardware + HA (~5,700 users)</div>
-    <div class="card-body">
-      <p style="color:var(--forti-text-secondary);font-size:12px;margin-bottom:10px">Same scenario as Example 4 (VM) but using hardware appliances. OG specifies FAC-800F; FAC-800G is used as the current G-series successor (FAC-800F not in 2026Q2 price list). Each appliance in the HA cluster requires its own support contract. FTM replicates to HA — purchase once.</p>
-      <table class="example-table" id="ex-table-ex4-hw">
-        <caption class="visually-hidden">Example BOM rows for Mid-Size Enterprise MFA + SSO — Hardware with HA</caption>
-        <thead><tr><th scope="col">Part Number</th><th scope="col">Description</th><th scope="col">Qty</th><th scope="col">Type</th></tr></thead>
-        <tbody id="ex-tbody-ex4-hw"></tbody>
-      </table>
-      <div style="margin-top:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <button class="btn-green" data-fb-role="add-example" data-example-id="ex4-hw" onclick="addExampleToProjectBOM('ex4-hw')">Add Example to BOM</button>
-        <button data-fb-role="reset-example" data-example-id="ex4-hw" onclick="resetExample('ex4-hw')">Reset Example</button>
-        <span class="smsg" id="emsg-ex4-hw" data-fb-role="status" role="status" aria-live="polite" aria-atomic="true"></span>
-      </div>
-    </div>
-  </section>
-
-  <details class="og-faq" data-fb-role="og-faq">
-    <summary>Sizing &amp; architecture notes</summary>
-    <dl>
-      <dt>How are object limits calculated inside FortiAuthenticator?</dt>
-      <dd>Most limits are derived from the total licensed user count. For example: User Groups = licensed users ÷ 5; FortiTokens = licensed users × 2; RADIUS/TACACS+ clients = licensed users ÷ 3; User Certificates = licensed users × 5. Size your license to the highest object count you'll need, not just the raw user count.</dd>
-      <dt>When should I choose the 3000F vs. 3000G for a large deployment?</dt>
-      <dd>Both start at 40,000 base users. The 3000F can expand to 240,000 users; the 3000G expands to 1,000,000. Choose 3000G if the customer may exceed 240,000 users or anticipates very large-scale growth.</dd>
-      <dt>Can VM user licenses be split between two FortiAuthenticators?</dt>
-      <dd>No. Each FortiAuthenticator unit has its own license set. You cannot allocate 3,000 users from one pool to two units of 1,500 each — each unit must be licensed independently for its full capacity.</dd>
-    </dl>
-  </details>
-
+<section class="card" data-fb-role="comparison" aria-labelledby="h-cmp">
+<div class="card-h"><h2 id="h-cmp">Compare deployment types</h2></div>
+<div class="cmp-wrap wide" style="--cols:3">
+<table class="cmp-table" id="cmp">
+<caption class="visually-hidden">Compare deployment types</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">Appliance</th><th scope="col">VM subscription</th><th scope="col">VM perpetual</th></tr></thead>
+<tbody>
+<tr><th scope="row">Users</th><td>1,500 to 1 million</td><td>100 and up</td><td>100 to 1 million and up</td></tr>
+<tr><th scope="row">FortiCare</th><td>Premium, ordered separately</td><td class="cmp-yes">Elite included</td><td>Premium, ordered separately</td></tr>
+<tr><th scope="row">High availability</th><td>Second appliance</td><td>One low-cost HA license</td><td>Second full license</td></tr>
+<tr><th scope="row">Carrier license for unlimited clients</th><td>3000F and 3000G</td><td class="cmp-yes">Available</td><td class="cmp-no">No</td></tr>
+<tr><th scope="row">Same sign-in features</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+</tbody>
+</table>
+</div>
+<p class="hint cmp-hint">Swipe sideways to compare all 3.</p>
 </section>
-<!-- ===== END EXAMPLES TAB ===== -->
-
-<!-- ===== BUILD REPORT TAB ===== -->
-<section id="panel-buildreport" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" class="tab-panel" hidden>
-  <div class="card">
-    <div class="card-header">Build Report — SKU Reconciliation</div>
-    <div class="card-body">
-      <p style="font-size:12px;color:var(--forti-text-secondary);margin-bottom:12px">Generated 2026-05-21 · Source: FAC-OG-R21-20260519 · Price list: 2026Q2_Null_Price_list_AMER_SLIMMED.csv</p>
-      <table class="br-table">
-        <thead><tr><th>Status</th><th>SKU</th><th>Notes</th></tr></thead>
-        <tbody id="br-tbody"></tbody>
-      </table>
-    </div>
-  </div>
+<section class="card" aria-labelledby="h-s1" id="card-s1" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">1</span><h2 id="h-s1">Deployment</h2></div>
+<fieldset class="fld" id="w-dep" data-w>
+<legend class="visually-hidden">Where it runs</legend>
+<div class="opts" role="radiogroup" aria-label="Where it runs" id="f-dep">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="hw" data-fb-role="model-card" onclick="pick('dep','hw')"><img class="opt-ic" src="../forti-icons/Appliance.svg" alt=""><span class="opt-t">Hardware appliance</span><span class="opt-s">From 1,500 users</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="vm" data-fb-role="model-card" onclick="pick('dep','vm')"><img class="opt-ic" src="../forti-icons/VM.svg" alt=""><span class="opt-t">Virtual machine</span><span class="opt-s">From 100 users</span></button>
+</div>
+<p class="field-err" data-err-for="f-dep" role="alert" hidden></p>
+</fieldset>
 </section>
-
+<section class="card" aria-labelledby="h-s2" id="card-s2" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">2</span><h2 id="h-s2">Size</h2></div>
+<p class="hint" data-wait>Choose where it runs first.</p>
+<fieldset class="fld" id="w-lic" data-w hidden>
+<legend class="visually-hidden">License</legend>
+<div class="opts" role="radiogroup" aria-label="License" id="f-lic">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="sub" data-fb-role="model-card" onclick="pick('lic','sub')"><span class="opt-t">Subscription</span><span class="opt-s">FortiCare Elite included</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="perp" data-fb-role="model-card" onclick="pick('lic','perp')"><span class="opt-t">Perpetual</span><span class="opt-s">Support separate</span></button>
+</div>
+<p class="field-err" data-err-for="f-lic" role="alert" hidden></p>
+</fieldset>
+<div class="fields">
+<div class="fld" id="w-model" data-w hidden>
+<label for="f-model">Model<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-model" required aria-required="true" onchange="refresh()"><option value="">Choose a model</option><option value="300G">300G · 1,500 to 3,500 users</option><option value="800G">800G · 8,000 to 18,000 users</option><option value="3000F">3000F · 40,000 to 240,000 users</option><option value="3000G">3000G · 40,000 to 1 million users</option></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-model" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-users" data-w hidden>
+<label for="f-users">Active users</label>
+<div class="step"><button type="button" aria-label="Fewer active users" onclick="stepQty('f-users',-100)">−</button><input id="f-users" type="number" inputmode="numeric" min="1" max="2000000" value="1000" data-fb-role="quantity-input" oninput="refresh()"><button type="button" aria-label="More active users" onclick="stepQty('f-users',100)">+</button></div>
+<p class="hint" id="h-users" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-users" role="alert" hidden></p>
+</div>
+</div>
+<label class="chk" id="w-ha" data-w hidden><input type="checkbox" id="f-ha" onchange="refresh()"><span><span class="chk-t">High availability</span><span class="chk-s">Adds a second node that takes over if the first fails</span></span></label>
+<div class="callout info" role="note" aria-live="polite" id="c1" hidden><i data-ic="info"></i><div><strong>Count people who sign in within 30 days.</strong> That includes remote users from LDAP, RADIUS and SAML.</div></div>
+</section>
+<section class="card" aria-labelledby="h-s3" id="card-s3" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">3</span><h2 id="h-s3">Support<span class="card-m"> · optional</span></h2></div>
+<p class="hint" data-wait>Choose a deployment first.</p>
+<div class="callout info" role="note" aria-live="polite" id="c2" hidden><i data-ic="info"></i><div><strong>FortiCare Premium is added for you.</strong> Each appliance or perpetual license needs its own contract.</div></div>
+<div class="callout info" role="note" aria-live="polite" id="c3" hidden><i data-ic="info"></i><div><strong>FortiCare Elite is included</strong> with the VM subscription.</div></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="rma" id="w-rma" data-w>
+<label class="addon" for="f-rma"><span class="addon-label">Priority RMA</span></label>
+<p class="addon-desc">Faster hardware replacement than standard support, or keep failed drives and units on site with Secure RMA.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Appliances only.</span></p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-rma" data-fb-role="addon" data-addon-id="rma" onchange="refresh()"><option value="">None</option><option value="210">Next calendar day delivery</option><option value="211">4-hour hardware delivery</option><option value="212">4-hour hardware and onsite engineer</option><option value="301">Secure RMA (keep the failed unit)</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-rma">—</span></p>
+</div>
+</div>
+</section>
+<section class="card" aria-labelledby="h-s4" id="card-s4" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">4</span><h2 id="h-s4">Add-ons<span class="card-m"> · optional</span></h2></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="ftm" id="w-ftm" data-w>
+<label class="addon" for="f-ftm"><span class="addon-label">FortiToken Mobile</span></label>
+<p class="addon-desc">One-time passwords from an app on the user’s phone. Perpetual.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>HA nodes share these tokens.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer FortiToken Mobile" onclick="stepQty('f-ftm',-5)">−</button><input id="f-ftm" type="number" inputmode="numeric" min="0" max="100000" value="0" data-fb-role="addon" data-addon-id="ftm" oninput="refresh()"><button type="button" aria-label="More FortiToken Mobile" onclick="stepQty('f-ftm',5)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-ftm">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="ftk" id="w-ftk" data-w>
+<label class="addon" for="f-ftk"><span class="addon-label">Hardware tokens</span></label>
+<p class="addon-desc">Physical tokens for people without a phone. Perpetual.</p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-ftk" data-fb-role="addon" data-addon-id="ftk" onchange="refresh()"><option value="">None</option><option value="210-5">FortiToken 210, one-time codes, 5</option><option value="210-20">FortiToken 210, one-time codes, 20</option><option value="210-100">FortiToken 210, one-time codes, 100</option><option value="210-500">FortiToken 210, one-time codes, 500</option><option value="210-1000">FortiToken 210, one-time codes, 1,000</option><option value="310-5">FortiToken 310, USB certificate, 5</option><option value="310-20">FortiToken 310, USB certificate, 20</option><option value="310-100">FortiToken 310, USB certificate, 100</option><option value="411-5">FortiToken 411, USB-C security key, 5</option><option value="411-20">FortiToken 411, USB-C security key, 20</option><option value="411-100">FortiToken 411, USB-C security key, 100</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-ftk">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="ftkq" id="w-ftkq" data-w>
+<label class="addon" for="f-ftkq"><span class="addon-label">More token packs</span></label>
+<p class="addon-desc">How many of the hardware token pack to order.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Choose a hardware token pack first.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer More token packs" onclick="stepQty('f-ftkq',-1)">−</button><input id="f-ftkq" type="number" inputmode="numeric" min="0" max="999" value="0" data-fb-role="addon" data-addon-id="ftkq" oninput="refresh()"><button type="button" aria-label="More More token packs" onclick="stepQty('f-ftkq',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-ftkq">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="sms" id="w-sms" data-w>
+<label class="addon" for="f-sms"><span class="addon-label">Text message codes</span></label>
+<p class="addon-desc">Backup codes by text, in packs of 100 messages.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Each HA node needs its own packs.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Text message codes" onclick="stepQty('f-sms',-1)">−</button><input id="f-sms" type="number" inputmode="numeric" min="0" max="9999" value="0" data-fb-role="addon" data-addon-id="sms" oninput="refresh()"><button type="button" aria-label="More Text message codes" onclick="stepQty('f-sms',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-sms">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="sso" id="w-sso" data-w>
+<label class="addon" for="f-sso"><span class="addon-label">FortiClient single sign-on</span></label>
+<p class="addon-desc">Tracks which user is on which device as they move around.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Added per HA node, except on a VM subscription.</span></p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-sso" data-fb-role="addon" data-addon-id="sso" onchange="refresh()"><option value="">None</option><option value="2K">2,000 connections</option><option value="10K">10,000 connections</option><option value="UNL">Unlimited connections</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-sso">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="car" id="w-car" data-w>
+<label class="addon"><input type="checkbox" id="addon-car" data-fb-role="addon" data-addon-id="car" onchange="refresh()"><span class="addon-label">Carrier license</span></label>
+<p class="addon-desc">Unlimited RADIUS and TACACS+ clients.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>VM subscription, 3000F and 3000G only.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-car">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="psu" id="w-psu" data-w>
+<label class="addon" for="f-psu"><span class="addon-label">Replacement power supply</span></label>
+<p class="addon-desc">A spare for this model.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>300G and 800G.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Replacement power supply" onclick="stepQty('f-psu',-1)">−</button><input id="f-psu" type="number" inputmode="numeric" min="0" max="99" value="0" data-fb-role="addon" data-addon-id="psu" oninput="refresh()"><button type="button" aria-label="More Replacement power supply" onclick="stepQty('f-psu',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-psu">—</span></p>
+</div>
+</div>
+</section>
+<details class="og-faq" data-fb-role="og-faq">
+<summary>Ordering notes</summary>
+<dl>
+<dt>What happens if I go over my user count?</dt>
+<dd>There is a 10% allowance and a 30-day grace period. After that, sign-ins above 110% of the license start to fail.</dd>
+<dt>Can I split one user license across two units?</dt>
+<dd>No. A user license belongs to one FortiAuthenticator.</dd>
+<dt>Is the HA license always the better choice for a VM?</dt>
+<dd>Not always. For small user counts, two VM subscriptions can cost less than one subscription plus the HA license.</dd>
+</dl>
+</details>
+<section class="card" aria-labelledby="h-out" id="card-out">
+<div class="card-h"><h2 id="h-out">What gets added</h2><button type="button" class="tb-btn tb-sm" data-fb-role="copy-tsv" onclick="copyTSV()">Copy</button></div>
+<p class="hint">Support and license terms follow your BOM's term. Prices show in your BOM.</p>
+<ul class="lines" id="out" data-fb-role="preview-lines" aria-label="Part numbers this adds to your BOM"></ul>
+</section>
+</section>
+<section id="panel-examples" class="tab-panel" role="tabpanel" aria-labelledby="tab-examples" data-fb-role="panel" hidden>
+<p class="prose">Starting points from the ordering guide. Change any quantity, then add the example to your BOM.</p>
+<div id="ex-list" class="stack"></div>
+</section>
+<section id="panel-buildreport" class="tab-panel" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" hidden>
+<section class="card" aria-labelledby="h-br">
+<div class="card-h"><h2 id="h-br">Build report</h2></div>
+<p class="hint">Ordering guide FAC-OG-R26-20261103 · Price list 2026Q4 Mid Price list AMER (effective 2026-12-07) · Generated 2026-12-27</p>
+<ul class="lines flat" id="br-list" aria-label="How each part number on this page was checked against the price list"></ul>
+</section>
+</section>
 </main>
-
-<footer class="build-stamp">
-  Build <code>fortiauthenticator-bomgen-20260521-180000</code> · Generated 2026-05-21 18:00 UTC · OG rev FAC-OG-R21-20260519 (complete · 7 example BOMs)
-</footer>
-
+<footer class="build-stamp" role="contentinfo">Build <code>fortiauthenticator-bomgen-20261227-180000</code> · Ordering guide FAC-OG-R26-20261103 · 2026Q4 price list</footer>
+</div>
+<div id="foot" role="region" aria-label="Add to BOM">
+<div class="f-in">
+<div class="f-sum"><span class="f-t" id="f-t">Nothing to add yet</span><span class="f-s" id="f-s"></span></div>
+<button type="button" class="tb-btn tb-primary" id="add-btn" data-fb-role="add-to-project" onclick="addToProjectBOM()"><i data-ic="plus"></i>Add to BOM</button>
+</div>
+</div>
+<p id="smsg" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-fb-role="status"></p>
 <script>
-'use strict';
-
-// ============================================================
-//  DATA TABLES (all descriptions from price list Description #1)
-// ============================================================
-
-const HW_MODELS = [
-  { id:'300G',  sku:'FAC-300G',  desc:'FortiAuthenticator-300G 4 x GE RJ45 ports, 2 TB storage. supports up to 1500 users. Expand user support to 3500 users by using FortiAuthenticator Hardware Upgrade License', baseUsers:1500, maxUsers:3500,  careSku:'FC-10-AC3HG-247-02-DD', careDesc:'FortiAuthenticator-300G 1 Year FortiCare Premium Support', carrierOk:false },
-  { id:'800G',  sku:'FAC-800G',  desc:'FortiAuthenticator-800G 4 x GE RJ45 ports, 2 x GE SFP ports, 4 TB storage. Supports up to 8000 users. Expand user support to 18,000 users by using FortiAuthenticator Hardware Upgrade License', baseUsers:8000, maxUsers:18000, careSku:'FC-10-AC8HG-247-02-DD', careDesc:'FortiAuthenticator-800G 1 Year FortiCare Premium Support', carrierOk:false },
-  { id:'3000F', sku:'FAC-3000F', desc:'FortiAuthenticator-3000F Identity and Access Management - 4 x GE RJ45 ports, 2 x 10GE SFP+, 4 TB SAS storage. Base License supports up to 40,000 users. Expand user support to 240,000 users by using FortiAuthenticator Hardware Upgrade License.', baseUsers:40000, maxUsers:240000, careSku:'FC-10-AC3KF-247-02-DD', careDesc:'FortiAuthenticator-3000F 1 Year FortiCare Premium Support', carrierOk:true },
-  { id:'3000G', sku:'FAC-3000G', desc:'FortiAuthenticator-3000G 4 x GE RJ45 ports, 2 x 10GE SFP+ ports, 4 TB storage. Base License supports up to 40,000 users. Expand user support to 1,000,000 users by using FortiAuthenticator Hardware Upgrade License.', baseUsers:40000, maxUsers:1000000, careSku:'FC-10-AC3KG-247-02-DD', careDesc:'FortiAuthenticator-3000G 1 Year FortiCare Premium Support', carrierOk:true },
-];
-
-// Hardware user upgrades — largest first for packing
-const HW_UPG = [
-  { sku:'FAC-HW-100KUG', users:100000, desc:'FAC-HW-UG FortiAuthenticator 3000E or 3000F, 100000 user upgrade',              minModel:['3000F','3000G'] },
-  { sku:'FAC-HW-10KUG',  users:10000,  desc:'FAC-HW-UG FortiAuthenticator 800F, 3000E or 3000F, 10000 user upgrade',          minModel:['800G','3000F','3000G'] },
-  { sku:'FAC-HW-1000UG', users:1000,   desc:'FAC-HW-UG FortiAuthenticator 300F, 800F, 3000E or 3000F, 1000 user upgrade',     minModel:['300G','800G','3000F','3000G'] },
-  { sku:'FAC-HW-100UG',  users:100,    desc:'FAC-HW-UG FortiAuthenticator 300F, 800F, 3000E or 3000F, 100 user upgrade',      minModel:['300G','800G','3000F','3000G'] },
-];
-
-// VM Perpetual
-const VM_BASE = { sku:'FAC-VM-BASE', desc:'FortiAuthenticator - VM License VM Base License supports 100 users. Expand user support to 1 million plus users by using FortiAuthenticator VM Upgrade License. Unlimited vCPU. Supporting VMware ESXi / ESX, Microsoft Hyper-V, Linux Kernel-based Virtual Machine (KVM) on Virtual Machine Manager and QEMU 2.5.0, and Xen Virtual Machine platforms', baseUsers:100 };
-const VM_PERP_UPG = [
-  { sku:'FAC-VM-10000-UG', users:10000, desc:'FortiAuthenticator - VM License FortiAuthenticator-VM 10000 users license upgrade' },
-  { sku:'FAC-VM-1000-UG',  users:1000,  desc:'FortiAuthenticator - VM License FortiAuthenticator-VM 1000 users license upgrade' },
-  { sku:'FAC-VM-100-UG',   users:100,   desc:'FortiAuthenticator - VM License FortiAuthenticator-VM 100 users license upgrade' },
-];
-
-// VM Perpetual support tiers
-const VM_PERP_SUPPORT = [
-  { maxUsers:500,     sku:'FC1-10-0ACVM-248-02-DD', desc:'FortiAuthenticator - VM License 1 Year FortiCare Premium Support (1 - 500 USERS)' },
-  { maxUsers:1100,    sku:'FC2-10-0ACVM-248-02-DD', desc:'FortiAuthenticator - VM License 1 Year FortiCare Premium Support (1 - 1100 USERS)' },
-  { maxUsers:5100,    sku:'FC3-10-0ACVM-248-02-DD', desc:'FortiAuthenticator - VM License 1 Year FortiCare Premium Support (1 - 5100 USERS)' },
-  { maxUsers:10100,   sku:'FC4-10-0ACVM-248-02-DD', desc:'FortiAuthenticator - VM License 1 Year FortiCare Premium Support (1 - 10100 USERS)' },
-  { maxUsers:25100,   sku:'FC8-10-0ACVM-248-02-DD', desc:'FortiAuthenticator - VM License 1 Year FortiCare Premium Support (1 - 25100 USERS)' },
-  { maxUsers:50100,   sku:'FC5-10-0ACVM-248-02-DD', desc:'FortiAuthenticator - VM License 1 Year FortiCare Premium Support (1 - 50100 USERS)' },
-  { maxUsers:100100,  sku:'FC6-10-0ACVM-248-02-DD', desc:'FortiAuthenticator - VM License 1 Year FortiCare Premium Support (1 - 100100 USERS)' },
-  { maxUsers:500100,  sku:'FC9-10-0ACVM-248-02-DD', desc:'FortiAuthenticator - VM License 1 Year FortiCare Premium Support (1 - 500100 USERS)' },
-  { maxUsers:1000000, sku:'FC7-10-0ACVM-248-02-DD', desc:'FortiAuthenticator - VM License 1 Year FortiCare Premium Support (1 - 1M USERS)' },
-  { maxUsers:Infinity,sku:'FCA-10-0ACVM-248-02-DD', desc:'FortiAuthenticator - VM License 1 Year FortiCare Premium Support (1mil+ USERS)' },
-];
-
-// VM Subscription bands
-const VM_SUB_BANDS = [
-  { id:'FC1', minUsers:100,    maxUsers:999,    sku:'FC1-10-ACVMS-1268-02-DD', desc:'FortiAuthenticator - VM Subscription 1 Year FortiAuthenticator VM Subscription for  100-999 Users, with FortiCare Elite Support' },
-  { id:'FC2', minUsers:1000,   maxUsers:99999,  sku:'FC2-10-ACVMS-1268-02-DD', desc:'FortiAuthenticator - VM Subscription 1 Year FortiAuthenticator VM Subscription for  1000-99,999 Users, with FortiCare Elite Support' },
-  { id:'FC3', minUsers:100000, maxUsers:Infinity,sku:'FC3-10-ACVMS-1268-02-DD', desc:'FortiAuthenticator - VM Subscription 1 Year FortiAuthenticator VM Subscription for 100,000 Users, with FortiCare Elite Support' },
-];
-
-// Cloud subscription bands
-const CLOUD_BANDS = [
-  { id:'FC2', minUsers:100,   maxUsers:499,    sku:'FC2-10-ACCLD-511-02-DD', desc:'FortiAuthenticator Cloud 1 Year FortiAuthenticator-Cloud User Subscription including FortiCare Premium Support for 100-499 Users.' },
-  { id:'FC3', minUsers:500,   maxUsers:1999,   sku:'FC3-10-ACCLD-511-02-DD', desc:'FortiAuthenticator Cloud 1 Year FortiAuthenticator-Cloud User Subscription including FortiCare Premium Support for 500-1,999 Users.' },
-  { id:'FC4', minUsers:2000,  maxUsers:9999,   sku:'FC4-10-ACCLD-511-02-DD', desc:'FortiAuthenticator Cloud 1 Year FortiAuthenticator-Cloud User Subscription including FortiCare Premium Support for 2,000-9,999 Users.' },
-  { id:'FC5', minUsers:10000, maxUsers:Infinity,sku:'FC5-10-ACCLD-511-02-DD', desc:'FortiAuthenticator Cloud 1 Year FortiAuthenticator-Cloud User Subscription including FortiCare Premium Support for 10,000+ Users.' },
-];
-
-// FortiToken Mobile — largest first for packing
-const FTM_SIZES = [
-  { sku:'FTM-ELIC-5000', count:5000, desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 5000 distinct users.' },
-  { sku:'FTM-ELIC-2000', count:2000, desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 2000 distinct users.' },
-  { sku:'FTM-ELIC-1000', count:1000, desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 1000 distinct users.' },
-  { sku:'FTM-ELIC-200',  count:200,  desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 200 distinct users.' },
-  { sku:'FTM-ELIC-100',  count:100,  desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 100 distinct users.' },
-];
-
-const SSO_TIERS = {
-  '2k':  { sku:'FCC-FAC2K-LIC',   desc:'FortiClient SSO License for FortiAuthenticator FortiClient SSO Mobility Agent License for 2,000 FortiClient connections. It does not include Endpoint Management. SSO MA licenses are stackable' },
-  '10k': { sku:'FCC-FAC10K-LIC',  desc:'FortiClient SSO License for FortiAuthenticator FortiClient SSO Mobility Agent License for 10,000 FortiClient connections. It does not include Endpoint Management. SSO MA licenses are stackable' },
-  'unl': { sku:'FCC-FACUNL-LIC',  desc:'FortiClient SSO License for FortiAuthenticator FortiClient SSO Mobility Agent License for unlimited FortiClient connections. It does not include Endpoint Management' },
+// ── FabricBOM product page kit v2.0.1 (JS) ── paste verbatim ────────────────
+// Interface glyphs: the app's own set (same paths as index.html), so pages and app match.
+// Fortinet's icon library has no interface glyphs; product and form-factor art comes from it (§5.8).
+// In markup write <i data-ic="warn"></i>; drawIcons() swaps in the glyph. Never hand-write an <svg>.
+const IC = {
+  info: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.4v3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="5" r=".85" fill="currentColor"/></svg>',
+  warn: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5l6 10.5H2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 7v2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".8" fill="currentColor"/></svg>',
+  err:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.9v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10.9" r=".85" fill="currentColor"/></svg>',
+  plus: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  check:'<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  chev: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  doc:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.8h5.2l3 3v9.4H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 1.8v3h3.2M6 8.2h4.2M6 10.8h4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
 };
+function drawIcons(root = document) { root.querySelectorAll('i[data-ic]').forEach(i => { if (IC[i.dataset.ic]) i.outerHTML = IC[i.dataset.ic]; }); }
+const KIND_LABEL = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included', excl:'Excluded' };
 
-const SMS_SKU  = { sku:'SMS-ELIC-100', desc:'FortiSMS License for 100 SMS text messages' };
-const CARRIER  = { sku:'FC-10-ACTCR-1343-02-DD', desc:'FortiAuthenticator Carrier License 1 Year FortiAuthenticator Advance / Carrier License - applicable to FAC VMS and FAC-3000F/G only. Providing unlimited RADIUS and TACACs clients.' };
+function toHub(msg) { if (window.parent && window.parent !== window) window.parent.postMessage(msg, '*'); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c])); }
 
-// ============================================================
-//  STATE
-// ============================================================
-let _selectedDeployType = 'hw';
-let _selectedModelId    = '300G';
-let _lastRows  = [];
-let _lastLabel = '';
-let _lastMeta  = {};
-
-// ============================================================
-//  HELPERS
-// ============================================================
-function packItems(needed, tiers, modelFilter) {
-  // Greedy largest-first packing. tiers sorted largest-first.
-  // modelFilter: if provided, skip tiers whose minModel doesn't include current model
-  let rem = needed, result = [];
-  for (const t of tiers) {
-    if (modelFilter && t.minModel && !t.minModel.includes(_selectedModelId)) continue;
-    const qty = Math.floor(rem / t.users);
-    if (qty > 0) { result.push({...t, qty}); rem -= qty * t.users; }
-  }
-  if (rem > 0 && tiers.length) {
-    const avail = modelFilter ? tiers.filter(t => !t.minModel || t.minModel.includes(_selectedModelId)) : tiers;
-    const smallest = avail[avail.length - 1];
-    if (smallest) { const existing = result.find(r => r.sku === smallest.sku); if (existing) existing.qty++; else result.push({...smallest, qty:1}); }
-  }
-  return result;
-}
-
-function getVmSubBand(users) { return VM_SUB_BANDS.find(b => users >= b.minUsers && users <= b.maxUsers) || VM_SUB_BANDS[VM_SUB_BANDS.length-1]; }
-function getCloudBand(users) { return CLOUD_BANDS.find(b => users >= b.minUsers && users <= b.maxUsers) || CLOUD_BANDS[CLOUD_BANDS.length-1]; }
-function getVmPerpSupport(users) { return VM_PERP_SUPPORT.find(b => users <= b.maxUsers) || VM_PERP_SUPPORT[VM_PERP_SUPPORT.length-1]; }
-
-function setDisabled(el, isDisabled) {
-  el.setAttribute('aria-disabled', String(isDisabled));
-  if ('disabled' in el) el.disabled = isDisabled;
-  el.style.opacity = isDisabled ? '0.4' : '';
-  el.style.pointerEvents = isDisabled ? 'none' : '';
-  if (isDisabled) el.setAttribute('tabindex', '-1'); else el.removeAttribute('tabindex');
-}
-
-function validate(fieldId, errId, condition) {
-  const field = document.getElementById(fieldId);
-  const err   = document.getElementById(errId);
-  if (!condition) {
-    field.classList.add('invalid');
-    field.setAttribute('aria-invalid', 'true');
-    err.removeAttribute('hidden');
-    return false;
-  }
-  field.classList.remove('invalid');
-  field.removeAttribute('aria-invalid');
-  err.setAttribute('hidden', '');
-  return true;
-}
-
+// Only rows with a real part number go to the BOM (see Cart filtering rule).
 function cartRowsFrom(rows) {
   return rows.filter(r => {
     if (r.section) return false;
@@ -890,712 +736,547 @@ function cartRowsFrom(rows) {
     return true;
   });
 }
+function lineCounts(rows) {
+  const items = cartRowsFrom(rows).filter(r => r.kind !== 'excl' && r.qty > 0);
+  return { lines: items.length, units: items.reduce((n, r) => n + r.qty, 0) };
+}
+function plural(n, one, many) { return `${n.toLocaleString()} ${n === 1 ? one : many}`; }
 
-function badge(kind) {
-  const map = { req:'badge-req', mand:'badge-mand', opt:'badge-opt', inc:'badge-inc' };
-  const labels = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included' };
-  if (!map[kind]) return '';
-  return `<span class="badge ${map[kind]}">${labels[kind]}</span>`;
+function setDisabled(el, off) {
+  el.setAttribute('aria-disabled', String(off));
+  if ('disabled' in el) el.disabled = off;
+  if (off) el.setAttribute('tabindex', '-1'); else if (!el.matches('[role=radio]')) el.removeAttribute('tabindex');
 }
 
-// ============================================================
-//  TAB SWITCHING
-// ============================================================
-function switchTab(panelId) {
-  document.querySelectorAll('[role="tab"]').forEach(t => {
-    const active = t.dataset.panel === panelId;
-    t.classList.toggle('active', active);
-    t.setAttribute('aria-selected', String(active));
-  });
-  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
-    const active = p.id === 'panel-' + panelId;
-    p.classList.toggle('active', active);
-    if (active) p.removeAttribute('hidden'); else p.setAttribute('hidden', '');
-  });
+// A part number as a button: the app opens its part number card (price, history, goes-with).
+function skuHtml(sku) {
+  const m = /^(.*?)(-DD)$/.exec(sku);
+  const txt = m ? `${esc(m[1])}<span class="dd" title="Term follows your BOM">${m[2]}</span>` : esc(sku);
+  return `<button type="button" class="sk" data-sku="${esc(sku)}" title="Show ${esc(sku)} details">${txt}</button>`;
 }
-
-// ============================================================
-//  DEPLOY TYPE SELECTION
-// ============================================================
-function selectDeployType(type) {
-  _selectedDeployType = type;
-  document.querySelectorAll('[data-fb-role=deploy-card]').forEach(c => {
-    const active = c.dataset.deployType === type;
-    c.classList.toggle('selected', active);
-    c.setAttribute('aria-checked', String(active));
-    c.tabIndex = active ? 0 : -1;
-  });
-  document.querySelectorAll('.deploy-section').forEach(s => {
-    s.classList.toggle('active', s.id === 'section-' + type);
-  });
-  updateCarrierAvailability();
-  recomputeAddonSkus();
-}
-
-// ============================================================
-//  MODEL SELECTION (Hardware)
-// ============================================================
-function selectModel(modelId) {
-  _selectedModelId = modelId;
-  document.querySelectorAll('[data-fb-role=model-card]').forEach(c => {
-    const active = c.dataset.modelId === modelId;
-    c.classList.toggle('selected', active);
-    c.setAttribute('aria-checked', String(active));
-    c.tabIndex = active ? 0 : -1;
-  });
-  onHwExpandChange();
-  updateCarrierAvailability();
-  recomputeAddonSkus();
-}
-
-// ============================================================
-//  HW QTY / EXPAND CHANGE
-// ============================================================
-function onHwQtyChange() {
-  const qty = parseInt(document.getElementById('f-hw-qty').value) || 0;
-  const haWarn = document.getElementById('ha-hw-warn');
-  if (qty >= 2) haWarn.removeAttribute('hidden'); else haWarn.setAttribute('hidden','');
-}
-
-function onHwExpandChange() {
-  const model = HW_MODELS.find(m => m.id === _selectedModelId);
-  if (!model) return;
-  const el = document.getElementById('f-hw-expand-users');
-  const warn = document.getElementById('hw-user-cap-warn');
-  const target = parseInt(el.value) || 0;
-  if (target === 0) { warn.setAttribute('hidden',''); return; }
-  if (target <= model.baseUsers) {
-    warn.textContent = `${target.toLocaleString()} users is within the base license limit (${model.baseUsers.toLocaleString()}) — no upgrade licenses needed.`;
-    warn.setAttribute('hidden','');
-    return;
-  }
-  if (target > model.maxUsers) {
-    warn.textContent = `⚠ ${target.toLocaleString()} exceeds the maximum for ${model.sku} (${model.maxUsers.toLocaleString()} users). Choose a larger model.`;
-    warn.removeAttribute('hidden');
-    el.setAttribute('aria-invalid','true');
-  } else {
-    warn.setAttribute('hidden','');
-    el.removeAttribute('aria-invalid');
-  }
-}
-
-// ============================================================
-//  BAND INDICATORS
-// ============================================================
-function updateVmsBandIndicator() {
-  const users = parseInt(document.getElementById('f-vms-users').value) || 0;
-  const band = getVmSubBand(Math.max(100, users));
-  document.getElementById('vms-band-text').textContent = band.id;
-  document.getElementById('vms-band-range').textContent = band.minUsers.toLocaleString() + '–' + (band.maxUsers === Infinity ? '∞' : band.maxUsers.toLocaleString()) + ' users';
-  document.getElementById('vms-band-sku').textContent = band.sku;
-}
-
-function updateVmpBandIndicator() {
-  const users = parseInt(document.getElementById('f-vmp-users').value) || 0;
-  const sup = getVmPerpSupport(Math.max(100, users));
-  const bandId = sup.sku.split('-')[0];
-  document.getElementById('vmp-support-band').textContent = bandId;
-  const rangeMatch = sup.desc.match(/\((.+?)\)/);
-  document.getElementById('vmp-support-range').textContent = rangeMatch ? rangeMatch[1] : '';
-  document.getElementById('vmp-support-sku').textContent = sup.sku;
-}
-
-function updateCldBandIndicator() {
-  const users = parseInt(document.getElementById('f-cld-users').value) || 0;
-  const band = getCloudBand(Math.max(100, users));
-  document.getElementById('cld-band-text').textContent = band.id;
-  document.getElementById('cld-band-range').textContent = band.minUsers.toLocaleString() + '–' + (band.maxUsers === Infinity ? '∞' : band.maxUsers.toLocaleString()) + ' users';
-  document.getElementById('cld-band-sku').textContent = band.sku;
-}
-
-// ============================================================
-//  CARRIER AVAILABILITY
-// ============================================================
-function updateCarrierAvailability() {
-  const model = HW_MODELS.find(m => m.id === _selectedModelId);
-  const carrierOk = _selectedDeployType === 'vms' || (_selectedDeployType === 'hw' && model && model.carrierOk);
-  const row = document.getElementById('addon-row-carrier');
-  setDisabled(row, !carrierOk);
-}
-
-// ============================================================
-//  ADDON SKU RECOMPUTE
-// ============================================================
-function recomputeAddonSkus() {
-  // Carrier
-  document.querySelector('[data-fb-role=addon-sku][data-addon-id=carrier]').textContent = CARRIER.sku;
-
-  // SSO
-  const ssoTier = document.getElementById('f-sso-tier').value;
-  const ssoEl = document.querySelector('[data-fb-role=addon-sku][data-addon-id=sso]');
-  ssoEl.textContent = ssoTier !== 'none' ? SSO_TIERS[ssoTier].sku : '—';
-
-  // FTM
-  const ftmCount = parseInt(document.getElementById('f-ftm-count').value) || 0;
-  const ftmEl = document.querySelector('[data-fb-role=addon-sku][data-addon-id=ftm]');
-  if (ftmCount > 0) {
-    const packed = packItems(ftmCount, FTM_SIZES, null);
-    ftmEl.textContent = packed.map(p => `${p.sku} ×${p.qty}`).join(', ');
-  } else {
-    ftmEl.textContent = '—';
-  }
-
-  // SMS
-  const smsPacks = parseInt(document.getElementById('f-sms-packs').value) || 0;
-  document.querySelector('[data-fb-role=addon-sku][data-addon-id=sms]').textContent = smsPacks > 0 ? `SMS-ELIC-100 ×${smsPacks}` : '—';
-
-  updateCarrierAvailability();
-}
-
-// ============================================================
-//  BUILD BOM ROWS
-// ============================================================
-function buildHwRows() {
-  const model  = HW_MODELS.find(m => m.id === _selectedModelId);
-  const qty    = parseInt(document.getElementById('f-hw-qty').value) || 1;
-  const target = parseInt(document.getElementById('f-hw-expand-users').value) || 0;
-  const rows   = [];
-
-  rows.push({ section: 'Hardware Appliance' });
-  rows.push({ sku: model.sku, desc: model.desc, qty, kind:'req', note:`Base license: ${model.baseUsers.toLocaleString()} users` });
-
-  // FortiCare support — one per appliance
-  rows.push({ section: 'FortiCare Support' });
-  rows.push({ sku: model.careSku, desc: model.careDesc, qty, kind:'mand', note:'Per appliance · co-term -DD' });
-
-  // User upgrades (if requested and valid)
-  if (target > model.baseUsers && target <= model.maxUsers) {
-    const upgradeNeeded = target - model.baseUsers;
-    const upgPacked = packItems(upgradeNeeded, HW_UPG, _selectedModelId);
-    if (upgPacked.length) {
-      rows.push({ section: 'User Expansion Licenses' });
-      upgPacked.forEach(u => rows.push({ sku:u.sku, desc:u.desc, qty:u.qty * qty, kind:'opt', note:`Per appliance (×${qty})` }));
-    }
-  } else if (target > model.maxUsers) {
-    rows.push({ sku:'⚠', desc:`Target of ${target.toLocaleString()} users exceeds ${model.sku} maximum (${model.maxUsers.toLocaleString()}). Choose a larger model.`, qty:null, kind:'note' });
-  }
-
-  return rows;
-}
-
-function buildVmsRows() {
-  const users  = Math.max(100, parseInt(document.getElementById('f-vms-users').value) || 500);
-  const ha     = document.getElementById('f-vms-ha').checked;
-  const band   = getVmSubBand(users);
-  const rows   = [];
-
-  rows.push({ section: 'VM Subscription' });
-  rows.push({ sku: band.sku, desc: band.desc, qty: users, kind:'req', note:'Primary node' });
-  if (ha) {
-    rows.push({ sku: band.sku, desc: band.desc, qty: users, kind:'mand', note:'HA node — same band required' });
-    rows.push({ sku:'⚠', desc:'Both VM nodes must run the same FortiAuthenticator firmware version. FTM licenses replicate to HA nodes — no additional FTM purchase needed.', qty:null, kind:'note' });
-  }
-  return rows;
-}
-
-function buildVmpRows() {
-  const users = Math.max(100, parseInt(document.getElementById('f-vmp-users').value) || 500);
-  const ha    = document.getElementById('f-vmp-ha').checked;
-  const nodes = ha ? 2 : 1;
-  const sup   = getVmPerpSupport(users);
-  const rows  = [];
-
-  rows.push({ section: 'VM Perpetual — Base License' });
-  rows.push({ sku: VM_BASE.sku, desc: VM_BASE.desc, qty: nodes, kind:'req', note:`${nodes} node(s) · 100 base users each` });
-
-  const upgradeNeeded = users - VM_BASE.baseUsers;
-  if (upgradeNeeded > 0) {
-    const upgPacked = packItems(upgradeNeeded, VM_PERP_UPG, null);
-    rows.push({ section: 'VM Perpetual — User Upgrades' });
-    upgPacked.forEach(u => rows.push({ sku:u.sku, desc:u.desc, qty:u.qty * nodes, kind:'mand', note:`×${nodes} node(s)` }));
-  }
-
-  rows.push({ section: 'VM Perpetual — FortiCare Premium Support' });
-  rows.push({ sku: sup.sku, desc: sup.desc, qty: nodes, kind:'mand', note:'One support contract per node · co-term -DD' });
-
-  if (ha) {
-    rows.push({ sku:'⚠', desc:'VM user licenses are stackable but support contracts are not. Each HA node requires its own support contract. FTM licenses replicate automatically.', qty:null, kind:'note' });
-  }
-  return rows;
-}
-
-function buildCldRows() {
-  const users = Math.max(100, parseInt(document.getElementById('f-cld-users').value) || 500);
-  const band  = getCloudBand(users);
-  const rows  = [];
-
-  rows.push({ section: 'FortiAuthenticator Cloud' });
-  rows.push({ sku: band.sku, desc: band.desc, qty: users, kind:'req', note:'HA & FortiCare Premium included · co-term -DD' });
-  rows.push({ sku:'⚠', desc:'FortiAuthenticator Cloud includes built-in high availability managed by Fortinet. No secondary hardware or VM is required. TACACS+ is not available in Cloud deployments.', qty:null, kind:'note' });
-  return rows;
-}
-
-function buildAddonRows() {
-  const rows = [];
-  const hasAddon = [];
-
-  // Carrier
-  const carrierRow = document.getElementById('addon-row-carrier');
-  const carrierChk = document.getElementById('addon-carrier');
-  if (carrierChk.checked && carrierRow.getAttribute('aria-disabled') !== 'true') {
-    rows.push({ sku: CARRIER.sku, desc: CARRIER.desc, qty:1, kind:'opt', note:'Unlimited RADIUS/TACACS+ clients' });
-    hasAddon.push('carrier');
-  }
-
-  // SSO
-  const ssoTier = document.getElementById('f-sso-tier').value;
-  if (ssoTier !== 'none') {
-    const t = SSO_TIERS[ssoTier];
-    rows.push({ sku: t.sku, desc: t.desc, qty:1, kind:'opt', note:'HA nodes need separate SSO license' });
-    hasAddon.push('sso');
-  }
-
-  // FTM
-  const ftmCount = parseInt(document.getElementById('f-ftm-count').value) || 0;
-  if (ftmCount > 0) {
-    const packed = packItems(ftmCount, FTM_SIZES, null);
-    packed.forEach(p => rows.push({ sku:p.sku, desc:p.desc, qty:p.qty, kind:'opt', note:'FTM replicates to HA nodes' }));
-    hasAddon.push('ftm');
-  }
-
-  // SMS
-  const smsPacks = parseInt(document.getElementById('f-sms-packs').value) || 0;
-  if (smsPacks > 0) {
-    rows.push({ sku: SMS_SKU.sku, desc: SMS_SKU.desc, qty: smsPacks, kind:'opt', note:`${smsPacks * 100} total SMS credits` });
-    hasAddon.push('sms');
-  }
-
-  if (hasAddon.length) {
-    rows.unshift({ section: 'Add-on Licenses' });
-  }
-  return rows;
-}
-
-// ============================================================
-//  GENERATE BOM
-// ============================================================
-function generateBOM() {
-  let ok = true;
-
-  // Validate
-  if (_selectedDeployType === 'hw') {
-    const qty = parseInt(document.getElementById('f-hw-qty').value) || 0;
-    ok = validate('f-hw-qty', 'f-hw-qty-err', qty >= 1) && ok;
-  } else if (_selectedDeployType === 'vms') {
-    const u = parseInt(document.getElementById('f-vms-users').value) || 0;
-    ok = validate('f-vms-users', 'f-vms-err', u >= 100) && ok;
-  } else if (_selectedDeployType === 'vmp') {
-    const u = parseInt(document.getElementById('f-vmp-users').value) || 0;
-    ok = validate('f-vmp-users', 'f-vmp-err', u >= 100) && ok;
-  } else if (_selectedDeployType === 'cld') {
-    const u = parseInt(document.getElementById('f-cld-users').value) || 0;
-    ok = validate('f-cld-users', 'f-cld-err', u >= 100) && ok;
-  }
-  if (!ok) return false;
-
-  // Build main rows
-  let mainRows = [];
-  const model = HW_MODELS.find(m => m.id === _selectedModelId);
-  if (_selectedDeployType === 'hw')       mainRows = buildHwRows();
-  else if (_selectedDeployType === 'vms') mainRows = buildVmsRows();
-  else if (_selectedDeployType === 'vmp') mainRows = buildVmpRows();
-  else if (_selectedDeployType === 'cld') mainRows = buildCldRows();
-
-  const addonRows = buildAddonRows();
-  _lastRows  = [...mainRows, ...addonRows];
-
-  // Build label
-  const deployLabel = { hw:`${model ? model.sku : ''} ×${document.getElementById('f-hw-qty').value}`, vms:`VM Sub ${document.getElementById('f-vms-users').value} users`, vmp:`VM Perpetual ${document.getElementById('f-vmp-users').value} users`, cld:`FAC Cloud ${document.getElementById('f-cld-users').value} users` };
-  _lastLabel = `FortiAuthenticator — ${deployLabel[_selectedDeployType]}`;
-  _lastMeta  = { deployType: _selectedDeployType, model: _selectedDeployType === 'hw' ? _selectedModelId : null };
-
-  renderBOM(_lastRows);
-  document.getElementById('bom-preview-section').removeAttribute('hidden');
-  document.getElementById('bom-preview-section').scrollIntoView({behavior:'smooth', block:'nearest'});
-  return true;
-}
-
-// ============================================================
-//  ADD TO PROJECT BOM
-// ============================================================
-function addToProjectBOM() {
-  if (!generateBOM()) return false;
-  if (window.parent && window.parent !== window) {
-    window.parent.postMessage({
-      type:    'FABRICBOM_ADD',
-      product: 'FortiAuthenticator',
-      label:   _lastLabel,
-      rows:    cartRowsFrom(_lastRows),
-      meta:    _lastMeta
-    }, '*');
-    const s = document.getElementById('smsg');
-    s.textContent = '✓ Added to BOM.';
-    s.style.color = '#2E7D32';
-  }
-  return true;
-}
-
-// ============================================================
-//  RENDER BOM
-// ============================================================
-function renderBOM(rows) {
-  const tbody = document.getElementById('bom-tbody');
-  tbody.innerHTML = '';
-  rows.forEach(r => {
-    const tr = document.createElement('tr');
-    if (r.section) {
-      tr.className = 'section-row';
-      tr.innerHTML = `<td colspan="5">${r.section}</td>`;
-    } else {
-      const isWarn = !r.sku || /^[⚠!—\-?]+$/.test(r.sku.trim());
-      tr.innerHTML = `
-        <td class="sku-code">${r.sku || ''}</td>
-        <td>${r.desc || ''}</td>
-        <td>${r.qty != null ? r.qty : ''}</td>
-        <td>${isWarn ? '' : badge(r.kind)}</td>
-        <td class="nc">${r.note || ''}</td>`;
-    }
-    tbody.appendChild(tr);
-  });
-}
-
-// ============================================================
-//  RESET FORM
-// ============================================================
-function resetForm() {
-  selectDeployType('hw');
-  selectModel('300G');
-  document.getElementById('f-hw-qty').value = 1;
-  document.getElementById('f-hw-expand-users').value = '';
-  document.getElementById('f-hw-qty').removeAttribute('aria-invalid');
-  document.getElementById('f-hw-qty-err').setAttribute('hidden','');
-  document.getElementById('ha-hw-warn').setAttribute('hidden','');
-  document.getElementById('f-vms-users').value = 500;
-  document.getElementById('f-vms-ha').checked = false;
-  document.getElementById('f-vmp-users').value = 500;
-  document.getElementById('f-vmp-ha').checked = false;
-  document.getElementById('f-cld-users').value = 500;
-  document.getElementById('f-sso-tier').value = 'none';
-  document.getElementById('f-ftm-count').value = 0;
-  document.getElementById('f-sms-packs').value = 0;
-  document.getElementById('addon-carrier').checked = false;
-  document.getElementById('bom-preview-section').setAttribute('hidden','');
-  const s = document.getElementById('smsg');
-  s.textContent = '';
-  _lastRows = []; _lastLabel = ''; _lastMeta = {};
-  updateVmsBandIndicator(); updateVmpBandIndicator(); updateCldBandIndicator();
-  recomputeAddonSkus();
-}
-
-// ============================================================
-//  COPY TSV
-// ============================================================
-function copyTSV() {
-  const lines = ['Part Number\tDescription\tQty\tType\tNotes'];
-  _lastRows.forEach(r => {
-    if (r.section) lines.push(`\t[${r.section}]\t\t\t`);
-    else lines.push(`${r.sku||''}\t${r.desc||''}\t${r.qty!=null?r.qty:''}\t${r.kind||''}\t${r.note||''}`);
-  });
-  navigator.clipboard.writeText(lines.join('\n')).catch(() => {});
-}
-
-// ============================================================
-//  EXAMPLES DATA + RENDERING
-// ============================================================
-const _examples = {
-  'ex1-hw': {
-    title: 'Small Office MFA + LDAP — Hardware',
-    defaultRows: [
-      { section: 'Hardware Appliance' },
-      { sku:'FAC-300G', desc:'FortiAuthenticator-300G 4 x GE RJ45 ports, 2 TB storage. supports up to 1500 users. Expand user support to 3500 users by using FortiAuthenticator Hardware Upgrade License', qty:2, kind:'req', note:'Primary + HA secondary (Active/Passive)' },
-      { section: 'FortiCare Support' },
-      { sku:'FC-10-AC3HG-247-02-DD', desc:'FortiAuthenticator-300G 1 Year FortiCare Premium Support', qty:2, kind:'mand', note:'One per appliance · co-term -DD' },
-      { section: 'FortiToken Hardware' },
-      { sku:'FTK-210-500', desc:'FortiToken-210 Five hundred pieces one-time password token, time based password generator. Perpetual license, Compatible with FortiGate, FortiAuthenticator and FortiToken Cloud. Encrypted seed file is available via customer support request.', qty:1, kind:'opt', note:'500-pack hardware OTP tokens for privileged users' },
-      { section: 'FortiToken Mobile' },
-      { sku:'FTM-ELIC-200', desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 200 distinct users.', qty:1, kind:'opt', note:'FTM replicates to HA — buy once' },
-      { sku:'FTM-ELIC-100', desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 100 distinct users.', qty:1, kind:'opt', note:'300 total FTM tokens (200+100)' },
-      { section: 'Add-ons' },
-      { sku:'SMS-ELIC-100', desc:'FortiSMS License for 100 SMS text messages', qty:1, kind:'opt', note:'100 SMS backup OTP credits' },
-      { sku:'FCC-FAC2K-LIC', desc:'FortiClient SSO License for FortiAuthenticator FortiClient SSO Mobility Agent License for 2,000 FortiClient connections. It does not include Endpoint Management. SSO MA licenses are stackable', qty:1, kind:'opt', note:'SSO Mobility — 2,000 endpoints' },
-    ]
-  },
-  'ex2-vms': {
-    title: 'Mid-Sized Organization VM Subscription + HA',
-    defaultRows: [
-      { section: 'VM Subscription — Primary Node' },
-      { sku:'FC2-10-ACVMS-1268-02-DD', desc:'FortiAuthenticator - VM Subscription 1 Year FortiAuthenticator VM Subscription for  1000-99,999 Users, with FortiCare Elite Support', qty:6000, kind:'req', note:'FC2 band · 1000–99,999 users · Elite included' },
-      { section: 'VM Subscription — HA Node' },
-      { sku:'FC2-10-ACVMS-1268-02-DD', desc:'FortiAuthenticator - VM Subscription 1 Year FortiAuthenticator VM Subscription for  1000-99,999 Users, with FortiCare Elite Support', qty:6000, kind:'mand', note:'HA node — must match primary band' },
-      { section: 'FortiToken Mobile' },
-      { sku:'FTM-ELIC-5000', desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 5000 distinct users.', qty:1, kind:'opt', note:'FTM replicates to HA — buy once' },
-      { sku:'FTM-ELIC-2000', desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 2000 distinct users.', qty:1, kind:'opt', note:'7,200 total FTM tokens (5000+2000+200)' },
-      { sku:'FTM-ELIC-200',  desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 200 distinct users.',  qty:1, kind:'opt', note:'' },
-      { section: 'Add-ons' },
-      { sku:'SMS-ELIC-100', desc:'FortiSMS License for 100 SMS text messages', qty:3, kind:'opt', note:'300 SMS backup OTP credits' },
-    ]
-  },
-  'ex3-cld': {
-    title: 'Cloud-First IAM — FortiAuthenticator Cloud',
-    defaultRows: [
-      { section: 'FortiAuthenticator Cloud' },
-      { sku:'FC4-10-ACCLD-511-02-DD', desc:'FortiAuthenticator Cloud 1 Year FortiAuthenticator-Cloud User Subscription including FortiCare Premium Support for 2,000-9,999 Users.', qty:3500, kind:'req', note:'FC4 band · 2,000–9,999 users · HA & FortiCare included · co-term -DD' },
-      { section: 'FortiToken Mobile' },
-      { sku:'FTM-ELIC-2000', desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 2000 distinct users.', qty:2, kind:'opt', note:'4,000 total FTM tokens (2×2000) — covers all 3,500 users' },
-      { section: 'Add-ons' },
-      { sku:'FCC-FAC10K-LIC', desc:'FortiClient SSO License for FortiAuthenticator FortiClient SSO Mobility Agent License for 10,000 FortiClient connections. It does not include Endpoint Management. SSO MA licenses are stackable', qty:1, kind:'opt', note:'Optional · 10,000 endpoint SSO' },
-    ]
-  },
-
-  // ── OG Page 8 — Example 1 VM variant ──
-  'ex1-vms': {
-    title: 'Small Office MFA + LDAP — VM Subscription',
-    defaultRows: [
-      { section: 'VM Subscription — Primary Node' },
-      { sku:'FC2-10-ACVMS-1268-02-DD', desc:'FortiAuthenticator - VM Subscription 1 Year FortiAuthenticator VM Subscription for  1000-99,999 Users, with FortiCare Elite Support', qty:1000, kind:'req', note:'FC2 band · sized to 1,000 for growth headroom (~750 users) · Elite included · co-term -DD' },
-      { section: 'VM Subscription — HA Node' },
-      { sku:'FC2-10-ACVMS-1268-02-DD', desc:'FortiAuthenticator - VM Subscription 1 Year FortiAuthenticator VM Subscription for  1000-99,999 Users, with FortiCare Elite Support', qty:1000, kind:'mand', note:'Second VM for Active/Passive HA · must match primary band and quantity' },
-      { section: 'FortiToken Hardware' },
-      { sku:'FTK-210-500', desc:'FortiToken-210 Five hundred pieces one-time password token, time based password generator. Perpetual license, Compatible with FortiGate, FortiAuthenticator and FortiToken Cloud. Encrypted seed file is available via customer support request.', qty:1, kind:'opt', note:'500-pack hardware OTP tokens for privileged users' },
-      { section: 'FortiToken Mobile' },
-      { sku:'FTM-ELIC-200', desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 200 distinct users.', qty:1, kind:'opt', note:'FTM replicates to HA — buy once for the cluster' },
-      { sku:'FTM-ELIC-100', desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 100 distinct users.', qty:1, kind:'opt', note:'300 total FTM tokens (200+100)' },
-      { section: 'Add-ons' },
-      { sku:'SMS-ELIC-100', desc:'FortiSMS License for 100 SMS text messages', qty:1, kind:'opt', note:'100 SMS backup OTP credits' },
-      { sku:'FCC-FAC2K-LIC', desc:'FortiClient SSO License for FortiAuthenticator FortiClient SSO Mobility Agent License for 2,000 FortiClient connections. It does not include Endpoint Management. SSO MA licenses are stackable', qty:1, kind:'opt', note:'SSO Mobility — 2,000 endpoints' },
-    ]
-  },
-
-  // ── OG Page 8 — Example 1 Cloud variant ──
-  'ex1-cld': {
-    title: 'Small Office MFA + LDAP — FortiAuthenticator Cloud',
-    defaultRows: [
-      { section: 'FortiAuthenticator Cloud' },
-      { sku:'FC2-10-ACCLD-511-02-DD', desc:'FortiAuthenticator Cloud 1 Year FortiAuthenticator-Cloud User Subscription including FortiCare Premium Support for 100-499 Users.', qty:1000, kind:'req', note:'FC2 band · up to 499 users; sized at 1,000 for headroom · HA & FortiCare included · co-term -DD' },
-      { section: 'FortiToken Hardware' },
-      { sku:'FTK-210-500', desc:'FortiToken-210 Five hundred pieces one-time password token, time based password generator. Perpetual license, Compatible with FortiGate, FortiAuthenticator and FortiToken Cloud. Encrypted seed file is available via customer support request.', qty:1, kind:'opt', note:'500-pack hardware OTP tokens for privileged users' },
-      { section: 'FortiToken Mobile' },
-      { sku:'FTM-ELIC-200', desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 200 distinct users.', qty:1, kind:'opt', note:'FTM (add-on purchase for Cloud; replicates to HA)' },
-      { sku:'FTM-ELIC-100', desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 100 distinct users.', qty:1, kind:'opt', note:'300 total FTM tokens (200+100)' },
-      { section: 'Add-ons' },
-      { sku:'SMS-ELIC-100', desc:'FortiSMS License for 100 SMS text messages', qty:1, kind:'opt', note:'100 SMS backup OTP credits' },
-      { sku:'FCC-FAC2K-LIC', desc:'FortiClient SSO License for FortiAuthenticator FortiClient SSO Mobility Agent License for 2,000 FortiClient connections. It does not include Endpoint Management. SSO MA licenses are stackable', qty:1, kind:'opt', note:'SSO Mobility — 2,000 endpoints' },
-    ]
-  },
-
-  // ── OG Page 11 — Example 4 VM Subscription ──
-  'ex4-vms': {
-    title: 'Mid-Size Enterprise MFA + SSO — VM Subscription + HA',
-    defaultRows: [
-      { section: 'VM Subscription — Primary Node' },
-      { sku:'FC2-10-ACVMS-1268-02-DD', desc:'FortiAuthenticator - VM Subscription 1 Year FortiAuthenticator VM Subscription for  1000-99,999 Users, with FortiCare Elite Support', qty:6000, kind:'req', note:'FC2 band · 1,000–99,999 users · sized to 6,000 for growth headroom (~5,700 users) · Elite included' },
-      { section: 'FortiToken Mobile' },
-      { sku:'FTM-ELIC-2000', desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 2000 distinct users.', qty:1, kind:'opt', note:'FTM replicates to HA — buy once; 3,000 total tokens (2000+1000) for ~50% of users' },
-      { sku:'FTM-ELIC-1000', desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 1000 distinct users.', qty:1, kind:'opt', note:'Completes MFA coverage with headroom' },
-      { section: 'Add-ons' },
-      { sku:'FCC-FAC10K-LIC', desc:'FortiClient SSO License for FortiAuthenticator FortiClient SSO Mobility Agent License for 10,000 FortiClient connections. It does not include Endpoint Management. SSO MA licenses are stackable', qty:1, kind:'opt', note:'10,000 endpoint SSO license (primary node)' },
-      { section: 'HA Add-On — Second VM Node' },
-      { sku:'FC2-10-ACVMS-1268-02-DD', desc:'FortiAuthenticator - VM Subscription 1 Year FortiAuthenticator VM Subscription for  1000-99,999 Users, with FortiCare Elite Support', qty:6000, kind:'mand', note:'Must match primary band and quantity for full HA support' },
-      { sku:'FCC-FAC10K-LIC', desc:'FortiClient SSO License for FortiAuthenticator FortiClient SSO Mobility Agent License for 10,000 FortiClient connections. It does not include Endpoint Management. SSO MA licenses are stackable', qty:1, kind:'mand', note:'SSO license required per HA node' },
-    ]
-  },
-
-  // ── OG Page 11 — Example 4 Hardware ──
-  'ex4-hw': {
-    title: 'Mid-Size Enterprise MFA + SSO — Hardware + HA',
-    defaultRows: [
-      { section: 'Hardware Appliance — Primary' },
-      { sku:'FAC-800G', desc:'FortiAuthenticator-800G 4 x GE RJ45 ports, 2 x GE SFP ports, 4 TB storage. Supports up to 8000 users. Expand user support to 18,000 users by using FortiAuthenticator Hardware Upgrade License', qty:1, kind:'req', note:'OG specifies FAC-800F; FAC-800G used as current successor (800F not in 2026Q2 price list) · supports up to 8,000 users' },
-      { section: 'FortiCare Support' },
-      { sku:'FC-10-AC8HG-247-02-DD', desc:'FortiAuthenticator-800G 1 Year FortiCare Premium Support', qty:1, kind:'mand', note:'OG specifies FC-10-AC8HF-247-02; G-series SKU used to match FAC-800G · co-term -DD' },
-      { section: 'FortiToken Mobile' },
-      { sku:'FTM-ELIC-2000', desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 2000 distinct users.', qty:1, kind:'opt', note:'FTM replicates to HA — buy once; 3,000 total tokens (2000+1000)' },
-      { sku:'FTM-ELIC-1000', desc:'FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 1000 distinct users.', qty:1, kind:'opt', note:'Completes MFA coverage with headroom' },
-      { section: 'Add-ons' },
-      { sku:'FCC-FAC10K-LIC', desc:'FortiClient SSO License for FortiAuthenticator FortiClient SSO Mobility Agent License for 10,000 FortiClient connections. It does not include Endpoint Management. SSO MA licenses are stackable', qty:1, kind:'opt', note:'10,000 endpoint SSO license (primary node)' },
-      { section: 'HA Add-On — Second Appliance' },
-      { sku:'FAC-800G', desc:'FortiAuthenticator-800G 4 x GE RJ45 ports, 2 x GE SFP ports, 4 TB storage. Supports up to 8000 users. Expand user support to 18,000 users by using FortiAuthenticator Hardware Upgrade License', qty:1, kind:'mand', note:'Second appliance for Active/Passive HA' },
-      { sku:'FC-10-AC8HG-247-02-DD', desc:'FortiAuthenticator-800G 1 Year FortiCare Premium Support', qty:1, kind:'mand', note:'Each appliance in the HA cluster requires its own support contract' },
-      { sku:'FCC-FAC10K-LIC', desc:'FortiClient SSO License for FortiAuthenticator FortiClient SSO Mobility Agent License for 10,000 FortiClient connections. It does not include Endpoint Management. SSO MA licenses are stackable', qty:1, kind:'mand', note:'SSO license required per appliance in HA cluster' },
-    ]
-  },
-};
-
-function renderExampleTable(exId) {
-  const ex = _examples[exId];
-  const tbody = document.getElementById('ex-tbody-' + exId);
-  tbody.innerHTML = '';
-  ex.defaultRows.forEach((r, i) => {
-    const tr = document.createElement('tr');
-    if (r.section) {
-      tr.className = 'section-row';
-      tr.innerHTML = `<td colspan="4">${r.section}</td>`;
-    } else {
-      const isWarn = !r.sku || /^[⚠!—\-?]+$/.test(r.sku.trim());
-      const inputId = `exqty-${exId}-${i}`;
-      tr.innerHTML = `
-        <td class="sku-code">${r.sku||''}</td>
-        <td style="font-size:12px">${r.desc||''}</td>
-        <td>${isWarn ? '' : `<label for="${inputId}" class="visually-hidden">Quantity for ${r.sku}</label><input type="number" id="${inputId}" class="example-qty" data-example-id="${exId}" data-row-idx="${i}" value="${r.qty||0}" min="0">`}</td>
-        <td>${isWarn ? '' : badge(r.kind)}</td>`;
-    }
-    tbody.appendChild(tr);
-  });
-}
-
-function readExampleRows(exId) {
-  const ex = _examples[exId];
-  return ex.defaultRows.map((r, i) => {
-    if (r.section || !r.sku || /^[⚠!—\-?]+$/.test(r.sku.trim())) return r;
-    const inp = document.querySelector(`[data-example-id="${exId}"][data-row-idx="${i}"]`);
-    return { ...r, qty: inp ? parseInt(inp.value) || 0 : r.qty };
-  });
-}
-
-function addExampleToProjectBOM(exId) {
-  const ex = _examples[exId];
-  const rows = readExampleRows(exId);
-  const hasContent = rows.some(r => r.sku && r.qty > 0 && !/^[⚠!—\-?]+$/.test(r.sku.trim()));
-  const emsg = document.getElementById('emsg-' + exId);
-  if (!hasContent) { emsg.textContent = 'Set at least one quantity above zero.'; emsg.style.color = '#C0392B'; return false; }
-  if (window.parent && window.parent !== window) {
-    window.parent.postMessage({ type:'FABRICBOM_ADD', product:'FortiAuthenticator', label:`FortiAuthenticator — Example: ${ex.title}`, rows: cartRowsFrom(rows), meta:{ source:'example', exampleId:exId } }, '*');
-    emsg.textContent = '✓ Added to BOM.';
-    emsg.style.color = '#2E7D32';
-  }
-  return true;
-}
-
-function resetExample(exId) {
-  renderExampleTable(exId);
-  const emsg = document.getElementById('emsg-' + exId);
-  emsg.textContent = '';
-}
-
-// ============================================================
-//  BUILD REPORT
-// ============================================================
-const BR_DATA = [
-  { status:'ok',   sku:'FAC-300G',                  notes:'exact · hardware, no term' },
-  { status:'ok',   sku:'FAC-800G',                  notes:'exact · hardware, no term' },
-  { status:'ok',   sku:'FAC-3000F',                 notes:'exact · hardware, no term' },
-  { status:'ok',   sku:'FAC-3000G',                 notes:'exact · hardware, no term' },
-  { status:'err',  sku:'FAC-300F',                  notes:'not found in 2026Q2 price list · G-series FAC-300G used in builder' },
-  { status:'err',  sku:'FAC-800F',                  notes:'not found in 2026Q2 price list · G-series FAC-800G used in builder' },
-  { status:'ok',   sku:'FAC-HW-100UG',              notes:'exact · hardware; desc references F-series but OG authorizes F/G' },
-  { status:'ok',   sku:'FAC-HW-1000UG',             notes:'exact · hardware' },
-  { status:'ok',   sku:'FAC-HW-10KUG',              notes:'exact · hardware; 800G/3000F/G only' },
-  { status:'ok',   sku:'FAC-HW-100KUG',             notes:'exact · hardware; 3000F/G only' },
-  { status:'ok',   sku:'FAC-VM-BASE',               notes:'exact · casing match (OG: FAC-VM-Base → PL: FAC-VM-BASE)' },
-  { status:'ok',   sku:'FAC-VM-100-UG',             notes:'exact · hardware' },
-  { status:'ok',   sku:'FAC-VM-1000-UG',            notes:'exact · hardware' },
-  { status:'ok',   sku:'FAC-VM-10000-UG',           notes:'exact · hardware' },
-  { status:'ok',   sku:'FC-10-AC3HG-247-02-DD',     notes:'exact · multi-term (-12/-36/-60) · FAC-300G FortiCare Premium' },
-  { status:'ok',   sku:'FC-10-AC8HG-247-02-DD',     notes:'exact · multi-term · FAC-800G FortiCare Premium' },
-  { status:'ok',   sku:'FC-10-AC3KF-247-02-DD',     notes:'exact · multi-term · FAC-3000F FortiCare Premium' },
-  { status:'ok',   sku:'FC-10-AC3KG-247-02-DD',     notes:'exact · multi-term · FAC-3000G FortiCare Premium' },
-  { status:'warn', sku:'FC-10-AC3HF-247-02-12',     notes:'single-term · only -12 in price list · FAC-300F support · F-series not in builder' },
-  { status:'warn', sku:'FC-10-AC8HF-247-02-12',     notes:'single-term · only -12 in price list · FAC-800F support · F-series not in builder' },
-  { status:'ok',   sku:'FC1-10-ACVMS-1268-02-DD',   notes:'exact · multi-term · VM Sub 100–999 users, Elite' },
-  { status:'ok',   sku:'FC2-10-ACVMS-1268-02-DD',   notes:'exact · multi-term · VM Sub 1,000–99,999 users, Elite' },
-  { status:'ok',   sku:'FC3-10-ACVMS-1268-02-DD',   notes:'exact · multi-term · VM Sub 100,000+ users, Elite' },
-  { status:'ok',   sku:'FC1..FCA-10-0ACVM-248-02-DD', notes:'exact · multi-term · VM Perpetual support tiers (all 10 SKUs verified)' },
-  { status:'ok',   sku:'FC2-10-ACCLD-511-02-DD',    notes:'exact · multi-term · Cloud 100–499 users' },
-  { status:'ok',   sku:'FC3-10-ACCLD-511-02-DD',    notes:'exact · multi-term · Cloud 500–1,999 users' },
-  { status:'ok',   sku:'FC4-10-ACCLD-511-02-DD',    notes:'exact · multi-term · Cloud 2,000–9,999 users' },
-  { status:'ok',   sku:'FC5-10-ACCLD-511-02-DD',    notes:'exact · multi-term · Cloud 10,000+ users' },
-  { status:'ok',   sku:'FC-10-ACTCR-1343-02-DD',    notes:'exact · multi-term · Carrier/Advance License' },
-  { status:'ok',   sku:'FCC-FAC2K-LIC',             notes:'exact · perpetual (no term) · SSO Mobility 2K' },
-  { status:'ok',   sku:'FCC-FAC10K-LIC',            notes:'exact · perpetual (no term) · SSO Mobility 10K' },
-  { status:'ok',   sku:'FCC-FACUNL-LIC',            notes:'exact · perpetual (no term) · SSO Mobility Unlimited' },
-  { status:'ok',   sku:'SMS-ELIC-100',              notes:'exact · perpetual (no term) · 100 SMS credits' },
-  { status:'ok',   sku:'FTM-ELIC-100/200/1000/2000/5000', notes:'exact · perpetual (no term) · FortiToken Mobile (all 5 sizes verified)' },
-  { status:'warn', sku:'FTK-210-500',               notes:'description-match · OG had "FortiToken-200B" (not in price list) · matched FTK-210-500 "500-pack OTP token compatible with FortiAuthenticator" · examples only' },
-  { status:'err',  sku:'FC1-10-AC8HF-247-03-12',    notes:'not found · OG BOM Ex 1 support SKU · likely OG typo (wrong band, wrong model code, wrong revision) · substituted FC-10-AC3HG-247-02-DD since hardware is FAC-300G' },
-];
-
-function renderBuildReport() {
-  const tbody = document.getElementById('br-tbody');
-  tbody.innerHTML = '';
-  BR_DATA.forEach(r => {
-    const icons = { ok:'<span class="br-ok">✓ exact</span>', warn:'<span class="br-warn">⚠ warn</span>', err:'<span class="br-err">✗ issue</span>' };
-    const tr = document.createElement('tr');
-    tr.innerHTML = `<td>${icons[r.status]}</td><td class="sku-code">${r.sku}</td><td style="font-size:11px;color:var(--forti-text-secondary)">${r.notes}</td>`;
-    tbody.appendChild(tr);
-  });
-}
-
-// ============================================================
-//  QA MODE
-// ============================================================
-const QA_MODE = new URLSearchParams(location.search).get('qa') === '1';
-if (QA_MODE) document.getElementById('tab-buildreport').removeAttribute('hidden');
-
-// ============================================================
-//  PROGRAMMATIC API
-// ============================================================
-window.fabricbomPage = Object.freeze({
-  schemaVersion: '1.3.0',
-  product:       'FortiAuthenticator',
-  buildId:       'fortiauthenticator-bomgen-20260521-180000',
-
-  getMeta()  { return JSON.parse(document.getElementById('fabricbom-page-meta').textContent); },
-  getState() {
-    return {
-      activeTab:    document.querySelector('[role="tab"][aria-selected="true"]')?.dataset.panel || null,
-      deployType:   _selectedDeployType,
-      model:        _selectedModelId,
-      quantity:     Number(document.querySelector('[data-fb-role=quantity-input]')?.value || 0),
-      addons:       [...document.querySelectorAll('[data-fb-role=addon]:checked')].map(el => el.dataset.addonId),
-      previewRows:  _lastRows.slice(),
-    };
-  },
-  setTab:        (panelId)     => switchTab(panelId),
-  setModel:      (modelId)     => selectModel(modelId),
-  setDeployType: (type)        => selectDeployType(type),
-  setQuantity:   (n)           => { const el = document.querySelector('[data-fb-role=quantity-input]'); if (el) { el.value = String(n); el.dispatchEvent(new Event('input', {bubbles:true})); } },
-  setAddon:      (addonId, on) => { const el = document.querySelector(`[data-fb-role=addon][data-addon-id="${addonId}"]`); if (el && !el.disabled) { el.checked = !!on; el.dispatchEvent(new Event('change', {bubbles:true})); } },
-  preview:       ()            => generateBOM(),
-  addToProject:  ()            => addToProjectBOM(),
-  reset:         ()            => resetForm(),
-  listExamples:  ()            => Object.keys(_examples),
-  addExample:    (exampleId)   => addExampleToProjectBOM(exampleId),
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-sku]');
+  if (b) toHub({ type: 'FABRICBOM_SKU_CARD', sku: b.dataset.sku });
 });
 
-// ============================================================
-//  INIT
-// ============================================================
-(function init() {
-  updateVmsBandIndicator();
-  updateVmpBandIndicator();
-  updateCldBandIndicator();
-  recomputeAddonSkus();
-  updateCarrierAvailability();
-  Object.keys(_examples).forEach(renderExampleTable);
-  renderBuildReport();
-})();
+// rows → line items. opts.edit = example id: quantities become steppers.
+function renderLines(el, rows, opts = {}) {
+  const ed = opts.edit;
+  const head = `<li class="ln-h" aria-hidden="true"><span>Part number</span><span>Qty</span><span>Type</span></li>`;
+  let html = '', n = 0;
+  rows.forEach((r, i) => {
+    if (r.section) { html += `<li class="ln-sec">${esc(r.section)}</li>`; return; }
+    if (!cartRowsFrom([r]).length) {   // warning / note pseudo-row: shown, never added
+      html += `<li class="ln-call"><div class="callout warn" role="note">${IC.warn}<div>${esc(r.desc)}</div></div></li>`; return;
+    }
+    n++;
+    const tag = KIND_LABEL[r.kind] ? `<span class="tag k-${r.kind}">${KIND_LABEL[r.kind]}</span>` : '';
+    const qty = ed
+      ? `<div class="step sm"><button type="button" aria-label="Fewer ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',-1)">−</button><input id="q-${ed}-${i}" type="number" inputmode="numeric" min="0" value="${r.qty}" aria-label="Quantity of ${esc(r.sku)}" data-ex="${esc(ed)}" data-i="${i}" oninput="onExampleQty(this)"><button type="button" aria-label="More ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',1)">+</button></div>`
+      : `<span>${r.qty.toLocaleString()}</span>`;
+    html += `<li class="ln"><div class="ln-main">${skuHtml(r.sku)}` +
+      (r.desc ? `<span class="ln-desc">${esc(r.desc)}</span>` : '') +
+      (r.note ? `<span class="ln-note">${esc(r.note)}</span>` : '') +
+      `<span class="ln-m">${ed ? '' : `<span>Qty ${r.qty.toLocaleString()}</span>`}${tag}</span></div>` +
+      `<div class="ln-qty">${qty}</div><div class="ln-type">${tag}</div></li>`;
+  });
+  el.innerHTML = n ? head + html : `<li class="ln-empty">${esc(opts.empty || 'Nothing to add yet.')}</li>`;
+}
 
-// ============================================================
-//  CACHE-BUSTING SELF-DETECTION
-// ============================================================
-(function checkVersion() {
-  const baked = document.querySelector('meta[name="build-timestamp"]')?.content;
-  if (!baked) return;
-  if (location.protocol === 'file:') return;
-  fetch(location.pathname + '?_cb=' + Date.now(), { cache:'no-store' })
-    .then(r => r.ok ? r.text() : null)
-    .then(html => {
-      if (!html) return;
-      const m = html.match(/<meta name="build-timestamp" content="([^"]+)"/);
-      if (m && m[1] !== baked) {
-        document.getElementById('stale-banner').removeAttribute('hidden');
-        if (window.parent && window.parent !== window) {
-          window.parent.postMessage({ type:'FABRICBOM_STALE', buildId:'fortiauthenticator-bomgen-20260521-180000', bakedTimestamp:baked, liveTimestamp:m[1] }, '*');
-        }
+function stepQty(id, d) {
+  const el = document.getElementById(id); if (!el) return;
+  const min = el.min === '' ? 0 : +el.min, max = el.max === '' ? Infinity : +el.max;
+  el.value = String(Math.min(max, Math.max(min, (parseInt(el.value, 10) || 0) + d)));
+  el.dispatchEvent(new Event('input', { bubbles: true }));
+}
+
+function switchTab(id) {
+  document.querySelectorAll('[role="tab"]').forEach(t => {
+    const on = t.dataset.panel === id;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+  });
+  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
+    const on = p.id === 'panel-' + id;
+    p.classList.toggle('active', on);
+    p.hidden = !on;
+  });
+  const foot = document.getElementById('foot');
+  if (foot) foot.hidden = id !== 'builder';
+  document.querySelectorAll('[data-builder-only]').forEach(el => { el.hidden = id !== 'builder'; });
+  postFootHeight();
+}
+// Left/Right/Home/End move between tabs (WAI-ARIA tabs pattern).
+document.addEventListener('keydown', e => {
+  const t = e.target.closest('[role="tab"]'); if (!t) return;
+  const tabs = [...document.querySelectorAll('[role="tab"]:not([hidden])')];
+  let i = tabs.indexOf(t);
+  if (e.key === 'ArrowRight') i = (i + 1) % tabs.length; else if (e.key === 'ArrowLeft') i = (i - 1 + tabs.length) % tabs.length;
+  else if (e.key === 'Home') i = 0; else if (e.key === 'End') i = tabs.length - 1; else return;
+  e.preventDefault(); tabs[i].focus(); switchTab(tabs[i].dataset.panel);
+});
+
+// Radio cards: one role="radiogroup" of <button role="radio">; arrows move the choice.
+function selectRadio(groupEl, value) {
+  groupEl.querySelectorAll('[role="radio"]').forEach(b => {
+    const on = b.dataset.value === value;
+    b.setAttribute('aria-checked', String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  if (!groupEl.querySelector('[aria-checked="true"]')) {
+    const first = groupEl.querySelector('[role="radio"]:not([aria-disabled="true"])'); if (first) first.tabIndex = 0;
+  }
+}
+document.addEventListener('keydown', e => {
+  const r = e.target.closest('[role="radio"]'); if (!r || !['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)) return;
+  const all = [...r.closest('[role="radiogroup"]').querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+  const i = all.indexOf(r) + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1);
+  const next = all[(i + all.length) % all.length];
+  e.preventDefault(); next.focus(); next.click();
+});
+
+// Inline errors: errors = { fieldId: 'message' }. Fields without one are cleared.
+function showErrors(errors) {
+  document.querySelectorAll('[data-err-for]').forEach(p => {
+    const id = p.dataset.errFor, msg = errors[id];
+    const field = document.getElementById(id);
+    p.hidden = !msg;
+    if (msg) p.innerHTML = IC.err + `<span>${esc(msg)}</span>`;
+    if (field) { if (msg) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid'); }
+  });
+}
+function focusFirstError() {
+  const f = document.querySelector('.tab-panel:not([hidden]) [aria-invalid="true"]'); if (!f) return;
+  const target = f.matches('[role="radiogroup"]') ? f.querySelector('[role="radio"]:not([aria-disabled="true"])') : f;
+  target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  target.focus({ preventScroll: true });
+}
+
+// The sticky bar: summary on the left, Add to BOM on the right.
+// The label names the product (it travels alone into exports); the bar drops that, the header already says it.
+function renderFoot(label, rows, problem) {
+  const c = lineCounts(rows);
+  const short = label.startsWith(PRODUCT + ' ') ? label.slice(PRODUCT.length + 1).replace(/^·\s*/, '') : label;
+  document.getElementById('f-t').textContent = problem && !c.lines ? 'Nothing to add yet' : short;
+  const s = document.getElementById('f-s');
+  s.textContent = problem || `${plural(c.lines, 'line item', 'line items')} · ${plural(c.units, 'unit', 'units')}`;
+  s.classList.toggle('warn', !!problem);
+}
+function flashAdded(btn) {
+  if (!btn.dataset.html) btn.dataset.html = btn.innerHTML;
+  btn.classList.add('is-done');
+  btn.innerHTML = IC.check + 'Added';
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.classList.remove('is-done'); btn.innerHTML = btn.dataset.html; }, 1600);
+}
+function announce(msg) { const s = document.getElementById('smsg'); s.textContent = ''; setTimeout(() => { s.textContent = msg; }, 30); }
+
+// Tell the app how tall the bar is, so its "Added to BOM" toast sits above it.
+function postFootHeight() {
+  const f = document.getElementById('foot');
+  toHub({ type: 'FABRICBOM_FOOT', height: f && !f.hidden ? Math.round(f.getBoundingClientRect().height) : 0 });
+}
+addEventListener('load', () => {
+  postFootHeight();
+  const f = document.getElementById('foot');
+  if (f && 'ResizeObserver' in window) new ResizeObserver(postFootHeight).observe(f);
+});
+
+function copyTSV() {
+  const rows = cartRowsFrom(_lastRows.length ? _lastRows : buildRows().rows);
+  if (!rows.length) return;
+  const tsv = ['Part number\tDescription\tQty\tType', ...rows.map(r => [r.sku, r.desc, r.qty, KIND_LABEL[r.kind] || ''].join('\t'))].join('\n');
+  navigator.clipboard?.writeText(tsv).then(() => announce('Copied ' + plural(rows.length, 'line item', 'line items') + '.'), () => {});
+}
+drawIcons();
+// ── end of kit JS ──
+
+// ── Product-specific ────────────────────────────────────────────────────────
+const PRODUCT = "FortiAuthenticator";
+const BUILD_ID = 'fortiauthenticator-bomgen-20261227-180000';
+const MODEL_FIELD = 'f-model', QTY_FIELD = 'f-users';
+
+// Every part number this page can order: base → [term suffix, price list description, flag].
+// -DD follows the BOM's term; a literal suffix means the price list has only that term.
+const PN = {
+  "FAC-3000F": ["", "FortiAuthenticator-3000F"],
+  "FAC-3000G": ["", "FortiAuthenticator-3000G"],
+  "FAC-300G": ["", "FortiAuthenticator-300G"],
+  "FAC-800G": ["", "FortiAuthenticator-800G"],
+  "FAC-HW-1000UG": ["", "FAC-HW-UG FortiAuthenticator 300F/G, 800F/G, 3000F/G, 1,000 user upgrade"],
+  "FAC-HW-100KUG": ["", "FAC-HW-UG FortiAuthenticator 3000F/G, 100,000 user upgrade"],
+  "FAC-HW-100UG": ["", "FAC-HW-UG FortiAuthenticator 300F/G, 800F/G, 3000F/G, 100 user upgrade"],
+  "FAC-HW-10KUG": ["", "FAC-HW-UG FortiAuthenticator 800F/G or 3000F/G, 10,000 user upgrade"],
+  "FAC-VM-100-UG": ["", "FortiAuthenticator - Perpetual FortiAuthenticator-VM 100 users license upgrade"],
+  "FAC-VM-1000-UG": ["", "FortiAuthenticator - Perpetual FortiAuthenticator-VM 1000 users license upgrade"],
+  "FAC-VM-10000-UG": ["", "FortiAuthenticator - Perpetual FortiAuthenticator-VM 10000 users license upgrade"],
+  "FAC-VM-BASE": ["", "FortiAuthenticator - Perpetual"],
+  "FC-10-AC3HG-210-02": ["-DD", "FortiAuthenticator-300G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AC3HG-211-02": ["-DD", "FortiAuthenticator-300G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AC3HG-212-02": ["-DD", "FortiAuthenticator-300G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AC3HG-247-02": ["-DD", "FortiAuthenticator-300G 1 Year FortiCare Premium Support"],
+  "FC-10-AC3HG-301-02": ["-DD", "FortiAuthenticator-300G 1 Year Secure RMA Service"],
+  "FC-10-AC3KF-210-02": ["-DD", "FortiAuthenticator-3000F 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AC3KF-211-02": ["-DD", "FortiAuthenticator-3000F 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AC3KF-212-02": ["-DD", "FortiAuthenticator-3000F 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AC3KF-247-02": ["-DD", "FortiAuthenticator-3000F 1 Year FortiCare Premium Support"],
+  "FC-10-AC3KF-301-02": ["-DD", "FortiAuthenticator-3000F 1 Year Secure RMA Service"],
+  "FC-10-AC3KG-210-02": ["-DD", "FortiAuthenticator-3000G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AC3KG-211-02": ["-DD", "FortiAuthenticator-3000G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AC3KG-212-02": ["-DD", "FortiAuthenticator-3000G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AC3KG-247-02": ["-DD", "FortiAuthenticator-3000G 1 Year FortiCare Premium Support"],
+  "FC-10-AC3KG-301-02": ["-DD", "FortiAuthenticator-3000G 1 Year Secure RMA Service"],
+  "FC-10-AC8HG-210-02": ["-DD", "FortiAuthenticator-800G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AC8HG-211-02": ["-DD", "FortiAuthenticator-800G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AC8HG-212-02": ["-DD", "FortiAuthenticator-800G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AC8HG-247-02": ["-DD", "FortiAuthenticator-800G 1 Year FortiCare Premium Support"],
+  "FC-10-AC8HG-301-02": ["-DD", "FortiAuthenticator-800G 1 Year Secure RMA Service"],
+  "FC-10-ACTCR-1343-02": ["-DD", "FortiAuthenticator Carrier License 1 Year FortiAuthenticator Advance / Carrier License - applicable to FAC VMS and FAC-3000F/G only. Providing unlimited RADIUS and TACACs clients."],
+  "FC1-10-0ACVM-248-02": ["-DD", "FortiAuthenticator - Perpetual 1 Year FortiCare Premium Support (1 - 500 USERS)"],
+  "FC1-10-ACVMH-1423-02": ["-DD", "FortiAuthenticator-VMS-DR 1 Year HA/DR/Load Balancing node license for FortiAuthenticator VM Subscription, with FortiCare Elite Support"],
+  "FC1-10-ACVMS-1268-02": ["-DD", "FortiAuthenticator - VM Subscription 1 Year FortiAuthenticator VM Subscription for 100-999 Users, with FortiCare Elite Support"],
+  "FC2-10-0ACVM-248-02": ["-DD", "FortiAuthenticator - Perpetual 1 Year FortiCare Premium Support (1 - 1100 USERS)"],
+  "FC2-10-ACVMS-1268-02": ["-DD", "FortiAuthenticator - VM Subscription 1 Year FortiAuthenticator VM Subscription for 1000-99,999 Users, with FortiCare Elite Support"],
+  "FC3-10-0ACVM-248-02": ["-DD", "FortiAuthenticator - Perpetual 1 Year FortiCare Premium Support (1 - 5100 USERS)"],
+  "FC3-10-ACVMS-1268-02": ["-DD", "FortiAuthenticator - VM Subscription 1 Year FortiAuthenticator VM Subscription for 100,000+ Users, with FortiCare Elite Support"],
+  "FC4-10-0ACVM-248-02": ["-DD", "FortiAuthenticator - Perpetual 1 Year FortiCare Premium Support (1 - 10100 USERS)"],
+  "FC5-10-0ACVM-248-02": ["-DD", "FortiAuthenticator - Perpetual 1 Year FortiCare Premium Support (1 - 50100 USERS)"],
+  "FC6-10-0ACVM-248-02": ["-DD", "FortiAuthenticator - Perpetual 1 Year FortiCare Premium Support (1 - 100100 USERS)"],
+  "FC7-10-0ACVM-248-02": ["-DD", "FortiAuthenticator - Perpetual 1 Year FortiCare Premium Support (1 - 1M USERS)"],
+  "FC8-10-0ACVM-248-02": ["-DD", "FortiAuthenticator - Perpetual 1 Year FortiCare Premium Support (1 - 25100 USERS)"],
+  "FC9-10-0ACVM-248-02": ["-DD", "FortiAuthenticator - Perpetual 1 Year FortiCare Premium Support (1 - 500100 USERS)"],
+  "FCA-10-0ACVM-248-02": ["-DD", "FortiAuthenticator - Perpetual 1 Year FortiCare Premium Support (1mil+ USERS)"],
+  "FCC-FAC10K-LIC": ["", "FortiClient SSO License for FortiAuthenticator FortiClient SSO Mobility Agent License for 10,000 FortiClient connections. It does not include Endpoint Management. SSO MA licenses are stackable"],
+  "FCC-FAC2K-LIC": ["", "FortiClient SSO License for FortiAuthenticator"],
+  "FCC-FACUNL-LIC": ["", "FortiClient SSO License for FortiAuthenticator FortiClient SSO Mobility Agent License for unlimited FortiClient connections. It does not include Endpoint Management"],
+  "FTK-210-100": ["", "FortiToken-210 One hundred pieces one-time password token, time based password generator. Perpetual license, Compatible with FortiGate, FortiAuthenticator and FortiToken Cloud. Encrypted seed file is available via customer support request."],
+  "FTK-210-1000": ["", "FortiToken-210 One thousand pieces one-time password token, time based password generator. Perpetual license, Compatible with FortiGate, FortiAuthenticator and FortiToken Cloud. Encrypted seed file is available via customer support request."],
+  "FTK-210-20": ["", "FortiToken-210 Twenty pieces one-time password token, time based password generator. Perpetual license, Compatible with FortiGate, FortiAuthenticator and FortiToken Cloud. Encrypted seed file is available via customer support request."],
+  "FTK-210-5": ["", "FortiToken-210 Five pieces one-time password token, time based password generator. Perpetual license, Compatible with FortiGate, FortiAuthenticator and FortiToken Cloud. Encrypted seed file is available via customer support request."],
+  "FTK-210-500": ["", "FortiToken-210 Five hundred pieces one-time password token, time based password generator. Perpetual license, Compatible with FortiGate, FortiAuthenticator and FortiToken Cloud. Encrypted seed file is available via customer support request."],
+  "FTK-310-100": ["", "FortiToken-310 100 USB tokens for PKI certificate and client software. Perpetual license"],
+  "FTK-310-20": ["", "FortiToken-310 20 USB tokens for PKI certificate and client software. Perpetual license"],
+  "FTK-310-5": ["", "FortiToken-310 5 USB tokens for PKI certificate and client software. Perpetual license."],
+  "FTK-411-100": ["", "FortiToken-411 One Hundred pieces of 2FA USB-C interfaced security key that supports FIDO U2F/FIDO2"],
+  "FTK-411-20": ["", "FortiToken-411 Twenty pieces of 2FA USB-C interfaced security key that supports FIDO U2F/FIDO2"],
+  "FTK-411-5": ["", "FortiToken-411 Five pieces of 2FA USB-C interfaced security key that supports FIDO U2F/FIDO2"],
+  "FTM-ELIC-10": ["", "FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 10 users"],
+  "FTM-ELIC-100": ["", "FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 100 users"],
+  "FTM-ELIC-1000": ["", "FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 1000 users"],
+  "FTM-ELIC-10000": ["", "FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 10000 users"],
+  "FTM-ELIC-200": ["", "FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 200 users"],
+  "FTM-ELIC-2000": ["", "FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 2000 users"],
+  "FTM-ELIC-25": ["", "FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 25 users"],
+  "FTM-ELIC-5": ["", "FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 5 users"],
+  "FTM-ELIC-50": ["", "FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 50 users"],
+  "FTM-ELIC-500": ["", "FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 500 users"],
+  "FTM-ELIC-5000": ["", "FortiTokenMobile (Electronic License) Software one-time password (OTP) tokens for iOS, Android and Windows devices. License registered to a single Fortinet appliance (non-transferrable), enabling provision of tokens for up to 5000 users"],
+  "SMS-ELIC-100": ["", "FortiSMS"],
+  "SP-FAC300G-PS": ["", "AC power supply"],
+};
+// Fill the largest pack first; round the remainder up with the smallest.
+function pack(total, tiers) {
+  let left = total; const out = [];
+  for (const [size, base] of tiers) { const n = Math.floor(left / size); if (n) { out.push([base, n]); left -= n * size; } }
+  if (left > 0) { const s = tiers[tiers.length - 1][1], hit = out.find(o => o[0] === s); if (hit) hit[1]++; else out.push([s, 1]); }
+  return out;
+}
+// Band for a count: bands = [[lowest count, band], ...], lowest first.
+function band(n, bands) { let b = bands[0][1]; for (const [min, x] of bands) if (n >= min) b = x; return b; }
+// model → [support code, base users, most users]
+const HW = { '300G': ['AC3HG', 1500, 3500], '800G': ['AC8HG', 8000, 18000], '3000F': ['AC3KF', 40000, 240000], '3000G': ['AC3KG', 40000, 1000000] };
+const UP = [[100000, 'FAC-HW-100KUG'], [10000, 'FAC-HW-10KUG'], [1000, 'FAC-HW-1000UG'], [100, 'FAC-HW-100UG']];
+const upFor = v => UP.slice({ '300G': 2, '800G': 1 }[v.model] || 0);
+const VMUP = [[10000, 'FAC-VM-10000-UG'], [1000, 'FAC-VM-1000-UG'], [100, 'FAC-VM-100-UG']];
+const CARE = [[1, 1], [501, 2], [1101, 3], [5101, 4], [10101, 8], [25101, 5], [50101, 6], [100101, 9], [500101, 7], [1000001, 'A']];
+const FTM = [10000, 5000, 2000, 1000, 500, 200, 100, 50, 25, 10, 5].map(s => [s, 'FTM-ELIC-' + s]);
+const n = v => v.ha ? 2 : 1;
+const up100 = x => Math.ceil(x / 100) * 100;
+const total = v => v.dep === 'hw' ? Math.max(HW[v.model][1], up100(v.users)) : v.lic === 'perp' ? up100(v.users) : Math.max(100, v.users);
+const cover = v => v.dep === 'hw' && !v.model ? 'Choose a model first' : `License covers ${total(v).toLocaleString()}`;
+const rules = v => v.dep === 'hw' && v.model && v.users > HW[v.model][2] ? { 'f-users': `The ${v.model} supports up to ${HW[v.model][2].toLocaleString()}. Choose a larger model` } : {};
+function mainRows(v, add) {
+  if (v.dep === 'hw') {
+    const m = HW[v.model], extra = total(v) - m[1];
+    add('Hardware', 'FAC-' + v.model, n(v), 'req');
+    if (extra) pack(extra, upFor(v)).forEach(([b, q]) => add('Licenses', b, q * n(v), 'req'));
+    return add('Support', `FC-10-${m[0]}-247-02`, n(v), 'mand', 'One per appliance');
+  }
+  if (v.lic === 'sub') {
+    add('Subscriptions', `FC${band(total(v), [[100, 1], [1000, 2], [100000, 3]])}-10-ACVMS-1268-02`, total(v), 'req', 'One per user');
+    return v.ha && add('Subscriptions', 'FC1-10-ACVMH-1423-02', 1, 'req', 'Second node');
+  }
+  add('Licenses', 'FAC-VM-BASE', n(v), 'req', 'First 100 users');
+  if (total(v) > 100) pack(total(v) - 100, VMUP).forEach(([b, q]) => add('Licenses', b, q * n(v), 'req'));
+  add('Support', `FC${band(total(v), CARE)}-10-0ACVM-248-02`, n(v), 'mand', v.ha ? 'One per node' : '');
+}
+const ADDONS = {
+  rma: (v, add) => v.rma && add('Support', `FC-10-${HW[v.model][0]}-${v.rma}-02`, n(v), 'opt', 'One per appliance'),
+  ftm: (v, add) => pack(v.ftm, FTM).forEach(([b, q]) => add('Add-ons', b, q, 'opt')),
+  ftk: (v, add) => v.ftk && add('Hardware', 'FTK-' + v.ftk, v.ftkq || 1, 'opt'),
+  ftkq: () => {},
+  sms: (v, add) => add('Add-ons', 'SMS-ELIC-100', v.sms * n(v), 'opt', v.ha ? 'One set per node' : ''),
+  sso: (v, add) => v.sso && add('Licenses', `FCC-FAC${v.sso}-LIC`, v.lic === 'sub' ? 1 : n(v), 'opt', v.ha && v.lic !== 'sub' ? 'One per node' : ''),
+  car: (v, add) => add('Subscriptions', 'FC-10-ACTCR-1343-02', v.lic === 'sub' ? 1 : n(v), 'opt'),
+  psu: (v, add) => add('Accessories', 'SP-FAC300G-PS', v.psu, 'opt'),
+};
+const labelOf = v => `${v.dep === 'hw' ? v.model : 'VM'} · ${total(v)}${v.ha ? ' HA' : ' users'}`;
+
+// Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
+const FIELDS = [
+  { id:'dep', t:'radio', err:"Choose where it runs" },
+  { id:'lic', t:'radio', err:"Choose a license", when: v => v.dep==='vm' },
+  { id:'model', t:'sel', err:"Choose a model", val:"", req:true, ph:"Choose a model", when: v => v.dep==='hw' },
+  { id:'users', t:'num', unit:"users", min:1, max:2000000, val:1000, when: v => v.dep==='hw' || v.lic, hint: v => cover(v) },
+  { id:'ha', t:'chk', when: v => v.dep==='hw' || v.lic },
+  { id:'rma', t:'sel', val:"", req:false, ph:"None", avail: v => v.dep==='hw' },
+  { id:'ftm', t:'num', unit:"tokens", min:0, max:100000, val:0, avail: v => v.dep },
+  { id:'ftk', t:'sel', val:"", req:false, ph:"None", avail: v => v.dep },
+  { id:'ftkq', t:'num', unit:"pack", min:0, max:999, val:0, avail: v => v.ftk },
+  { id:'sms', t:'num', unit:"pack", min:0, max:9999, val:0, avail: v => v.dep },
+  { id:'sso', t:'sel', val:"", req:false, ph:"None", avail: v => v.dep },
+  { id:'car', t:'chk', addon:true, avail: v => v.lic==='sub' || /^3000/.test(v.model) },
+  { id:'psu', t:'num', unit:"unit", min:0, max:99, val:0, avail: v => v.model==='300G' || v.model==='800G' },
+];
+const CALLOUTS = [['c1', v => v.dep==='hw' || v.lic], ['c2', v => v.dep==='hw' || v.lic==='perp'], ['c3', v => v.lic==='sub']];
+
+// ── Shared page behavior ────────────────────────────────────────────────────
+let _lastRows = [], _lastLabel = '', _lastMeta = {}, _tried = false;
+const $ = id => document.getElementById(id);
+const fid = f => (f.t === 'chk' && f.addon ? 'addon-' : 'f-') + f.id;
+const EMPTY = { radio: null, sel: '', num: 0, chk: false };
+
+// A part number by its base (no term). PN holds only part numbers found in the price list.
+function part(base, qty, kind, note) {
+  const p = PN[base];
+  if (!p) throw new Error('Not in the price list: ' + base);
+  const row = { sku: base + p[0], desc: p[1], qty, kind };
+  if (note) row.note = note;
+  if (/^-\d\d$/.test(p[0])) row.keepTerm = true;   // sold in one term only
+  return row;
+}
+
+// Values → rows, label and problems. Everything the page shows or sends comes from here.
+const SECTIONS = ['Hardware', 'Support', 'Subscriptions', 'Licenses', 'Add-ons', 'Accessories'];
+function calc(v) {
+  const errors = {};
+  for (const f of FIELDS) {
+    if (f.when && !f.when(v)) continue;
+    if ((f.t === 'radio' || (f.t === 'sel' && f.req)) && !v[f.id]) errors[fid(f)] = f.err;
+    if (f.t === 'num' && !(v[f.id] >= f.min)) errors[fid(f)] = `Enter at least ${f.min.toLocaleString()} ${f.unit}`;
+    if (f.t === 'num' && v[f.id] > f.max) errors[fid(f)] = `Enter ${f.max.toLocaleString()} or fewer`;
+  }
+  Object.entries(rules(v)).forEach(([id, msg]) => { errors[id] ||= msg; });
+  const addonParts = {}, by = {};
+  let rows = [], label = PRODUCT;
+  if (!Object.keys(errors).length) {
+    const add = (section, base, qty, kind, note) => { if (qty > 0) (by[section] ||= []).push(part(base, qty, kind, note)); };
+    const warnings = [];
+    mainRows(v, add, text => warnings.push({ sku: '⚠', desc: text, qty: null, kind: 'note' }));
+    for (const [id, fn] of Object.entries(ADDONS)) {
+      const f = FIELDS.find(x => x.id === id);
+      if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) continue;
+      const out = [];
+      fn(v, (section, base, qty, kind, note) => { if (qty > 0) out.push([section, base, qty, kind, note]); });
+      addonParts[id] = out.map(o => part(o[1], o[2], o[3], o[4]));
+      if (v[id]) out.forEach(o => add(...o));
+    }
+    rows = [...SECTIONS.filter(s => by[s]).flatMap(s => [{ section: s }, ...by[s]]), ...warnings];
+    label = `${PRODUCT} ${labelOf(v)}`;
+  }
+  const meta = { buildId: BUILD_ID, ...Object.fromEntries(Object.entries(v).filter(([, x]) => x)) };
+  return { rows, label, meta, errors, addonParts };
+}
+
+function readValues() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) { v[f.id] = EMPTY[f.t]; continue; }
+    v[f.id] = f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+  }
+  return v;
+}
+function buildRows() { return calc(readValues()); }
+
+// Show, hide and refill controls to match the choices so far.
+function syncForm() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f)), on = !f.when || f.when(v), usable = on && (!f.avail || f.avail(v));
+    $('w-' + f.id).hidden = !on;
+    if (f.avail) { setDisabled(el, !usable); $('w-' + f.id).setAttribute('aria-disabled', String(!usable)); if (!usable && f.t === 'chk') el.checked = false; }
+    if (on && f.opts) {
+      const list = f.opts(v), key = JSON.stringify(list);
+      if (el.dataset.key !== key) {
+        const was = el.value;
+        el.innerHTML = (f.ph ? `<option value="">${esc(f.ph)}</option>` : '') + list.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');
+        el.dataset.key = key;
+        el.value = list.some(o => o[0] === was) ? was : f.ph ? '' : list[0]?.[0] ?? '';
       }
-    })
-    .catch(() => {});
-})();
+    }
+    if (on && f.off) el.querySelectorAll('[role=radio]').forEach(b => {
+      const off = f.off(v, b.dataset.value); setDisabled(b, off);
+      if (off && b.getAttribute('aria-checked') === 'true') selectRadio(el, null);
+    });
+    v[f.id] = !usable ? EMPTY[f.t] : f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+    if (f.hint) $('h-' + f.id).textContent = usable ? f.hint(v) || '' : '';
+  }
+  CALLOUTS.forEach(([id, when]) => { $(id).hidden = !when(v); });
+  document.querySelectorAll('[data-step]').forEach(card => {
+    const wait = card.querySelector('[data-wait]');
+    if (wait) wait.hidden = [...card.querySelectorAll('[data-w]')].some(w => !w.hidden);
+  });
+}
+
+function pick(group, v) { selectRadio($('f-' + group), v); refresh(); }
+
+function generateBOM() {
+  _tried = true;
+  const r = buildRows();
+  showErrors(r.errors);
+  if (Object.keys(r.errors).length) return false;
+  _lastRows = r.rows; _lastLabel = r.label; _lastMeta = r.meta;
+  return true;
+}
+
+function refresh() {
+  syncForm();
+  const r = buildRows();
+  _lastRows = r.rows;
+  if (_tried) showErrors(r.errors);
+  const first = Object.values(r.errors)[0];
+  renderLines($('out'), r.rows, { empty: first ? first + ' to see the part numbers.' : 'Nothing to add yet.' });
+  renderFoot(r.label, r.rows, first);
+  Object.keys(ADDONS).forEach(id => {
+    const parts = r.addonParts[id] || [];
+    $('sku-' + id).innerHTML = parts.length ? parts.map(p => skuHtml(p.sku) + (p.qty > 1 ? ` ×${p.qty.toLocaleString()}` : '')).join(', ') : '—';
+  });
+}
+
+function addToProjectBOM() {
+  if (!generateBOM()) { focusFirstError(); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:_lastLabel, rows:cartRowsFrom(_lastRows), meta:_lastMeta });
+  flashAdded($('add-btn'));
+  announce(`Added ${_lastLabel} to your BOM.`);
+  return true;
+}
+
+function resetForm() {
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if (f.t === 'radio') selectRadio(el, null); else if (f.t === 'chk') el.checked = false; else el.value = f.val;
+  }
+  _tried = false; showErrors({});
+  refresh();
+}
+
+function toggleCmp(btn) {
+  const rows = document.querySelectorAll('#cmp .cmp-extra'), show = rows[0].hidden;
+  rows.forEach(r => { r.hidden = !show; });
+  btn.textContent = show ? 'Show fewer rows' : btn.dataset.more;
+  btn.setAttribute('aria-expanded', String(show));
+}
+
+const _examples = {
+  "sub6000": { title:"6,000 users, VM subscription with HA", scenario:"Mobile tokens for half the users and single sign-on for every device.", rows:[
+    { section:"Licenses" },
+    part("FCC-FAC10K-LIC", 1, "opt"),
+    { section:"Subscriptions" },
+    part("FC2-10-ACVMS-1268-02", 6000, "req", "One per user"),
+    part("FC1-10-ACVMH-1423-02", 1, "req", "Second node"),
+    { section:"Add-ons" },
+    part("FTM-ELIC-2000", 1, "opt"),
+    part("FTM-ELIC-1000", 1, "opt"),
+  ] },
+  "hw750": { title:"750 users, two appliances", scenario:"A small office pair with mobile tokens and text message backup.", rows:[
+    { section:"Hardware" },
+    part("FAC-300G", 2, "req"),
+    { section:"Support" },
+    part("FC-10-AC3HG-247-02", 2, "mand", "One per appliance"),
+    { section:"Add-ons" },
+    part("FTM-ELIC-1000", 1, "opt"),
+    part("SMS-ELIC-100", 2, "opt", "One per node"),
+  ] },
+};
+const _exQty = {};
+function renderExamples() {
+  const el = $('ex-list'); if (!el) return;
+  el.innerHTML = Object.entries(_examples).map(([id, ex]) => {
+    const c = lineCounts(ex.rows);
+    return `<section class="card example-card" data-fb-role="example-card" data-example-id="${id}" aria-labelledby="h-ex-${id}">
+      <div class="card-h"><h2 id="h-ex-${id}">${esc(ex.title)}</h2><span class="card-m">${plural(c.lines, 'line item', 'line items')}</span></div>
+      <p>${esc(ex.scenario)}</p>
+      <ul class="lines edit" id="ex-${id}" aria-label="Part numbers in ${esc(ex.title)}"></ul>
+      <div class="acts">
+        <button type="button" class="tb-btn" data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')">${IC.plus}Add to BOM</button>
+        <button type="button" class="lnk" data-fb-role="reset-example" data-example-id="${id}" onclick="resetExample('${id}')">Reset quantities</button>
+      </div>
+    </section>`;
+  }).join('');
+  Object.entries(_examples).forEach(([id, ex]) => renderLines($('ex-' + id), ex.rows, { edit:id }));
+}
+function onExampleQty(inp) { (_exQty[inp.dataset.ex] ||= {})[inp.dataset.i] = Math.max(0, parseInt(inp.value, 10) || 0); }
+function readExampleRows(id) { const ex = _examples[id]; return ex ? ex.rows.map((r, i) => r.sku ? { ...r, qty: _exQty[id]?.[i] ?? r.qty } : r) : []; }
+function addExampleToProjectBOM(id) {
+  const ex = _examples[id]; if (!ex) return false;
+  const rows = cartRowsFrom(readExampleRows(id)).filter(r => r.qty > 0);
+  if (!rows.length) { announce('Set at least one quantity above zero.'); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:`${PRODUCT} · ${ex.title}`, rows, meta:{ buildId:BUILD_ID, source:'example', exampleId:id } });
+  flashAdded(document.querySelector(`[data-fb-role=add-example][data-example-id="${id}"]`));
+  announce(`Added ${ex.title} to your BOM.`);
+  return true;
+}
+function resetExample(id) { delete _exQty[id]; if (_examples[id]) renderLines($('ex-' + id), _examples[id].rows, { edit:id }); }
+
+// Build report (?qa=1): one entry per part number, from the same table the page orders from.
+const BUILD_REPORT = Object.entries(PN).map(([base, p]) => ({ sku: base + p[0], r: p[2] ? '⚠ ' + p[2] : '✓ exact', note: p[1] }));
+if (new URLSearchParams(location.search).get('qa') === '1') {
+  $('tab-buildreport').hidden = false;
+  $('br-list').innerHTML = BUILD_REPORT.map(x =>
+    `<li class="ln"><div class="ln-main"><span class="sk">${esc(x.sku)}</span><span class="ln-note">${esc(x.note)}</span><span class="ln-m"><span class="tag ${x.r[0] === '✓' ? 'k-ok' : 'k-warn'}">${esc(x.r)}</span></span></div></li>`).join('');
+}
+
+// For agents and tests: read the page and drive it without clicking.
+window.fabricbomPage = Object.freeze({
+  schemaVersion: '2.0.2',
+  product: PRODUCT,
+  buildId: BUILD_ID,
+  getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
+  getState() {
+    const r = buildRows();
+    return {
+      activeTab: document.querySelector('[role="tab"][aria-selected="true"]')?.dataset.panel || null,
+      fields: Object.fromEntries(Object.keys(this.getMeta().form).map(id => {
+        const el = $(id);
+        return [id, el.matches('[role=radiogroup]') ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null : el.type === 'checkbox' ? el.checked : el.value];
+      })),
+      label: r.label, rows: r.rows.map(x => ({ ...x })), problems: { ...r.errors },
+    };
+  },
+  setTab(id) { switchTab(id); },
+  setField(id, value) {
+    const el = $(id); if (!el || el.getAttribute('aria-disabled') === 'true' || el.disabled) return false;
+    if (el.matches('[role=radiogroup]')) { const b = el.querySelector(`[role=radio][data-value="${value}"]:not([aria-disabled="true"])`); if (!b) return false; b.click(); return true; }
+    if (el.type === 'checkbox') el.checked = !!value; else el.value = String(value);
+    el.dispatchEvent(new Event(el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'input', { bubbles:true }));
+    return true;
+  },
+  setModel(id) { return this.setField(MODEL_FIELD, id); },
+  setQuantity(n) { return this.setField(QTY_FIELD, n); },
+  setAddon(id, on) { return this.setField('addon-' + id, on); },
+  preview() { return generateBOM(); },
+  addToProject() { return addToProjectBOM(); },
+  reset() { resetForm(); },
+  listExamples() { return Object.keys(_examples); },
+  addExample(id) { return addExampleToProjectBOM(id); },
+});
+
+renderExamples();
+refresh();
 </script>
 </body>
 </html>

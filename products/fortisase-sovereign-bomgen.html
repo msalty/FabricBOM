@@ -1,109 +1,1117 @@
+<!DOCTYPE html>
 <!--
   FabricBOM Build Report
   Product: FortiSASE Sovereign
-  Source ordering guide: SSASE-OG-R5-20250918
-  Price list verified against: 2026Q2_Null_Price_list_AMER_SLIMMED.csv
-  Generated: 2026-05-16
-  Compliance fix: header icon uses ../forti-icons/FortiSASE Sovereign-white.svg with role=img and aria-label.
-  
+  Spec: fabricbom-bomgen-spec-v2.0.2
+  Source ordering guide: SSASE-OG-R9-20250904
+  Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
+  Generated: 2026-12-27
+
   SKU Reconciliation:
-  ✓ exact multi-term   FC-10-OVSAE-1081-02-DD           
-  ✓ exact multi-term   FC3-10-EMSSS-552-02-DD           
-  ✓ exact multi-term   FC4-10-EMSSS-552-02-DD           
-  ✓ exact multi-term   FC5-10-EMSSS-552-02-DD           
-  ✓ exact multi-term   FG-91G-BDL-1082-DD               
-  ✓ exact multi-term   FG-901G-BDL-1082-DD              
-  ✓ exact hardware/no-term FAZ-1000G                        
-  ✓ exact hardware/no-term FAZ-3100G                        
-  ⚠ exact hardware/no-term FAZ-3510G                        Comments: End of Order Announcement - Will be removed from 2026 Q3 pricelist
-  ⚠ exact hardware/no-term FAZ-3700G                        Comments: End of Order Announcement - Will be removed from 2026 Q3 pricelist
-  ✓ exact hardware/no-term LIC-FPTS-10K                     
-  ✓ exact hardware/no-term LIC-FPTS-1K                      
-  ✓ exact hardware/no-term LIC-FPTS-50K                     
-  ✓ exact hardware/no-term FS-2048F                         
-  ✓ exact multi-term   FC-10-S2F48-247-02-DD            
-  ⚠ single-term        FC-10-OVSAN-1081-02-12           
-  ⚠ single-term        FC-10-EMSSN-552-02-12            
-  ⚠ unresolved/omitted  FC-10-XXXXX-1082-02-DD           Not found in price list snapshot; not emitted as a cart SKU.
-  ⚠ unresolved/omitted  FAZ-BD-4500G                     Not found in price list snapshot; not emitted as a cart SKU.
-  ⚠ unresolved/omitted  FG-91G-SSNFR                     Not found in price list snapshot; not emitted as a cart SKU.
-  ⚠ unresolved/omitted  FG-901G-SSNFR                    Not found in price list snapshot; not emitted as a cart SKU.
-  ⚠ unresolved/omitted  FAZ-1000G-NFR                    Not found in price list snapshot; not emitted as a cart SKU.
+  ✓  exact                           FAZ-1000G
+  ✓  exact                           FAZ-3100G
+  ✓  exact                           FAZ-3750G
+  ✓  exact                           FC-10-0090G-1082-02-DD
+  ✓  exact                           FC-10-0091G-1082-02-DD
+  ✓  exact                           FC-10-3K80G-1082-02-DD
+  ✓  exact                           FC-10-3K81G-1082-02-DD
+  ✓  exact                           FC-10-AZ1KG-247-02-DD
+  ✓  exact                           FC-10-AZ31G-247-02-DD
+  ✓  exact                           FC-10-FG9H0-1082-02-DD
+  ✓  exact                           FC-10-FG9H1-1082-02-DD
+  ✓  exact                           FC-10-G35G1-1082-02-DD
+  ✓  exact                           FC-10-G3K0G-1082-02-DD
+  ✓  exact                           FC-10-G3K1G-1082-02-DD
+  ✓  exact                           FC-10-G3K5G-1082-02-DD
+  ✓  exact                           FC-10-L375G-247-02-DD
+  ✓  exact                           FC-10-MGSSS-258-02-DD
+  ✓  exact                           FC-10-OVSAE-1081-02-DD
+  ✓  exact                           FC-10-OVSVM-1081-02-DD
+  ✓  exact                           FC1-10-OVSAE-1342-02-DD
+  ✓  exact                           FC1-10-OVSVM-1342-02-DD
+  ✓  exact                           FC3-10-EMSSS-552-02-DD
+  ✓  exact                           FC3-10-EMSSV-552-02-DD
+  ✓  exact                           FC3-10-OVSAE-1342-02-DD
+  ✓  exact                           FC3-10-OVSVM-1342-02-DD
+  ✓  exact                           FC4-10-ADVMS-1401-02-DD
+  ✓  exact                           FC4-10-EMSSS-552-02-DD
+  ✓  exact                           FC4-10-EMSSV-552-02-DD
+  ✓  exact                           FC5-10-EMSSS-552-02-DD
+  ✓  exact                           FC5-10-EMSSV-552-02-DD
+  ✓  exact                           FG-3000G-BDL-1082-DD
+  ✓  exact                           FG-3001G-BDL-1082-DD
+  ✓  exact                           FG-3500G-BDL-1082-DD
+  ✓  exact                           FG-3501G-BDL-1082-DD
+  ✓  exact                           FG-3800G-BDL-1082-DD
+  ✓  exact                           FG-3801G-BDL-1082-DD
+  ✓  exact                           FG-900G-BDL-1082-DD
+  ✓  exact                           FG-901G-BDL-1082-DD
+  ✓  exact                           FG-90G-BDL-1082-DD
+  ✓  exact                           FG-91G-BDL-1082-DD
+
+  Open questions:
+  - The FAZ-3510G in guide R9 is not on the 2026Q4 price list as hardware (only its services are). Left off; the 3750G is offered.
+  - Evaluation kits (FG-91G-SSNFR, FG-901G-SSNFR) are not on the price list, so the evaluation option is left off.
+  - The guide suggests FS-2048F switches; order them from the FortiSwitch page if needed.
+
+  Notes:
+  - Guide R9 lists only the 1342 tunnel part numbers for the hosted portal; the price list has separate ones for the on-premises portal (OVSVM), used here.
+  - Guide R9 prints FC-10-3800G-1082 for the 3800G; the price list code is 3K80G.
+  - The FG-3000G, 3001G, 3500G, 3800G and 3801G are on the price list with the Sovereign service. The guide gives no sizing for them.
+  - FortiGate and FortiAnalyzer hosted by Fortinet are paid with FortiPoints and are left off.
 -->
-<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FabricBOM – FortiSASE Sovereign</title>
-<script type="application/json" id="fabricbom-page-meta">{"schemaVersion":"1.2.1","spec":"fabricbom-bomgen-spec-v1.2.1","product":"FortiSASE Sovereign","source":"SSASE-OG-R5-20250918","tabs":[{"id":"builder","label":"Builder","default":true},{"id":"examples","label":"Examples"},{"id":"architecture","label":"Sizing & Architecture"},{"id":"buildreport","label":"Build Report","qaOnly":true}],"actions":{"preview":"[data-fb-role=preview-bom]","add":"[data-fb-role=add-to-project]","reset":"[data-fb-role=reset-form]"},"formSchema":["deploymentType","fgModel","popCount","fgPerPop","fsaUsers","fazModel","includeSwitches"]}</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FortiSASE Sovereign BOM builder — FabricBOM</title>
+<meta name="description" content="Build a FortiSASE Sovereign bill of materials: a deployment, FortiGate and users, then add the part numbers to your FabricBOM BOM.">
+<meta name="robots" content="noindex">
+<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
+<meta name="build-id" content="fortisase-sovereign-bomgen-20261227-180000">
 <style>
-:root{--forti-red:#EE3124;--forti-border:#DDE1E9;--forti-bg:#F2F4F7;--forti-white:#fff;--forti-text:#2A2F3A;--forti-text-secondary:#6B7589;--forti-text-muted:#9BA5BA;--forti-section-header:#F7F9FC;--forti-input-border:#C8CDD9;--forti-table-head:#EEF1F6;--forti-table-stripe:#F7F9FC;--forti-info-bg:#EEF3FF;--forti-info-border:#B8CBF5;--forti-info-text:#3557A5;--forti-warn-bg:#FFF8EE;--forti-warn-border:#F5D9A0;--forti-warn-text:#8A5800}
-*{box-sizing:border-box} body{margin:0;background:var(--forti-bg);padding:20px;font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.5;color:var(--forti-text)} .page-header{display:flex;gap:12px;align-items:center;margin-bottom:14px} .page-icon{width:42px;height:42px;background-color:var(--forti-red);background-image:url('../forti-icons/fortisase-white.svg');background-size:70%;background-position:center;background-repeat:no-repeat;border-radius:6px;flex-shrink:0} h1{margin:0;font-size:22px} .subtitle{color:var(--forti-text-secondary);font-size:12px} .card{background:#fff;border:1px solid var(--forti-border);border-radius:4px;margin-bottom:14px;overflow:hidden} .card-header{background:var(--forti-section-header);border-bottom:1px solid var(--forti-border);padding:9px 18px;font-weight:700} .card-body{padding:14px 18px} .tabs{display:flex;border-bottom:1px solid var(--forti-border);margin-bottom:14px} .tab{padding:9px 18px;cursor:pointer;background:transparent;border:none;font-size:13px;color:var(--forti-text-secondary);border-bottom:2px solid transparent;margin-bottom:-1px} .tab.active{color:var(--forti-text);border-bottom-color:var(--forti-red);font-weight:600} .tab-panel{display:none} .tab-panel.active{display:block} label{display:block;font-weight:600;margin-bottom:4px} input,select{background:white;border:1px solid var(--forti-input-border);border-radius:3px;padding:6px 9px;font-size:13px;width:100%} input:focus,select:focus{outline:none;border-color:var(--forti-red);box-shadow:0 0 0 2px rgba(238,49,36,.1)} .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:14px} .callout{border-radius:3px;padding:9px 12px;font-size:12px;line-height:1.6;display:flex;gap:8px;margin:10px 0} .info{background:var(--forti-info-bg);border:1px solid var(--forti-info-border);color:var(--forti-info-text)} .warn{background:var(--forti-warn-bg);border:1px solid var(--forti-warn-border);color:var(--forti-warn-text)} table{width:100%;border-collapse:collapse;font-size:12px} th{background:var(--forti-table-head);border:1px solid var(--forti-border);padding:7px 11px;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--forti-text-secondary);text-align:left} td{border:1px solid var(--forti-border);padding:7px 11px;vertical-align:top} tbody tr:nth-child(even) td{background:var(--forti-table-stripe)} .section-row td{background:#EAECF3!important;font-weight:700;font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--forti-text-secondary);border-top:2px solid #C5CAD9} .sku{font-family:'Courier New',monospace;color:#1A4E82;font-size:12px} .nc{color:var(--forti-text-muted)} .badge{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:2px;padding:1px 4px;display:inline-block} .badge-req{background:#FEF0EE;color:#C0392B;border:1px solid #F5C6C2} .badge-opt,.badge-inc{background:#EEF3FF;color:#3557A5;border:1px solid #B8CBF5} .badge-mand{background:#FFF8EE;color:#8A5800;border:1px solid #F5D9A0} button{background:var(--forti-red);color:#fff;border:none;border-radius:3px;padding:8px 12px;font-size:12px;font-weight:700;cursor:pointer;margin-right:8px} button.secondary{background:#6B7589} .cmp-table{margin:14px 0} .cmp-table caption{text-align:left;padding-bottom:6px;font-weight:600;color:var(--forti-text-secondary)} .addon-item{border:1px solid var(--forti-border);border-radius:4px;padding:10px;margin:8px 0;background:#fff} .addon-title{font-weight:700} .addon-desc,.addon-constraint{font-size:12px;color:var(--forti-text-secondary)} .og-faq{border:1px solid var(--forti-border);border-radius:4px;padding:10px;margin-top:14px;background:#fff} .visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(1px,1px,1px,1px)} #stale-banner{display:none}
-</style></head><body>
-<header class="page-header" role="banner"><div class="page-icon" role="img" aria-label="FortiSASE Sovereign"></div><div><h1>FortiSASE Sovereign BOM Generator</h1><div class="subtitle">Built from SSASE-OG-R5-20250918 · Price list: 2026Q2_Null_Price_list_AMER_SLIMMED.csv · Build 2026-05-16T02:31:00</div></div></header>
-<div id="stale-banner" role="alert" class="callout warn">A newer cached version may exist. Hard refresh if this page looks stale.</div>
-<nav class="tabs" role="tablist" aria-label="FortiSASE Sovereign BOM tabs"><button role="tab" id="tab-builder" data-fb-role="tab" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active">Builder</button><button role="tab" id="tab-examples" data-fb-role="tab" data-panel="examples" aria-selected="false" aria-controls="panel-examples" class="tab">Examples</button><button role="tab" id="tab-architecture" data-fb-role="tab" data-panel="architecture" aria-selected="false" aria-controls="panel-architecture" class="tab">Sizing & Architecture</button><button role="tab" id="tab-buildreport" data-fb-role="tab" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" hidden>Build Report</button></nav>
-<main>
-<section id="panel-builder" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel" class="tab-panel active">
-<section class="card"><header class="card-header">What is FortiSASE Sovereign?</header><div class="card-body"><p>FortiSASE Sovereign is a private SASE enablement package for large enterprises, public-sector organizations, and service providers that want to deliver SASE from customer-controlled infrastructure instead of a public vendor-hosted PoP. Fortinet hosts the cloud orchestrator and portal; security inspection runs on FortiGate capacity; log and data residency is anchored by FortiAnalyzer.</p><div class="callout info" role="note"><strong>Start here:</strong> Pick whether the security inspection FortiGates are customer-owned on-premises or consumed via FGaaS. Then size FortiGate capacity, FortiAnalyzer storage, and user licenses.</div></div></section>
-<section class="card"><header class="card-header">FortiSASE vs. FortiSASE Sovereign</header><div class="card-body"><table class="cmp-table"><caption>Responsibility and hosting comparison</caption><thead><tr><th>Area</th><th>FortiSASE</th><th>FortiSASE Sovereign</th></tr></thead><tbody><tr><td>Model</td><td>Public SASE</td><td>Private SASE enablement</td></tr><tr><td>Security Inspection</td><td>Fortinet cloud PoPs</td><td>Customer datacenter or FGaaS-hosted FortiGate capacity</td></tr><tr><td>Log / Data Storage</td><td>Fortinet datacenter</td><td>Customer-controlled FortiAnalyzer</td></tr><tr><td>Lifecycle / Resource Management</td><td>Fortinet</td><td>Customer with Fortinet guidance</td></tr><tr><td>Hybrid with FortiSASE</td><td>Native public service</td><td>Not combined with FortiSASE in one hybrid offer</td></tr></tbody></table></div></section>
-<section class="card"><header class="card-header">Configure BOM</header><div class="card-body"><div class="grid"><div><label for="deploymentType">Deployment Type</label><select id="deploymentType"><option value="onprem">On-prem FortiGate hardware</option><option value="fgaas">FGaaS security inspection</option></select></div><div><label for="fgModel">FortiGate Inspection Model</label><select id="fgModel"><option value="91G">FortiGate-91G · 2.2 Gbps Threat Protection</option><option value="901G">FortiGate-901G · 30 Gbps Threat Protection</option></select></div><div><label for="popCount">Racks / PoPs</label><input id="popCount" type="number" min="1" value="2" aria-describedby="popHelp"></div><div><label for="fgPerPop">FortiGates per PoP</label><input id="fgPerPop" type="number" min="1" value="2"></div><div><label for="fsaUsers">FortiSASE Sovereign Users</label><input id="fsaUsers" type="number" min="1" value="1000"></div><div><label for="fazModel">FortiAnalyzer Model</label><select id="fazModel"><option value="FAZ-1000G">FAZ-1000G · 660 GB/day</option><option value="FAZ-3100G">FAZ-3100G · 3 TB/day</option><option value="FAZ-3510G">FAZ-3510G · 5 TB/day ⚠ EOO noted</option><option value="FAZ-3700G">FAZ-3700G · 8.3 TB/day ⚠ EOO noted</option></select></div><div><label for="fazQty">FortiAnalyzer Qty</label><input id="fazQty" type="number" min="1" value="1"></div></div><div id="popHelp" class="callout warn" role="note"><strong>Architecture note:</strong> The ordering guide examples use multiple PoPs/racks. Security inspection and data sovereignty are customer design decisions, so validate inter-datacenter failover and log-retention needs before final ordering.</div><div class="addon-item"><label><input id="includeSwitches" type="checkbox"> Include FortiSwitch 2048F aggregation switching</label><div class="addon-desc">Adds FS-2048F hardware and FortiCare Premium support. The on-prem examples include FortiSwitches; FGaaS examples do not.</div><div class="addon-constraint">Live SKU: <span class="sku">FS-2048F</span> + <span class="sku">FC-10-S2F48-247-02-DD</span></div></div><div class="callout info" role="note"><strong>User licensing:</strong> Standard user licenses support up to 3 devices per user and include FortiClient endpoint security/connectivity. SKU tier is selected automatically from user count.</div><div class="callout warn" role="note"><strong>Roadmap / launch caveat:</strong> DEM, RBI, API CASB, Agentless ZTNA, Cloud DLP, SOCaaS, and FortiGuard Forensics were listed as not available at launch in the ordering guide.</div><button data-fb-role="preview-bom" onclick="generateBOM()">Preview BOM</button><button data-fb-role="add-to-project" onclick="addToProjectBOM()" style="background:#2E7D32">Add to BOM</button><button data-fb-role="reset-form" class="secondary" onclick="resetForm()">Reset</button><span id="smsg" data-fb-role="status" role="status" aria-live="polite" aria-atomic="true"></span></div></section>
-<section id="preview" class="card" hidden><header class="card-header">BOM Preview</header><div class="card-body"><table><caption class="visually-hidden">FortiSASE Sovereign BOM preview</caption><thead><tr><th>Part Number</th><th>Description</th><th>Qty</th><th>Type</th><th>Notes</th></tr></thead><tbody id="bomBody"></tbody></table><div style="margin-top:10px"><button data-fb-role="copy-tsv" onclick="copyTSV()">Copy TSV</button><button data-fb-role="print-preview" onclick="window.print()">Print</button></div></div></section>
-<details class="og-faq" data-fb-role="og-faq"><summary>Ordering process notes</summary><dl><dt>What four components are required?</dt><dd>Cloud orchestrator/portal, FortiGate security inspection entitlement/capacity, FortiAnalyzer log storage, and user licensing are all required.</dd><dt>Can Sovereign be combined with FortiSASE?</dt><dd>No. FortiSASE Sovereign is designed as a private deployment model, not as a hybrid extension of the public FortiSASE service.</dd><dt>Can FortiGate inspection be hosted by Fortinet?</dt><dd>Yes, the ordering guide references FGaaS as a way to consume hosted FortiGate inspection capacity while keeping FortiAnalyzer aligned to residency requirements.</dd></dl></details>
-</section>
-<section id="panel-examples" role="tabpanel" aria-labelledby="tab-examples" data-fb-role="panel" class="tab-panel" hidden><section class="card"><header class="card-header">Reference Packages</header><div class="card-body"><p class="nc">Reference quantities are based on the ordering guide examples. FAZ-BD-4500G and several NFR/eval hardware SKUs were not present in the supplied price list snapshot, so production examples avoid emitting those unresolved SKUs.</p><div id="examplesHost"></div></div></section></section>
-<section id="panel-architecture" role="tabpanel" aria-labelledby="tab-architecture" data-fb-role="panel" class="tab-panel" hidden><section class="card"><header class="card-header">Sizing & Architecture Notes</header><div class="card-body"><table class="cmp-table"><caption>FortiGate and FortiAnalyzer sizing references from the ordering guide</caption><thead><tr><th>Component</th><th>Small</th><th>Large</th></tr></thead><tbody><tr><td>FortiGate option</td><td>91G · 2.2 Gbps threat protection · 2,500 gateway tunnel clients</td><td>901G · 30 Gbps threat protection · 50,000 gateway tunnel clients</td></tr><tr><td>Example inspection capacity</td><td>24 × 91G = 52.8 Gbps total threat protection</td><td>16 × 901G = 480 Gbps total threat protection</td></tr><tr><td>FortiAnalyzer options</td><td>1000G / 3100G / 3510G / 3700G</td><td>Big Data 4500G appears in the guide but is unresolved in this price list snapshot</td></tr></tbody></table><div class="callout warn" role="note"><strong>FortiAnalyzer caveat:</strong> FAZ-3510G and FAZ-3700G exist in the price list but include End of Order announcement comments. Validate current ordering status before quoting.</div></div></section></section>
-<section id="panel-buildreport" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" class="tab-panel" hidden><section class="card"><header class="card-header">Build Report</header><div class="card-body"><pre style="white-space:pre-wrap">FabricBOM Build Report
-  Product: FortiSASE Sovereign
-  Source ordering guide: SSASE-OG-R5-20250918
-  Price list verified against: 2026Q2_Null_Price_list_AMER_SLIMMED.csv
-  Generated: 2026-05-16
-  Compliance fix: header icon uses ../forti-icons/FortiSASE Sovereign-white.svg with role=img and aria-label.
-  
-  SKU Reconciliation:
-  ✓ exact multi-term   FC-10-OVSAE-1081-02-DD           
-  ✓ exact multi-term   FC3-10-EMSSS-552-02-DD           
-  ✓ exact multi-term   FC4-10-EMSSS-552-02-DD           
-  ✓ exact multi-term   FC5-10-EMSSS-552-02-DD           
-  ✓ exact multi-term   FG-91G-BDL-1082-DD               
-  ✓ exact multi-term   FG-901G-BDL-1082-DD              
-  ✓ exact hardware/no-term FAZ-1000G                        
-  ✓ exact hardware/no-term FAZ-3100G                        
-  ⚠ exact hardware/no-term FAZ-3510G                        Comments: End of Order Announcement - Will be removed from 2026 Q3 pricelist
-  ⚠ exact hardware/no-term FAZ-3700G                        Comments: End of Order Announcement - Will be removed from 2026 Q3 pricelist
-  ✓ exact hardware/no-term LIC-FPTS-10K                     
-  ✓ exact hardware/no-term LIC-FPTS-1K                      
-  ✓ exact hardware/no-term LIC-FPTS-50K                     
-  ✓ exact hardware/no-term FS-2048F                         
-  ✓ exact multi-term   FC-10-S2F48-247-02-DD            
-  ⚠ single-term        FC-10-OVSAN-1081-02-12           
-  ⚠ single-term        FC-10-EMSSN-552-02-12            
-  ⚠ unresolved/omitted  FC-10-XXXXX-1082-02-DD           Not found in price list snapshot; not emitted as a cart SKU.
-  ⚠ unresolved/omitted  FAZ-BD-4500G                     Not found in price list snapshot; not emitted as a cart SKU.
-  ⚠ unresolved/omitted  FG-91G-SSNFR                     Not found in price list snapshot; not emitted as a cart SKU.
-  ⚠ unresolved/omitted  FG-901G-SSNFR                    Not found in price list snapshot; not emitted as a cart SKU.
-  ⚠ unresolved/omitted  FAZ-1000G-NFR                    Not found in price list snapshot; not emitted as a cart SKU.</pre></div></section></section>
-</main>
-<script>
-const CATALOG={"FC-10-OVSAE-1081-02-DD": {"sku": "FC-10-OVSAE-1081-02-DD", "desc": "FortiSASE Sovereign SASE 1 Year Sovereign SASE subscription service of cloud orchestrator and web portal with FortiCare Premium. Requires FortiGate Sovereign SASE entitlement for security inspection and Sovereign SASE user licenses.", "comments": "", "status": "exact multi-term"}, "FC3-10-EMSSS-552-02-DD": {"sku": "FC3-10-EMSSS-552-02-DD", "desc": "FortiSASE Sovereign User addon 1 Year Sovereign SASE User License for up to 1,999 users. Standard user licenses supports Cloud-delivered security via Sovereign SASE with secure private access via unified agent (SASE, ZTNA, VPN) or agent-less via SWG.  Includes 3 devices per-user, FortiClient EPP/ATP and FortiCare Premium.", "comments": "", "status": "exact multi-term"}, "FC4-10-EMSSS-552-02-DD": {"sku": "FC4-10-EMSSS-552-02-DD", "desc": "FortiSASE Sovereign User addon 1 Year Sovereign SASEUser License for 2,000 - 9,999 users. Standard user licenses supports Cloud-delivered security via Sovereign SASE with secure private access via unified agent (SASE, ZTNA, VPN) or agent-less via SWG.  Includes 3 devices per-user, FortiClient EPP/ATP and FortiCare Premium .", "comments": "", "status": "exact multi-term"}, "FC5-10-EMSSS-552-02-DD": {"sku": "FC5-10-EMSSS-552-02-DD", "desc": "FortiSASE Sovereign User addon 1 Year Sovereign SASE User License for 10,000+ users. Standard user licenses supports Cloud-delivered security via Sovereign SASE with secure private access via unified agent (SASE, ZTNA, VPN) or agent-less via SWG.  Includes 3 devices per-user, FortiClient EPP/ATP and FortiCare Premium .", "comments": "", "status": "exact multi-term"}, "FG-91G-BDL-1082-DD": {"sku": "FG-91G-BDL-1082-DD", "desc": "FortiGate-91G Hardware plus 1 Year FortiCare Premium and Sovereign SASE Security Inspection Service.", "comments": "", "status": "exact multi-term"}, "FG-901G-BDL-1082-DD": {"sku": "FG-901G-BDL-1082-DD", "desc": "FortiGate-901G Hardware plus 1 Year FortiCare Premium and Sovereign SASE Security Inspection Service.", "comments": "", "status": "exact multi-term"}, "FAZ-1000G": {"sku": "FAZ-1000G", "desc": "FortiAnalyzer-1000G Centralized logging & analysis appliance - 2x 2.5GbE RJ45 + 2 x 25GbE SFP28, 32TB storage, up to 660 GB/Day of Logs.", "comments": "", "status": "exact hardware/no-term"}, "FAZ-3100G": {"sku": "FAZ-3100G", "desc": "FortiAnalyzer-3100G Centralized log & analysis appliance - 2x GE RJ45, 2x 25GE SFP28, 64TB storage, up to 3000 GB/Day of Logs", "comments": "", "status": "exact hardware/no-term"}, "FAZ-3510G": {"sku": "FAZ-3510G", "desc": "FortiAnalyzer-3510G Centralized log & analysis appliance - 2 x GbE RJ45 ports, 2x SFP28 ports, 96TB storage, dual power supplies, 5000 GB/Day of logs.", "comments": "End of Order Announcement - Will be removed from 2026 Q3 pricelist", "status": "exact hardware/no-term"}, "FAZ-3700G": {"sku": "FAZ-3700G", "desc": "FortiAnalyzer-3700G Centralized log & analysis appliance - 2x 10GE RJ-45 + 2x 25GE SFP28 slots, 240TB HDD + 19.2TB NVMe SSD storage, up to 8300 GB/Day of Logs.", "comments": "End of Order Announcement - Will be removed from 2026 Q3 pricelist", "status": "exact hardware/no-term"}, "LIC-FPTS-10K": {"sku": "LIC-FPTS-10K", "desc": "FortiPoint License 10,000 FortiPoints package. Additional terms and conditions governing usage and termination of service will be covered in the Service Description. Points added from this SKU have an 1-year expiration.", "comments": "", "status": "exact hardware/no-term"}, "LIC-FPTS-1K": {"sku": "LIC-FPTS-1K", "desc": "FortiPoint License 1,000 FortiPoints package. Additional terms and conditions governing usage and termination of service will be covered in the Service Description. Points added from this SKU have an 1-year expiration.", "comments": "", "status": "exact hardware/no-term"}, "LIC-FPTS-50K": {"sku": "LIC-FPTS-50K", "desc": "FortiPoint License 50,000 FortiPoints package. Additional terms and conditions governing usage and termination of service will be covered in the Service Description. Points added from this SKU have an 1-year expiration.", "comments": "", "status": "exact hardware/no-term"}, "FS-2048F": {"sku": "FS-2048F", "desc": "FortiSwitch-2048F Layer 2/3 FortiGate switch controller compatible switch with 48x25G(SFP28) +8x100G (QSFP28)+2x10G(SFP+). Dual AC power supplies", "comments": "", "status": "exact hardware/no-term"}, "FC-10-S2F48-247-02-DD": {"sku": "FC-10-S2F48-247-02-DD", "desc": "FortiSwitch-2048F 1 Year FortiCare Premium Support", "comments": "", "status": "exact multi-term"}, "FC-10-OVSAN-1081-02-12": {"sku": "FC-10-OVSAN-1081-02-12", "desc": "FortiSASE Sovereign SASE Eval 1 Year EVAL of Sovereign SASE Cloud Orchestrator and Web portal with FortiCare Premium. Requires FortiSASE Sovereign SASE Eval User  licenses (Not included) and requires SSNFR FortiGates. Maximum of 100 users allowed in this EVAL version.", "comments": "", "status": "single-term"}, "FC-10-EMSSN-552-02-12": {"sku": "FC-10-EMSSN-552-02-12", "desc": "FortiSASE Sovereign SASE Eval User 1 Year 25 User EVAL Package to be used with EVAL Sovereign SASE Cloud Orchestrator and Web Portal. Maximum order purchase of 4 packages (100 users total).", "comments": "", "status": "single-term"}};
-let _lastRows=[],_lastLabel='',_lastMeta={},_selectedModelId=null;
-function sku(s,qty,kind,note){return {sku:s,desc:(CATALOG[s]||{desc:'UNRESOLVED'}).desc,qty,kind,note:note||''}}
-function userSku(users){return users<2000?'FC3-10-EMSSS-552-02-DD':users<10000?'FC4-10-EMSSS-552-02-DD':'FC5-10-EMSSS-552-02-DD'}
-function generateBOM(){const dep=document.getElementById('deploymentType').value, model=document.getElementById('fgModel').value, pops=+popCount.value||1, per=+fgPerPop.value||1, fgQty=pops*per, users=+fsaUsers.value||1, faz=fazModel.value, fazQ=+fazQty.value||1; _selectedModelId=model; const rows=[{section:'Core FortiSASE Sovereign'},sku('FC-10-OVSAE-1081-02-DD',1,'req','Cloud orchestrator and web portal'),sku(userSku(users),users,'req','Per-user license tier selected from user count'),{section:'Security Inspection'}]; if(dep==='onprem') rows.push(sku(model==='91G'?'FG-91G-BDL-1082-DD':'FG-901G-BDL-1082-DD',fgQty,'req','Hardware bundle with Sovereign SASE Security Inspection Service')); else rows.push(sku(model==='91G'?'LIC-FPTS-10K':'LIC-FPTS-50K',fgQty,'req','FGaaS FortiPoint capacity placeholder; validate points required')); rows.push({section:'Data Sovereignty / Logging'},sku(faz,fazQ,'req','Regional log storage and archiving')); if(faz==='FAZ-3510G'||faz==='FAZ-3700G') rows.push({sku:'⚠',desc:'Selected FortiAnalyzer has End of Order announcement comments in the price list. Validate availability before quote.',qty:null,kind:'note',note:'Price-list comment'}); if(includeSwitches.checked) rows.push({section:'Optional Switching'},sku('FS-2048F',pops,'opt','Aggregation switch from on-prem examples'),sku('FC-10-S2F48-247-02-DD',pops,'opt','FortiCare Premium support for FS-2048F')); if(dep==='fgaas') rows.push({sku:'⚠',desc:'FGaaS packages in the ordering guide include FortiPoint LIC-FPTS examples. Use Fortinet sizing guidance to confirm FortiPoint quantity.',qty:null,kind:'note',note:'FGaaS sizing'}); _lastRows=rows; _lastLabel=`FortiSASE Sovereign ${model} · ${users} users · ${pops} PoP(s)`; _lastMeta={deployment:dep, fortigate:model, users, pops, generated:new Date().toISOString()}; renderRows(rows); preview.hidden=false; smsg.textContent='BOM preview generated.'; return rows;}
-function renderRows(rows){bomBody.innerHTML=rows.map(r=>r.section?`<tr class="section-row"><td colspan="5">${r.section}</td></tr>`:`<tr><td class="sku">${r.sku}</td><td><span class="nc">${r.desc}</span></td><td>${r.qty??''}</td><td>${r.kind?`<span class="badge badge-${r.kind}">${r.kind}</span>`:''}</td><td class="nc">${r.note||''}</td></tr>`).join('')}
-function cartRows(rows){return rows.filter(r=>{if(r.section)return false;if(!r.sku||typeof r.sku!=='string')return false;const s=r.sku.trim();if(!s)return false;if(/^[⚠!—\-?]+$/.test(s))return false;return true;})}
-function addToProjectBOM(){if(!_lastRows.length)generateBOM();window.parent.postMessage({type:'FABRICBOM_ADD',product:'FortiSASE Sovereign',label:_lastLabel,rows:cartRows(_lastRows),meta:_lastMeta},'*');smsg.textContent='Added to BOM.'}
-function resetForm(){deploymentType.value='onprem';fgModel.value='91G';popCount.value=2;fgPerPop.value=2;fsaUsers.value=1000;fazModel.value='FAZ-1000G';fazQty.value=1;includeSwitches.checked=false;_lastRows=[];preview.hidden=true;smsg.textContent='Reset complete.'}
-function copyTSV(){
-  if(!_lastRows.length)generateBOM();
-  const lines=cartRows(_lastRows).map(r=>[r.sku,r.desc,r.qty,r.kind,r.note].join('\t')).join('\n');
-  navigator.clipboard.writeText(lines);
-  document.getElementById('smsg').textContent='TSV copied.';
+  /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
+     Paste verbatim. Product-specific CSS goes in the block marked
+     "Product-specific" below it, and must use these tokens. */
+  :root{
+    --text:#2A2F3A; --label:#4A5168; --muted:#6B7589; --faint:#8C94A6; --icon:#AEB5C3;
+    --line:#E6E9EF; --line2:#EEF0F4; --input:#C8CDD9; --bg:#F2F4F7;
+    --red:#EE3124; --red-h:#D42A1E; --red-bg:#FDECEA; --link:#C0392B; --link-h:#962D22;
+    --blue:#1A4E82; --green:#1E7A45; --err:#B3261E;
+    --warn-bg:#FFF4E0; --warn-b:#F0D9A8; --warn-t:#8A5300; --warn-ink:#5C3A00;
+    --info-bg:#EEF3FB; --info-b:#CFDCEF; --info-ink:#1E3A5F;
+    --ring:0 0 0 3px rgba(238,49,36,.14);
+    --pad:32px; --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;}
+  [hidden]{display:none!important;}
+  button,input,select,textarea{font:inherit;color:inherit;}
+  fieldset{border:none;min-width:0;}
+  :focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  i[data-ic]{display:inline-block;width:14px;height:14px;flex-shrink:0;}   /* holds the space until drawIcons() runs */
+
+  /* Page frame */
+  .pg{width:100%;max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:28px var(--pad) 32px;display:flex;flex-direction:column;gap:20px;flex:1 0 auto;}
+  .tab-panel{display:flex;flex-direction:column;gap:20px;min-width:0;}
+
+  /* Header (the app's breadcrumb sits above it) */
+  .pg-head{display:flex;flex-direction:column;gap:6px;}
+  .pg-title{display:flex;align-items:center;gap:12px;min-width:0;}
+  /* product icon: the library's white file on Fortinet red, the same file the app's sidebar shows */
+  .pg-ic{width:40px;height:40px;border-radius:10px;flex-shrink:0;background:var(--red) var(--ic,none) center/62% no-repeat;}
+  .pg-head h1{font-size:26px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;}
+  .pg-sub{font-size:14px;color:var(--label);max-width:720px;}
+  .pg-src{display:flex;align-items:flex-start;gap:6px;font-size:13px;color:var(--muted);}
+  .pg-src svg{flex-shrink:0;margin-top:2px;color:var(--faint);}
+
+  /* Buttons and links */
+  .tb-btn{height:40px;padding:0 14px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;font-weight:600;color:var(--text);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s;}
+  .tb-btn:hover{background:#F7F8FA;border-color:var(--icon);}
+  .tb-btn:disabled{opacity:.45;cursor:default;}
+  .tb-btn svg{flex-shrink:0;}
+  .tb-primary{background:var(--red);border-color:var(--red);color:#fff;}
+  .tb-primary:hover{background:var(--red-h);border-color:var(--red-h);}
+  .tb-btn.is-done{background:var(--green);border-color:var(--green);color:#fff;}
+  .tb-sm{height:34px;padding:0 12px;font-size:13px;border-radius:6px;}
+  .lnk{background:none;border:none;padding:6px 2px;font-weight:600;color:var(--link);cursor:pointer;border-radius:4px;}
+  .lnk:hover{color:var(--link-h);text-decoration:underline;}
+
+  /* Tabs */
+  /* the bottom rule is an inset shadow so the row can scroll sideways on narrow phones without clipping the red underline */
+  .tabs{display:flex;align-items:flex-end;gap:4px;box-shadow:inset 0 -1px 0 var(--line);overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{flex-shrink:0;height:44px;padding:0 14px;border:none;border-bottom:2px solid transparent;background:none;font-size:15px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;}
+  .tab:hover{color:var(--text);}
+  .tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--red);}
+  .tab:focus-visible{outline-offset:-2px;}
+  .tab-n{min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#E6E9EF;color:var(--label);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;}
+  .tabs-end{flex-shrink:0;margin:0 4px 0 auto;align-self:center;white-space:nowrap;}
+
+  /* Cards */
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;min-width:0;}
+  .card-h{display:flex;align-items:center;gap:10px;min-width:0;}
+  .card-h h2{flex:1;min-width:0;font-size:17px;line-height:1.3;font-weight:700;overflow-wrap:anywhere;}
+  .card-m{font-size:13px;color:var(--muted);font-weight:400;}
+  .sn{width:26px;height:26px;border-radius:50%;background:var(--red-bg);color:var(--link);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .card > p:not([class]),.prose{font-size:14px;line-height:1.5;color:var(--label);}
+  .card > p:not([class]) strong{color:var(--text);}
+  .card-h + .hint{margin-top:-6px;}
+  .acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;}
+  .stack{display:flex;flex-direction:column;gap:inherit;}
+
+  /* Fields */
+  .fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px 20px;}
+  .fld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .fld > label,.fld > legend,.fld-l{padding:0;font-size:13px;font-weight:600;color:var(--label);}
+  .fld > legend{margin-bottom:6px;}
+  .req{color:var(--red);}
+  .hint{font-size:13px;color:var(--muted);line-height:1.4;}
+  .in{width:100%;min-width:0;height:40px;padding:0 12px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;color:var(--text);}
+  .in:hover{border-color:var(--icon);}
+  .in:focus{outline:none;border-color:var(--red);box-shadow:var(--ring);}
+  .in[aria-invalid="true"],.step:has(input[aria-invalid="true"]){border-color:var(--err);background:#FFF8F7;}
+  .sel{position:relative;display:flex;min-width:0;}
+  .sel select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;text-overflow:ellipsis;}
+  .sel > svg{position:absolute;right:11px;top:50%;margin-top:-7px;width:14px;height:14px;pointer-events:none;color:var(--label);}
+  .field-err{display:flex;align-items:flex-start;gap:6px;font-size:13px;font-weight:600;color:var(--err);line-height:1.4;}
+  .field-err svg{flex-shrink:0;margin-top:2px;}
+
+  /* Quantity stepper */
+  .step{display:inline-flex;width:148px;max-width:100%;height:40px;border:1px solid var(--input);border-radius:8px;background:#fff;overflow:hidden;}
+  .step button{width:40px;flex-shrink:0;border:none;background:#F4F6F9;font-size:20px;line-height:1;color:var(--label);cursor:pointer;}
+  .step button:hover{background:#E9ECF1;color:var(--text);}
+  .step button:disabled{background:#F8F9FB;color:var(--icon);cursor:default;}
+  .step button:focus-visible{outline-offset:-2px;}
+  .step input{flex:1;min-width:0;width:100%;border:none;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;background:transparent;-moz-appearance:textfield;}
+  .step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+  .step input:focus{outline:none;}
+  .step:focus-within{border-color:var(--red);box-shadow:var(--ring);}
+  .step.sm{width:112px;height:34px;border-radius:6px;}
+  .step.sm button{width:32px;font-size:17px;}
+  .step.sm input{font-size:14px;}
+
+  /* Choice cards (radio group) */
+  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;}
+  .opt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:12px 42px 12px 14px;border:1px solid var(--input);border-radius:10px;background:#fff;text-align:left;cursor:pointer;transition:border-color .12s,background .12s,box-shadow .12s;}
+  .opt:hover{border-color:var(--icon);background:#FAFBFC;}
+  .opt::after{content:'';position:absolute;top:13px;right:14px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--icon);background:#fff;box-sizing:border-box;}
+  .opt[aria-checked="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);background:#FFF8F7;}
+  .opt[aria-checked="true"]::after{border:5.5px solid var(--red);}
+  .opt[aria-disabled="true"]{opacity:.45;cursor:default;}
+  .opt-t{font-size:15px;font-weight:700;color:var(--text);}
+  .opt-s{font-size:13px;color:var(--muted);line-height:1.35;}
+  /* form-factor art from the Fortinet icon library (color version), only on form-factor choices */
+  .opt:has(.opt-ic){display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:2px;align-content:center;}
+  .opt:has(.opt-ic) > :not(.opt-ic){grid-column:2;}
+  .opt-ic{grid-row:1 / span 2;align-self:center;width:40px;height:40px;}
+
+  /* Checkbox rows */
+  .chk{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:10px 0;cursor:pointer;}
+  .chk input,.addon input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;flex-shrink:0;accent-color:var(--red);cursor:pointer;}
+  .chk-t{font-size:15px;font-weight:600;}
+  .chk-s{display:block;font-size:13px;font-weight:400;color:var(--muted);}
+
+  /* Callouts */
+  .callout{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border:1px solid;border-radius:10px;font-size:14px;line-height:1.45;}
+  .callout > svg{flex-shrink:0;width:16px;height:16px;margin-top:2px;}
+  .callout > div{flex:1;min-width:0;overflow-wrap:anywhere;}
+  .callout.info{background:var(--info-bg);border-color:var(--info-b);color:var(--info-ink);}
+  .callout.info > svg{color:var(--blue);}
+  .callout.warn{background:var(--warn-bg);border-color:var(--warn-b);color:var(--warn-ink);}
+  .callout.warn > svg{color:var(--warn-t);}
+
+  /* Comparison table */
+  .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  /* wide tables: a soft shadow on the right edge while there is more to scroll */
+  .cmp-wrap.wide{background:linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) 100% 0 / 40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(30,36,48,.16),transparent) 100% 0 / 14px 100% no-repeat scroll;}
+  .cmp-hint{display:none;}
+  .cmp-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 130px + 140px);}
+  .cmp-table th,.cmp-table td{padding:10px 12px;text-align:left;vertical-align:top;border-top:1px solid var(--line2);}
+  .cmp-table thead th{border-top:none;padding-top:0;font-size:13px;font-weight:600;color:var(--muted);}
+  .cmp-table th:first-child{padding-left:0;}
+  .cmp-table tbody th{width:30%;font-weight:600;color:var(--text);}
+  .cmp-table td{color:var(--label);}
+  .cmp-yes{color:var(--green);font-weight:600;}
+  .cmp-no{color:var(--faint);}
+  .cmp-wrap.wide th:first-child{position:sticky;left:0;z-index:1;background:#fff;}
+
+  /* Add-ons */
+  .addons{display:flex;flex-direction:column;}
+  .addon-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:6px;padding:16px 0;border-top:1px solid var(--line2);}
+  .addon-item:first-child{border-top:none;padding-top:0;}
+  .addon-item:last-child{padding-bottom:0;}
+  .addon-item > *{grid-column:1;}
+  .addon{display:flex;align-items:flex-start;gap:10px;cursor:pointer;}
+  .addon-label{font-size:15px;font-weight:600;color:var(--text);}
+  .addon-ctl{grid-column:2;grid-row:1 / span 4;align-self:start;}
+  .addon-ctl .sel{width:220px;max-width:100%;}
+  .addon-item:has(.addon input[type=checkbox]) > :is(.addon-desc,.addon-constraint,.addon-sku){margin-left:30px;}
+  .addon-desc{font-size:14px;line-height:1.45;color:var(--label);}
+  .addon-constraint{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.4;color:var(--warn-t);}
+  .addon-constraint svg{flex-shrink:0;margin-top:2px;}
+  .addon-sku{font-size:13px;color:var(--muted);}
+  .addon-item[aria-disabled="true"]{opacity:.45;}
+
+  /* Part numbers (click to open the app's part number card) */
+  .sk{font-family:'Courier New',monospace;font-size:14px;font-weight:700;line-height:20px;color:var(--blue);overflow-wrap:anywhere;}
+  button.sk{max-width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .12s;}
+  button.sk:hover{text-decoration-color:currentColor;}
+  .sk .dd{color:var(--faint);}
+  .addon-sku .sk{font-size:13px;}
+
+  /* Line items: what gets added, example BOMs */
+  .lines{list-style:none;display:flex;flex-direction:column;container:lines / inline-size;}
+  .ln-h,.ln{display:grid;grid-template-columns:minmax(0,1fr) 64px 116px;}
+  .lines.edit .ln-h,.lines.edit .ln{grid-template-columns:minmax(0,1fr) 128px 116px;}
+  .ln-h{padding-bottom:6px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);}
+  .ln-h > :nth-child(2){text-align:center;}
+  .ln{align-items:start;padding:12px 0;border-top:1px solid var(--line2);}
+  .ln-h + .ln,.ln-h + .ln-sec{border-top:none;}
+  .ln-main{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:16px;}
+  .ln-desc{font-size:14px;line-height:1.4;color:var(--label);overflow-wrap:anywhere;}
+  .ln-note{font-size:13px;line-height:1.4;color:var(--muted);}
+  .ln-qty{display:flex;justify-content:center;line-height:20px;font-weight:600;font-variant-numeric:tabular-nums;}
+  .ln-m{display:none;}
+  .ln-sec{padding:14px 0 2px;font-size:13px;font-weight:700;color:var(--label);border-top:1px solid var(--line2);}
+  .ln-call{padding:10px 0;border-top:1px solid var(--line2);}
+  .ln-empty{padding:18px 16px;border:1px dashed var(--input);border-radius:8px;text-align:center;color:var(--muted);}
+  .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;white-space:nowrap;}
+  .k-req{background:#fff;box-shadow:inset 0 0 0 1px #DDE1E9;color:var(--label);}
+  .k-opt,.k-inc{background:#EAF1FB;color:var(--blue);}
+  .k-mand{background:#FCEDEC;color:#A3271D;}
+  .k-excl{background:#F0F1F4;color:var(--muted);}
+  /* build report results (?qa=1 only) */
+  .k-ok{background:#E8F3EC;color:var(--green);}
+  .k-warn{background:var(--warn-bg);color:var(--warn-t);}
+  .k-bad{background:#FCEDEC;color:#A3271D;}
+  .lines > li:first-child{border-top:none;}
+  .lines.flat .ln{grid-template-columns:minmax(0,1fr);}
+  .lines.flat .ln-main{padding-right:0;}
+  .lines.flat .ln-m{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+  @container lines (max-width:560px){
+    .ln-h{display:none;}
+    .ln,.lines.edit .ln{grid-template-columns:minmax(0,1fr);}
+    .ln-main{padding-right:0;}
+    .ln > .ln-qty,.ln > .ln-type{display:none;}
+    .ln-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:4px;font-size:13px;color:var(--muted);}
+    .ln-m .k-req{display:none;}
+    .ln-m:empty{display:none;}
+    .lines.edit .ln > .ln-qty{display:flex;justify-content:flex-start;margin-top:8px;}
+    .ln-sec{padding-top:16px;}
+  }
+
+  /* Ordering notes */
+  .og-faq{background:#fff;border:1px solid var(--line);border-radius:10px;}
+  .og-faq summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;font-size:15px;font-weight:600;cursor:pointer;border-radius:10px;}
+  .og-faq summary::-webkit-details-marker{display:none;}
+  .og-faq summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--label);border-bottom:2px solid var(--label);transform:translateY(-2px) rotate(45deg);transition:transform .15s;}
+  .og-faq[open] summary::after{transform:translateY(2px) rotate(-135deg);}
+  .og-faq summary:focus-visible{outline-offset:-2px;}
+  .og-faq dl{display:flex;flex-direction:column;gap:12px;padding:14px 20px 18px;border-top:1px solid var(--line2);}
+  .og-faq dt{font-weight:600;}
+  .og-faq dd{margin-top:2px;color:var(--label);line-height:1.5;}
+
+  /* Build stamp */
+  .build-stamp{font-size:12px;line-height:1.5;color:var(--faint);overflow-wrap:anywhere;}
+  .build-stamp code{font-family:'Courier New',monospace;}
+
+  /* Add to BOM bar */
+  #foot{position:sticky;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E9;box-shadow:0 -4px 16px rgba(30,36,48,.06);}
+  .f-in{max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:12px var(--pad);display:flex;align-items:center;gap:12px 24px;min-height:64px;}
+  .f-sum{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;}
+  .f-t{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s.warn{color:var(--warn-t);font-weight:600;}
+  #add-btn{min-width:150px;}
+
+  /* Phones */
+  @media (max-width:600px){
+    :root{--pad:16px;}
+    .pg{padding-top:16px;padding-bottom:24px;gap:16px;}
+    .tab-panel{gap:16px;}
+    .pg-head h1{font-size:22px;line-height:1.25;}
+    .pg-ic{width:32px;height:32px;border-radius:8px;}
+    .card{padding:16px;gap:12px;}
+    .card-h h2{font-size:16px;}
+    .tab{padding:0 10px;}
+    .in,.step,.tb-btn{height:44px;}
+    .in,.step input{font-size:16px;}
+    .step button{width:44px;}
+    .step.sm{width:148px;height:44px;border-radius:8px;}
+    .step.sm button{width:44px;}
+    .step.sm input{font-size:16px;}
+    .cmp-wrap.wide + .cmp-hint{display:block;}
+    .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 120px + 112px);}
+    .cmp-wrap.wide th:first-child{width:112px;}
+    .addon-item{grid-template-columns:minmax(0,1fr);}
+    .addon-ctl{grid-column:1;grid-row:auto;margin-top:4px;}
+    .addon-ctl .sel{width:100%;}
+    .addon-item:has(.addon input[type=checkbox]) > .addon-ctl{margin-left:30px;}
+    .og-faq summary{padding:0 16px;}
+    .og-faq dl{padding:12px 16px 16px;}
+    .f-in{padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:12px;}
+    #add-btn{height:48px;min-width:0;padding:0 18px;font-size:15px;}
+  }
+  /* Smallest phones (320–360px): keep "Nothing to add yet" and the first problem whole.
+     The bar's button drops its glyph and keeps its width; the second line may wrap to two. */
+  @media (max-width:360px){
+    .f-in{gap:10px;}
+    #add-btn{flex-shrink:0;padding:0 14px;}
+    #add-btn svg{display:none;}
+    .f-s{white-space:normal;text-wrap:balance;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important;} }
+  @media print{ #foot,.tabs{display:none!important;} body{background:#fff;} }
+  /* ── end of kit ── */
+/* ── Product-specific ── */
+.fields:not(:has(> :not([hidden]))){display:none;}
+</style>
+</head>
+<body>
+<script type="application/json" id="fabricbom-page-meta">
+{
+  "schemaVersion": "2.0.2",
+  "spec": "fabricbom-bomgen-spec-v2.0.2",
+  "product": "FortiSASE Sovereign",
+  "buildId": "fortisase-sovereign-bomgen-20261227-180000",
+  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "orderingGuide": "SSASE-OG-R9-20250904",
+  "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
+  "tabs": [
+    {
+      "id": "builder",
+      "label": "Builder",
+      "default": true
+    },
+    {
+      "id": "buildreport",
+      "label": "Build report",
+      "default": false,
+      "qaOnly": true
+    }
+  ],
+  "actions": {
+    "addToProject": {
+      "selector": "[data-fb-role=add-to-project]",
+      "jsFn": "addToProjectBOM"
+    },
+    "resetForm": {
+      "selector": "[data-fb-role=reset-form]",
+      "jsFn": "resetForm"
+    },
+    "copyTsv": {
+      "selector": "[data-fb-role=copy-tsv]",
+      "jsFn": "copyTSV"
+    }
+  },
+  "form": {
+    "f-dep": {
+      "label": "Management portal",
+      "kind": "radio-cards",
+      "values": [
+        "cloud",
+        "prem"
+      ],
+      "required": true
+    },
+    "f-fg": {
+      "label": "FortiGate model",
+      "kind": "select",
+      "required": true,
+      "values": [
+        "90G",
+        "91G",
+        "900G",
+        "901G",
+        "3000G",
+        "3001G",
+        "3500G",
+        "3501G",
+        "3800G",
+        "3801G"
+      ],
+      "when": "v.dep"
+    },
+    "f-own": {
+      "label": "Do you already own the FortiGates?",
+      "kind": "radio-cards",
+      "values": [
+        "n",
+        "y"
+      ],
+      "required": true,
+      "when": "v.fg"
+    },
+    "f-fgq": {
+      "label": "FortiGates",
+      "kind": "number",
+      "min": 1,
+      "max": 999,
+      "when": "v.fg"
+    },
+    "f-faz": {
+      "label": "FortiAnalyzer for logs",
+      "kind": "select",
+      "required": true,
+      "values": [
+        "1000G",
+        "3100G",
+        "3750G",
+        "own"
+      ],
+      "when": "v.fg"
+    },
+    "f-fazq": {
+      "label": "FortiAnalyzers",
+      "kind": "number",
+      "min": 1,
+      "max": 99,
+      "when": "v.faz && v.faz!=='own'"
+    },
+    "f-users": {
+      "label": "Users",
+      "kind": "number",
+      "min": 100,
+      "max": 1000000,
+      "when": "v.dep"
+    },
+    "f-tun": {
+      "label": "Connections from other brands",
+      "kind": "number",
+      "min": 0,
+      "max": 150000
+    }
+  },
+  "postMessage": {
+    "addType": "FABRICBOM_ADD",
+    "skuCardType": "FABRICBOM_SKU_CARD",
+    "footType": "FABRICBOM_FOOT"
+  }
 }
-const _examples={'onprem-small':{title:'On-Prem Small Reference',rows:[sku('FC-10-OVSAE-1081-02-DD',1,'req','Orchestrator'),sku('FG-91G-BDL-1082-DD',24,'req','24 × 91G'),sku('FAZ-3510G',2,'req','Guide example; EOO comments in price list'),sku('FS-2048F',4,'opt','Switch hardware'),sku('FC-10-S2F48-247-02-DD',4,'opt','Switch support'),sku('FC5-10-EMSSS-552-02-DD',10000,'req','10,000 users')]},'onprem-large':{title:'On-Prem Large Reference',rows:[sku('FC-10-OVSAE-1081-02-DD',1,'req','Orchestrator'),sku('FG-901G-BDL-1082-DD',16,'req','16 × 901G'),sku('FC5-10-EMSSS-552-02-DD',40000,'req','40,000 users'),{sku:'⚠',desc:'Guide references FAZ-BD-4500G x2, but that hardware SKU was not found in the supplied price list.',qty:null,kind:'note',note:'Unresolved SKU omitted'}]}};
-function renderExamples(){examplesHost.innerHTML=Object.entries(_examples).map(([id,e])=>`<section class="card example-card" data-example-id="${id}" data-fb-role="example-card"><header class="card-header">${e.title}</header><div class="card-body"><table class="example-table"><thead><tr><th>Part Number</th><th>Description</th><th>Qty</th><th>Type</th></tr></thead><tbody>${e.rows.map((r,i)=>r.section?'':`<tr><td class="sku">${r.sku}</td><td class="nc">${r.desc}</td><td><label class="visually-hidden" for="ex-${id}-${i}">Quantity for ${r.sku}</label><input id="ex-${id}-${i}" data-ex="${id}" data-i="${i}" type="number" value="${r.qty??0}" min="0"></td><td>${r.kind}</td></tr>`).join('')}</tbody></table><button data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')" style="background:#2E7D32;margin-top:10px">Add Example to BOM</button><button class="secondary" data-fb-role="reset-example" onclick="renderExamples()">Reset Example</button><span class="emsg" id="emsg-${id}" role="status" aria-live="polite"></span></div></section>`).join('')}
-function addExampleToProjectBOM(id){const e=_examples[id];const rows=e.rows.map((r,i)=>r.section?r:{...r,qty:+(document.getElementById(`ex-${id}-${i}`)?.value||r.qty||0)});window.parent.postMessage({type:'FABRICBOM_ADD',product:'FortiSASE Sovereign',label:e.title,rows:cartRows(rows),meta:{example:id}},'*');document.getElementById('emsg-'+id).textContent='Example added.'}
-function switchTab(panelId){document.querySelectorAll('[role="tab"]').forEach(t=>{const a=t.dataset.panel===panelId;t.classList.toggle('active',a);t.setAttribute('aria-selected',String(a));});document.querySelectorAll('[role="tabpanel"]').forEach(p=>{const a=p.id==='panel-'+panelId;p.classList.toggle('active',a);p.hidden=!a;})}
-document.querySelectorAll('[role="tab"]').forEach(t=>t.addEventListener('click',()=>switchTab(t.dataset.panel))); if(new URLSearchParams(location.search).get('qa')==='1') document.getElementById('tab-buildreport').hidden=false; renderExamples();
-window.fabricbomPage={getState:()=>({selectedModelId:_selectedModelId,lastLabel:_lastLabel,lastRows:_lastRows,lastMeta:_lastMeta}),generateBOM,addToProjectBOM,resetForm,switchTab,setField:(id,value)=>{const el=document.getElementById(id);if(el)el.value=value;}};
-</script></body></html>
+</script>
+<div class="pg">
+<header class="pg-head" role="banner">
+<div class="pg-title">
+<span class="pg-ic" role="img" aria-label="FortiSASE Sovereign" style="--ic:url('../forti-icons/FortiSASE-white.svg')"></span>
+<h1>FortiSASE Sovereign</h1>
+</div>
+<p class="pg-sub">Pick a deployment, FortiGate and users. The part numbers go to your BOM.</p>
+<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide SSASE-OG-R9-20250904 · Checked against the 2026Q4 price list</span></p>
+</header>
+<nav class="tabs" role="tablist" aria-label="FortiSASE Sovereign BOM builder sections" data-fb-role="tablist">
+<button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
+<button type="button" role="tab" id="tab-buildreport" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" data-fb-role="tab" tabindex="-1" hidden onclick="switchTab('buildreport')">Build report</button>
+<button type="button" class="lnk tabs-end" data-fb-role="reset-form" data-builder-only onclick="resetForm()">Start over</button>
+</nav>
+<main id="main-content">
+<section id="panel-builder" class="tab-panel active" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel">
+<section class="card" data-fb-role="product-intro" aria-labelledby="h-intro">
+<div class="card-h"><h2 id="h-intro">What is FortiSASE Sovereign?</h2></div>
+<p>FortiSASE Sovereign lets you run your own private version of FortiSASE. Your users get the same web, file and private application protection, but traffic is inspected on FortiGates you control and logs stay in your own data center. It suits large companies, governments and service providers.</p>
+<div class="callout info" role="note"><i data-ic="info"></i><div><strong>Where to start:</strong> decide who hosts the management portal, then size the FortiGates that inspect traffic.</div></div>
+</section>
+<section class="card" data-fb-role="comparison" aria-labelledby="h-cmp">
+<div class="card-h"><h2 id="h-cmp">Compare models</h2></div>
+<div class="cmp-wrap wide" style="--cols:3">
+<table class="cmp-table" id="cmp">
+<caption class="visually-hidden">Compare models</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">90G, 91G</th><th scope="col">900G, 901G</th><th scope="col">3501G</th></tr></thead>
+<tbody>
+<tr><th scope="row">Threat protection speed</th><td>2.2 Gbps</td><td>30 Gbps</td><td>105 Gbps</td></tr>
+<tr><th scope="row">Connected devices</th><td>2,500</td><td>50,000</td><td>200,000</td></tr>
+<tr><th scope="row">Encrypted tunnel speed</th><td>25 Gbps</td><td>55 Gbps</td><td>163 Gbps</td></tr>
+<tr><th scope="row">Fastest ports</th><td>10GE</td><td>25GE</td><td>400GE</td></tr>
+<tr><th scope="row">Security services and VDOMs</th><td class="cmp-yes">Included</td><td class="cmp-yes">Included</td><td class="cmp-yes">Included</td></tr>
+</tbody>
+</table>
+</div>
+<p class="hint cmp-hint">Swipe sideways to compare all 3.</p>
+</section>
+<section class="card" aria-labelledby="h-s1" id="card-s1" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">1</span><h2 id="h-s1">Deployment</h2></div>
+<fieldset class="fld" id="w-dep" data-w>
+<legend class="visually-hidden">Management portal</legend>
+<div class="opts" role="radiogroup" aria-label="Management portal" id="f-dep">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="cloud" data-fb-role="model-card" onclick="pick('dep','cloud')"><span class="opt-t">Hosted by Fortinet</span><span class="opt-s">Simplest to run</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="prem" data-fb-role="model-card" onclick="pick('dep','prem')"><span class="opt-t">Hosted by you</span><span class="opt-s">Everything stays on your premises</span></button>
+</div>
+<p class="field-err" data-err-for="f-dep" role="alert" hidden></p>
+</fieldset>
+<div class="callout info" role="note" aria-live="polite" id="c1" hidden><i data-ic="info"></i><div><strong>Three virtual appliances are added for you:</strong> the portal, the device manager and the load balancer. All three are needed.</div></div>
+</section>
+<section class="card" aria-labelledby="h-s2" id="card-s2" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">2</span><h2 id="h-s2">Model</h2></div>
+<p class="hint" data-wait>Choose who hosts the portal first.</p>
+<div class="fields">
+<div class="fld" id="w-fg" data-w hidden>
+<label for="f-fg">FortiGate model<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-fg" required aria-required="true" onchange="refresh()"><option value="">Choose a fortiGate model</option><option value="90G">FortiGate 90G</option><option value="91G">FortiGate 91G</option><option value="900G">FortiGate 900G</option><option value="901G">FortiGate 901G</option><option value="3000G">FortiGate 3000G</option><option value="3001G">FortiGate 3001G</option><option value="3500G">FortiGate 3500G</option><option value="3501G">FortiGate 3501G</option><option value="3800G">FortiGate 3800G</option><option value="3801G">FortiGate 3801G</option></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-fg" role="alert" hidden></p>
+</div>
+</div>
+<fieldset class="fld" id="w-own" data-w hidden>
+<legend>Do you already own the FortiGates?<span class="req" aria-hidden="true">*</span></legend>
+<div class="opts" role="radiogroup" aria-label="Do you already own the FortiGates?" id="f-own">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="n" data-fb-role="model-card" onclick="pick('own','n')"><span class="opt-t">No, order them</span><span class="opt-s">Hardware, support and service together</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="y" data-fb-role="model-card" onclick="pick('own','y')"><span class="opt-t">Yes</span><span class="opt-s">Service and support only</span></button>
+</div>
+<p class="field-err" data-err-for="f-own" role="alert" hidden></p>
+</fieldset>
+<div class="fields">
+<div class="fld" id="w-fgq" data-w hidden>
+<label for="f-fgq">FortiGates</label>
+<div class="step"><button type="button" aria-label="Fewer fortiGates" onclick="stepQty('f-fgq',-1)">−</button><input id="f-fgq" type="number" inputmode="numeric" min="1" max="999" value="2" data-fb-role="quantity-input" oninput="refresh()"><button type="button" aria-label="More fortiGates" onclick="stepQty('f-fgq',1)">+</button></div>
+<p class="hint" id="h-fgq" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-fgq" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-faz" data-w hidden>
+<label for="f-faz">FortiAnalyzer for logs<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-faz" required aria-required="true" onchange="refresh()"><option value="">Choose a fortiAnalyzer for logs</option><option value="1000G">1000G · 660 GB per day</option><option value="3100G">3100G · 3 TB per day</option><option value="3750G">3750G · 8.3 TB per day</option><option value="own">I have one or will order it separately</option></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-faz" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-fazq" data-w hidden>
+<label for="f-fazq">FortiAnalyzers</label>
+<div class="step"><button type="button" aria-label="Fewer fortiAnalyzers" onclick="stepQty('f-fazq',-1)">−</button><input id="f-fazq" type="number" inputmode="numeric" min="1" max="99" value="1" oninput="refresh()"><button type="button" aria-label="More fortiAnalyzers" onclick="stepQty('f-fazq',1)">+</button></div>
+<p class="field-err" data-err-for="f-fazq" role="alert" hidden></p>
+</div>
+</div>
+</section>
+<section class="card" aria-labelledby="h-s3" id="card-s3" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">3</span><h2 id="h-s3">Size</h2></div>
+<p class="hint" data-wait>Choose who hosts the portal first.</p>
+<div class="fields">
+<div class="fld" id="w-users" data-w hidden>
+<label for="f-users">Users</label>
+<div class="step"><button type="button" aria-label="Fewer users" onclick="stepQty('f-users',-1)">−</button><input id="f-users" type="number" inputmode="numeric" min="100" max="1000000" value="500" oninput="refresh()"><button type="button" aria-label="More users" onclick="stepQty('f-users',1)">+</button></div>
+<p class="hint" id="h-users" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-users" role="alert" hidden></p>
+</div>
+</div>
+<div class="callout warn" role="note" aria-live="polite" id="c2" hidden><i data-ic="warn"></i><div><strong>These FortiGates may be too small.</strong> Together they connect fewer devices than you have users.</div></div>
+</section>
+<section class="card" aria-labelledby="h-s4" id="card-s4" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">4</span><h2 id="h-s4">Add-ons<span class="card-m"> · optional</span></h2></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="tun" id="w-tun" data-w>
+<label class="addon" for="f-tun"><span class="addon-label">Connections from other brands</span></label>
+<p class="addon-desc">Lets offices with non-Fortinet equipment connect. FortiGates connect for free.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Blocks of 1,500 tunnels.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Connections from other brands" onclick="stepQty('f-tun',-1500)">−</button><input id="f-tun" type="number" inputmode="numeric" min="0" max="150000" value="0" data-fb-role="addon" data-addon-id="tun" oninput="refresh()"><button type="button" aria-label="More Connections from other brands" onclick="stepQty('f-tun',1500)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-tun">—</span></p>
+</div>
+</div>
+</section>
+<details class="og-faq" data-fb-role="og-faq">
+<summary>Ordering notes</summary>
+<dl>
+<dt>How is this different from FortiSASE?</dt>
+<dd>Fortinet runs FortiSASE for you. With Sovereign, you run the inspection and keep the logs. The two cannot be combined.</dd>
+<dt>Do the FortiGates need other subscriptions?</dt>
+<dd>No. The Sovereign service includes the security services and VDOM licenses they need.</dd>
+<dt>Can I move from hosted to on-premises later?</dt>
+<dd>Yes, but user licenses do not move. Each deployment type has its own.</dd>
+</dl>
+</details>
+<section class="card" aria-labelledby="h-out" id="card-out">
+<div class="card-h"><h2 id="h-out">What gets added</h2><button type="button" class="tb-btn tb-sm" data-fb-role="copy-tsv" onclick="copyTSV()">Copy</button></div>
+<p class="hint">Support and license terms follow your BOM's term. Prices show in your BOM.</p>
+<ul class="lines" id="out" data-fb-role="preview-lines" aria-label="Part numbers this adds to your BOM"></ul>
+</section>
+</section>
+<section id="panel-buildreport" class="tab-panel" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" hidden>
+<section class="card" aria-labelledby="h-br">
+<div class="card-h"><h2 id="h-br">Build report</h2></div>
+<p class="hint">Ordering guide SSASE-OG-R9-20250904 · Price list 2026Q4 Mid Price list AMER (effective 2026-12-07) · Generated 2026-12-27</p>
+<ul class="lines flat" id="br-list" aria-label="How each part number on this page was checked against the price list"></ul>
+</section>
+</section>
+</main>
+<footer class="build-stamp" role="contentinfo">Build <code>fortisase-sovereign-bomgen-20261227-180000</code> · Ordering guide SSASE-OG-R9-20250904 · 2026Q4 price list</footer>
+</div>
+<div id="foot" role="region" aria-label="Add to BOM">
+<div class="f-in">
+<div class="f-sum"><span class="f-t" id="f-t">Nothing to add yet</span><span class="f-s" id="f-s"></span></div>
+<button type="button" class="tb-btn tb-primary" id="add-btn" data-fb-role="add-to-project" onclick="addToProjectBOM()"><i data-ic="plus"></i>Add to BOM</button>
+</div>
+</div>
+<p id="smsg" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-fb-role="status"></p>
+<script>
+// ── FabricBOM product page kit v2.0.1 (JS) ── paste verbatim ────────────────
+// Interface glyphs: the app's own set (same paths as index.html), so pages and app match.
+// Fortinet's icon library has no interface glyphs; product and form-factor art comes from it (§5.8).
+// In markup write <i data-ic="warn"></i>; drawIcons() swaps in the glyph. Never hand-write an <svg>.
+const IC = {
+  info: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.4v3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="5" r=".85" fill="currentColor"/></svg>',
+  warn: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5l6 10.5H2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 7v2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".8" fill="currentColor"/></svg>',
+  err:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.9v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10.9" r=".85" fill="currentColor"/></svg>',
+  plus: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  check:'<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  chev: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  doc:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.8h5.2l3 3v9.4H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 1.8v3h3.2M6 8.2h4.2M6 10.8h4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
+};
+function drawIcons(root = document) { root.querySelectorAll('i[data-ic]').forEach(i => { if (IC[i.dataset.ic]) i.outerHTML = IC[i.dataset.ic]; }); }
+const KIND_LABEL = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included', excl:'Excluded' };
+
+function toHub(msg) { if (window.parent && window.parent !== window) window.parent.postMessage(msg, '*'); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c])); }
+
+// Only rows with a real part number go to the BOM (see Cart filtering rule).
+function cartRowsFrom(rows) {
+  return rows.filter(r => {
+    if (r.section) return false;
+    if (!r.sku || typeof r.sku !== 'string') return false;
+    const s = r.sku.trim();
+    if (!s) return false;
+    if (/^[⚠!—\-?]+$/.test(s)) return false;
+    return true;
+  });
+}
+function lineCounts(rows) {
+  const items = cartRowsFrom(rows).filter(r => r.kind !== 'excl' && r.qty > 0);
+  return { lines: items.length, units: items.reduce((n, r) => n + r.qty, 0) };
+}
+function plural(n, one, many) { return `${n.toLocaleString()} ${n === 1 ? one : many}`; }
+
+function setDisabled(el, off) {
+  el.setAttribute('aria-disabled', String(off));
+  if ('disabled' in el) el.disabled = off;
+  if (off) el.setAttribute('tabindex', '-1'); else if (!el.matches('[role=radio]')) el.removeAttribute('tabindex');
+}
+
+// A part number as a button: the app opens its part number card (price, history, goes-with).
+function skuHtml(sku) {
+  const m = /^(.*?)(-DD)$/.exec(sku);
+  const txt = m ? `${esc(m[1])}<span class="dd" title="Term follows your BOM">${m[2]}</span>` : esc(sku);
+  return `<button type="button" class="sk" data-sku="${esc(sku)}" title="Show ${esc(sku)} details">${txt}</button>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-sku]');
+  if (b) toHub({ type: 'FABRICBOM_SKU_CARD', sku: b.dataset.sku });
+});
+
+// rows → line items. opts.edit = example id: quantities become steppers.
+function renderLines(el, rows, opts = {}) {
+  const ed = opts.edit;
+  const head = `<li class="ln-h" aria-hidden="true"><span>Part number</span><span>Qty</span><span>Type</span></li>`;
+  let html = '', n = 0;
+  rows.forEach((r, i) => {
+    if (r.section) { html += `<li class="ln-sec">${esc(r.section)}</li>`; return; }
+    if (!cartRowsFrom([r]).length) {   // warning / note pseudo-row: shown, never added
+      html += `<li class="ln-call"><div class="callout warn" role="note">${IC.warn}<div>${esc(r.desc)}</div></div></li>`; return;
+    }
+    n++;
+    const tag = KIND_LABEL[r.kind] ? `<span class="tag k-${r.kind}">${KIND_LABEL[r.kind]}</span>` : '';
+    const qty = ed
+      ? `<div class="step sm"><button type="button" aria-label="Fewer ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',-1)">−</button><input id="q-${ed}-${i}" type="number" inputmode="numeric" min="0" value="${r.qty}" aria-label="Quantity of ${esc(r.sku)}" data-ex="${esc(ed)}" data-i="${i}" oninput="onExampleQty(this)"><button type="button" aria-label="More ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',1)">+</button></div>`
+      : `<span>${r.qty.toLocaleString()}</span>`;
+    html += `<li class="ln"><div class="ln-main">${skuHtml(r.sku)}` +
+      (r.desc ? `<span class="ln-desc">${esc(r.desc)}</span>` : '') +
+      (r.note ? `<span class="ln-note">${esc(r.note)}</span>` : '') +
+      `<span class="ln-m">${ed ? '' : `<span>Qty ${r.qty.toLocaleString()}</span>`}${tag}</span></div>` +
+      `<div class="ln-qty">${qty}</div><div class="ln-type">${tag}</div></li>`;
+  });
+  el.innerHTML = n ? head + html : `<li class="ln-empty">${esc(opts.empty || 'Nothing to add yet.')}</li>`;
+}
+
+function stepQty(id, d) {
+  const el = document.getElementById(id); if (!el) return;
+  const min = el.min === '' ? 0 : +el.min, max = el.max === '' ? Infinity : +el.max;
+  el.value = String(Math.min(max, Math.max(min, (parseInt(el.value, 10) || 0) + d)));
+  el.dispatchEvent(new Event('input', { bubbles: true }));
+}
+
+function switchTab(id) {
+  document.querySelectorAll('[role="tab"]').forEach(t => {
+    const on = t.dataset.panel === id;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+  });
+  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
+    const on = p.id === 'panel-' + id;
+    p.classList.toggle('active', on);
+    p.hidden = !on;
+  });
+  const foot = document.getElementById('foot');
+  if (foot) foot.hidden = id !== 'builder';
+  document.querySelectorAll('[data-builder-only]').forEach(el => { el.hidden = id !== 'builder'; });
+  postFootHeight();
+}
+// Left/Right/Home/End move between tabs (WAI-ARIA tabs pattern).
+document.addEventListener('keydown', e => {
+  const t = e.target.closest('[role="tab"]'); if (!t) return;
+  const tabs = [...document.querySelectorAll('[role="tab"]:not([hidden])')];
+  let i = tabs.indexOf(t);
+  if (e.key === 'ArrowRight') i = (i + 1) % tabs.length; else if (e.key === 'ArrowLeft') i = (i - 1 + tabs.length) % tabs.length;
+  else if (e.key === 'Home') i = 0; else if (e.key === 'End') i = tabs.length - 1; else return;
+  e.preventDefault(); tabs[i].focus(); switchTab(tabs[i].dataset.panel);
+});
+
+// Radio cards: one role="radiogroup" of <button role="radio">; arrows move the choice.
+function selectRadio(groupEl, value) {
+  groupEl.querySelectorAll('[role="radio"]').forEach(b => {
+    const on = b.dataset.value === value;
+    b.setAttribute('aria-checked', String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  if (!groupEl.querySelector('[aria-checked="true"]')) {
+    const first = groupEl.querySelector('[role="radio"]:not([aria-disabled="true"])'); if (first) first.tabIndex = 0;
+  }
+}
+document.addEventListener('keydown', e => {
+  const r = e.target.closest('[role="radio"]'); if (!r || !['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)) return;
+  const all = [...r.closest('[role="radiogroup"]').querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+  const i = all.indexOf(r) + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1);
+  const next = all[(i + all.length) % all.length];
+  e.preventDefault(); next.focus(); next.click();
+});
+
+// Inline errors: errors = { fieldId: 'message' }. Fields without one are cleared.
+function showErrors(errors) {
+  document.querySelectorAll('[data-err-for]').forEach(p => {
+    const id = p.dataset.errFor, msg = errors[id];
+    const field = document.getElementById(id);
+    p.hidden = !msg;
+    if (msg) p.innerHTML = IC.err + `<span>${esc(msg)}</span>`;
+    if (field) { if (msg) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid'); }
+  });
+}
+function focusFirstError() {
+  const f = document.querySelector('.tab-panel:not([hidden]) [aria-invalid="true"]'); if (!f) return;
+  const target = f.matches('[role="radiogroup"]') ? f.querySelector('[role="radio"]:not([aria-disabled="true"])') : f;
+  target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  target.focus({ preventScroll: true });
+}
+
+// The sticky bar: summary on the left, Add to BOM on the right.
+// The label names the product (it travels alone into exports); the bar drops that, the header already says it.
+function renderFoot(label, rows, problem) {
+  const c = lineCounts(rows);
+  const short = label.startsWith(PRODUCT + ' ') ? label.slice(PRODUCT.length + 1).replace(/^·\s*/, '') : label;
+  document.getElementById('f-t').textContent = problem && !c.lines ? 'Nothing to add yet' : short;
+  const s = document.getElementById('f-s');
+  s.textContent = problem || `${plural(c.lines, 'line item', 'line items')} · ${plural(c.units, 'unit', 'units')}`;
+  s.classList.toggle('warn', !!problem);
+}
+function flashAdded(btn) {
+  if (!btn.dataset.html) btn.dataset.html = btn.innerHTML;
+  btn.classList.add('is-done');
+  btn.innerHTML = IC.check + 'Added';
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.classList.remove('is-done'); btn.innerHTML = btn.dataset.html; }, 1600);
+}
+function announce(msg) { const s = document.getElementById('smsg'); s.textContent = ''; setTimeout(() => { s.textContent = msg; }, 30); }
+
+// Tell the app how tall the bar is, so its "Added to BOM" toast sits above it.
+function postFootHeight() {
+  const f = document.getElementById('foot');
+  toHub({ type: 'FABRICBOM_FOOT', height: f && !f.hidden ? Math.round(f.getBoundingClientRect().height) : 0 });
+}
+addEventListener('load', () => {
+  postFootHeight();
+  const f = document.getElementById('foot');
+  if (f && 'ResizeObserver' in window) new ResizeObserver(postFootHeight).observe(f);
+});
+
+function copyTSV() {
+  const rows = cartRowsFrom(_lastRows.length ? _lastRows : buildRows().rows);
+  if (!rows.length) return;
+  const tsv = ['Part number\tDescription\tQty\tType', ...rows.map(r => [r.sku, r.desc, r.qty, KIND_LABEL[r.kind] || ''].join('\t'))].join('\n');
+  navigator.clipboard?.writeText(tsv).then(() => announce('Copied ' + plural(rows.length, 'line item', 'line items') + '.'), () => {});
+}
+drawIcons();
+// ── end of kit JS ──
+
+// ── Product-specific ────────────────────────────────────────────────────────
+const PRODUCT = "FortiSASE Sovereign";
+const BUILD_ID = 'fortisase-sovereign-bomgen-20261227-180000';
+const MODEL_FIELD = 'f-dep', QTY_FIELD = 'f-fgq';
+
+// Every part number this page can order: base → [term suffix, price list description, flag].
+// -DD follows the BOM's term; a literal suffix means the price list has only that term.
+const PN = {
+  "FAZ-1000G": ["", "FortiAnalyzer-1000G"],
+  "FAZ-3100G": ["", "FortiAnalyzer-3100G"],
+  "FAZ-3750G": ["", "FortiAnalyzer-3750G"],
+  "FC-10-0090G-1082-02": ["-DD", "FortiGate-90G 1 Year Sovereign SASE Security Inspection Service plus FortiCare Premium. Requires Sovereign SASE Cloud Orchestrator subscription"],
+  "FC-10-0091G-1082-02": ["-DD", "FortiGate-91G 1 Year Sovereign SASE Security Inspection Service plus FortiCare Premium.Requires Sovereign SASE Cloud Orchestrator subscription"],
+  "FC-10-3K80G-1082-02": ["-DD", "FortiGate-3800G 1 Year Sovereign SASE Security Inspection Service plus FortiCare Premium.Requires Sovereign SASE Cloud Orchestrator subscription"],
+  "FC-10-3K81G-1082-02": ["-DD", "FortiGate-3801G 1 Year Sovereign SASE Security Inspection Service plus FortiCare Premium.Requires Sovereign SASE Cloud Orchestrator subscription"],
+  "FC-10-AZ1KG-247-02": ["-DD", "FortiAnalyzer-1000G 1 Year FortiCare Premium Support"],
+  "FC-10-AZ31G-247-02": ["-DD", "FortiAnalyzer-3100G 1 Year FortiCare Premium Support"],
+  "FC-10-FG9H0-1082-02": ["-DD", "FortiGate-900G 1 Year Sovereign SASE Security Inspection Service plus FortiCare Premium. Requires Sovereign SASE Cloud Orchestrator subscription"],
+  "FC-10-FG9H1-1082-02": ["-DD", "FortiGate-901G 1 Year Sovereign SASE Security Inspection Service plus FortiCare Premium.Requires Sovereign SASE Cloud Orchestrator subscription"],
+  "FC-10-G35G1-1082-02": ["-DD", "FortiGate-3501G 1 Year Sovereign SASE Security Inspection Service plus FortiCare Premium.Requires Sovereign SASE Cloud Orchestrator subscription"],
+  "FC-10-G3K0G-1082-02": ["-DD", "FortiGate-3000G 1 Year Sovereign SASE Security Inspection Service plus FortiCare Premium.Requires Sovereign SASE Cloud Orchestrator subscription"],
+  "FC-10-G3K1G-1082-02": ["-DD", "FortiGate-3001G 1 Year Sovereign SASE Security Inspection Service plus FortiCare Premium.Requires Sovereign SASE Cloud Orchestrator subscription"],
+  "FC-10-G3K5G-1082-02": ["-DD", "FortiGate-3500G 1 Year Sovereign SASE Security Inspection Service plus FortiCare Premium.Requires Sovereign SASE Cloud Orchestrator subscription"],
+  "FC-10-L375G-247-02": ["-DD", "FortiAnalyzer-3750G 1 Year FortiCare Premium Support"],
+  "FC-10-MGSSS-258-02": ["-DD", "FortiSASE Sovereign Device Manager Virtual Appliance 1 Year Subscription license for the FortiSASE Sovereign Device Manager Virtual Appliance, including FortiCare Premium. Purpose-built for FortiSASE Sovereign on-premise deployments. Requires Sovereign Orchestrator VM."],
+  "FC-10-OVSAE-1081-02": ["-DD", "FortiSASE Sovereign Orchestrator - Cloud 1 Year Sovereign SASE subscription service of cloud orchestrator and web portal with FortiCare Premium. Requires FortiGate Sovereign SASE entitlement for security inspection and Sovereign SASE user licenses."],
+  "FC-10-OVSVM-1081-02": ["-DD", "FortiSASE Sovereign Orchestrator - On-premise Virtual Appliance 1 Year Subscription license for FortiSASE Sovereign Virtual Appliance of the Orchestrator and Web Portal, including FortiCare Premium. Requires FortiGate Sovereign SASE entitlement for security inspection and Sovereign SASE user licenses."],
+  "FC1-10-OVSAE-1342-02": ["-DD", "FortiSASE Sovereign Branch Onramp (for Cloud Orchestor Deployments) 1 Year Add-on license for Branch On-Ramp supporting 1,500 tunnels for third-party IPSec connections across all Sovereign SASE Security POPs. Stackable to increase total tunnel capacity."],
+  "FC1-10-OVSVM-1342-02": ["-DD", "FortiSASE Sovereign Branch Onramp (for On-premise Orchestor Deployments) 1 Year Branch On-ramp add-on license for FortiSASE Sovereign (Virtual Appliance only) supporting 1,500 tunnels for third-party IPSec connections across all Sovereign SASE Security POPs. Stackable to increase total tunnel capacity"],
+  "FC3-10-EMSSS-552-02": ["-DD", "FortiSASE Sovereign User addon (for Cloud Orchestor Deployments) 1 Year Sovereign SASE User License for up to 1,999 users. Standard user licenses supports Cloud-delivered security via Sovereign SASE with secure private access via unified agent (SASE, ZTNA, VPN) or agent-less via SWG. Includes 3 devices per-user, FortiClient EPP/ATP and FortiCare Premium."],
+  "FC3-10-EMSSV-552-02": ["-DD", "FortiSASE Sovereign User addon (for On-premise Orchestor Deployments) 1 Year FortiSASE Sovereign On-Premise User License for up to 1,999 users. Supports on-premise-delivered security and secure private access via unified agent (SASE, ZTNA, VPN) or agent-less SWG. Includes 3 devices per user, FortiClient EPP/ATP, and FortiCare Premium. Requires FortiSASE Sovereign On-Premise Orchestrator."],
+  "FC3-10-OVSAE-1342-02": ["-DD", "FortiSASE Sovereign Branch Onramp (for Cloud Orchestor Deployments) 1 Year Add-on license for Branch On-Ramp supporting 15,000 tunnels for third-party IPSec connections across all Sovereign SASE Security POPs. Stackable to increase total tunnel capacity."],
+  "FC3-10-OVSVM-1342-02": ["-DD", "FortiSASE Sovereign Branch Onramp (for On-premise Orchestor Deployments) 1 Year Branch On-ramp add-on license for FortiSASE Sovereign (Virtual Appliance only) supporting 15,000 tunnels for third-party IPSec connections across all Sovereign SASE Security POPs. Stackable to increase total tunnel capacity"],
+  "FC4-10-ADVMS-1401-02": ["-DD", "FortiSASE Sovereign Load Balance Virtual Appliance 1 Year Subscription license for the FortiSASE Sovereign Load Balancer Virtual Appliance, including FortiCare Premium. Provides load balancing services for FortiSASE Sovereign on-premise deployments. Requires Sovereign Orchestrator VM."],
+  "FC4-10-EMSSS-552-02": ["-DD", "FortiSASE Sovereign User addon (for Cloud Orchestor Deployments) 1 Year Sovereign SASE User License for 2,000 - 9,999 users. Standard user licenses supports Cloud-delivered security via Sovereign SASE with secure private access via unified agent (SASE, ZTNA, VPN) or agent-less via SWG. Includes 3 devices per-user, FortiClient EPP/ATP and FortiCare Premium ."],
+  "FC4-10-EMSSV-552-02": ["-DD", "FortiSASE Sovereign User addon (for On-premise Orchestor Deployments) 1 Year FortiSASE Sovereign On-Premise User License for 2,000 - 9,999 users. Supports on-premise-delivered security and secure private access via unified agent (SASE, ZTNA, VPN) or agent-less SWG. Includes 3 devices per user, FortiClient EPP/ATP, and FortiCare Premium. Requires FortiSASE Sovereign On-Premise Orchestrator."],
+  "FC5-10-EMSSS-552-02": ["-DD", "FortiSASE Sovereign User addon (for Cloud Orchestor Deployments) 1 Year Sovereign SASE User License for 10,000+ users. Standard user licenses supports Cloud-delivered security via Sovereign SASE with secure private access via unified agent (SASE, ZTNA, VPN) or agent-less via SWG. Includes 3 devices per-user, FortiClient EPP/ATP and FortiCare Premium ."],
+  "FC5-10-EMSSV-552-02": ["-DD", "FortiSASE Sovereign User addon (for On-premise Orchestor Deployments) 1 Year FortiSASE Sovereign On-Premise User License for 10,000+ users. Supports on-premise-delivered security and secure private access via unified agent (SASE, ZTNA, VPN) or agent-less SWG. Includes 3 devices per user, FortiClient EPP/ATP, and FortiCare Premium. Requires FortiSASE Sovereign On-Premise Orchestrator."],
+  "FG-3000G-BDL-1082": ["-DD", "FortiGate-3000G Hardware plus 1 Year FortiCare Premium and Sovereign SASE Security Inspection Service."],
+  "FG-3001G-BDL-1082": ["-DD", "FortiGate-3001G Hardware plus 1 Year FortiCare Premium and Sovereign SASE Security Inspection Service."],
+  "FG-3500G-BDL-1082": ["-DD", "FortiGate-3500G Hardware plus 1 Year FortiCare Premium and Sovereign SASE Security Inspection Service."],
+  "FG-3501G-BDL-1082": ["-DD", "FortiGate-3501G Hardware plus 1 Year FortiCare Premium and Sovereign SASE Security Inspection Service."],
+  "FG-3800G-BDL-1082": ["-DD", "FortiGate-3800G Hardware plus 1 Year FortiCare Premium and Sovereign SASE Security Inspection Service."],
+  "FG-3801G-BDL-1082": ["-DD", "FortiGate-3801G Hardware plus 1 Year FortiCare Premium and Sovereign SASE Security Inspection Service."],
+  "FG-900G-BDL-1082": ["-DD", "FortiGate-900G Hardware plus 1 Year FortiCare Premium and Sovereign SASE Security Inspection Service."],
+  "FG-901G-BDL-1082": ["-DD", "FortiGate-901G Hardware plus 1 Year FortiCare Premium and Sovereign SASE Security Inspection Service."],
+  "FG-90G-BDL-1082": ["-DD", "FortiGate-90G Hardware plus 1 Year FortiCare Premium and Sovereign SASE Security Inspection Service."],
+  "FG-91G-BDL-1082": ["-DD", "FortiGate-91G Hardware plus 1 Year FortiCare Premium and Sovereign SASE Security Inspection Service."],
+};
+// Fill the largest pack first; round the remainder up with the smallest.
+function pack(total, tiers) {
+  let left = total; const out = [];
+  for (const [size, base] of tiers) { const n = Math.floor(left / size); if (n) { out.push([base, n]); left -= n * size; } }
+  if (left > 0) { const s = tiers[tiers.length - 1][1], hit = out.find(o => o[0] === s); if (hit) hit[1]++; else out.push([s, 1]); }
+  return out;
+}
+// Band for a count: bands = [[lowest count, band], ...], lowest first.
+function band(n, bands) { let b = bands[0][1]; for (const [min, x] of bands) if (n >= min) b = x; return b; }
+const CODE = {"90G": "0090G", "91G": "0091G", "900G": "FG9H0", "901G": "FG9H1", "3000G": "G3K0G", "3001G": "G3K1G", "3500G": "G3K5G", "3501G": "G35G1", "3800G": "3K80G", "3801G": "3K81G"};
+const FAZ = { '1000G': 'AZ1KG', '3100G': 'AZ31G', '3750G': 'L375G' };
+const CAP = { '90G': 2500, '91G': 2500, '900G': 50000, '901G': 50000, '3501G': 200000 };
+
+const rules = () => ({});
+function mainRows(v, add) {
+  if (v.dep === 'cloud') add('Subscriptions', 'FC-10-OVSAE-1081-02', 1, 'req');
+  else ['FC-10-OVSVM-1081-02', 'FC-10-MGSSS-258-02', 'FC4-10-ADVMS-1401-02'].forEach(b => add('Subscriptions', b, 1, 'req'));
+  add('Subscriptions', `FC${band(v.users, [[100, 3], [2000, 4], [10000, 5]])}-10-${v.dep === 'cloud' ? 'EMSSS' : 'EMSSV'}-552-02`, v.users, 'req', 'One per user');
+  if (v.own === 'n') add('Hardware', `FG-${v.fg}-BDL-1082`, v.fgq, 'req');
+  else add('Subscriptions', `FC-10-${CODE[v.fg]}-1082-02`, v.fgq, 'req', 'One per FortiGate');
+  if (FAZ[v.faz]) { add('Hardware', 'FAZ-' + v.faz, v.fazq, 'req'); add('Support', `FC-10-${FAZ[v.faz]}-247-02`, v.fazq, 'mand', 'One per FortiAnalyzer'); }
+}
+const ADDONS = {
+  tun: (v, add) => pack(v.tun, [[15000, 3], [1500, 1]]).forEach(([b, q]) => add('Add-ons', `FC${b}-10-${v.dep === 'cloud' ? 'OVSAE' : 'OVSVM'}-1342-02`, q, 'opt', b === 3 ? '15,000 tunnels each' : '1,500 tunnels each')),
+};
+const labelOf = v => `· ${v.users.toLocaleString()} users`;
+
+// Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
+const FIELDS = [
+  { id:'dep', t:'radio', err:"Choose a management portal" },
+  { id:'fg', t:'sel', err:"Choose a fortiGate model", val:"", req:true, ph:"Choose a fortiGate model", when: v => v.dep },
+  { id:'own', t:'radio', err:"Choose whether you own the FortiGates", when: v => v.fg },
+  { id:'fgq', t:'num', unit:"FortiGates", min:1, max:999, val:2, when: v => v.fg, hint: v => 'Plan spares for each site' },
+  { id:'faz', t:'sel', err:"Choose a fortiAnalyzer for logs", val:"", req:true, ph:"Choose a fortiAnalyzer for logs", when: v => v.fg },
+  { id:'fazq', t:'num', unit:"units", min:1, max:99, val:1, when: v => v.faz && v.faz!=='own' },
+  { id:'users', t:'num', unit:"users", min:100, max:1000000, val:500, when: v => v.dep, hint: v => 'Three devices per person included' },
+  { id:'tun', t:'num', unit:"tunnels", min:0, max:150000, val:0, avail: v => v.dep },
+];
+const CALLOUTS = [['c1', v => v.dep==='prem'], ['c2', v => CAP[v.fg] && v.users > CAP[v.fg] * v.fgq]];
+
+// ── Shared page behavior ────────────────────────────────────────────────────
+let _lastRows = [], _lastLabel = '', _lastMeta = {}, _tried = false;
+const $ = id => document.getElementById(id);
+const fid = f => (f.t === 'chk' && f.addon ? 'addon-' : 'f-') + f.id;
+const EMPTY = { radio: null, sel: '', num: 0, chk: false };
+
+// A part number by its base (no term). PN holds only part numbers found in the price list.
+function part(base, qty, kind, note) {
+  const p = PN[base];
+  if (!p) throw new Error('Not in the price list: ' + base);
+  const row = { sku: base + p[0], desc: p[1], qty, kind };
+  if (note) row.note = note;
+  if (/^-\d\d$/.test(p[0])) row.keepTerm = true;   // sold in one term only
+  return row;
+}
+
+// Values → rows, label and problems. Everything the page shows or sends comes from here.
+const SECTIONS = ['Hardware', 'Support', 'Subscriptions', 'Licenses', 'Add-ons', 'Accessories'];
+function calc(v) {
+  const errors = {};
+  for (const f of FIELDS) {
+    if (f.when && !f.when(v)) continue;
+    if ((f.t === 'radio' || (f.t === 'sel' && f.req)) && !v[f.id]) errors[fid(f)] = f.err;
+    if (f.t === 'num' && !(v[f.id] >= f.min)) errors[fid(f)] = `Enter at least ${f.min.toLocaleString()} ${f.unit}`;
+    if (f.t === 'num' && v[f.id] > f.max) errors[fid(f)] = `Enter ${f.max.toLocaleString()} or fewer`;
+  }
+  Object.entries(rules(v)).forEach(([id, msg]) => { errors[id] ||= msg; });
+  const addonParts = {}, by = {};
+  let rows = [], label = PRODUCT;
+  if (!Object.keys(errors).length) {
+    const add = (section, base, qty, kind, note) => { if (qty > 0) (by[section] ||= []).push(part(base, qty, kind, note)); };
+    const warnings = [];
+    mainRows(v, add, text => warnings.push({ sku: '⚠', desc: text, qty: null, kind: 'note' }));
+    for (const [id, fn] of Object.entries(ADDONS)) {
+      const f = FIELDS.find(x => x.id === id);
+      if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) continue;
+      const out = [];
+      fn(v, (section, base, qty, kind, note) => { if (qty > 0) out.push([section, base, qty, kind, note]); });
+      addonParts[id] = out.map(o => part(o[1], o[2], o[3], o[4]));
+      if (v[id]) out.forEach(o => add(...o));
+    }
+    rows = [...SECTIONS.filter(s => by[s]).flatMap(s => [{ section: s }, ...by[s]]), ...warnings];
+    label = `${PRODUCT} ${labelOf(v)}`;
+  }
+  const meta = { buildId: BUILD_ID, ...Object.fromEntries(Object.entries(v).filter(([, x]) => x)) };
+  return { rows, label, meta, errors, addonParts };
+}
+
+function readValues() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) { v[f.id] = EMPTY[f.t]; continue; }
+    v[f.id] = f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+  }
+  return v;
+}
+function buildRows() { return calc(readValues()); }
+
+// Show, hide and refill controls to match the choices so far.
+function syncForm() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f)), on = !f.when || f.when(v), usable = on && (!f.avail || f.avail(v));
+    $('w-' + f.id).hidden = !on;
+    if (f.avail) { setDisabled(el, !usable); $('w-' + f.id).setAttribute('aria-disabled', String(!usable)); if (!usable && f.t === 'chk') el.checked = false; }
+    if (on && f.opts) {
+      const list = f.opts(v), key = JSON.stringify(list);
+      if (el.dataset.key !== key) {
+        const was = el.value;
+        el.innerHTML = (f.ph ? `<option value="">${esc(f.ph)}</option>` : '') + list.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');
+        el.dataset.key = key;
+        el.value = list.some(o => o[0] === was) ? was : f.ph ? '' : list[0]?.[0] ?? '';
+      }
+    }
+    if (on && f.off) el.querySelectorAll('[role=radio]').forEach(b => {
+      const off = f.off(v, b.dataset.value); setDisabled(b, off);
+      if (off && b.getAttribute('aria-checked') === 'true') selectRadio(el, null);
+    });
+    v[f.id] = !usable ? EMPTY[f.t] : f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+    if (f.hint) $('h-' + f.id).textContent = usable ? f.hint(v) || '' : '';
+  }
+  CALLOUTS.forEach(([id, when]) => { $(id).hidden = !when(v); });
+  document.querySelectorAll('[data-step]').forEach(card => {
+    const wait = card.querySelector('[data-wait]');
+    if (wait) wait.hidden = [...card.querySelectorAll('[data-w]')].some(w => !w.hidden);
+  });
+}
+
+function pick(group, v) { selectRadio($('f-' + group), v); refresh(); }
+
+function generateBOM() {
+  _tried = true;
+  const r = buildRows();
+  showErrors(r.errors);
+  if (Object.keys(r.errors).length) return false;
+  _lastRows = r.rows; _lastLabel = r.label; _lastMeta = r.meta;
+  return true;
+}
+
+function refresh() {
+  syncForm();
+  const r = buildRows();
+  _lastRows = r.rows;
+  if (_tried) showErrors(r.errors);
+  const first = Object.values(r.errors)[0];
+  renderLines($('out'), r.rows, { empty: first ? first + ' to see the part numbers.' : 'Nothing to add yet.' });
+  renderFoot(r.label, r.rows, first);
+  Object.keys(ADDONS).forEach(id => {
+    const parts = r.addonParts[id] || [];
+    $('sku-' + id).innerHTML = parts.length ? parts.map(p => skuHtml(p.sku) + (p.qty > 1 ? ` ×${p.qty.toLocaleString()}` : '')).join(', ') : '—';
+  });
+}
+
+function addToProjectBOM() {
+  if (!generateBOM()) { focusFirstError(); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:_lastLabel, rows:cartRowsFrom(_lastRows), meta:_lastMeta });
+  flashAdded($('add-btn'));
+  announce(`Added ${_lastLabel} to your BOM.`);
+  return true;
+}
+
+function resetForm() {
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if (f.t === 'radio') selectRadio(el, null); else if (f.t === 'chk') el.checked = false; else el.value = f.val;
+  }
+  _tried = false; showErrors({});
+  refresh();
+}
+
+function toggleCmp(btn) {
+  const rows = document.querySelectorAll('#cmp .cmp-extra'), show = rows[0].hidden;
+  rows.forEach(r => { r.hidden = !show; });
+  btn.textContent = show ? 'Show fewer rows' : btn.dataset.more;
+  btn.setAttribute('aria-expanded', String(show));
+}
+
+const _examples = {
+};
+const _exQty = {};
+function renderExamples() {
+  const el = $('ex-list'); if (!el) return;
+  el.innerHTML = Object.entries(_examples).map(([id, ex]) => {
+    const c = lineCounts(ex.rows);
+    return `<section class="card example-card" data-fb-role="example-card" data-example-id="${id}" aria-labelledby="h-ex-${id}">
+      <div class="card-h"><h2 id="h-ex-${id}">${esc(ex.title)}</h2><span class="card-m">${plural(c.lines, 'line item', 'line items')}</span></div>
+      <p>${esc(ex.scenario)}</p>
+      <ul class="lines edit" id="ex-${id}" aria-label="Part numbers in ${esc(ex.title)}"></ul>
+      <div class="acts">
+        <button type="button" class="tb-btn" data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')">${IC.plus}Add to BOM</button>
+        <button type="button" class="lnk" data-fb-role="reset-example" data-example-id="${id}" onclick="resetExample('${id}')">Reset quantities</button>
+      </div>
+    </section>`;
+  }).join('');
+  Object.entries(_examples).forEach(([id, ex]) => renderLines($('ex-' + id), ex.rows, { edit:id }));
+}
+function onExampleQty(inp) { (_exQty[inp.dataset.ex] ||= {})[inp.dataset.i] = Math.max(0, parseInt(inp.value, 10) || 0); }
+function readExampleRows(id) { const ex = _examples[id]; return ex ? ex.rows.map((r, i) => r.sku ? { ...r, qty: _exQty[id]?.[i] ?? r.qty } : r) : []; }
+function addExampleToProjectBOM(id) {
+  const ex = _examples[id]; if (!ex) return false;
+  const rows = cartRowsFrom(readExampleRows(id)).filter(r => r.qty > 0);
+  if (!rows.length) { announce('Set at least one quantity above zero.'); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:`${PRODUCT} · ${ex.title}`, rows, meta:{ buildId:BUILD_ID, source:'example', exampleId:id } });
+  flashAdded(document.querySelector(`[data-fb-role=add-example][data-example-id="${id}"]`));
+  announce(`Added ${ex.title} to your BOM.`);
+  return true;
+}
+function resetExample(id) { delete _exQty[id]; if (_examples[id]) renderLines($('ex-' + id), _examples[id].rows, { edit:id }); }
+
+// Build report (?qa=1): one entry per part number, from the same table the page orders from.
+const BUILD_REPORT = Object.entries(PN).map(([base, p]) => ({ sku: base + p[0], r: p[2] ? '⚠ ' + p[2] : '✓ exact', note: p[1] }));
+if (new URLSearchParams(location.search).get('qa') === '1') {
+  $('tab-buildreport').hidden = false;
+  $('br-list').innerHTML = BUILD_REPORT.map(x =>
+    `<li class="ln"><div class="ln-main"><span class="sk">${esc(x.sku)}</span><span class="ln-note">${esc(x.note)}</span><span class="ln-m"><span class="tag ${x.r[0] === '✓' ? 'k-ok' : 'k-warn'}">${esc(x.r)}</span></span></div></li>`).join('');
+}
+
+// For agents and tests: read the page and drive it without clicking.
+window.fabricbomPage = Object.freeze({
+  schemaVersion: '2.0.2',
+  product: PRODUCT,
+  buildId: BUILD_ID,
+  getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
+  getState() {
+    const r = buildRows();
+    return {
+      activeTab: document.querySelector('[role="tab"][aria-selected="true"]')?.dataset.panel || null,
+      fields: Object.fromEntries(Object.keys(this.getMeta().form).map(id => {
+        const el = $(id);
+        return [id, el.matches('[role=radiogroup]') ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null : el.type === 'checkbox' ? el.checked : el.value];
+      })),
+      label: r.label, rows: r.rows.map(x => ({ ...x })), problems: { ...r.errors },
+    };
+  },
+  setTab(id) { switchTab(id); },
+  setField(id, value) {
+    const el = $(id); if (!el || el.getAttribute('aria-disabled') === 'true' || el.disabled) return false;
+    if (el.matches('[role=radiogroup]')) { const b = el.querySelector(`[role=radio][data-value="${value}"]:not([aria-disabled="true"])`); if (!b) return false; b.click(); return true; }
+    if (el.type === 'checkbox') el.checked = !!value; else el.value = String(value);
+    el.dispatchEvent(new Event(el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'input', { bubbles:true }));
+    return true;
+  },
+  setModel(id) { return this.setField(MODEL_FIELD, id); },
+  setQuantity(n) { return this.setField(QTY_FIELD, n); },
+  setAddon(id, on) { return this.setField('addon-' + id, on); },
+  preview() { return generateBOM(); },
+  addToProject() { return addToProjectBOM(); },
+  reset() { resetForm(); },
+  listExamples() { return Object.keys(_examples); },
+  addExample(id) { return addExampleToProjectBOM(id); },
+});
+
+renderExamples();
+refresh();
+</script>
+</body>
+</html>

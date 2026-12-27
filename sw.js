@@ -12,7 +12,7 @@
 // '/' at a domain root, '/a/b/app/' from a nested path. Never hardcoded.
 const SCOPE_DIR = new URL('./', self.location).pathname;
 
-const VERSION = 'v1.0.3.3.35';
+const VERSION = 'v1.0.3.3.36';
 
 // The directory is percent-encoded so it cannot contain the '|' delimiter.
 // That keeps namespaces of nested installs disjoint as string prefixes: a root
@@ -38,6 +38,11 @@ const SHELL = [
   './icons/maskable-512x512.png',
   './icons/apple-touch-icon.png',
   './js/xlsx.mini.min.js',
+  './forti-icons/Appliance.svg',
+  './forti-icons/Cloud-P.svg',
+  './forti-icons/Hosted.svg',
+  './forti-icons/Software.svg',
+  './forti-icons/VM.svg',
   './forti-icons/FortiADC-white.svg',
   './forti-icons/FortiAIGate-white.svg',
   './forti-icons/FortiAIOps-white.svg',
@@ -100,6 +105,7 @@ const SHELL = [
   './products/fortirecon-bomgen.html',
   './products/fortisandbox-bomgen.html',
   './products/fortisase-bomgen.html',
+  './products/fortisase-sovereign-bomgen.html',
   './products/fortisiem-bomgen.html',
   './products/fortisoar-bomgen.html',
   './products/fortiswitch-bomgen.html',

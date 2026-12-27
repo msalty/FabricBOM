@@ -1,0 +1,45 @@
+name: Ordering guides
+
+on:
+  schedule:
+    - cron: '23 13 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency: ordering-guides
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r tools/ordering-guides/requirements.txt
+
+      - name: Compare pages with the current guides
+        id: check
+        run: |
+          code=0
+          python tools/ordering-guides/check.py --summary summary.md > report.md || code=$?
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          # 2 = some guides couldn't be checked: still report the rest, then fail below
+          [ "$code" = 0 ] || [ "$code" = 2 ]
+
+      - name: Update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          CODE: ${{ steps.check.outputs.code }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: bash tools/ordering-guides/update-issue.sh
+
+      - name: Fail if a guide couldn't be checked
+        if: steps.check.outputs.code != '0'
+        run: exit 1

@@ -1,568 +1,1329 @@
 <!DOCTYPE html>
+<!--
+  FabricBOM Build Report
+  Product: FortiADC
+  Spec: fabricbom-bomgen-spec-v2.0.2
+  Source ordering guide: FADC-OG-R21-20260806
+  Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
+  Generated: 2026-12-27
+
+  SKU Reconciliation:
+  ✓  exact                           FAD-1000G
+  ✓  exact                           FAD-1000G-BDL-730-DD
+  ✓  exact                           FAD-1000G-BDL-731-DD
+  ✓  exact                           FAD-1000G-BDL-732-DD
+  ⚠  call for availability           FAD-1000G-DC
+  ⚠  call for availability           FAD-1000G-DC-BDL-730-DD
+  ⚠  call for availability           FAD-1000G-DC-BDL-731-DD
+  ⚠  call for availability           FAD-1000G-DC-BDL-732-DD
+  ✓  exact                           FAD-2000G
+  ✓  exact                           FAD-2000G-BDL-730-DD
+  ✓  exact                           FAD-2000G-BDL-731-DD
+  ✓  exact                           FAD-2000G-BDL-732-DD
+  ⚠  call for availability           FAD-2000G-DC
+  ⚠  call for availability           FAD-2000G-DC-BDL-730-DD
+  ⚠  call for availability           FAD-2000G-DC-BDL-731-DD
+  ⚠  call for availability           FAD-2000G-DC-BDL-732-DD
+  ✓  exact                           FAD-320F
+  ✓  exact                           FAD-320F-BDL-730-DD
+  ✓  exact                           FAD-320F-BDL-731-DD
+  ✓  exact                           FAD-320F-BDL-732-DD
+  ✓  exact                           FAD-4000G
+  ✓  exact                           FAD-4000G-BDL-730-DD
+  ✓  exact                           FAD-4000G-BDL-731-DD
+  ✓  exact                           FAD-4000G-BDL-732-DD
+  ⚠  call for availability           FAD-4000G-DC
+  ⚠  call for availability           FAD-4000G-DC-BDL-730-DD
+  ⚠  call for availability           FAD-4000G-DC-BDL-731-DD
+  ⚠  call for availability           FAD-4000G-DC-BDL-732-DD
+  ✓  exact                           FAD-420F
+  ✓  exact                           FAD-420F-BDL-730-DD
+  ✓  exact                           FAD-420F-BDL-731-DD
+  ✓  exact                           FAD-420F-BDL-732-DD
+  ✓  exact                           FAD-5000G
+  ✓  exact                           FAD-5000G-BDL-730-DD
+  ✓  exact                           FAD-5000G-BDL-731-DD
+  ✓  exact                           FAD-5000G-BDL-732-DD
+  ⚠  call for availability           FAD-5000G-DC
+  ⚠  call for availability           FAD-5000G-DC-BDL-730-DD
+  ⚠  call for availability           FAD-5000G-DC-BDL-731-DD
+  ⚠  call for availability           FAD-5000G-DC-BDL-732-DD
+  ✓  exact                           FAD-CM-BASE
+  ✓  exact                           FAD-CM-UL
+  ✓  exact                           FAD-VM01
+  ✓  exact                           FAD-VM02
+  ✓  exact                           FAD-VM04
+  ✓  exact                           FAD-VM08
+  ✓  exact                           FAD-VM16
+  ✓  exact                           FAD-VM32
+  ⚠  call for availability           FC-10-AD1BG-210-02-DD
+  ⚠  call for availability           FC-10-AD1BG-211-02-DD
+  ⚠  call for availability           FC-10-AD1BG-212-02-DD
+  ⚠  call for availability           FC-10-AD1BG-247-02-DD
+  ⚠  call for availability           FC-10-AD1BG-301-02-DD
+  ✓  exact                           FC-10-AD1KG-210-02-DD
+  ✓  exact                           FC-10-AD1KG-211-02-DD
+  ✓  exact                           FC-10-AD1KG-212-02-DD
+  ✓  exact                           FC-10-AD1KG-247-02-DD
+  ✓  exact                           FC-10-AD1KG-301-02-DD
+  ✓  exact                           FC-10-AD2KG-210-02-DD
+  ✓  exact                           FC-10-AD2KG-211-02-DD
+  ✓  exact                           FC-10-AD2KG-212-02-DD
+  ✓  exact                           FC-10-AD2KG-247-02-DD
+  ✓  exact                           FC-10-AD2KG-301-02-DD
+  ⚠  call for availability           FC-10-AD4BG-210-02-DD
+  ⚠  call for availability           FC-10-AD4BG-211-02-DD
+  ⚠  call for availability           FC-10-AD4BG-212-02-DD
+  ⚠  call for availability           FC-10-AD4BG-247-02-DD
+  ⚠  call for availability           FC-10-AD4BG-301-02-DD
+  ✓  exact                           FC-10-AD4KG-210-02-DD
+  ✓  exact                           FC-10-AD4KG-211-02-DD
+  ✓  exact                           FC-10-AD4KG-212-02-DD
+  ✓  exact                           FC-10-AD4KG-247-02-DD
+  ✓  exact                           FC-10-AD4KG-301-02-DD
+  ⚠  call for availability           FC-10-AD5BG-210-02-DD
+  ⚠  call for availability           FC-10-AD5BG-211-02-DD
+  ⚠  call for availability           FC-10-AD5BG-212-02-DD
+  ⚠  call for availability           FC-10-AD5BG-247-02-DD
+  ⚠  call for availability           FC-10-AD5BG-301-02-DD
+  ✓  exact                           FC-10-AD5KG-210-02-DD
+  ✓  exact                           FC-10-AD5KG-211-02-DD
+  ✓  exact                           FC-10-AD5KG-212-02-DD
+  ✓  exact                           FC-10-AD5KG-247-02-DD
+  ✓  exact                           FC-10-AD5KG-301-02-DD
+  ✓  exact                           FC-10-AVM01-248-02-DD
+  ✓  exact                           FC-10-AVM01-737-02-DD
+  ✓  exact                           FC-10-AVM01-738-02-DD
+  ✓  exact                           FC-10-AVM01-739-02-DD
+  ✓  exact                           FC-10-AVM02-248-02-DD
+  ✓  exact                           FC-10-AVM02-737-02-DD
+  ✓  exact                           FC-10-AVM02-738-02-DD
+  ✓  exact                           FC-10-AVM02-739-02-DD
+  ✓  exact                           FC-10-AVM04-248-02-DD
+  ✓  exact                           FC-10-AVM04-737-02-DD
+  ✓  exact                           FC-10-AVM04-738-02-DD
+  ✓  exact                           FC-10-AVM04-739-02-DD
+  ✓  exact                           FC-10-AVM08-248-02-DD
+  ✓  exact                           FC-10-AVM08-737-02-DD
+  ✓  exact                           FC-10-AVM08-738-02-DD
+  ✓  exact                           FC-10-AVM08-739-02-DD
+  ✓  exact                           FC-10-AVM16-248-02-DD
+  ✓  exact                           FC-10-AVM16-737-02-DD
+  ✓  exact                           FC-10-AVM16-738-02-DD
+  ✓  exact                           FC-10-AVM16-739-02-DD
+  ✓  exact                           FC-10-AVM32-248-02-DD
+  ✓  exact                           FC-10-AVM32-737-02-DD
+  ✓  exact                           FC-10-AVM32-738-02-DD
+  ✓  exact                           FC-10-AVM32-739-02-DD
+  ⚠  call for availability           FC-10-FAD2B-210-02-DD
+  ⚠  call for availability           FC-10-FAD2B-211-02-DD
+  ⚠  call for availability           FC-10-FAD2B-212-02-DD
+  ⚠  call for availability           FC-10-FAD2B-247-02-DD
+  ⚠  call for availability           FC-10-FAD2B-301-02-DD
+  ✓  exact                           FC-10-FD3AF-210-02-DD
+  ✓  exact                           FC-10-FD3AF-211-02-DD
+  ✓  exact                           FC-10-FD3AF-212-02-DD
+  ✓  exact                           FC-10-FD3AF-247-02-DD
+  ✓  exact                           FC-10-FD3AF-301-02-DD
+  ✓  exact                           FC-10-FD4AF-210-02-DD
+  ✓  exact                           FC-10-FD4AF-211-02-DD
+  ✓  exact                           FC-10-FD4AF-212-02-DD
+  ✓  exact                           FC-10-FD4AF-247-02-DD
+  ✓  exact                           FC-10-FD4AF-301-02-DD
+  ✓  exact                           FC1-10-ADVCM-248-02-DD
+  ✓  exact                           FC1-10-ADVMS-258-02-DD
+  ✓  exact                           FC1-10-ADVMS-740-02-DD
+  ✓  exact                           FC1-10-ADVMS-741-02-DD
+  ✓  exact                           FC1-10-ADVMS-742-02-DD
+  ✓  exact                           FC2-10-ADVCM-248-02-DD
+  ✓  exact                           FC2-10-ADVMS-258-02-DD
+  ✓  exact                           FC2-10-ADVMS-740-02-DD
+  ✓  exact                           FC2-10-ADVMS-741-02-DD
+  ✓  exact                           FC2-10-ADVMS-742-02-DD
+  ✓  exact                           FC3-10-ADVMS-258-02-DD
+  ✓  exact                           FC3-10-ADVMS-740-02-DD
+  ✓  exact                           FC3-10-ADVMS-741-02-DD
+  ✓  exact                           FC3-10-ADVMS-742-02-DD
+  ✓  exact                           FC4-10-ADVMS-258-02-DD
+  ✓  exact                           FC4-10-ADVMS-740-02-DD
+  ✓  exact                           FC4-10-ADVMS-741-02-DD
+  ✓  exact                           FC4-10-ADVMS-742-02-DD
+  ✓  exact                           FC5-10-ADVMS-258-02-DD
+  ✓  exact                           FC5-10-ADVMS-740-02-DD
+  ✓  exact                           FC5-10-ADVMS-741-02-DD
+  ✓  exact                           FC5-10-ADVMS-742-02-DD
+  ✓  exact                           FC6-10-ADVMS-258-02-DD
+  ✓  exact                           FC6-10-ADVMS-740-02-DD
+  ✓  exact                           FC6-10-ADVMS-741-02-DD
+  ✓  exact                           FC6-10-ADVMS-742-02-DD
+  ✓  exact                           FC7-10-ADVMS-258-02-DD
+  ✓  exact                           FC7-10-ADVMS-740-02-DD
+  ✓  exact                           FC7-10-ADVMS-741-02-DD
+  ✓  exact                           FC7-10-ADVMS-742-02-DD
+  ✓  exact                           LIC-FAITOKEN-10M
+  ✓  exact                           LIC-FAITOKEN-1M
+  ✓  exact                           LIC-FAITOKEN-5M
+
+  Open questions:
+  - FortiADC 220F and its bundles are in guide R21, but the price list has only 12-month renewals for it, no hardware. Left off.
+
+  Notes:
+  - The -DC models are on the price list but not in the guide.
+  - The guide says data loss prevention comes with Application and AI Security; the price list agrees.
+  - FortiADC Manager support (FC1 and FC2-10-ADVCM-248) comes from the price list; the guide lists only the licenses.
+-->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FortiADC BOM Generator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FortiADC BOM builder — FabricBOM</title>
+<meta name="description" content="Build a FortiADC bill of materials: a deployment, size and security bundle, then add the part numbers to your FabricBOM BOM.">
+<meta name="robots" content="noindex">
+<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
+<meta name="build-id" content="fortiadc-bomgen-20261227-180000">
 <style>
-:root{
-  --forti-red:#EE3124;
-  --forti-border:#DDE1E9;
-  --forti-bg:#F2F4F7;
-  --forti-white:#FFFFFF;
-  --forti-text:#2A2F3A;
-  --forti-text-secondary:#6B7589;
-  --forti-text-muted:#9BA5BA;
-  --forti-section-header:#F7F9FC;
-  --forti-input-border:#C8CDD9;
-  --forti-table-head:#EEF1F6;
-  --forti-table-stripe:#F7F9FC;
-  --forti-info-bg:#EEF3FF;
-  --forti-info-border:#B8CBF5;
-  --forti-info-text:#3557A5;
-  --forti-warn-bg:#FFF8EE;
-  --forti-warn-border:#F5D9A0;
-  --forti-warn-text:#8A5800;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.5;color:var(--forti-text);background:var(--forti-bg);padding:20px}
-h2{font-size:16px;font-weight:600;color:var(--forti-text)}
-h3{font-size:13px;font-weight:600;color:var(--forti-text)}
-.card{background:var(--forti-white);border:1px solid var(--forti-border);border-radius:4px;margin-bottom:14px;overflow:hidden}
-.card-header{background:var(--forti-section-header);border-bottom:1px solid var(--forti-border);padding:9px 18px;display:flex;align-items:center;gap:8px}
-.card-body{padding:14px 18px}
-label{display:block;font-size:12px;font-weight:600;color:var(--forti-text-secondary);margin-bottom:4px}
-label .req{color:var(--forti-red)}
-input[type=number],select{background:white;border:1px solid var(--forti-input-border);border-radius:3px;padding:6px 9px;font-size:13px;width:100%}
-input[type=number]:focus,select:focus{outline:none;border-color:var(--forti-red);box-shadow:0 0 0 2px rgba(238,49,36,.1)}
-input.invalid,select.invalid{border-color:var(--forti-red)!important}
-.err{color:var(--forti-red);font-size:11px;margin-top:2px;display:none}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(210px,100%),1fr));gap:14px}
-.model-card{border:2px solid var(--forti-border);border-radius:4px;padding:10px 12px;cursor:pointer;transition:border-color .15s,background .15s;background:white}
-.model-card:hover{border-color:#aab0bf}
-.model-card.selected{border:2px solid var(--forti-red);background:#FEF8F8}
-.model-card .mc-name{font-weight:700;font-size:13px;color:var(--forti-text)}
-.model-card .mc-sub{font-size:11px;color:var(--forti-text-secondary);margin-top:2px}
-.model-card .mc-badge{font-size:9px;font-weight:700;background:#F2F4F7;color:#6B7589;border:1px solid #DDE1E9;border-radius:2px;padding:1px 5px;display:inline-block;margin-top:4px}
-.callout{border-radius:3px;padding:9px 12px;font-size:12px;line-height:1.6;display:flex;gap:8px}
-.info{background:var(--forti-info-bg);border:1px solid var(--forti-info-border);color:var(--forti-info-text)}
-.warn{background:var(--forti-warn-bg);border:1px solid var(--forti-warn-border);color:var(--forti-warn-text)}
-.btn{padding:7px 18px;border:none;border-radius:3px;cursor:pointer;font-size:13px;font-weight:600}
-.btn-primary{background:var(--forti-red);color:white}
-.btn-primary:hover{background:#c8271c}
-.btn-success{background:#2E7D32;color:white}
-.btn-success:hover{background:#1b5e20}
-.btn-ghost{background:#e0e4ec;color:var(--forti-text)}
-.btn-ghost:hover{background:#d0d5e0}
-#smsg{font-size:12px;color:#2E7D32;margin-left:10px;display:inline-block}
-table{width:100%;border-collapse:collapse;font-size:12px}
-thead th{background:var(--forti-table-head);border:1px solid var(--forti-border);padding:7px 11px;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--forti-text-secondary);text-align:left}
-tbody td{border:1px solid var(--forti-border);padding:7px 11px;vertical-align:top}
-tbody tr:nth-child(even) td{background:var(--forti-table-stripe)}
-.section-row td{background:#EAECF3!important;font-weight:700;font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--forti-text-secondary);padding:5px 11px;border-top:2px solid #C5CAD9}
-.badge{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:2px;padding:1px 4px;display:inline-block}
-.badge-req{background:#FEF0EE;color:#C0392B;border:1px solid #F5C6C2}
-.badge-opt{background:#EEF3FF;color:#3557A5;border:1px solid #B8CBF5}
-.badge-mand{background:#FFF8EE;color:#8A5800;border:1px solid #F5D9A0}
-.badge-inc{background:#EEF3FF;color:#3557A5;border:1px solid #B8CBF5}
-.sku{font-family:'Courier New',monospace;font-size:11px;color:#1A4E82}
-.nc{color:var(--forti-text-muted);font-size:11px}
-.page-header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
-.icon-box{width:42px;height:42px;background:var(--forti-red);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.icon-box svg{fill:white}
-.page-title{font-size:20px;font-weight:700;color:var(--forti-text);line-height:1.2}
-.page-sub{font-size:11px;color:var(--forti-text-muted)}
-.section-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--forti-text-secondary);margin-bottom:8px;padding-bottom:4px;border-bottom:1px solid var(--forti-border)}
-.cb-row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--forti-border)}
-.cb-row:last-child{border-bottom:none}
-.cb-row input[type=checkbox]{width:14px;height:14px;margin-top:2px;accent-color:var(--forti-red);flex-shrink:0}
-.cb-label{flex:1}
-.cb-label strong{font-size:12px;color:var(--forti-text)}
-.cb-label .nc{display:block;margin-top:1px}
-#hw-spec-table{overflow-x:auto;-webkit-overflow-scrolling:touch;}
-.feat-table{width:100%;border-collapse:collapse;font-size:11px;min-width:400px;}
-.feat-table th{background:var(--forti-table-head);border:1px solid var(--forti-border);padding:5px 8px;text-align:center;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--forti-text-secondary)}
-.feat-table th.left{text-align:left}
-.feat-table td{border:1px solid var(--forti-border);padding:4px 8px;text-align:center;vertical-align:middle}
-.feat-table td.left{text-align:left;font-weight:500;color:var(--forti-text)}
-.feat-table tr:nth-child(even) td{background:var(--forti-table-stripe)}
-.check{color:#2E7D32;font-size:13px}
-.dash{color:var(--forti-text-muted)}
-.bundle-hero{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:8px}
-.bundle-card{border:2px solid var(--forti-border);border-radius:4px;padding:10px;cursor:pointer;transition:.15s;background:white;text-align:center}
-.bundle-card:hover{border-color:#aab0bf}
-.bundle-card.selected{border:2px solid var(--forti-red);background:#FEF8F8}
-.bundle-card .bn{font-size:12px;font-weight:700;color:var(--forti-text)}
-.bundle-card .bs{font-size:10px;color:var(--forti-text-muted);margin-top:2px}
-.tab-bar{display:flex;gap:2px;margin-bottom:12px}
-.tab{padding:5px 14px;border:1px solid var(--forti-border);border-radius:3px 3px 0 0;cursor:pointer;font-size:12px;background:var(--forti-section-header);color:var(--forti-text-secondary)}
-.tab.active{background:white;color:var(--forti-red);border-bottom-color:white;font-weight:600}
-#bom-section{display:none;margin-top:4px}
-.bom-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;align-items:center}
+  /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
+     Paste verbatim. Product-specific CSS goes in the block marked
+     "Product-specific" below it, and must use these tokens. */
+  :root{
+    --text:#2A2F3A; --label:#4A5168; --muted:#6B7589; --faint:#8C94A6; --icon:#AEB5C3;
+    --line:#E6E9EF; --line2:#EEF0F4; --input:#C8CDD9; --bg:#F2F4F7;
+    --red:#EE3124; --red-h:#D42A1E; --red-bg:#FDECEA; --link:#C0392B; --link-h:#962D22;
+    --blue:#1A4E82; --green:#1E7A45; --err:#B3261E;
+    --warn-bg:#FFF4E0; --warn-b:#F0D9A8; --warn-t:#8A5300; --warn-ink:#5C3A00;
+    --info-bg:#EEF3FB; --info-b:#CFDCEF; --info-ink:#1E3A5F;
+    --ring:0 0 0 3px rgba(238,49,36,.14);
+    --pad:32px; --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;}
+  [hidden]{display:none!important;}
+  button,input,select,textarea{font:inherit;color:inherit;}
+  fieldset{border:none;min-width:0;}
+  :focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  i[data-ic]{display:inline-block;width:14px;height:14px;flex-shrink:0;}   /* holds the space until drawIcons() runs */
+
+  /* Page frame */
+  .pg{width:100%;max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:28px var(--pad) 32px;display:flex;flex-direction:column;gap:20px;flex:1 0 auto;}
+  .tab-panel{display:flex;flex-direction:column;gap:20px;min-width:0;}
+
+  /* Header (the app's breadcrumb sits above it) */
+  .pg-head{display:flex;flex-direction:column;gap:6px;}
+  .pg-title{display:flex;align-items:center;gap:12px;min-width:0;}
+  /* product icon: the library's white file on Fortinet red, the same file the app's sidebar shows */
+  .pg-ic{width:40px;height:40px;border-radius:10px;flex-shrink:0;background:var(--red) var(--ic,none) center/62% no-repeat;}
+  .pg-head h1{font-size:26px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;}
+  .pg-sub{font-size:14px;color:var(--label);max-width:720px;}
+  .pg-src{display:flex;align-items:flex-start;gap:6px;font-size:13px;color:var(--muted);}
+  .pg-src svg{flex-shrink:0;margin-top:2px;color:var(--faint);}
+
+  /* Buttons and links */
+  .tb-btn{height:40px;padding:0 14px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;font-weight:600;color:var(--text);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s;}
+  .tb-btn:hover{background:#F7F8FA;border-color:var(--icon);}
+  .tb-btn:disabled{opacity:.45;cursor:default;}
+  .tb-btn svg{flex-shrink:0;}
+  .tb-primary{background:var(--red);border-color:var(--red);color:#fff;}
+  .tb-primary:hover{background:var(--red-h);border-color:var(--red-h);}
+  .tb-btn.is-done{background:var(--green);border-color:var(--green);color:#fff;}
+  .tb-sm{height:34px;padding:0 12px;font-size:13px;border-radius:6px;}
+  .lnk{background:none;border:none;padding:6px 2px;font-weight:600;color:var(--link);cursor:pointer;border-radius:4px;}
+  .lnk:hover{color:var(--link-h);text-decoration:underline;}
+
+  /* Tabs */
+  /* the bottom rule is an inset shadow so the row can scroll sideways on narrow phones without clipping the red underline */
+  .tabs{display:flex;align-items:flex-end;gap:4px;box-shadow:inset 0 -1px 0 var(--line);overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{flex-shrink:0;height:44px;padding:0 14px;border:none;border-bottom:2px solid transparent;background:none;font-size:15px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;}
+  .tab:hover{color:var(--text);}
+  .tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--red);}
+  .tab:focus-visible{outline-offset:-2px;}
+  .tab-n{min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#E6E9EF;color:var(--label);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;}
+  .tabs-end{flex-shrink:0;margin:0 4px 0 auto;align-self:center;white-space:nowrap;}
+
+  /* Cards */
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;min-width:0;}
+  .card-h{display:flex;align-items:center;gap:10px;min-width:0;}
+  .card-h h2{flex:1;min-width:0;font-size:17px;line-height:1.3;font-weight:700;overflow-wrap:anywhere;}
+  .card-m{font-size:13px;color:var(--muted);font-weight:400;}
+  .sn{width:26px;height:26px;border-radius:50%;background:var(--red-bg);color:var(--link);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .card > p:not([class]),.prose{font-size:14px;line-height:1.5;color:var(--label);}
+  .card > p:not([class]) strong{color:var(--text);}
+  .card-h + .hint{margin-top:-6px;}
+  .acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;}
+  .stack{display:flex;flex-direction:column;gap:inherit;}
+
+  /* Fields */
+  .fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px 20px;}
+  .fld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .fld > label,.fld > legend,.fld-l{padding:0;font-size:13px;font-weight:600;color:var(--label);}
+  .fld > legend{margin-bottom:6px;}
+  .req{color:var(--red);}
+  .hint{font-size:13px;color:var(--muted);line-height:1.4;}
+  .in{width:100%;min-width:0;height:40px;padding:0 12px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;color:var(--text);}
+  .in:hover{border-color:var(--icon);}
+  .in:focus{outline:none;border-color:var(--red);box-shadow:var(--ring);}
+  .in[aria-invalid="true"],.step:has(input[aria-invalid="true"]){border-color:var(--err);background:#FFF8F7;}
+  .sel{position:relative;display:flex;min-width:0;}
+  .sel select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;text-overflow:ellipsis;}
+  .sel > svg{position:absolute;right:11px;top:50%;margin-top:-7px;width:14px;height:14px;pointer-events:none;color:var(--label);}
+  .field-err{display:flex;align-items:flex-start;gap:6px;font-size:13px;font-weight:600;color:var(--err);line-height:1.4;}
+  .field-err svg{flex-shrink:0;margin-top:2px;}
+
+  /* Quantity stepper */
+  .step{display:inline-flex;width:148px;max-width:100%;height:40px;border:1px solid var(--input);border-radius:8px;background:#fff;overflow:hidden;}
+  .step button{width:40px;flex-shrink:0;border:none;background:#F4F6F9;font-size:20px;line-height:1;color:var(--label);cursor:pointer;}
+  .step button:hover{background:#E9ECF1;color:var(--text);}
+  .step button:disabled{background:#F8F9FB;color:var(--icon);cursor:default;}
+  .step button:focus-visible{outline-offset:-2px;}
+  .step input{flex:1;min-width:0;width:100%;border:none;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;background:transparent;-moz-appearance:textfield;}
+  .step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+  .step input:focus{outline:none;}
+  .step:focus-within{border-color:var(--red);box-shadow:var(--ring);}
+  .step.sm{width:112px;height:34px;border-radius:6px;}
+  .step.sm button{width:32px;font-size:17px;}
+  .step.sm input{font-size:14px;}
+
+  /* Choice cards (radio group) */
+  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;}
+  .opt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:12px 42px 12px 14px;border:1px solid var(--input);border-radius:10px;background:#fff;text-align:left;cursor:pointer;transition:border-color .12s,background .12s,box-shadow .12s;}
+  .opt:hover{border-color:var(--icon);background:#FAFBFC;}
+  .opt::after{content:'';position:absolute;top:13px;right:14px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--icon);background:#fff;box-sizing:border-box;}
+  .opt[aria-checked="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);background:#FFF8F7;}
+  .opt[aria-checked="true"]::after{border:5.5px solid var(--red);}
+  .opt[aria-disabled="true"]{opacity:.45;cursor:default;}
+  .opt-t{font-size:15px;font-weight:700;color:var(--text);}
+  .opt-s{font-size:13px;color:var(--muted);line-height:1.35;}
+  /* form-factor art from the Fortinet icon library (color version), only on form-factor choices */
+  .opt:has(.opt-ic){display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:2px;align-content:center;}
+  .opt:has(.opt-ic) > :not(.opt-ic){grid-column:2;}
+  .opt-ic{grid-row:1 / span 2;align-self:center;width:40px;height:40px;}
+
+  /* Checkbox rows */
+  .chk{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:10px 0;cursor:pointer;}
+  .chk input,.addon input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;flex-shrink:0;accent-color:var(--red);cursor:pointer;}
+  .chk-t{font-size:15px;font-weight:600;}
+  .chk-s{display:block;font-size:13px;font-weight:400;color:var(--muted);}
+
+  /* Callouts */
+  .callout{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border:1px solid;border-radius:10px;font-size:14px;line-height:1.45;}
+  .callout > svg{flex-shrink:0;width:16px;height:16px;margin-top:2px;}
+  .callout > div{flex:1;min-width:0;overflow-wrap:anywhere;}
+  .callout.info{background:var(--info-bg);border-color:var(--info-b);color:var(--info-ink);}
+  .callout.info > svg{color:var(--blue);}
+  .callout.warn{background:var(--warn-bg);border-color:var(--warn-b);color:var(--warn-ink);}
+  .callout.warn > svg{color:var(--warn-t);}
+
+  /* Comparison table */
+  .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  /* wide tables: a soft shadow on the right edge while there is more to scroll */
+  .cmp-wrap.wide{background:linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) 100% 0 / 40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(30,36,48,.16),transparent) 100% 0 / 14px 100% no-repeat scroll;}
+  .cmp-hint{display:none;}
+  .cmp-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 130px + 140px);}
+  .cmp-table th,.cmp-table td{padding:10px 12px;text-align:left;vertical-align:top;border-top:1px solid var(--line2);}
+  .cmp-table thead th{border-top:none;padding-top:0;font-size:13px;font-weight:600;color:var(--muted);}
+  .cmp-table th:first-child{padding-left:0;}
+  .cmp-table tbody th{width:30%;font-weight:600;color:var(--text);}
+  .cmp-table td{color:var(--label);}
+  .cmp-yes{color:var(--green);font-weight:600;}
+  .cmp-no{color:var(--faint);}
+  .cmp-wrap.wide th:first-child{position:sticky;left:0;z-index:1;background:#fff;}
+
+  /* Add-ons */
+  .addons{display:flex;flex-direction:column;}
+  .addon-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:6px;padding:16px 0;border-top:1px solid var(--line2);}
+  .addon-item:first-child{border-top:none;padding-top:0;}
+  .addon-item:last-child{padding-bottom:0;}
+  .addon-item > *{grid-column:1;}
+  .addon{display:flex;align-items:flex-start;gap:10px;cursor:pointer;}
+  .addon-label{font-size:15px;font-weight:600;color:var(--text);}
+  .addon-ctl{grid-column:2;grid-row:1 / span 4;align-self:start;}
+  .addon-ctl .sel{width:220px;max-width:100%;}
+  .addon-item:has(.addon input[type=checkbox]) > :is(.addon-desc,.addon-constraint,.addon-sku){margin-left:30px;}
+  .addon-desc{font-size:14px;line-height:1.45;color:var(--label);}
+  .addon-constraint{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.4;color:var(--warn-t);}
+  .addon-constraint svg{flex-shrink:0;margin-top:2px;}
+  .addon-sku{font-size:13px;color:var(--muted);}
+  .addon-item[aria-disabled="true"]{opacity:.45;}
+
+  /* Part numbers (click to open the app's part number card) */
+  .sk{font-family:'Courier New',monospace;font-size:14px;font-weight:700;line-height:20px;color:var(--blue);overflow-wrap:anywhere;}
+  button.sk{max-width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .12s;}
+  button.sk:hover{text-decoration-color:currentColor;}
+  .sk .dd{color:var(--faint);}
+  .addon-sku .sk{font-size:13px;}
+
+  /* Line items: what gets added, example BOMs */
+  .lines{list-style:none;display:flex;flex-direction:column;container:lines / inline-size;}
+  .ln-h,.ln{display:grid;grid-template-columns:minmax(0,1fr) 64px 116px;}
+  .lines.edit .ln-h,.lines.edit .ln{grid-template-columns:minmax(0,1fr) 128px 116px;}
+  .ln-h{padding-bottom:6px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);}
+  .ln-h > :nth-child(2){text-align:center;}
+  .ln{align-items:start;padding:12px 0;border-top:1px solid var(--line2);}
+  .ln-h + .ln,.ln-h + .ln-sec{border-top:none;}
+  .ln-main{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:16px;}
+  .ln-desc{font-size:14px;line-height:1.4;color:var(--label);overflow-wrap:anywhere;}
+  .ln-note{font-size:13px;line-height:1.4;color:var(--muted);}
+  .ln-qty{display:flex;justify-content:center;line-height:20px;font-weight:600;font-variant-numeric:tabular-nums;}
+  .ln-m{display:none;}
+  .ln-sec{padding:14px 0 2px;font-size:13px;font-weight:700;color:var(--label);border-top:1px solid var(--line2);}
+  .ln-call{padding:10px 0;border-top:1px solid var(--line2);}
+  .ln-empty{padding:18px 16px;border:1px dashed var(--input);border-radius:8px;text-align:center;color:var(--muted);}
+  .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;white-space:nowrap;}
+  .k-req{background:#fff;box-shadow:inset 0 0 0 1px #DDE1E9;color:var(--label);}
+  .k-opt,.k-inc{background:#EAF1FB;color:var(--blue);}
+  .k-mand{background:#FCEDEC;color:#A3271D;}
+  .k-excl{background:#F0F1F4;color:var(--muted);}
+  /* build report results (?qa=1 only) */
+  .k-ok{background:#E8F3EC;color:var(--green);}
+  .k-warn{background:var(--warn-bg);color:var(--warn-t);}
+  .k-bad{background:#FCEDEC;color:#A3271D;}
+  .lines > li:first-child{border-top:none;}
+  .lines.flat .ln{grid-template-columns:minmax(0,1fr);}
+  .lines.flat .ln-main{padding-right:0;}
+  .lines.flat .ln-m{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+  @container lines (max-width:560px){
+    .ln-h{display:none;}
+    .ln,.lines.edit .ln{grid-template-columns:minmax(0,1fr);}
+    .ln-main{padding-right:0;}
+    .ln > .ln-qty,.ln > .ln-type{display:none;}
+    .ln-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:4px;font-size:13px;color:var(--muted);}
+    .ln-m .k-req{display:none;}
+    .ln-m:empty{display:none;}
+    .lines.edit .ln > .ln-qty{display:flex;justify-content:flex-start;margin-top:8px;}
+    .ln-sec{padding-top:16px;}
+  }
+
+  /* Ordering notes */
+  .og-faq{background:#fff;border:1px solid var(--line);border-radius:10px;}
+  .og-faq summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;font-size:15px;font-weight:600;cursor:pointer;border-radius:10px;}
+  .og-faq summary::-webkit-details-marker{display:none;}
+  .og-faq summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--label);border-bottom:2px solid var(--label);transform:translateY(-2px) rotate(45deg);transition:transform .15s;}
+  .og-faq[open] summary::after{transform:translateY(2px) rotate(-135deg);}
+  .og-faq summary:focus-visible{outline-offset:-2px;}
+  .og-faq dl{display:flex;flex-direction:column;gap:12px;padding:14px 20px 18px;border-top:1px solid var(--line2);}
+  .og-faq dt{font-weight:600;}
+  .og-faq dd{margin-top:2px;color:var(--label);line-height:1.5;}
+
+  /* Build stamp */
+  .build-stamp{font-size:12px;line-height:1.5;color:var(--faint);overflow-wrap:anywhere;}
+  .build-stamp code{font-family:'Courier New',monospace;}
+
+  /* Add to BOM bar */
+  #foot{position:sticky;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E9;box-shadow:0 -4px 16px rgba(30,36,48,.06);}
+  .f-in{max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:12px var(--pad);display:flex;align-items:center;gap:12px 24px;min-height:64px;}
+  .f-sum{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;}
+  .f-t{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s.warn{color:var(--warn-t);font-weight:600;}
+  #add-btn{min-width:150px;}
+
+  /* Phones */
+  @media (max-width:600px){
+    :root{--pad:16px;}
+    .pg{padding-top:16px;padding-bottom:24px;gap:16px;}
+    .tab-panel{gap:16px;}
+    .pg-head h1{font-size:22px;line-height:1.25;}
+    .pg-ic{width:32px;height:32px;border-radius:8px;}
+    .card{padding:16px;gap:12px;}
+    .card-h h2{font-size:16px;}
+    .tab{padding:0 10px;}
+    .in,.step,.tb-btn{height:44px;}
+    .in,.step input{font-size:16px;}
+    .step button{width:44px;}
+    .step.sm{width:148px;height:44px;border-radius:8px;}
+    .step.sm button{width:44px;}
+    .step.sm input{font-size:16px;}
+    .cmp-wrap.wide + .cmp-hint{display:block;}
+    .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 120px + 112px);}
+    .cmp-wrap.wide th:first-child{width:112px;}
+    .addon-item{grid-template-columns:minmax(0,1fr);}
+    .addon-ctl{grid-column:1;grid-row:auto;margin-top:4px;}
+    .addon-ctl .sel{width:100%;}
+    .addon-item:has(.addon input[type=checkbox]) > .addon-ctl{margin-left:30px;}
+    .og-faq summary{padding:0 16px;}
+    .og-faq dl{padding:12px 16px 16px;}
+    .f-in{padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:12px;}
+    #add-btn{height:48px;min-width:0;padding:0 18px;font-size:15px;}
+  }
+  /* Smallest phones (320–360px): keep "Nothing to add yet" and the first problem whole.
+     The bar's button drops its glyph and keeps its width; the second line may wrap to two. */
+  @media (max-width:360px){
+    .f-in{gap:10px;}
+    #add-btn{flex-shrink:0;padding:0 14px;}
+    #add-btn svg{display:none;}
+    .f-s{white-space:normal;text-wrap:balance;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important;} }
+  @media print{ #foot,.tabs{display:none!important;} body{background:#fff;} }
+  /* ── end of kit ── */
+/* ── Product-specific ── */
+.fields:not(:has(> :not([hidden]))){display:none;}
 </style>
 </head>
 <body>
-
-<!-- PAGE HEADER -->
-<div class="page-header">
-  <div class="icon-box">
-    <svg width="24" height="24" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
-  </div>
-  <div>
-    <div class="page-title">FortiADC</div>
-    <div class="page-sub">Application Delivery Controller · BOM Generator · FADC-OG-R18-20251211</div>
-  </div>
+<script type="application/json" id="fabricbom-page-meta">
+{
+  "schemaVersion": "2.0.2",
+  "spec": "fabricbom-bomgen-spec-v2.0.2",
+  "product": "FortiADC",
+  "buildId": "fortiadc-bomgen-20261227-180000",
+  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "orderingGuide": "FADC-OG-R21-20260806",
+  "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
+  "tabs": [
+    {
+      "id": "builder",
+      "label": "Builder",
+      "default": true
+    },
+    {
+      "id": "buildreport",
+      "label": "Build report",
+      "default": false,
+      "qaOnly": true
+    }
+  ],
+  "actions": {
+    "addToProject": {
+      "selector": "[data-fb-role=add-to-project]",
+      "jsFn": "addToProjectBOM"
+    },
+    "resetForm": {
+      "selector": "[data-fb-role=reset-form]",
+      "jsFn": "resetForm"
+    },
+    "copyTsv": {
+      "selector": "[data-fb-role=copy-tsv]",
+      "jsFn": "copyTSV"
+    }
+  },
+  "form": {
+    "f-dep": {
+      "label": "Deployment type",
+      "kind": "radio-cards",
+      "values": [
+        "hw",
+        "vm"
+      ],
+      "required": true
+    },
+    "f-lic": {
+      "label": "License",
+      "kind": "radio-cards",
+      "values": [
+        "sub",
+        "perp"
+      ],
+      "required": true,
+      "when": "v.dep==='vm'"
+    },
+    "f-model": {
+      "label": "Model",
+      "kind": "select",
+      "required": true,
+      "when": "v.dep==='hw' || v.lic"
+    },
+    "f-qty": {
+      "label": "Quantity",
+      "kind": "number",
+      "min": 1,
+      "max": 999,
+      "when": "v.dep==='hw' || v.lic"
+    },
+    "f-bundle": {
+      "label": "Security bundle",
+      "kind": "radio-cards",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "required": true
+    },
+    "f-cm": {
+      "label": "FortiADC Manager",
+      "kind": "select",
+      "required": false
+    },
+    "f-tok": {
+      "label": "FortiAI-Assist tokens",
+      "kind": "select",
+      "required": false
+    },
+    "f-rma": {
+      "label": "Priority RMA",
+      "kind": "select",
+      "required": false
+    }
+  },
+  "postMessage": {
+    "addType": "FABRICBOM_ADD",
+    "skuCardType": "FABRICBOM_SKU_CARD",
+    "footType": "FABRICBOM_FOOT"
+  }
+}
+</script>
+<div class="pg">
+<header class="pg-head" role="banner">
+<div class="pg-title">
+<span class="pg-ic" role="img" aria-label="FortiADC" style="--ic:url('../forti-icons/FortiADC-white.svg')"></span>
+<h1>FortiADC</h1>
 </div>
-
-<!-- BUNDLE COMPARISON TABLE -->
-<div class="card">
-  <div class="card-header"><h2>Bundle Feature Comparison</h2></div>
-  <div class="card-body">
-    <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><table class="feat-table" style="margin-bottom:10px">
-      <thead>
-        <tr>
-          <th class="left" style="width:42%">Feature</th>
-          <th>Network Security</th>
-          <th>Application Security</th>
-          <th>AI Security</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td class="left">Geo-IP Protection &amp; IP Reputation</td><td><span class="check">✔</span></td><td><span class="check">✔</span></td><td><span class="check">✔</span></td></tr>
-        <tr><td class="left">FortiGuard Antivirus</td><td><span class="check">✔</span></td><td><span class="check">✔</span></td><td><span class="check">✔</span></td></tr>
-        <tr><td class="left">Intrusion Prevention System (IPS)</td><td><span class="check">✔</span></td><td><span class="check">✔</span></td><td><span class="check">✔</span></td></tr>
-        <tr><td class="left">Web Security Signatures &amp; Adaptive Learning</td><td><span class="dash">—</span></td><td><span class="check">✔</span></td><td><span class="check">✔</span></td></tr>
-        <tr><td class="left">Credential Stuffing Defense</td><td><span class="dash">—</span></td><td><span class="check">✔</span></td><td><span class="check">✔</span></td></tr>
-        <tr><td class="left">FortiGuard Sandbox Cloud</td><td><span class="dash">—</span></td><td><span class="check">✔</span></td><td><span class="check">✔</span></td></tr>
-        <tr><td class="left">FortiGuard Data Loss Prevention</td><td><span class="dash">—</span></td><td><span class="check">✔</span></td><td><span class="check">✔</span></td></tr>
-        <tr><td class="left">Threat Analytics</td><td><span class="dash">—</span></td><td><span class="dash">—</span></td><td><span class="check">✔</span></td></tr>
-        <tr><td class="left">FortiGuard Advanced Bot Protection</td><td><span class="dash">—</span></td><td><span class="dash">—</span></td><td><span class="check">✔</span></td></tr>
-        <tr><td class="left">FortiCare Premium Support</td><td><span class="check">✔</span></td><td><span class="check">✔</span></td><td><span class="check">✔</span></td></tr>
-      </tbody>
-    </table></div>
-    <div class="callout info">ℹ️ All bundles include FortiCare Premium Support. The AI Security bundle adds Threat Analytics, Advanced Bot Protection, and AI-Assist tokens on top of all Application Security features.</div>
-  </div>
+<p class="pg-sub">Pick a deployment, size and security bundle. The part numbers go to your BOM.</p>
+<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide FADC-OG-R21-20260806 · Checked against the 2026Q4 price list</span></p>
+</header>
+<nav class="tabs" role="tablist" aria-label="FortiADC BOM builder sections" data-fb-role="tablist">
+<button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
+<button type="button" role="tab" id="tab-buildreport" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" data-fb-role="tab" tabindex="-1" hidden onclick="switchTab('buildreport')">Build report</button>
+<button type="button" class="lnk tabs-end" data-fb-role="reset-form" data-builder-only onclick="resetForm()">Start over</button>
+</nav>
+<main id="main-content">
+<section id="panel-builder" class="tab-panel active" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel">
+<section class="card" data-fb-role="product-intro" aria-labelledby="h-intro">
+<div class="card-h"><h2 id="h-intro">What is FortiADC?</h2></div>
+<p>FortiADC is an application delivery controller. It spreads traffic across servers so applications stay fast and available, speeds up encrypted traffic, and protects applications with a web application firewall, bot and denial-of-service defenses. It runs on Fortinet appliances or as a virtual machine in your data center or public cloud.</p>
+<div class="callout info" role="note"><i data-ic="info"></i><div><strong>Where to start:</strong> pick an appliance or a virtual machine, then a size above your application traffic.</div></div>
+</section>
+<section class="card" data-fb-role="comparison" aria-labelledby="h-cmp">
+<div class="card-h"><h2 id="h-cmp">Compare security bundles</h2></div>
+<div class="cmp-wrap wide" style="--cols:4">
+<table class="cmp-table" id="cmp">
+<caption class="visually-hidden">Compare security bundles</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">Network Security</th><th scope="col">Application Security</th><th scope="col">AI Security</th><th scope="col">Support only</th></tr></thead>
+<tbody>
+<tr><th scope="row">FortiCare Premium support</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">IP reputation and Geo-IP</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-no">No</td></tr>
+<tr><th scope="row">Antivirus and intrusion prevention</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-no">No</td></tr>
+<tr><th scope="row">Web application firewall signatures</th><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-no">No</td></tr>
+<tr><th scope="row">Cloud sandbox, data loss prevention</th><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-no">No</td></tr>
+<tr><th scope="row">Threat Analytics, advanced bot protection</th><td class="cmp-no">No</td><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td class="cmp-no">No</td></tr>
+<tr class="cmp-extra" hidden><th scope="row">Credential stuffing defense</th><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-no">No</td></tr>
+</tbody>
+</table>
 </div>
-
-<!-- DEPLOYMENT TYPE -->
-<div class="card">
-  <div class="card-header"><h2>Step 1 — Deployment Type</h2></div>
-  <div class="card-body">
-    <div class="tab-bar">
-      <div class="tab active" id="tab-hw" onclick="switchTab('hw')">Hardware Appliance</div>
-      <div class="tab" id="tab-vm" onclick="switchTab('vm')">Virtual Machine</div>
-    </div>
-    <div id="pane-hw">
-      <div class="section-label">Select Hardware Model</div>
-      <div class="grid" id="hw-model-grid"></div>
-      <div style="margin-top:14px">
-        <div class="callout info" style="margin-bottom:10px">ℹ️ Hardware appliances include hardware-accelerated SSL offloading on 420F and above. 220F and 320F use software SSL.</div>
-        <div id="hw-spec-table"></div>
-      </div>
-    </div>
-    <div id="pane-vm" style="display:none">
-      <div class="section-label">Select VM Tier</div>
-      <div class="grid" id="vm-model-grid"></div>
-      <div style="margin-top:14px">
-        <div class="callout info">ℹ️ VM subscriptions are available as annual subscription (OPEX) or via FortiFlex. VMUL provides unlimited throughput.</div>
-      </div>
-    </div>
-  </div>
+<p class="hint cmp-hint">Swipe sideways to compare all 4.</p>
+<button type="button" class="lnk" data-more="Show all 7 rows" aria-expanded="false" onclick="toggleCmp(this)">Show all 7 rows</button>
+</section>
+<section class="card" aria-labelledby="h-s1" id="card-s1" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">1</span><h2 id="h-s1">Deployment</h2></div>
+<fieldset class="fld" id="w-dep" data-w>
+<legend class="visually-hidden">Deployment type</legend>
+<div class="opts" role="radiogroup" aria-label="Deployment type" id="f-dep">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="hw" data-fb-role="model-card" onclick="pick('dep','hw')"><img class="opt-ic" src="../forti-icons/Appliance.svg" alt=""><span class="opt-t">Hardware appliance</span><span class="opt-s">15 to 350 Gbps</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="vm" data-fb-role="model-card" onclick="pick('dep','vm')"><img class="opt-ic" src="../forti-icons/VM.svg" alt=""><span class="opt-t">Virtual machine</span><span class="opt-s">1 Gbps to unlimited</span></button>
 </div>
-
-<!-- QUANTITY & BUNDLE -->
-<div class="card">
-  <div class="card-header"><h2>Step 2 — Quantity &amp; Bundle</h2></div>
-  <div class="card-body">
-    <div class="grid">
-      <div>
-        <label for="f-qty">Quantity <span class="req">*</span></label>
-        <input type="number" id="f-qty" min="1" value="1">
-        <div class="err" id="e-qty">Enter a valid quantity (≥1)</div>
-      </div>
-      <div>
-        <label for="f-ha">High Availability</label>
-        <select id="f-ha">
-          <option value="standalone">Standalone</option>
-          <option value="ha">HA Pair (×2)</option>
-        </select>
-      </div>
-    </div>
-    <div style="margin-top:14px">
-      <div class="section-label">Bundle Tier</div>
-      <div class="bundle-hero">
-        <div class="bundle-card selected" id="bcard-730" onclick="selectBundle('730','Network Security')">
-          <div class="bn">Network Security</div>
-          <div class="bs">Geo-IP · AV · IPS · FortiCare Premium</div>
-        </div>
-        <div class="bundle-card" id="bcard-731" onclick="selectBundle('731','Application Security')">
-          <div class="bn">Application Security</div>
-          <div class="bs">+ WAF · Sandbox · DLP · Cred Stuffing</div>
-        </div>
-        <div class="bundle-card" id="bcard-732" onclick="selectBundle('732','AI Security')">
-          <div class="bn">AI Security</div>
-          <div class="bs">+ Threat Analytics · Bot Protection · AI-Assist</div>
-        </div>
-      </div>
-    </div>
-  </div>
+<p class="field-err" data-err-for="f-dep" role="alert" hidden></p>
+</fieldset>
+</section>
+<section class="card" aria-labelledby="h-s2" id="card-s2" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">2</span><h2 id="h-s2">Size</h2></div>
+<p class="hint" data-wait>Choose a deployment type first.</p>
+<fieldset class="fld" id="w-lic" data-w hidden>
+<legend class="visually-hidden">License</legend>
+<div class="opts" role="radiogroup" aria-label="License" id="f-lic">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="sub" data-fb-role="model-card" onclick="pick('lic','sub')"><span class="opt-t">Subscription</span><span class="opt-s">License and bundle in one</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="perp" data-fb-role="model-card" onclick="pick('lic','perp')"><span class="opt-t">Perpetual</span><span class="opt-s">License plus a yearly bundle</span></button>
 </div>
-
-<!-- ADD-ONS -->
-<div class="card">
-  <div class="card-header"><h2>Step 3 — Add-On Options</h2></div>
-  <div class="card-body">
-    <div class="section-label">FortiADC Manager (optional)</div>
-    <div class="cb-row">
-      <input type="checkbox" id="cb-mgr-base">
-      <div class="cb-label">
-        <strong>FortiADC Manager — Base (FAD-CM-BASE)</strong>
-        <span class="nc">Virtual management appliance · manages up to 10 FortiADC appliances · VMware vSphere</span>
-      </div>
-    </div>
-    <div class="cb-row">
-      <input type="checkbox" id="cb-mgr-ul">
-      <div class="cb-label">
-        <strong>FortiADC Manager — Unlimited (FAD-CM-UL)</strong>
-        <span class="nc">Manages unlimited appliances · requires BASE license · VMware vSphere</span>
-      </div>
-    </div>
-    <div class="section-label" style="margin-top:12px">AI-Assist Token Top-Up (optional — AI Security bundle only)</div>
-    <div class="cb-row" id="row-ai1m">
-      <input type="checkbox" id="cb-ai1m">
-      <div class="cb-label">
-        <strong>FortiAI-Assist Token Top-Up 1M (LIC-FAITOKEN-1M)</strong>
-        <span class="nc">1 million additional monthly tokens</span>
-      </div>
-    </div>
-    <div class="cb-row" id="row-ai5m">
-      <input type="checkbox" id="cb-ai5m">
-      <div class="cb-label">
-        <strong>FortiAI-Assist Token Top-Up 5M (LIC-FAITOKEN-5M)</strong>
-        <span class="nc">5 million additional monthly tokens</span>
-      </div>
-    </div>
-    <div class="cb-row" id="row-ai10m">
-      <input type="checkbox" id="cb-ai10m">
-      <div class="cb-label">
-        <strong>FortiAI-Assist Token Top-Up 10M (LIC-FAITOKEN-10M)</strong>
-        <span class="nc">10 million additional monthly tokens</span>
-      </div>
-    </div>
-    <div id="ai-warn" class="callout warn" style="margin-top:8px;display:none">⚠ AI-Assist token top-ups apply only to the AI Security bundle. Select the AI Security bundle to enable these options.</div>
-  </div>
+<p class="field-err" data-err-for="f-lic" role="alert" hidden></p>
+</fieldset>
+<div class="fields">
+<div class="fld" id="w-model" data-w hidden>
+<label for="f-model">Model<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-model" required aria-required="true" onchange="refresh()"></select><i data-ic="chev"></i></div>
+<p class="hint" id="h-model" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-model" role="alert" hidden></p>
 </div>
-
-<!-- ACTION BUTTONS -->
-<div class="card">
-  <div class="card-body">
-    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-      <button class="btn btn-primary" onclick="generateBOM()">Preview BOM</button>
-      <button class="btn btn-success" onclick="addToProjectBOM()">Add to BOM</button>
-      <button class="btn btn-ghost" onclick="resetForm()">Reset</button>
-      <span id="smsg"></span>
-    </div>
-  </div>
+<div class="fld" id="w-qty" data-w hidden>
+<label for="f-qty">Quantity</label>
+<div class="step"><button type="button" aria-label="Fewer quantity" onclick="stepQty('f-qty',-1)">−</button><input id="f-qty" type="number" inputmode="numeric" min="1" max="999" value="1" data-fb-role="quantity-input" oninput="refresh()"><button type="button" aria-label="More quantity" onclick="stepQty('f-qty',1)">+</button></div>
+<p class="field-err" data-err-for="f-qty" role="alert" hidden></p>
 </div>
-
-<!-- BOM PREVIEW -->
-<div id="bom-section" class="card">
-  <div class="card-header" style="justify-content:space-between">
-    <h2>BOM Preview</h2>
-    <div style="display:flex;gap:8px">
-      <button class="btn btn-ghost" style="font-size:11px;padding:4px 10px" onclick="copyTSV()">Copy TSV</button>
-      <button class="btn btn-ghost" style="font-size:11px;padding:4px 10px" onclick="window.print()">Print</button>
-    </div>
-  </div>
-  <div class="card-body" style="padding:0;overflow-x:auto;-webkit-overflow-scrolling:touch;">
-    <table id="bom-table">
-      <thead>
-        <tr>
-          <th style="width:26%">Part Number</th>
-          <th style="width:38%">Description</th>
-          <th style="width:6%">Qty</th>
-          <th style="width:9%">Type</th>
-          <th style="width:21%">Notes</th>
-        </tr>
-      </thead>
-      <tbody id="bom-tbody"></tbody>
-    </table>
-  </div>
 </div>
-
+<div class="callout warn" role="note" aria-live="polite" id="c1" hidden><i data-ic="warn"></i><div><strong>Check availability.</strong> The price list marks DC-powered models as new and asks you to call before ordering.</div></div>
+</section>
+<section class="card" aria-labelledby="h-s3" id="card-s3" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">3</span><h2 id="h-s3">Subscriptions</h2></div>
+<fieldset class="fld" id="w-bundle" data-w>
+<legend class="visually-hidden">Security bundle</legend>
+<div class="opts" role="radiogroup" aria-label="Security bundle" id="f-bundle">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="1" data-fb-role="model-card" onclick="pick('bundle','1')"><span class="opt-t">Network Security</span><span class="opt-s">Reputation, antivirus, intrusion</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="2" data-fb-role="model-card" onclick="pick('bundle','2')"><span class="opt-t">Application Security</span><span class="opt-s">Adds web application firewall</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="3" data-fb-role="model-card" onclick="pick('bundle','3')"><span class="opt-t">AI Security</span><span class="opt-s">Adds analytics and bot defense</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="0" data-fb-role="model-card" onclick="pick('bundle','0')"><span class="opt-t">Support only</span><span class="opt-s">FortiCare Premium, no security</span></button>
+</div>
+<p class="field-err" data-err-for="f-bundle" role="alert" hidden></p>
+</fieldset>
+</section>
+<section class="card" aria-labelledby="h-s4" id="card-s4" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">4</span><h2 id="h-s4">Add-ons<span class="card-m"> · optional</span></h2></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="cm" id="w-cm" data-w>
+<label class="addon" for="f-cm"><span class="addon-label">FortiADC Manager</span></label>
+<p class="addon-desc">A VMware virtual appliance that manages many FortiADC units from one place.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Unlimited includes the 10-unit base license it needs.</span></p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-cm" data-fb-role="addon" data-addon-id="cm" onchange="refresh()"><option value="">None</option><option value="base">Up to 10 FortiADC units</option><option value="ul">Unlimited FortiADC units</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-cm">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="tok" id="w-tok" data-w>
+<label class="addon" for="f-tok"><span class="addon-label">FortiAI-Assist tokens</span></label>
+<p class="addon-desc">Extra AI tokens on top of the monthly allowance. Valid for 3 years.</p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-tok" data-fb-role="addon" data-addon-id="tok" onchange="refresh()"><option value="">None</option><option value="LIC-FAITOKEN-1M">1 million tokens</option><option value="LIC-FAITOKEN-5M">5 million tokens</option><option value="LIC-FAITOKEN-10M">10 million tokens</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-tok">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="rma" id="w-rma" data-w>
+<label class="addon" for="f-rma"><span class="addon-label">Priority RMA</span></label>
+<p class="addon-desc">Faster hardware replacement than standard support, or keep failed drives and units on site with Secure RMA.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Appliances only. Needs FortiCare Premium.</span></p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-rma" data-fb-role="addon" data-addon-id="rma" onchange="refresh()"><option value="">None</option><option value="210">Next calendar day delivery</option><option value="211">4-hour hardware delivery</option><option value="212">4-hour hardware and onsite engineer</option><option value="301">Secure RMA (keep the failed unit)</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-rma">—</span></p>
+</div>
+</div>
+</section>
+<details class="og-faq" data-fb-role="og-faq">
+<summary>Ordering notes</summary>
+<dl>
+<dt>How many AI tokens come with each size?</dt>
+<dd>Per month: 1.5 million on the 320F, 2.5 on the 420F, 3.2 on the 1000G, 6 on the 2000G, 9 on the 4000G and 15 on the 5000G. Virtual machines get 350,000 to 4.5 million.</dd>
+<dt>Which public clouds does it run on?</dt>
+<dd>AWS, Azure, Google Cloud, Alibaba Cloud, Oracle Cloud and IBM Cloud.</dd>
+</dl>
+</details>
+<section class="card" aria-labelledby="h-out" id="card-out">
+<div class="card-h"><h2 id="h-out">What gets added</h2><button type="button" class="tb-btn tb-sm" data-fb-role="copy-tsv" onclick="copyTSV()">Copy</button></div>
+<p class="hint">Support and license terms follow your BOM's term. Prices show in your BOM.</p>
+<ul class="lines" id="out" data-fb-role="preview-lines" aria-label="Part numbers this adds to your BOM"></ul>
+</section>
+</section>
+<section id="panel-buildreport" class="tab-panel" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" hidden>
+<section class="card" aria-labelledby="h-br">
+<div class="card-h"><h2 id="h-br">Build report</h2></div>
+<p class="hint">Ordering guide FADC-OG-R21-20260806 · Price list 2026Q4 Mid Price list AMER (effective 2026-12-07) · Generated 2026-12-27</p>
+<ul class="lines flat" id="br-list" aria-label="How each part number on this page was checked against the price list"></ul>
+</section>
+</section>
+</main>
+<footer class="build-stamp" role="contentinfo">Build <code>fortiadc-bomgen-20261227-180000</code> · Ordering guide FADC-OG-R21-20260806 · 2026Q4 price list</footer>
+</div>
+<div id="foot" role="region" aria-label="Add to BOM">
+<div class="f-in">
+<div class="f-sum"><span class="f-t" id="f-t">Nothing to add yet</span><span class="f-s" id="f-s"></span></div>
+<button type="button" class="tb-btn tb-primary" id="add-btn" data-fb-role="add-to-project" onclick="addToProjectBOM()"><i data-ic="plus"></i>Add to BOM</button>
+</div>
+</div>
+<p id="smsg" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-fb-role="status"></p>
 <script>
-// ─── DATA MODEL ───────────────────────────────────────────────────────────────
+// ── FabricBOM product page kit v2.0.1 (JS) ── paste verbatim ────────────────
+// Interface glyphs: the app's own set (same paths as index.html), so pages and app match.
+// Fortinet's icon library has no interface glyphs; product and form-factor art comes from it (§5.8).
+// In markup write <i data-ic="warn"></i>; drawIcons() swaps in the glyph. Never hand-write an <svg>.
+const IC = {
+  info: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.4v3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="5" r=".85" fill="currentColor"/></svg>',
+  warn: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5l6 10.5H2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 7v2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".8" fill="currentColor"/></svg>',
+  err:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.9v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10.9" r=".85" fill="currentColor"/></svg>',
+  plus: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  check:'<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  chev: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  doc:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.8h5.2l3 3v9.4H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 1.8v3h3.2M6 8.2h4.2M6 10.8h4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
+};
+function drawIcons(root = document) { root.querySelectorAll('i[data-ic]').forEach(i => { if (IC[i.dataset.ic]) i.outerHTML = IC[i.dataset.ic]; }); }
+const KIND_LABEL = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included', excl:'Excluded' };
 
-const HW_MODELS = [
-  { id:'220F', name:'FAD-220F', l4:'5 Gbps', l7:'4 Gbps', ssl:'1.2 Gbps', sslNote:'No ASIC', form:'1RU', badge:'Entry',
-    bundleSku: { '730':'FAD-220F-BDL730-DD', '731':'FAD-220F-BDL731-DD', '732':'FAD-220F-BDL732-DD' } },
-  { id:'320F', name:'FAD-320F', l4:'10 Gbps', l7:'10 Gbps', ssl:'5 Gbps', sslNote:'No ASIC', form:'1RU', badge:'Mid',
-    bundleSku: { '730':'FAD-320F-BDL730-DD', '731':'FAD-320F-BDL731-DD', '732':'FAD-320F-BDL732-DD' } },
-  { id:'420F', name:'FAD-420F', l4:'20 Gbps', l7:'20 Gbps', ssl:'10 Gbps', sslNote:'SSL ASIC', form:'1RU', badge:'Mid',
-    bundleSku: { '730':'FAD-420F-BDL730-DD', '731':'FAD-420F-BDL731-DD', '732':'FAD-420F-BDL732-DD' } },
-  { id:'1200F', name:'FAD-1200F', l4:'40 Gbps', l7:'30 Gbps', ssl:'19 Gbps', sslNote:'SSL ASIC', form:'1RU', badge:'High',
-    bundleSku: { '730':'FAD-1200F-BDL730-DD', '731':'FAD-1200F-BDL731-DD', '732':'FAD-1200F-BDL732-DD' } },
-  { id:'2200F', name:'FAD-2200F', l4:'60 Gbps', l7:'35 Gbps', ssl:'22 Gbps', sslNote:'SSL ASIC', form:'1RU', badge:'High',
-    bundleSku: { '730':'FAD-2200F-BDL730-DD', '731':'FAD-2200F-BDL731-DD', '732':'FAD-2200F-BDL732-DD' } },
-  { id:'4200F', name:'FAD-4200F', l4:'100 Gbps', l7:'80 Gbps', ssl:'37 Gbps', sslNote:'SSL ASIC', form:'2RU', badge:'Enterprise',
-    bundleSku: { '730':'FAD-4200F-BDL730-DD', '731':'FAD-4200F-BDL731-DD', '732':'FAD-4200F-BDL732-DD' } },
-  { id:'5000G', name:'FAD-5000G', l4:'350 Gbps', l7:'300 Gbps', ssl:'200 Gbps', sslNote:'SSL ASIC', form:'2RU', badge:'Hyperscale',
-    bundleSku: { '730':'FAD-5000G-BDL730-DD', '731':'FAD-5000G-BDL731-DD', '732':'FAD-5000G-BDL732-DD' } },
+function toHub(msg) { if (window.parent && window.parent !== window) window.parent.postMessage(msg, '*'); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c])); }
+
+// Only rows with a real part number go to the BOM (see Cart filtering rule).
+function cartRowsFrom(rows) {
+  return rows.filter(r => {
+    if (r.section) return false;
+    if (!r.sku || typeof r.sku !== 'string') return false;
+    const s = r.sku.trim();
+    if (!s) return false;
+    if (/^[⚠!—\-?]+$/.test(s)) return false;
+    return true;
+  });
+}
+function lineCounts(rows) {
+  const items = cartRowsFrom(rows).filter(r => r.kind !== 'excl' && r.qty > 0);
+  return { lines: items.length, units: items.reduce((n, r) => n + r.qty, 0) };
+}
+function plural(n, one, many) { return `${n.toLocaleString()} ${n === 1 ? one : many}`; }
+
+function setDisabled(el, off) {
+  el.setAttribute('aria-disabled', String(off));
+  if ('disabled' in el) el.disabled = off;
+  if (off) el.setAttribute('tabindex', '-1'); else if (!el.matches('[role=radio]')) el.removeAttribute('tabindex');
+}
+
+// A part number as a button: the app opens its part number card (price, history, goes-with).
+function skuHtml(sku) {
+  const m = /^(.*?)(-DD)$/.exec(sku);
+  const txt = m ? `${esc(m[1])}<span class="dd" title="Term follows your BOM">${m[2]}</span>` : esc(sku);
+  return `<button type="button" class="sk" data-sku="${esc(sku)}" title="Show ${esc(sku)} details">${txt}</button>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-sku]');
+  if (b) toHub({ type: 'FABRICBOM_SKU_CARD', sku: b.dataset.sku });
+});
+
+// rows → line items. opts.edit = example id: quantities become steppers.
+function renderLines(el, rows, opts = {}) {
+  const ed = opts.edit;
+  const head = `<li class="ln-h" aria-hidden="true"><span>Part number</span><span>Qty</span><span>Type</span></li>`;
+  let html = '', n = 0;
+  rows.forEach((r, i) => {
+    if (r.section) { html += `<li class="ln-sec">${esc(r.section)}</li>`; return; }
+    if (!cartRowsFrom([r]).length) {   // warning / note pseudo-row: shown, never added
+      html += `<li class="ln-call"><div class="callout warn" role="note">${IC.warn}<div>${esc(r.desc)}</div></div></li>`; return;
+    }
+    n++;
+    const tag = KIND_LABEL[r.kind] ? `<span class="tag k-${r.kind}">${KIND_LABEL[r.kind]}</span>` : '';
+    const qty = ed
+      ? `<div class="step sm"><button type="button" aria-label="Fewer ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',-1)">−</button><input id="q-${ed}-${i}" type="number" inputmode="numeric" min="0" value="${r.qty}" aria-label="Quantity of ${esc(r.sku)}" data-ex="${esc(ed)}" data-i="${i}" oninput="onExampleQty(this)"><button type="button" aria-label="More ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',1)">+</button></div>`
+      : `<span>${r.qty.toLocaleString()}</span>`;
+    html += `<li class="ln"><div class="ln-main">${skuHtml(r.sku)}` +
+      (r.desc ? `<span class="ln-desc">${esc(r.desc)}</span>` : '') +
+      (r.note ? `<span class="ln-note">${esc(r.note)}</span>` : '') +
+      `<span class="ln-m">${ed ? '' : `<span>Qty ${r.qty.toLocaleString()}</span>`}${tag}</span></div>` +
+      `<div class="ln-qty">${qty}</div><div class="ln-type">${tag}</div></li>`;
+  });
+  el.innerHTML = n ? head + html : `<li class="ln-empty">${esc(opts.empty || 'Nothing to add yet.')}</li>`;
+}
+
+function stepQty(id, d) {
+  const el = document.getElementById(id); if (!el) return;
+  const min = el.min === '' ? 0 : +el.min, max = el.max === '' ? Infinity : +el.max;
+  el.value = String(Math.min(max, Math.max(min, (parseInt(el.value, 10) || 0) + d)));
+  el.dispatchEvent(new Event('input', { bubbles: true }));
+}
+
+function switchTab(id) {
+  document.querySelectorAll('[role="tab"]').forEach(t => {
+    const on = t.dataset.panel === id;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+  });
+  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
+    const on = p.id === 'panel-' + id;
+    p.classList.toggle('active', on);
+    p.hidden = !on;
+  });
+  const foot = document.getElementById('foot');
+  if (foot) foot.hidden = id !== 'builder';
+  document.querySelectorAll('[data-builder-only]').forEach(el => { el.hidden = id !== 'builder'; });
+  postFootHeight();
+}
+// Left/Right/Home/End move between tabs (WAI-ARIA tabs pattern).
+document.addEventListener('keydown', e => {
+  const t = e.target.closest('[role="tab"]'); if (!t) return;
+  const tabs = [...document.querySelectorAll('[role="tab"]:not([hidden])')];
+  let i = tabs.indexOf(t);
+  if (e.key === 'ArrowRight') i = (i + 1) % tabs.length; else if (e.key === 'ArrowLeft') i = (i - 1 + tabs.length) % tabs.length;
+  else if (e.key === 'Home') i = 0; else if (e.key === 'End') i = tabs.length - 1; else return;
+  e.preventDefault(); tabs[i].focus(); switchTab(tabs[i].dataset.panel);
+});
+
+// Radio cards: one role="radiogroup" of <button role="radio">; arrows move the choice.
+function selectRadio(groupEl, value) {
+  groupEl.querySelectorAll('[role="radio"]').forEach(b => {
+    const on = b.dataset.value === value;
+    b.setAttribute('aria-checked', String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  if (!groupEl.querySelector('[aria-checked="true"]')) {
+    const first = groupEl.querySelector('[role="radio"]:not([aria-disabled="true"])'); if (first) first.tabIndex = 0;
+  }
+}
+document.addEventListener('keydown', e => {
+  const r = e.target.closest('[role="radio"]'); if (!r || !['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)) return;
+  const all = [...r.closest('[role="radiogroup"]').querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+  const i = all.indexOf(r) + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1);
+  const next = all[(i + all.length) % all.length];
+  e.preventDefault(); next.focus(); next.click();
+});
+
+// Inline errors: errors = { fieldId: 'message' }. Fields without one are cleared.
+function showErrors(errors) {
+  document.querySelectorAll('[data-err-for]').forEach(p => {
+    const id = p.dataset.errFor, msg = errors[id];
+    const field = document.getElementById(id);
+    p.hidden = !msg;
+    if (msg) p.innerHTML = IC.err + `<span>${esc(msg)}</span>`;
+    if (field) { if (msg) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid'); }
+  });
+}
+function focusFirstError() {
+  const f = document.querySelector('.tab-panel:not([hidden]) [aria-invalid="true"]'); if (!f) return;
+  const target = f.matches('[role="radiogroup"]') ? f.querySelector('[role="radio"]:not([aria-disabled="true"])') : f;
+  target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  target.focus({ preventScroll: true });
+}
+
+// The sticky bar: summary on the left, Add to BOM on the right.
+// The label names the product (it travels alone into exports); the bar drops that, the header already says it.
+function renderFoot(label, rows, problem) {
+  const c = lineCounts(rows);
+  const short = label.startsWith(PRODUCT + ' ') ? label.slice(PRODUCT.length + 1).replace(/^·\s*/, '') : label;
+  document.getElementById('f-t').textContent = problem && !c.lines ? 'Nothing to add yet' : short;
+  const s = document.getElementById('f-s');
+  s.textContent = problem || `${plural(c.lines, 'line item', 'line items')} · ${plural(c.units, 'unit', 'units')}`;
+  s.classList.toggle('warn', !!problem);
+}
+function flashAdded(btn) {
+  if (!btn.dataset.html) btn.dataset.html = btn.innerHTML;
+  btn.classList.add('is-done');
+  btn.innerHTML = IC.check + 'Added';
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.classList.remove('is-done'); btn.innerHTML = btn.dataset.html; }, 1600);
+}
+function announce(msg) { const s = document.getElementById('smsg'); s.textContent = ''; setTimeout(() => { s.textContent = msg; }, 30); }
+
+// Tell the app how tall the bar is, so its "Added to BOM" toast sits above it.
+function postFootHeight() {
+  const f = document.getElementById('foot');
+  toHub({ type: 'FABRICBOM_FOOT', height: f && !f.hidden ? Math.round(f.getBoundingClientRect().height) : 0 });
+}
+addEventListener('load', () => {
+  postFootHeight();
+  const f = document.getElementById('foot');
+  if (f && 'ResizeObserver' in window) new ResizeObserver(postFootHeight).observe(f);
+});
+
+function copyTSV() {
+  const rows = cartRowsFrom(_lastRows.length ? _lastRows : buildRows().rows);
+  if (!rows.length) return;
+  const tsv = ['Part number\tDescription\tQty\tType', ...rows.map(r => [r.sku, r.desc, r.qty, KIND_LABEL[r.kind] || ''].join('\t'))].join('\n');
+  navigator.clipboard?.writeText(tsv).then(() => announce('Copied ' + plural(rows.length, 'line item', 'line items') + '.'), () => {});
+}
+drawIcons();
+// ── end of kit JS ──
+
+// ── Product-specific ────────────────────────────────────────────────────────
+const PRODUCT = "FortiADC";
+const BUILD_ID = 'fortiadc-bomgen-20261227-180000';
+const MODEL_FIELD = 'f-model', QTY_FIELD = 'f-qty';
+
+// Every part number this page can order: base → [term suffix, price list description, flag].
+// -DD follows the BOM's term; a literal suffix means the price list has only that term.
+const PN = {
+  "FAD-1000G": ["", "FortiADC-1000G"],
+  "FAD-1000G-BDL-730": ["-DD", "FortiADC-1000G Hardware plus 1 Year FortiCare Premium and FortiADC Network Security Bundle"],
+  "FAD-1000G-BDL-731": ["-DD", "FortiADC-1000G Hardware plus 1 Year FortiCare Premium and FortiADC Application Security Bundle"],
+  "FAD-1000G-BDL-732": ["-DD", "FortiADC-1000G Hardware plus 1 Year FortiCare Premium and FortiADC AI Security Bundle"],
+  "FAD-1000G-DC": ["", "FortiADC-1000G-DC", "call for availability"],
+  "FAD-1000G-DC-BDL-730": ["-DD", "FortiADC-1000G-DC Hardware plus 1 Year FortiCare Premium and FortiADC Network Security Bundle", "call for availability"],
+  "FAD-1000G-DC-BDL-731": ["-DD", "FortiADC-1000G-DC Hardware plus 1 Year FortiCare Premium and FortiADC Application Security Bundle", "call for availability"],
+  "FAD-1000G-DC-BDL-732": ["-DD", "FortiADC-1000G-DC Hardware plus 1 Year FortiCare Premium and FortiADC AI Security Bundle", "call for availability"],
+  "FAD-2000G": ["", "FortiADC-2000G"],
+  "FAD-2000G-BDL-730": ["-DD", "FortiADC-2000G Hardware plus 1 Year FortiCare Premium and FortiADC Network Security Bundle"],
+  "FAD-2000G-BDL-731": ["-DD", "FortiADC-2000G Hardware plus 1 Year FortiCare Premium and FortiADC Application Security Bundle"],
+  "FAD-2000G-BDL-732": ["-DD", "FortiADC-2000G Hardware plus 1 Year FortiCare Premium and FortiADC AI Security Bundle"],
+  "FAD-2000G-DC": ["", "FortiADC-2000G-DC", "call for availability"],
+  "FAD-2000G-DC-BDL-730": ["-DD", "FortiADC-2000G-DC Hardware plus 1 Year FortiCare Premium and FortiADC Network Security Bundle", "call for availability"],
+  "FAD-2000G-DC-BDL-731": ["-DD", "FortiADC-2000G-DC Hardware plus 1 Year FortiCare Premium and FortiADC Application Security Bundle", "call for availability"],
+  "FAD-2000G-DC-BDL-732": ["-DD", "FortiADC-2000G-DC Hardware plus 1 Year FortiCare Premium and FortiADC AI Security Bundle", "call for availability"],
+  "FAD-320F": ["", "FortiADC-320F"],
+  "FAD-320F-BDL-730": ["-DD", "FortiADC-320F Hardware plus 1 Year FortiCare Premium and FortiADC Network Security Bundle"],
+  "FAD-320F-BDL-731": ["-DD", "FortiADC-320F Hardware plus 1 Year FortiCare Premium and FortiADC Application Security Bundle"],
+  "FAD-320F-BDL-732": ["-DD", "FortiADC-320F Hardware plus 1 Year FortiCare Premium and FortiADC AI Security Bundle"],
+  "FAD-4000G": ["", "FortiADC-4000G"],
+  "FAD-4000G-BDL-730": ["-DD", "FortiADC-4000G Hardware plus 1 Year FortiCare Premium and FortiADC Network Security Bundle"],
+  "FAD-4000G-BDL-731": ["-DD", "FortiADC-4000G Hardware plus 1 Year FortiCare Premium and FortiADC Application Security Bundle"],
+  "FAD-4000G-BDL-732": ["-DD", "FortiADC-4000G Hardware plus 1 Year FortiCare Premium and FortiADC AI Security Bundle"],
+  "FAD-4000G-DC": ["", "FortiADC-4000G-DC", "call for availability"],
+  "FAD-4000G-DC-BDL-730": ["-DD", "FortiADC-4000G-DC Hardware plus 1 Year FortiCare Premium and FortiADC Network Security Bundle", "call for availability"],
+  "FAD-4000G-DC-BDL-731": ["-DD", "FortiADC-4000G-DC Hardware plus 1 Year FortiCare Premium and FortiADC Application Security Bundle", "call for availability"],
+  "FAD-4000G-DC-BDL-732": ["-DD", "FortiADC-4000G-DC Hardware plus 1 Year FortiCare Premium and FortiADC AI Security Bundle", "call for availability"],
+  "FAD-420F": ["", "FortiADC-420F"],
+  "FAD-420F-BDL-730": ["-DD", "FortiADC-420F Hardware plus 1 Year FortiCare Premium and FortiADC Network Security Bundle"],
+  "FAD-420F-BDL-731": ["-DD", "FortiADC-420F Hardware plus 1 Year FortiCare Premium and FortiADC Application Security Bundle"],
+  "FAD-420F-BDL-732": ["-DD", "FortiADC-420F Hardware plus 1 Year FortiCare Premium and FortiADC AI Security Bundle"],
+  "FAD-5000G": ["", "FortiADC-5000G"],
+  "FAD-5000G-BDL-730": ["-DD", "FortiADC-5000G Hardware plus 1 Year FortiCare Premium and FortiADC Network Security Bundle"],
+  "FAD-5000G-BDL-731": ["-DD", "FortiADC-5000G Hardware plus 1 Year FortiCare Premium and FortiADC Application Security Bundle"],
+  "FAD-5000G-BDL-732": ["-DD", "FortiADC-5000G Hardware plus 1 Year FortiCare Premium and FortiADC AI Security Bundle"],
+  "FAD-5000G-DC": ["", "FortiADC-5000G-DC", "call for availability"],
+  "FAD-5000G-DC-BDL-730": ["-DD", "FortiADC-5000G-DC Hardware plus 1 Year FortiCare Premium and FortiADC Network Security Bundle", "call for availability"],
+  "FAD-5000G-DC-BDL-731": ["-DD", "FortiADC-5000G-DC Hardware plus 1 Year FortiCare Premium and FortiADC Application Security Bundle", "call for availability"],
+  "FAD-5000G-DC-BDL-732": ["-DD", "FortiADC-5000G-DC Hardware plus 1 Year FortiCare Premium and FortiADC AI Security Bundle", "call for availability"],
+  "FAD-CM-BASE": ["", "Up to 10 FortiADC virtual management appliances"],
+  "FAD-CM-UL": ["", "Unlimited FortiADC virtual management appliances"],
+  "FAD-VM01": ["", "FortiADC-VM01"],
+  "FAD-VM02": ["", "FortiADC-VM02"],
+  "FAD-VM04": ["", "FortiADC-VM04"],
+  "FAD-VM08": ["", "FortiADC-VM08"],
+  "FAD-VM16": ["", "FortiADC-VM16"],
+  "FAD-VM32": ["", "FortiADC-VM32"],
+  "FC-10-AD1BG-210-02": ["-DD", "FortiADC-1000G-DC 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)", "call for availability"],
+  "FC-10-AD1BG-211-02": ["-DD", "FortiADC-1000G-DC 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)", "call for availability"],
+  "FC-10-AD1BG-212-02": ["-DD", "FortiADC-1000G-DC 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)", "call for availability"],
+  "FC-10-AD1BG-247-02": ["-DD", "FortiADC-1000G-DC 1 Year FortiCare Premium Support", "call for availability"],
+  "FC-10-AD1BG-301-02": ["-DD", "FortiADC-1000G-DC 1 Year Secure RMA Service", "call for availability"],
+  "FC-10-AD1KG-210-02": ["-DD", "FortiADC-1000G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AD1KG-211-02": ["-DD", "FortiADC-1000G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AD1KG-212-02": ["-DD", "FortiADC-1000G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AD1KG-247-02": ["-DD", "FortiADC-1000G 1 Year FortiCare Premium Support"],
+  "FC-10-AD1KG-301-02": ["-DD", "FortiADC-1000G 1 Year Secure RMA Service"],
+  "FC-10-AD2KG-210-02": ["-DD", "FortiADC-2000G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AD2KG-211-02": ["-DD", "FortiADC-2000G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AD2KG-212-02": ["-DD", "FortiADC-2000G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AD2KG-247-02": ["-DD", "FortiADC-2000G 1 Year FortiCare Premium Support"],
+  "FC-10-AD2KG-301-02": ["-DD", "FortiADC-2000G 1 Year Secure RMA Service"],
+  "FC-10-AD4BG-210-02": ["-DD", "FortiADC-4000G-DC 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)", "call for availability"],
+  "FC-10-AD4BG-211-02": ["-DD", "FortiADC-4000G-DC 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)", "call for availability"],
+  "FC-10-AD4BG-212-02": ["-DD", "FortiADC-4000G-DC 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)", "call for availability"],
+  "FC-10-AD4BG-247-02": ["-DD", "FortiADC-4000G-DC 1 Year FortiCare Premium Support", "call for availability"],
+  "FC-10-AD4BG-301-02": ["-DD", "FortiADC-4000G-DC 1 Year Secure RMA Service", "call for availability"],
+  "FC-10-AD4KG-210-02": ["-DD", "FortiADC-4000G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AD4KG-211-02": ["-DD", "FortiADC-4000G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AD4KG-212-02": ["-DD", "FortiADC-4000G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AD4KG-247-02": ["-DD", "FortiADC-4000G 1 Year FortiCare Premium Support"],
+  "FC-10-AD4KG-301-02": ["-DD", "FortiADC-4000G 1 Year Secure RMA Service"],
+  "FC-10-AD5BG-210-02": ["-DD", "FortiADC-5000G-DC 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)", "call for availability"],
+  "FC-10-AD5BG-211-02": ["-DD", "FortiADC-5000G-DC 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)", "call for availability"],
+  "FC-10-AD5BG-212-02": ["-DD", "FortiADC-5000G-DC 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)", "call for availability"],
+  "FC-10-AD5BG-247-02": ["-DD", "FortiADC-5000G-DC 1 Year FortiCare Premium Support", "call for availability"],
+  "FC-10-AD5BG-301-02": ["-DD", "FortiADC-5000G-DC 1 Year Secure RMA Service", "call for availability"],
+  "FC-10-AD5KG-210-02": ["-DD", "FortiADC-5000G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AD5KG-211-02": ["-DD", "FortiADC-5000G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AD5KG-212-02": ["-DD", "FortiADC-5000G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-AD5KG-247-02": ["-DD", "FortiADC-5000G 1 Year FortiCare Premium Support"],
+  "FC-10-AD5KG-301-02": ["-DD", "FortiADC-5000G 1 Year Secure RMA Service"],
+  "FC-10-AVM01-248-02": ["-DD", "FortiADC-VM01 1 Year FortiCare Premium Support"],
+  "FC-10-AVM01-737-02": ["-DD", "FortiADC-VM01 1 Year Network Security - IP Reputation and Geo-IP, AV, IPS, and FortiCare Premium"],
+  "FC-10-AVM01-738-02": ["-DD", "FortiADC-VM01 1 Year Application Security - Network Security Bundle Plus WAF Signatures, WAF Adaptive Learning, FortiADC Cloud Sandbox, Credential Stuffing Defense, FortiGuard Data Loss Prevention Service, and FortiCare Premium"],
+  "FC-10-AVM01-739-02": ["-DD", "FortiADC-VM01 1 Year AI Security - Application Security Bundle Plus Threat Analytics, FortiGuard Advanced Bot Protection - (150K monthly requests), and FortiCare Premium"],
+  "FC-10-AVM02-248-02": ["-DD", "FortiADC-VM02 1 Year FortiCare Premium Support"],
+  "FC-10-AVM02-737-02": ["-DD", "FortiADC-VM02 1 Year Network Security - IP Reputation and Geo-IP, AV, IPS, and FortiCare Premium"],
+  "FC-10-AVM02-738-02": ["-DD", "FortiADC-VM02 1 Year Application Security - Network Security Bundle Plus WAF Signatures, WAF Adaptive Learning, FortiADC Cloud Sandbox, Credential Stuffing Defense, FortiGuard Data Loss Prevention Service, and FortiCare Premium"],
+  "FC-10-AVM02-739-02": ["-DD", "FortiADC-VM02 1 Year AI Security - Application Security Bundle Plus Threat Analytics, FortiGuard Advanced Bot Protection - (250K monthly requests), and FortiCare Premium"],
+  "FC-10-AVM04-248-02": ["-DD", "FortiADC-VM04 1 Year FortiCare Premium Support"],
+  "FC-10-AVM04-737-02": ["-DD", "FortiADC-VM04 1 Year Network Security - IP Reputation and Geo-IP, AV, IPS, and FortiCare Premium"],
+  "FC-10-AVM04-738-02": ["-DD", "FortiADC-VM04 1 Year Application Security - Network Security Bundle Plus WAF Signatures, WAF Adaptive Learning, FortiADC Cloud Sandbox, Credential Stuffing Defense, FortiGuard Data Loss Prevention Service, and FortiCare Premium"],
+  "FC-10-AVM04-739-02": ["-DD", "FortiADC-VM04 1 Year AI Security - Application Security Bundle Plus Threat Analytics, FortiGuard Advanced Bot Protection - (500K monthly requests), and FortiCare Premium"],
+  "FC-10-AVM08-248-02": ["-DD", "FortiADC-VM08 1 Year FortiCare Premium Support"],
+  "FC-10-AVM08-737-02": ["-DD", "FortiADC-VM08 1 Year Network Security - IP Reputation and Geo-IP, AV, IPS, and FortiCare Premium"],
+  "FC-10-AVM08-738-02": ["-DD", "FortiADC-VM08 1 Year Application Security - Network Security Bundle Plus WAF Signatures, WAF Adaptive Learning, FortiADC Cloud Sandbox, Credential Stuffing Defense, FortiGuard Data Loss Prevention Service, and FortiCare Premium"],
+  "FC-10-AVM08-739-02": ["-DD", "FortiADC-VM08 1 Year AI Security - Application Security Bundle Plus Threat Analytics, FortiGuard Advanced Bot Protection - (900K monthly requests), and FortiCare Premium"],
+  "FC-10-AVM16-248-02": ["-DD", "FortiADC-VM16 1 Year FortiCare Premium Support"],
+  "FC-10-AVM16-737-02": ["-DD", "FortiADC-VM16 1 Year Network Security - IP Reputation and Geo-IP, AV, IPS, and FortiCare Premium"],
+  "FC-10-AVM16-738-02": ["-DD", "FortiADC-VM16 1 Year Application Security - Network Security Bundle Plus WAF Signatures, WAF Adaptive Learning, FortiADC Cloud Sandbox, Credential Stuffing Defense, FortiGuard Data Loss Prevention Service, and FortiCare Premium"],
+  "FC-10-AVM16-739-02": ["-DD", "FortiADC-VM16 1 Year AI Security - Application Security Bundle Plus Threat Analytics, FortiGuard Advanced Bot Protection - (1.5M monthly requests), and FortiCare Premium"],
+  "FC-10-AVM32-248-02": ["-DD", "FortiADC-VM32 1 Year FortiCare Premium Support"],
+  "FC-10-AVM32-737-02": ["-DD", "FortiADC-VM32 1 Year Network Security - IP Reputation and Geo-IP, AV, IPS, and FortiCare Premium"],
+  "FC-10-AVM32-738-02": ["-DD", "FortiADC-VM32 1 Year Application Security - Network Security Bundle Plus WAF Signatures, WAF Adaptive Learning, FortiADC Cloud Sandbox, Credential Stuffing Defense, FortiGuard Data Loss Prevention Service, and FortiCare Premium"],
+  "FC-10-AVM32-739-02": ["-DD", "FortiADC-VM32 1 Year AI Security - Application Security Bundle Plus Threat Analytics, FortiGuard Advanced Bot Protection - (2M monthly requests), and FortiCare Premium"],
+  "FC-10-FAD2B-210-02": ["-DD", "FortiADC-2000G-DC 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)", "call for availability"],
+  "FC-10-FAD2B-211-02": ["-DD", "FortiADC-2000G-DC 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)", "call for availability"],
+  "FC-10-FAD2B-212-02": ["-DD", "FortiADC-2000G-DC 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)", "call for availability"],
+  "FC-10-FAD2B-247-02": ["-DD", "FortiADC-2000G-DC 1 Year FortiCare Premium Support", "call for availability"],
+  "FC-10-FAD2B-301-02": ["-DD", "FortiADC-2000G-DC 1 Year Secure RMA Service", "call for availability"],
+  "FC-10-FD3AF-210-02": ["-DD", "FortiADC-320F 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FD3AF-211-02": ["-DD", "FortiADC-320F 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FD3AF-212-02": ["-DD", "FortiADC-320F 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FD3AF-247-02": ["-DD", "FortiADC-320F 1 Year FortiCare Premium Support"],
+  "FC-10-FD3AF-301-02": ["-DD", "FortiADC-320F 1 Year Secure RMA Service"],
+  "FC-10-FD4AF-210-02": ["-DD", "FortiADC-420F 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FD4AF-211-02": ["-DD", "FortiADC-420F 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FD4AF-212-02": ["-DD", "FortiADC-420F 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FD4AF-247-02": ["-DD", "FortiADC-420F 1 Year FortiCare Premium Support"],
+  "FC-10-FD4AF-301-02": ["-DD", "FortiADC-420F 1 Year Secure RMA Service"],
+  "FC1-10-ADVCM-248-02": ["-DD", "Up to 10 FortiADC virtual management appliances 1 Year FortiCare Premium Support"],
+  "FC1-10-ADVMS-258-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (1 CPU) 1 Year Subscription license for FortiADC-VM (1 CPU) with FortiCare Premium support included"],
+  "FC1-10-ADVMS-740-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (1 CPU) 1 Year Subscription license for FortiADC-VM (1 CPU) with Network Security bundle. FortiCare Premium support included."],
+  "FC1-10-ADVMS-741-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (1 CPU) 1 Year Subscription license for FortiADC-VM (1 CPU) with Application Security bundle. FortiCare Premium support included."],
+  "FC1-10-ADVMS-742-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (1 CPU) 1 Year Subscription license for FortiADC-VM (1 CPU) with AI Security bundle (includes Advanced Bot Protection with 150K monthly requests). FortiCare Premium support included."],
+  "FC2-10-ADVCM-248-02": ["-DD", "Unlimited FortiADC virtual management appliances 1 Year FortiCare Premium Support"],
+  "FC2-10-ADVMS-258-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (2 CPU) 1 Year Subscription license for FortiADC-VM (2 CPU) with FortiCare Premium support included"],
+  "FC2-10-ADVMS-740-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (2 CPU) 1 Year Subscription license for FortiADC-VM (2 CPU) with Network Security bundle. FortiCare Premium support included."],
+  "FC2-10-ADVMS-741-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (2 CPU) 1 Year Subscription license for FortiADC-VM (2 CPU) with Application Security bundle. FortiCare Premium support included."],
+  "FC2-10-ADVMS-742-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (2 CPU) 1 Year Subscription license for FortiADC-VM (2 CPU) with AI Security bundle (includes Advanced Bot Protection with 250K monthly requests). FortiCare Premium support included"],
+  "FC3-10-ADVMS-258-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (4 CPU) 1 Year Subscription license for FortiADC-VM (4 CPU) with FortiCare Premium support included"],
+  "FC3-10-ADVMS-740-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (4 CPU) 1 Year Subscription license for FortiADC-VM (4 CPU) with Network Security bundle. FortiCare Premium support included."],
+  "FC3-10-ADVMS-741-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (4 CPU) 1 Year Subscription license for FortiADC-VM (4 CPU) with Application Security bundle. FortiCare Premium support included."],
+  "FC3-10-ADVMS-742-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (4 CPU) 1 Year Subscription license for FortiADC-VM (4 CPU) with AI Security bundle (includes Advanced Bot Protection with 500K monthly requests). FortiCare Premium support included."],
+  "FC4-10-ADVMS-258-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (8 CPU) 1 Year Subscription license for FortiADC-VM (8 CPU) with FortiCare Premium support included"],
+  "FC4-10-ADVMS-740-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (8 CPU) 1 Year Subscription license for FortiADC-VM (8 CPU) with Network Security bundle. FortiCare Premium support included."],
+  "FC4-10-ADVMS-741-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (8 CPU) 1 Year Subscription license for FortiADC-VM (8 CPU) with Application Security bundle. FortiCare Premium support included."],
+  "FC4-10-ADVMS-742-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (8 CPU) 1 Year Subscription license for FortiADC-VM (8 CPU) with AI Security bundle (includes Advanced Bot Protection with 900K monthly requests). FortiCare Premium support included."],
+  "FC5-10-ADVMS-258-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (16 CPU) 1 Year Subscription license for FortiADC-VM (16 CPU) with FortiCare Premium support included"],
+  "FC5-10-ADVMS-740-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (16 CPU) 1 Year Subscription license for FortiADC-VM (16 CPU) with Network Security bundle. FortiCare Premium support included."],
+  "FC5-10-ADVMS-741-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (16 CPU) 1 Year Subscription license for FortiADC-VM (16 CPU) with Application Security bundle. FortiCare Premium support included."],
+  "FC5-10-ADVMS-742-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (16 CPU) 1 Year Subscription license for FortiADC-VM (16 CPU) with AI Security bundle (includes Advanced Bot Protection with 1.5M monthly requests). FortiCare Premium support included."],
+  "FC6-10-ADVMS-258-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (32 CPU) 1 Year Subscription license for FortiADC-VM (32 CPU) with FortiCare Premium support included"],
+  "FC6-10-ADVMS-740-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (32 CPU) 1 Year Subscription license for FortiADC-VM (32 CPU) with Network Security bundle. FortiCare Premium support included."],
+  "FC6-10-ADVMS-741-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (32 CPU) 1 Year Subscription license for FortiADC-VM (32 CPU) with Application Security bundle. FortiCare Premium support included."],
+  "FC6-10-ADVMS-742-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (32 CPU) 1 Year Subscription license for FortiADC-VM (32 CPU) with AI Security bundle (includes Advanced Bot Protection with 2M monthly requests). FortiCare Premium support included."],
+  "FC7-10-ADVMS-258-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (Unlimited CPU) 1 Year Subscription license for FortiADC-VM (Unlimited CPU) with FortiCare Premium support included"],
+  "FC7-10-ADVMS-740-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (Unlimited CPU) 1 Year Subscription license for FortiADC-VM (Unlimited CPU) with Network Security bundle. FortiCare Premium support included."],
+  "FC7-10-ADVMS-741-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (Unlimited CPU) 1 Year Subscription license for FortiADC-VM (Unlimited CPU) with Application Security bundle. FortiCare Premium support included."],
+  "FC7-10-ADVMS-742-02": ["-DD", "Subscription license with Bundle for FortiADC-VM (Unlimited CPU) 1 Year Subscription license for FortiADC-VM (Unlimited CPU) with AI Security bundle. FortiCare Premium support included."],
+  "LIC-FAITOKEN-10M": ["", "FortiAI-Assist top-up license FortiAI-Assist top-up SKU license for adding 10,000,000 AI tokens valid for 3 years."],
+  "LIC-FAITOKEN-1M": ["", "FortiAI-Assist top-up license FortiAI-Assist top-up SKU license for adding 1,000,000 AI tokens valid for 3 years."],
+  "LIC-FAITOKEN-5M": ["", "FortiAI-Assist top-up license FortiAI-Assist top-up SKU license for adding 5,000,000 AI tokens valid for 3 years."],
+};
+// [model, service code, throughput]
+const HW = [['320F', 'FD3AF', '15 Gbps'], ['420F', 'FD4AF', '30 Gbps'], ['1000G', 'AD1KG', '50 Gbps'], ['2000G', 'AD2KG', '90 Gbps'], ['4000G', 'AD4KG', '150 Gbps'], ['5000G', 'AD5KG', '350 Gbps'],
+  ['1000G-DC', 'AD1BG', '50 Gbps, DC power'], ['2000G-DC', 'FAD2B', '90 Gbps, DC power'], ['4000G-DC', 'AD4BG', '150 Gbps, DC power'], ['5000G-DC', 'AD5BG', '350 Gbps, DC power']];
+const VM = [['01', 'VM01 · 1 CPU, 1 Gbps'], ['02', 'VM02 · 2 CPU, 2 Gbps'], ['04', 'VM04 · 4 CPU, 4 Gbps'], ['08', 'VM08 · 8 CPU, 8 Gbps'], ['16', 'VM16 · 16 CPU, 16 Gbps'], ['32', 'VM32 · 32 CPU, 24 Gbps'], ['UL', 'VMUL · unlimited']];
+function rules() { return {}; }
+function mainRows(v, add) {
+  const b = +v.bundle;
+  if (v.dep === 'hw') {
+    if (b) return add('Hardware', `FAD-${v.model}-BDL-${729 + b}`, v.qty, 'req');
+    add('Hardware', 'FAD-' + v.model, v.qty, 'req');
+    return add('Support', `FC-10-${HW.find(m => m[0] === v.model)[1]}-247-02`, v.qty, 'mand', 'One per appliance');
+  }
+  if (v.lic === 'sub') return add('Subscriptions', `FC${VM.findIndex(m => m[0] === v.model) + 1}-10-ADVMS-${b ? 739 + b : 258}-02`, v.qty, 'req');
+  add('Licenses', 'FAD-VM' + v.model, v.qty, 'req');
+  add(b ? 'Subscriptions' : 'Support', `FC-10-AVM${v.model}-${b ? 736 + b : 248}-02`, v.qty, 'mand', 'One per license');
+}
+const ADDONS = {
+  cm: (v, add) => {
+    if (!v.cm) return;
+    add('Licenses', 'FAD-CM-BASE', 1, 'opt');
+    if (v.cm === 'ul') add('Licenses', 'FAD-CM-UL', 1, 'opt');
+    add('Support', `FC${v.cm === 'ul' ? 2 : 1}-10-ADVCM-248-02`, 1, 'opt', 'For FortiADC Manager');
+  },
+  tok: (v, add) => v.tok && add('Add-ons', v.tok, 1, 'opt'),
+  rma: (v, add) => v.rma && add('Support', `FC-10-${HW.find(m => m[0] === v.model)[1]}-${v.rma}-02`, v.qty, 'opt', 'One per appliance'),
+};
+const labelOf = v => `${v.dep === 'hw' ? v.model : 'VM' + v.model} ${['support', 'Network', 'Application', 'AI'][+v.bundle]} ×${v.qty}`;
+
+// Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
+const FIELDS = [
+  { id:'dep', t:'radio', err:"Choose a deployment type" },
+  { id:'lic', t:'radio', err:"Choose a license", when: v => v.dep==='vm' },
+  { id:'model', t:'sel', err:"Choose a model", val:"", req:true, ph:"Choose a model", when: v => v.dep==='hw' || v.lic, hint: v => v.model ? 'Load balancing throughput' : '', opts: v => v.dep === 'hw' ? HW.map(m => [m[0], `FortiADC ${m[0]} · ${m[2]}`]) : VM.filter(m => v.lic === 'sub' || m[0] !== 'UL').map(m => [m[0], m[1]]) },
+  { id:'qty', t:'num', unit:"unit", min:1, max:999, val:1, when: v => v.dep==='hw' || v.lic },
+  { id:'bundle', t:'radio', err:"Choose a security bundle" },
+  { id:'cm', t:'sel', val:"", req:false, ph:"None" },
+  { id:'tok', t:'sel', val:"", req:false, ph:"None" },
+  { id:'rma', t:'sel', val:"", req:false, ph:"None", avail: v => v.dep==='hw' },
 ];
+const CALLOUTS = [['c1', v => /DC$/.test(v.model)]];
 
-const VM_MODELS = [
-  { id:'VM01', name:'FAD-VM01', l4:'1 Gbps', l7:'500 Mbps', ssl:'500 Mbps', badge:'Entry',
-    bundleSku: { '740':'FC1-10-ADVMS740-02-DD', '741':'FC1-10-ADVMS741-02-DD', '742':'FC1-10-ADVMS742-02-DD' } },
-  { id:'VM02', name:'FAD-VM02', l4:'2 Gbps', l7:'1 Gbps', ssl:'1 Gbps', badge:'Small',
-    bundleSku: { '740':'FC2-10-ADVMS740-02-DD', '741':'FC2-10-ADVMS741-02-DD', '742':'FC2-10-ADVMS742-02-DD' } },
-  { id:'VM04', name:'FAD-VM04', l4:'4 Gbps', l7:'2 Gbps', ssl:'2 Gbps', badge:'Medium',
-    bundleSku: { '740':'FC3-10-ADVMS740-02-DD', '741':'FC3-10-ADVMS741-02-DD', '742':'FC3-10-ADVMS742-02-DD' } },
-  { id:'VM08', name:'FAD-VM08', l4:'8 Gbps', l7:'4 Gbps', ssl:'3 Gbps', badge:'Medium',
-    bundleSku: { '740':'FC4-10-ADVMS740-02-DD', '741':'FC4-10-ADVMS741-02-DD', '742':'FC4-10-ADVMS742-02-DD' } },
-  { id:'VM16', name:'FAD-VM16', l4:'16 Gbps', l7:'8 Gbps', ssl:'4.5 Gbps', badge:'Large',
-    bundleSku: { '740':'FC5-10-ADVMS740-02-DD', '741':'FC5-10-ADVMS741-02-DD', '742':'FC5-10-ADVMS742-02-DD' } },
-  { id:'VM32', name:'FAD-VM32', l4:'24 Gbps', l7:'12 Gbps', ssl:'6 Gbps', badge:'XL',
-    bundleSku: { '740':'FC6-10-ADVMS740-02-DD', '741':'FC6-10-ADVMS741-02-DD', '742':'FC6-10-ADVMS742-02-DD' } },
-  { id:'VMUL', name:'FAD-VMUL', l4:'Unlimited', l7:'Unlimited', ssl:'Unlimited', badge:'Unlimited',
-    bundleSku: { '740':'FC7-10-ADVMS740-02-DD', '741':'FC7-10-ADVMS741-02-DD', '742':'FC7-10-ADVMS742-02-DD' } },
-];
+// ── Shared page behavior ────────────────────────────────────────────────────
+let _lastRows = [], _lastLabel = '', _lastMeta = {}, _tried = false;
+const $ = id => document.getElementById(id);
+const fid = f => (f.t === 'chk' && f.addon ? 'addon-' : 'f-') + f.id;
+const EMPTY = { radio: null, sel: '', num: 0, chk: false };
 
-const BUNDLE_NAMES = { '730':'Network Security', '731':'Application Security', '732':'AI Security', '740':'Network Security', '741':'Application Security', '742':'AI Security' };
-
-// ─── STATE ────────────────────────────────────────────────────────────────────
-let _tab = 'hw';
-let _hwModel = '220F';
-let _vmModel = 'VM01';
-let _bundle = '730'; // HW uses 730/731/732, VM uses 740/741/742
-let _lastRows = [], _lastLabel = '', _lastMeta = {};
-
-// ─── INIT ─────────────────────────────────────────────────────────────────────
-(function init(){
-  // Build HW model cards
-  const hwGrid = document.getElementById('hw-model-grid');
-  HW_MODELS.forEach(m => {
-    const d = document.createElement('div');
-    d.className = 'model-card' + (m.id === _hwModel ? ' selected' : '');
-    d.id = 'hwcard-' + m.id;
-    d.innerHTML = `<div class="mc-name">${m.name}</div><div class="mc-sub">L4 ${m.l4} · L7 ${m.l7}</div><div class="mc-sub">SSL ${m.ssl} (${m.sslNote})</div><div class="mc-badge">${m.badge} · ${m.form}</div>`;
-    d.onclick = () => selectHWModel(m.id);
-    hwGrid.appendChild(d);
-  });
-  renderHWSpec();
-
-  // Build VM model cards
-  const vmGrid = document.getElementById('vm-model-grid');
-  VM_MODELS.forEach(m => {
-    const d = document.createElement('div');
-    d.className = 'model-card' + (m.id === _vmModel ? ' selected' : '');
-    d.id = 'vmcard-' + m.id;
-    d.innerHTML = `<div class="mc-name">${m.name}</div><div class="mc-sub">L4 ${m.l4} · L7 ${m.l7}</div><div class="mc-sub">SSL ${m.ssl}</div><div class="mc-badge">${m.badge}</div>`;
-    d.onclick = () => selectVMModel(m.id);
-    vmGrid.appendChild(d);
-  });
-
-  updateAIAddons();
-})();
-
-function renderHWSpec(){
-  const m = HW_MODELS.find(x => x.id === _hwModel);
-  if(!m) return;
-  document.getElementById('hw-spec-table').innerHTML = `
-    <table class="feat-table">
-      <thead><tr><th class="left">Spec</th><th>Value</th></tr></thead>
-      <tbody>
-        <tr><td class="left">L4 Throughput</td><td>${m.l4}</td></tr>
-        <tr><td class="left">L7 Throughput</td><td>${m.l7}</td></tr>
-        <tr><td class="left">SSL Throughput</td><td>${m.ssl} (${m.sslNote})</td></tr>
-        <tr><td class="left">Form Factor</td><td>${m.form}</td></tr>
-      </tbody>
-    </table>`;
+// A part number by its base (no term). PN holds only part numbers found in the price list.
+function part(base, qty, kind, note) {
+  const p = PN[base];
+  if (!p) throw new Error('Not in the price list: ' + base);
+  const row = { sku: base + p[0], desc: p[1], qty, kind };
+  if (note) row.note = note;
+  if (/^-\d\d$/.test(p[0])) row.keepTerm = true;   // sold in one term only
+  return row;
 }
 
-// ─── TAB & MODEL SELECTION ────────────────────────────────────────────────────
-function switchTab(t){
-  _tab = t;
-  document.getElementById('pane-hw').style.display = t === 'hw' ? '' : 'none';
-  document.getElementById('pane-vm').style.display = t === 'vm' ? '' : 'none';
-  document.getElementById('tab-hw').className = 'tab' + (t === 'hw' ? ' active' : '');
-  document.getElementById('tab-vm').className = 'tab' + (t === 'vm' ? ' active' : '');
-  // Sync bundle codes
-  if(t === 'hw') { _bundle = _bundle.replace('74','73'); }
-  else           { _bundle = _bundle.replace('73','74'); }
-  updateAIAddons();
-}
-
-function selectHWModel(id){
-  _hwModel = id;
-  HW_MODELS.forEach(m => {
-    const el = document.getElementById('hwcard-' + m.id);
-    if(el) el.className = 'model-card' + (m.id === id ? ' selected' : '');
-  });
-  renderHWSpec();
-}
-
-function selectVMModel(id){
-  _vmModel = id;
-  VM_MODELS.forEach(m => {
-    const el = document.getElementById('vmcard-' + m.id);
-    if(el) el.className = 'model-card' + (m.id === id ? ' selected' : '');
-  });
-}
-
-function selectBundle(code, name){
-  // Translate code to correct prefix for current tab
-  let base = code; // 730/731/732
-  _bundle = _tab === 'vm' ? base.replace('73','74') : base;
-  ['730','731','732'].forEach(c => {
-    const el = document.getElementById('bcard-' + c);
-    if(el) el.className = 'bundle-card' + (c === code ? ' selected' : '');
-  });
-  updateAIAddons();
-}
-
-function updateAIAddons(){
-  const isAI = _bundle === '732' || _bundle === '742';
-  ['row-ai1m','row-ai5m','row-ai10m'].forEach(id => {
-    const el = document.getElementById(id);
-    el.style.opacity = isAI ? '1' : '0.4';
-    el.style.pointerEvents = isAI ? '' : 'none';
-    el.querySelector('input').checked = false;
-  });
-  document.getElementById('ai-warn').style.display = isAI ? 'none' : 'block';
-}
-
-// ─── BOM GENERATION ───────────────────────────────────────────────────────────
-function generateBOM(){
-  // Validate
-  const qtyEl = document.getElementById('f-qty');
-  const qty = parseInt(qtyEl.value, 10);
-  let valid = true;
-  if(!qty || qty < 1){ qtyEl.classList.add('invalid'); document.getElementById('e-qty').style.display='block'; valid=false; }
-  else { qtyEl.classList.remove('invalid'); document.getElementById('e-qty').style.display='none'; }
-  if(!valid) return false;
-
-  const ha = document.getElementById('f-ha').value === 'ha';
-  const unitQty = ha ? qty * 2 : qty;
-  const isVM = _tab === 'vm';
-  const model = isVM ? VM_MODELS.find(m => m.id === _vmModel) : HW_MODELS.find(m => m.id === _hwModel);
-  const bundleName = isVM ? BUNDLE_NAMES[_bundle] : BUNDLE_NAMES[_bundle];
-  const bundleSku = model.bundleSku[_bundle];
-  const rows = [];
-
-  // Main bundle SKU
-  rows.push({ section: isVM ? 'Virtual Machine Subscription' : 'Hardware Appliance Bundle' });
-  const skuDesc = `FortiADC ${model.name} — ${bundleName} Bundle${isVM ? ' Subscription' : ''}`;
-  rows.push({ sku: bundleSku, desc: skuDesc, qty: unitQty, kind: 'req', note: ha ? 'HA pair (×2 per unit)' : 'Per unit' });
-
-  if(ha){
-    rows.push({ sku:'⚠', desc:'HA configuration requires matching models. Verify HA licensing is enabled.', qty:null, kind:'note', note:'' });
+// Values → rows, label and problems. Everything the page shows or sends comes from here.
+const SECTIONS = ['Hardware', 'Support', 'Subscriptions', 'Licenses', 'Add-ons', 'Accessories'];
+function calc(v) {
+  const errors = {};
+  for (const f of FIELDS) {
+    if (f.when && !f.when(v)) continue;
+    if ((f.t === 'radio' || (f.t === 'sel' && f.req)) && !v[f.id]) errors[fid(f)] = f.err;
+    if (f.t === 'num' && !(v[f.id] >= f.min)) errors[fid(f)] = `Enter at least ${f.min.toLocaleString()} ${f.unit}`;
+    if (f.t === 'num' && v[f.id] > f.max) errors[fid(f)] = `Enter ${f.max.toLocaleString()} or fewer`;
   }
-
-  // FortiADC Manager
-  const mgrBase = document.getElementById('cb-mgr-base').checked;
-  const mgrUL   = document.getElementById('cb-mgr-ul').checked;
-  if(mgrBase || mgrUL){
-    rows.push({ section: 'FortiADC Manager' });
-    if(mgrBase)  rows.push({ sku:'FAD-CM-BASE', desc:'FortiADC Manager — Virtual Appliance, up to 10 FortiADC (VMware vSphere)', qty:1, kind:'opt', note:'Requires vSphere' });
-    if(mgrUL)    rows.push({ sku:'FAD-CM-UL',   desc:'FortiADC Manager — Unlimited appliances (requires BASE license)', qty:1, kind:'opt', note:'Requires FAD-CM-BASE' });
-    if(mgrUL && !mgrBase) rows.push({ sku:'⚠', desc:'FAD-CM-UL requires FAD-CM-BASE. Please also add the BASE license.', qty:null, kind:'note', note:'' });
+  Object.entries(rules(v)).forEach(([id, msg]) => { errors[id] ||= msg; });
+  const addonParts = {}, by = {};
+  let rows = [], label = PRODUCT;
+  if (!Object.keys(errors).length) {
+    const add = (section, base, qty, kind, note) => { if (qty > 0) (by[section] ||= []).push(part(base, qty, kind, note)); };
+    const warnings = [];
+    mainRows(v, add, text => warnings.push({ sku: '⚠', desc: text, qty: null, kind: 'note' }));
+    for (const [id, fn] of Object.entries(ADDONS)) {
+      const f = FIELDS.find(x => x.id === id);
+      if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) continue;
+      const out = [];
+      fn(v, (section, base, qty, kind, note) => { if (qty > 0) out.push([section, base, qty, kind, note]); });
+      addonParts[id] = out.map(o => part(o[1], o[2], o[3], o[4]));
+      if (v[id]) out.forEach(o => add(...o));
+    }
+    rows = [...SECTIONS.filter(s => by[s]).flatMap(s => [{ section: s }, ...by[s]]), ...warnings];
+    label = `${PRODUCT} ${labelOf(v)}`;
   }
+  const meta = { buildId: BUILD_ID, ...Object.fromEntries(Object.entries(v).filter(([, x]) => x)) };
+  return { rows, label, meta, errors, addonParts };
+}
 
-  // AI Token Top-Ups
-  const ai1m  = document.getElementById('cb-ai1m').checked;
-  const ai5m  = document.getElementById('cb-ai5m').checked;
-  const ai10m = document.getElementById('cb-ai10m').checked;
-  if(ai1m || ai5m || ai10m){
-    rows.push({ section: 'AI-Assist Token Top-Up' });
-    if(ai1m)  rows.push({ sku:'LIC-FAITOKEN-1M',  desc:'FortiAI-Assist Token Top-Up — 1 Million tokens/month', qty:unitQty, kind:'opt', note:'AI Security bundle only' });
-    if(ai5m)  rows.push({ sku:'LIC-FAITOKEN-5M',  desc:'FortiAI-Assist Token Top-Up — 5 Million tokens/month', qty:unitQty, kind:'opt', note:'AI Security bundle only' });
-    if(ai10m) rows.push({ sku:'LIC-FAITOKEN-10M', desc:'FortiAI-Assist Token Top-Up — 10 Million tokens/month', qty:unitQty, kind:'opt', note:'AI Security bundle only' });
+function readValues() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) { v[f.id] = EMPTY[f.t]; continue; }
+    v[f.id] = f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
   }
+  return v;
+}
+function buildRows() { return calc(readValues()); }
 
-  // Summary note
-  rows.push({ section: 'Notes' });
-  rows.push({ sku:'ℹ', desc:`All SKUs use -DD suffix. Term (1yr/3yr/5yr) is applied globally in the BOM's term selector.`, qty:null, kind:'note', note:'' });
+// Show, hide and refill controls to match the choices so far.
+function syncForm() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f)), on = !f.when || f.when(v), usable = on && (!f.avail || f.avail(v));
+    $('w-' + f.id).hidden = !on;
+    if (f.avail) { setDisabled(el, !usable); $('w-' + f.id).setAttribute('aria-disabled', String(!usable)); if (!usable && f.t === 'chk') el.checked = false; }
+    if (on && f.opts) {
+      const list = f.opts(v), key = JSON.stringify(list);
+      if (el.dataset.key !== key) {
+        const was = el.value;
+        el.innerHTML = (f.ph ? `<option value="">${esc(f.ph)}</option>` : '') + list.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');
+        el.dataset.key = key;
+        el.value = list.some(o => o[0] === was) ? was : f.ph ? '' : list[0]?.[0] ?? '';
+      }
+    }
+    if (on && f.off) el.querySelectorAll('[role=radio]').forEach(b => {
+      const off = f.off(v, b.dataset.value); setDisabled(b, off);
+      if (off && b.getAttribute('aria-checked') === 'true') selectRadio(el, null);
+    });
+    v[f.id] = !usable ? EMPTY[f.t] : f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+    if (f.hint) $('h-' + f.id).textContent = usable ? f.hint(v) || '' : '';
+  }
+  CALLOUTS.forEach(([id, when]) => { $(id).hidden = !when(v); });
+  document.querySelectorAll('[data-step]').forEach(card => {
+    const wait = card.querySelector('[data-wait]');
+    if (wait) wait.hidden = [...card.querySelectorAll('[data-w]')].some(w => !w.hidden);
+  });
+}
 
-  _lastRows = rows;
-  _lastLabel = `${model.name} ×${unitQty}${ha ? ' (HA)' : ''} — ${bundleName}`;
-  _lastMeta = {
-    'Model': model.name,
-    'Type': isVM ? 'Virtual Machine' : 'Hardware Appliance',
-    'Bundle': bundleName,
-    'Quantity': unitQty + (ha ? ' (HA pair)' : ''),
-    'L4 Throughput': model.l4,
-    'L7 Throughput': model.l7,
-  };
+function pick(group, v) { selectRadio($('f-' + group), v); refresh(); }
 
-  renderBOM(rows);
-  const bomSec = document.getElementById('bom-section');
-  bomSec.style.display = 'block';
-  bomSec.scrollIntoView({ behavior:'smooth', block:'start' });
-  document.getElementById('smsg').textContent = '';
+function generateBOM() {
+  _tried = true;
+  const r = buildRows();
+  showErrors(r.errors);
+  if (Object.keys(r.errors).length) return false;
+  _lastRows = r.rows; _lastLabel = r.label; _lastMeta = r.meta;
   return true;
 }
 
-function renderBOM(rows){
-  const tbody = document.getElementById('bom-tbody');
-  tbody.innerHTML = '';
-  rows.forEach(r => {
-    const tr = document.createElement('tr');
-    if(r.section !== undefined){
-      tr.className = 'section-row';
-      tr.innerHTML = `<td colspan="5">${r.section}</td>`;
-    } else {
-      const badgeMap = { req:'<span class="badge badge-req">Required</span>', opt:'<span class="badge badge-opt">Optional</span>', mand:'<span class="badge badge-mand">Mandatory</span>', inc:'<span class="badge badge-inc">Included</span>', note:'' };
-      tr.innerHTML = `
-        <td><span class="sku">${r.sku}</span></td>
-        <td class="nc">${r.desc}</td>
-        <td>${r.qty !== null ? r.qty : ''}</td>
-        <td>${badgeMap[r.kind] || ''}</td>
-        <td class="nc">${r.note || ''}</td>`;
-    }
-    tbody.appendChild(tr);
+function refresh() {
+  syncForm();
+  const r = buildRows();
+  _lastRows = r.rows;
+  if (_tried) showErrors(r.errors);
+  const first = Object.values(r.errors)[0];
+  renderLines($('out'), r.rows, { empty: first ? first + ' to see the part numbers.' : 'Nothing to add yet.' });
+  renderFoot(r.label, r.rows, first);
+  Object.keys(ADDONS).forEach(id => {
+    const parts = r.addonParts[id] || [];
+    $('sku-' + id).innerHTML = parts.length ? parts.map(p => skuHtml(p.sku) + (p.qty > 1 ? ` ×${p.qty.toLocaleString()}` : '')).join(', ') : '—';
   });
 }
 
-function addToProjectBOM(){
-  if(!generateBOM()) return;
-  window.parent.postMessage({
-    type:    'FORTIBOM_ADD',
-    product: 'FortiADC',
-    label:   _lastLabel,
-    rows:    _lastRows,
-    meta:    _lastMeta
-  }, '*');
-  const s = document.getElementById('smsg');
-  s.textContent = '✔ Added to BOM';
-  s.style.color = '#2E7D32';
-  setTimeout(() => s.textContent = '', 3000);
+function addToProjectBOM() {
+  if (!generateBOM()) { focusFirstError(); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:_lastLabel, rows:cartRowsFrom(_lastRows), meta:_lastMeta });
+  flashAdded($('add-btn'));
+  announce(`Added ${_lastLabel} to your BOM.`);
+  return true;
 }
 
-function resetForm(){
-  _tab = 'hw'; _hwModel = '220F'; _vmModel = 'VM01'; _bundle = '730';
-  switchTab('hw');
-  selectHWModel('220F');
-  selectVMModel('VM01');
-  selectBundle('730', 'Network Security');
-  document.getElementById('f-qty').value = 1;
-  document.getElementById('f-ha').value = 'standalone';
-  ['cb-mgr-base','cb-mgr-ul','cb-ai1m','cb-ai5m','cb-ai10m'].forEach(id => document.getElementById(id).checked = false);
-  document.getElementById('bom-section').style.display = 'none';
-  document.getElementById('smsg').textContent = '';
-  document.getElementById('f-qty').classList.remove('invalid');
-  document.getElementById('e-qty').style.display = 'none';
+function resetForm() {
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if (f.t === 'radio') selectRadio(el, null); else if (f.t === 'chk') el.checked = false; else el.value = f.val;
+  }
+  _tried = false; showErrors({});
+  refresh();
 }
 
-function copyTSV(){
-  const rows = _lastRows.filter(r => r.section === undefined && r.sku !== '⚠' && r.sku !== 'ℹ');
-  const lines = ['Part Number\tDescription\tQty\tType\tNotes'];
-  rows.forEach(r => lines.push(`${r.sku}\t${r.desc}\t${r.qty || ''}\t${r.kind}\t${r.note || ''}`));
-  navigator.clipboard.writeText(lines.join('\n')).catch(() => {});
-  const s = document.getElementById('smsg');
-  s.textContent = '✔ TSV copied';
-  s.style.color = '#2E7D32';
-  setTimeout(() => s.textContent = '', 2000);
+function toggleCmp(btn) {
+  const rows = document.querySelectorAll('#cmp .cmp-extra'), show = rows[0].hidden;
+  rows.forEach(r => { r.hidden = !show; });
+  btn.textContent = show ? 'Show fewer rows' : btn.dataset.more;
+  btn.setAttribute('aria-expanded', String(show));
 }
+
+const _examples = {
+};
+const _exQty = {};
+function renderExamples() {
+  const el = $('ex-list'); if (!el) return;
+  el.innerHTML = Object.entries(_examples).map(([id, ex]) => {
+    const c = lineCounts(ex.rows);
+    return `<section class="card example-card" data-fb-role="example-card" data-example-id="${id}" aria-labelledby="h-ex-${id}">
+      <div class="card-h"><h2 id="h-ex-${id}">${esc(ex.title)}</h2><span class="card-m">${plural(c.lines, 'line item', 'line items')}</span></div>
+      <p>${esc(ex.scenario)}</p>
+      <ul class="lines edit" id="ex-${id}" aria-label="Part numbers in ${esc(ex.title)}"></ul>
+      <div class="acts">
+        <button type="button" class="tb-btn" data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')">${IC.plus}Add to BOM</button>
+        <button type="button" class="lnk" data-fb-role="reset-example" data-example-id="${id}" onclick="resetExample('${id}')">Reset quantities</button>
+      </div>
+    </section>`;
+  }).join('');
+  Object.entries(_examples).forEach(([id, ex]) => renderLines($('ex-' + id), ex.rows, { edit:id }));
+}
+function onExampleQty(inp) { (_exQty[inp.dataset.ex] ||= {})[inp.dataset.i] = Math.max(0, parseInt(inp.value, 10) || 0); }
+function readExampleRows(id) { const ex = _examples[id]; return ex ? ex.rows.map((r, i) => r.sku ? { ...r, qty: _exQty[id]?.[i] ?? r.qty } : r) : []; }
+function addExampleToProjectBOM(id) {
+  const ex = _examples[id]; if (!ex) return false;
+  const rows = cartRowsFrom(readExampleRows(id)).filter(r => r.qty > 0);
+  if (!rows.length) { announce('Set at least one quantity above zero.'); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:`${PRODUCT} · ${ex.title}`, rows, meta:{ buildId:BUILD_ID, source:'example', exampleId:id } });
+  flashAdded(document.querySelector(`[data-fb-role=add-example][data-example-id="${id}"]`));
+  announce(`Added ${ex.title} to your BOM.`);
+  return true;
+}
+function resetExample(id) { delete _exQty[id]; if (_examples[id]) renderLines($('ex-' + id), _examples[id].rows, { edit:id }); }
+
+// Build report (?qa=1): one entry per part number, from the same table the page orders from.
+const BUILD_REPORT = Object.entries(PN).map(([base, p]) => ({ sku: base + p[0], r: p[2] ? '⚠ ' + p[2] : '✓ exact', note: p[1] }));
+if (new URLSearchParams(location.search).get('qa') === '1') {
+  $('tab-buildreport').hidden = false;
+  $('br-list').innerHTML = BUILD_REPORT.map(x =>
+    `<li class="ln"><div class="ln-main"><span class="sk">${esc(x.sku)}</span><span class="ln-note">${esc(x.note)}</span><span class="ln-m"><span class="tag ${x.r[0] === '✓' ? 'k-ok' : 'k-warn'}">${esc(x.r)}</span></span></div></li>`).join('');
+}
+
+// For agents and tests: read the page and drive it without clicking.
+window.fabricbomPage = Object.freeze({
+  schemaVersion: '2.0.2',
+  product: PRODUCT,
+  buildId: BUILD_ID,
+  getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
+  getState() {
+    const r = buildRows();
+    return {
+      activeTab: document.querySelector('[role="tab"][aria-selected="true"]')?.dataset.panel || null,
+      fields: Object.fromEntries(Object.keys(this.getMeta().form).map(id => {
+        const el = $(id);
+        return [id, el.matches('[role=radiogroup]') ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null : el.type === 'checkbox' ? el.checked : el.value];
+      })),
+      label: r.label, rows: r.rows.map(x => ({ ...x })), problems: { ...r.errors },
+    };
+  },
+  setTab(id) { switchTab(id); },
+  setField(id, value) {
+    const el = $(id); if (!el || el.getAttribute('aria-disabled') === 'true' || el.disabled) return false;
+    if (el.matches('[role=radiogroup]')) { const b = el.querySelector(`[role=radio][data-value="${value}"]:not([aria-disabled="true"])`); if (!b) return false; b.click(); return true; }
+    if (el.type === 'checkbox') el.checked = !!value; else el.value = String(value);
+    el.dispatchEvent(new Event(el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'input', { bubbles:true }));
+    return true;
+  },
+  setModel(id) { return this.setField(MODEL_FIELD, id); },
+  setQuantity(n) { return this.setField(QTY_FIELD, n); },
+  setAddon(id, on) { return this.setField('addon-' + id, on); },
+  preview() { return generateBOM(); },
+  addToProject() { return addToProjectBOM(); },
+  reset() { resetForm(); },
+  listExamples() { return Object.keys(_examples); },
+  addExample(id) { return addExampleToProjectBOM(id); },
+});
+
+renderExamples();
+refresh();
 </script>
 </body>
 </html>
