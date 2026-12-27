@@ -91,13 +91,13 @@ Designed to be run entirely offline. Install it as a web app on most modern brow
 
 | Category | Products |
 |---|---|
-| Network Security | FortiGate (FGT), FortiADC (FAD), FortiDDoS, FortiDeceptor (FDC), FortiPAM, FortiProxy, FortiSandbox (FSA), FortiWeb (FWB) |
-| Cloud Security | FortiAppSec Cloud, FortiCNAPP, FortiSASE |
-| Email Security | FortiMail (FML), FortiMail Workspace |
-| Network Access | FortiAP (FAP), FortiExtender (FEX), FortiPresence, FortiSwitch (FSW) |
-| Endpoint Security | FortiClient (FCT), FortiDLP, FortiEDR |
+| Network Security | FortiGate (FGT), FortiGate-VM, FortiGate-as-a-Service (FGaaS), FortiADC (FAD), FortiDDoS, FortiDeceptor (FDC), FortiNDR, FortiPAM, FortiProxy, FortiSandbox (FSA), FortiWeb (FWB) |
+| Cloud Security | FortiAppSec Cloud, FortiCASB, FortiCNAPP, FortiSASE |
+| Email Security | FortiMail (FML), FortiMail Workspace, FortiSAT |
+| Network Access | FortiAP (FAP), FortiCamera and FortiRecorder, FortiExtender (FEX), FortiPresence, FortiSwitch (FSW) |
+| Endpoint Security | FortiClient (FCT), FortiDLP, FortiEDR, FortiEndpoint |
 | Access Control | FortiAuthenticator (FAC), FortiNAC |
-| Management | FortiAnalyzer (FAZ), FortiAIOps, FortiManager (FMG), FortiMonitor, FortiRecon, FortiSIEM, FortiSOAR |
+| Management | FortiAnalyzer (FAZ), FortiAIOps, FortiManager (FMG), FortiMonitor, FortiRecon, FortiSIEM, FortiSOAR, FortiSOC, SOCaaS |
 | Licensing | FortiFlex |
 | Part Numbers | Add part numbers (search the price list or type them in) |
 
@@ -139,7 +139,7 @@ FabricBOM/
 ├── index.html              # Main hub: sidebar, project metadata, BOM cart
 ├── sw.js                   # Service worker for offline PWA support
 ├── manifest.json           # PWA manifest
-├── products/               # Self-contained per-product configurators (30+)
+├── products/               # Self-contained per-product configurators (40+)
 │   ├── fortigate-bomgen.html
 │   ├── fortiswitch-bomgen.html
 │   ├── custom-sku-bomgen.html
