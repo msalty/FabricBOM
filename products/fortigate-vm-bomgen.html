@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<!--
+  FabricBOM Build Report
+  Product: FortiGate-VM
+  Spec: fabricbom-bomgen-spec-v2.0.2
+  Source ordering guide: CNGFW-OG-R24-20260709 (Cloud NGFW)
+  Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
+  Generated: 2026-12-27
+
+  SKU Reconciliation:
+  ✓  exact                           FC-10-FGVVS-948-02-DD
+  ✓  exact                           FC1-10-FGVVS-100-02-DD
+  ✓  exact                           FC1-10-FGVVS-108-02-DD
+  ✓  exact                           FC1-10-FGVVS-112-02-DD
+  ✓  exact                           FC1-10-FGVVS-1125-02-DD
+  ✓  exact                           FC1-10-FGVVS-131-02-DD
+  ✓  exact                           FC1-10-FGVVS-159-02-DD
+  ✓  exact                           FC1-10-FGVVS-175-02-DD
+  ⚠  single-term                     FC1-10-FGVVS-189-02-12         (only one term in the price list; emitted literally, keepTerm)
+  ✓  exact                           FC1-10-FGVVS-204-02-DD
+  ✓  exact                           FC1-10-FGVVS-258-02-DD
+  ✓  exact                           FC1-10-FGVVS-288-02-DD
+  ✓  exact                           FC1-10-FGVVS-464-02-DD
+  ✓  exact                           FC1-10-FGVVS-498-02-DD
+  ✓  exact                           FC1-10-FGVVS-577-02-DD
+  ✓  exact                           FC1-10-FGVVS-585-02-DD
+  ✓  exact                           FC1-10-FGVVS-589-02-DD
+  ✓  exact                           FC1-10-FGVVS-660-02-DD
+  ✓  exact                           FC1-10-FGVVS-662-02-DD
+  ✓  exact                           FC1-10-FGVVS-814-02-DD
+  ✓  exact                           FC1-10-FGVVS-990-02-DD
+  ✓  exact                           FC1-10-FGVVS-993-02-DD
+  ✓  exact                           FC2-10-FGVVS-100-02-DD
+  ✓  exact                           FC2-10-FGVVS-108-02-DD
+  ✓  exact                           FC2-10-FGVVS-112-02-DD
+  ✓  exact                           FC2-10-FGVVS-1125-02-DD
+  ✓  exact                           FC2-10-FGVVS-131-02-DD
+  ✓  exact                           FC2-10-FGVVS-159-02-DD
+  ✓  exact                           FC2-10-FGVVS-175-02-DD
+  ⚠  single-term                     FC2-10-FGVVS-189-02-12         (only one term in the price list; emitted literally, keepTerm)
+  ✓  exact                           FC2-10-FGVVS-204-02-DD
+  ✓  exact                           FC2-10-FGVVS-258-02-DD
+  ✓  exact                           FC2-10-FGVVS-288-02-DD
+  ✓  exact                           FC2-10-FGVVS-464-02-DD
+  ✓  exact                           FC2-10-FGVVS-577-02-DD
+  ✓  exact                           FC2-10-FGVVS-585-02-DD
+  ✓  exact                           FC2-10-FGVVS-589-02-DD
+  ✓  exact                           FC2-10-FGVVS-660-02-DD
+  ✓  exact                           FC2-10-FGVVS-662-02-DD
+  ✓  exact                           FC2-10-FGVVS-814-02-DD
+  ✓  exact                           FC2-10-FGVVS-990-02-DD
+  ✓  exact                           FC2-10-FGVVS-993-02-DD
+  ✓  exact                           FC3-10-FGVVS-100-02-DD
+  ✓  exact                           FC3-10-FGVVS-108-02-DD
+  ✓  exact                           FC3-10-FGVVS-112-02-DD
+  ✓  exact                           FC3-10-FGVVS-1125-02-DD
+  ✓  exact                           FC3-10-FGVVS-131-02-DD
+  ✓  exact                           FC3-10-FGVVS-159-02-DD
+  ✓  exact                           FC3-10-FGVVS-175-02-DD
+  ⚠  single-term                     FC3-10-FGVVS-189-02-12         (only one term in the price list; emitted literally, keepTerm)
+  ✓  exact                           FC3-10-FGVVS-204-02-DD
+  ✓  exact                           FC3-10-FGVVS-258-02-DD
+  ✓  exact                           FC3-10-FGVVS-288-02-DD
+  ✓  exact                           FC3-10-FGVVS-464-02-DD
+  ✓  exact                           FC3-10-FGVVS-577-02-DD
+  ✓  exact                           FC3-10-FGVVS-585-02-DD
+  ✓  exact                           FC3-10-FGVVS-589-02-DD
+  ✓  exact                           FC3-10-FGVVS-660-02-DD
+  ✓  exact                           FC3-10-FGVVS-662-02-DD
+  ✓  exact                           FC3-10-FGVVS-814-02-DD
+  ✓  exact                           FC3-10-FGVVS-990-02-DD
+  ✓  exact                           FC3-10-FGVVS-993-02-DD
+  ✓  exact                           FC4-10-FGVVS-100-02-DD
+  ✓  exact                           FC4-10-FGVVS-108-02-DD
+  ✓  exact                           FC4-10-FGVVS-112-02-DD
+  ✓  exact                           FC4-10-FGVVS-1125-02-DD
+  ✓  exact                           FC4-10-FGVVS-131-02-DD
+  ✓  exact                           FC4-10-FGVVS-159-02-DD
+  ✓  exact                           FC4-10-FGVVS-175-02-DD
+  ⚠  single-term                     FC4-10-FGVVS-189-02-12         (only one term in the price list; emitted literally, keepTerm)
+  ✓  exact                           FC4-10-FGVVS-204-02-DD
+  ✓  exact                           FC4-10-FGVVS-258-02-DD
+  ✓  exact                           FC4-10-FGVVS-288-02-DD
+  ✓  exact                           FC4-10-FGVVS-464-02-DD
+  ✓  exact                           FC4-10-FGVVS-577-02-DD
+  ✓  exact                           FC4-10-FGVVS-585-02-DD
+  ✓  exact                           FC4-10-FGVVS-589-02-DD
+  ✓  exact                           FC4-10-FGVVS-660-02-DD
+  ✓  exact                           FC4-10-FGVVS-662-02-DD
+  ✓  exact                           FC4-10-FGVVS-814-02-DD
+  ✓  exact                           FC4-10-FGVVS-990-02-DD
+  ✓  exact                           FC4-10-FGVVS-993-02-DD
+  ✓  exact                           FC5-10-FGVVS-100-02-DD
+  ✓  exact                           FC5-10-FGVVS-108-02-DD
+  ✓  exact                           FC5-10-FGVVS-112-02-DD
+  ✓  exact                           FC5-10-FGVVS-1125-02-DD
+  ✓  exact                           FC5-10-FGVVS-131-02-DD
+  ✓  exact                           FC5-10-FGVVS-159-02-DD
+  ✓  exact                           FC5-10-FGVVS-175-02-DD
+  ⚠  single-term                     FC5-10-FGVVS-189-02-12         (only one term in the price list; emitted literally, keepTerm)
+  ✓  exact                           FC5-10-FGVVS-204-02-DD
+  ✓  exact                           FC5-10-FGVVS-258-02-DD
+  ✓  exact                           FC5-10-FGVVS-288-02-DD
+  ✓  exact                           FC5-10-FGVVS-464-02-DD
+  ✓  exact                           FC5-10-FGVVS-577-02-DD
+  ✓  exact                           FC5-10-FGVVS-585-02-DD
+  ✓  exact                           FC5-10-FGVVS-589-02-DD
+  ✓  exact                           FC5-10-FGVVS-660-02-DD
+  ✓  exact                           FC5-10-FGVVS-662-02-DD
+  ✓  exact                           FC5-10-FGVVS-814-02-DD
+  ✓  exact                           FC5-10-FGVVS-990-02-DD
+  ✓  exact                           FC5-10-FGVVS-993-02-DD
+  ✓  exact                           FC6-10-FGVVS-100-02-DD
+  ✓  exact                           FC6-10-FGVVS-108-02-DD
+  ✓  exact                           FC6-10-FGVVS-112-02-DD
+  ✓  exact                           FC6-10-FGVVS-1125-02-DD
+  ✓  exact                           FC6-10-FGVVS-131-02-DD
+  ✓  exact                           FC6-10-FGVVS-159-02-DD
+  ✓  exact                           FC6-10-FGVVS-175-02-DD
+  ⚠  single-term                     FC6-10-FGVVS-189-02-12         (only one term in the price list; emitted literally, keepTerm)
+  ✓  exact                           FC6-10-FGVVS-204-02-DD
+  ✓  exact                           FC6-10-FGVVS-258-02-DD
+  ✓  exact                           FC6-10-FGVVS-288-02-DD
+  ✓  exact                           FC6-10-FGVVS-464-02-DD
+  ✓  exact                           FC6-10-FGVVS-577-02-DD
+  ✓  exact                           FC6-10-FGVVS-585-02-DD
+  ✓  exact                           FC6-10-FGVVS-589-02-DD
+  ✓  exact                           FC6-10-FGVVS-660-02-DD
+  ✓  exact                           FC6-10-FGVVS-662-02-DD
+  ✓  exact                           FC6-10-FGVVS-814-02-DD
+  ✓  exact                           FC6-10-FGVVS-990-02-DD
+  ✓  exact                           FC6-10-FGVVS-993-02-DD
+  ✓  exact                           FC7-10-FGVVS-100-02-DD
+  ✓  exact                           FC7-10-FGVVS-108-02-DD
+  ✓  exact                           FC7-10-FGVVS-112-02-DD
+  ✓  exact                           FC7-10-FGVVS-1125-02-DD
+  ✓  exact                           FC7-10-FGVVS-131-02-DD
+  ✓  exact                           FC7-10-FGVVS-159-02-DD
+  ✓  exact                           FC7-10-FGVVS-175-02-DD
+  ⚠  single-term                     FC7-10-FGVVS-189-02-12         (only one term in the price list; emitted literally, keepTerm)
+  ✓  exact                           FC7-10-FGVVS-204-02-DD
+  ✓  exact                           FC7-10-FGVVS-258-02-DD
+  ✓  exact                           FC7-10-FGVVS-288-02-DD
+  ✓  exact                           FC7-10-FGVVS-464-02-DD
+  ✓  exact                           FC7-10-FGVVS-577-02-DD
+  ✓  exact                           FC7-10-FGVVS-585-02-DD
+  ✓  exact                           FC7-10-FGVVS-589-02-DD
+  ✓  exact                           FC7-10-FGVVS-660-02-DD
+  ✓  exact                           FC7-10-FGVVS-662-02-DD
+  ✓  exact                           FC7-10-FGVVS-814-02-DD
+  ✓  exact                           FC7-10-FGVVS-990-02-DD
+  ✓  exact                           FC7-10-FGVVS-993-02-DD
+
+  Open questions:
+  - FortiFlex parts in guide R24 (FC-10-ELAVS-221, FCB-ELAVM, LIC-FLXPTS-BULK-5K) are not on the 2026Q4 price list. FortiFlex has its own page.
+  - New on the price list and not in guide R24: FortiGuard Agentic AI Operations (1428), "call for availability". Left off.
+  - Attack surface security (175) is sold singly for FortiGate-VM on the price list. The guide only shows its features inside Enterprise.
+
+  Notes:
+  - FortiCare only (258) and the single services come from the price list; guide R24 prints the three bundles, extra VDOMs and FortiCarrier.
+  - Perpetual licenses (FG-VM01 and similar) are low-encryption versions only on the price list. Left off.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FortiGate-VM BOM builder — FabricBOM</title>
+<meta name="description" content="Build a FortiGate-VM bill of materials: services, size and add-ons, then add the part numbers to your FabricBOM BOM.">
+<meta name="robots" content="noindex">
+<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
+<meta name="build-id" content="fortigate-vm-bomgen-20261227-180000">
+<style>
+  /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
+     Paste verbatim. Product-specific CSS goes in the block marked
+     "Product-specific" below it, and must use these tokens. */
+  :root{
+    --text:#2A2F3A; --label:#4A5168; --muted:#6B7589; --faint:#8C94A6; --icon:#AEB5C3;
+    --line:#E6E9EF; --line2:#EEF0F4; --input:#C8CDD9; --bg:#F2F4F7;
+    --red:#EE3124; --red-h:#D42A1E; --red-bg:#FDECEA; --link:#C0392B; --link-h:#962D22;
+    --blue:#1A4E82; --green:#1E7A45; --err:#B3261E;
+    --warn-bg:#FFF4E0; --warn-b:#F0D9A8; --warn-t:#8A5300; --warn-ink:#5C3A00;
+    --info-bg:#EEF3FB; --info-b:#CFDCEF; --info-ink:#1E3A5F;
+    --ring:0 0 0 3px rgba(238,49,36,.14);
+    --pad:32px; --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;}
+  [hidden]{display:none!important;}
+  button,input,select,textarea{font:inherit;color:inherit;}
+  fieldset{border:none;min-width:0;}
+  :focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  i[data-ic]{display:inline-block;width:14px;height:14px;flex-shrink:0;}   /* holds the space until drawIcons() runs */
+
+  /* Page frame */
+  .pg{width:100%;max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:28px var(--pad) 32px;display:flex;flex-direction:column;gap:20px;flex:1 0 auto;}
+  .tab-panel{display:flex;flex-direction:column;gap:20px;min-width:0;}
+
+  /* Header (the app's breadcrumb sits above it) */
+  .pg-head{display:flex;flex-direction:column;gap:6px;}
+  .pg-title{display:flex;align-items:center;gap:12px;min-width:0;}
+  /* product icon: the library's white file on Fortinet red, the same file the app's sidebar shows */
+  .pg-ic{width:40px;height:40px;border-radius:10px;flex-shrink:0;background:var(--red) var(--ic,none) center/62% no-repeat;}
+  .pg-head h1{font-size:26px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;}
+  .pg-sub{font-size:14px;color:var(--label);max-width:720px;}
+  .pg-src{display:flex;align-items:flex-start;gap:6px;font-size:13px;color:var(--muted);}
+  .pg-src svg{flex-shrink:0;margin-top:2px;color:var(--faint);}
+
+  /* Buttons and links */
+  .tb-btn{height:40px;padding:0 14px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;font-weight:600;color:var(--text);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s;}
+  .tb-btn:hover{background:#F7F8FA;border-color:var(--icon);}
+  .tb-btn:disabled{opacity:.45;cursor:default;}
+  .tb-btn svg{flex-shrink:0;}
+  .tb-primary{background:var(--red);border-color:var(--red);color:#fff;}
+  .tb-primary:hover{background:var(--red-h);border-color:var(--red-h);}
+  .tb-btn.is-done{background:var(--green);border-color:var(--green);color:#fff;}
+  .tb-sm{height:34px;padding:0 12px;font-size:13px;border-radius:6px;}
+  .lnk{background:none;border:none;padding:6px 2px;font-weight:600;color:var(--link);cursor:pointer;border-radius:4px;}
+  .lnk:hover{color:var(--link-h);text-decoration:underline;}
+
+  /* Tabs */
+  /* the bottom rule is an inset shadow so the row can scroll sideways on narrow phones without clipping the red underline */
+  .tabs{display:flex;align-items:flex-end;gap:4px;box-shadow:inset 0 -1px 0 var(--line);overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{flex-shrink:0;height:44px;padding:0 14px;border:none;border-bottom:2px solid transparent;background:none;font-size:15px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;}
+  .tab:hover{color:var(--text);}
+  .tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--red);}
+  .tab:focus-visible{outline-offset:-2px;}
+  .tab-n{min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#E6E9EF;color:var(--label);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;}
+  .tabs-end{flex-shrink:0;margin:0 4px 0 auto;align-self:center;white-space:nowrap;}
+
+  /* Cards */
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;min-width:0;}
+  .card-h{display:flex;align-items:center;gap:10px;min-width:0;}
+  .card-h h2{flex:1;min-width:0;font-size:17px;line-height:1.3;font-weight:700;overflow-wrap:anywhere;}
+  .card-m{font-size:13px;color:var(--muted);font-weight:400;}
+  .sn{width:26px;height:26px;border-radius:50%;background:var(--red-bg);color:var(--link);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .card > p:not([class]),.prose{font-size:14px;line-height:1.5;color:var(--label);}
+  .card > p:not([class]) strong{color:var(--text);}
+  .card-h + .hint{margin-top:-6px;}
+  .acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;}
+  .stack{display:flex;flex-direction:column;gap:inherit;}
+
+  /* Fields */
+  .fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px 20px;}
+  .fld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .fld > label,.fld > legend,.fld-l{padding:0;font-size:13px;font-weight:600;color:var(--label);}
+  .fld > legend{margin-bottom:6px;}
+  .req{color:var(--red);}
+  .hint{font-size:13px;color:var(--muted);line-height:1.4;}
+  .in{width:100%;min-width:0;height:40px;padding:0 12px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;color:var(--text);}
+  .in:hover{border-color:var(--icon);}
+  .in:focus{outline:none;border-color:var(--red);box-shadow:var(--ring);}
+  .in[aria-invalid="true"],.step:has(input[aria-invalid="true"]){border-color:var(--err);background:#FFF8F7;}
+  .sel{position:relative;display:flex;min-width:0;}
+  .sel select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;text-overflow:ellipsis;}
+  .sel > svg{position:absolute;right:11px;top:50%;margin-top:-7px;width:14px;height:14px;pointer-events:none;color:var(--label);}
+  .field-err{display:flex;align-items:flex-start;gap:6px;font-size:13px;font-weight:600;color:var(--err);line-height:1.4;}
+  .field-err svg{flex-shrink:0;margin-top:2px;}
+
+  /* Quantity stepper */
+  .step{display:inline-flex;width:148px;max-width:100%;height:40px;border:1px solid var(--input);border-radius:8px;background:#fff;overflow:hidden;}
+  .step button{width:40px;flex-shrink:0;border:none;background:#F4F6F9;font-size:20px;line-height:1;color:var(--label);cursor:pointer;}
+  .step button:hover{background:#E9ECF1;color:var(--text);}
+  .step button:disabled{background:#F8F9FB;color:var(--icon);cursor:default;}
+  .step button:focus-visible{outline-offset:-2px;}
+  .step input{flex:1;min-width:0;width:100%;border:none;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;background:transparent;-moz-appearance:textfield;}
+  .step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+  .step input:focus{outline:none;}
+  .step:focus-within{border-color:var(--red);box-shadow:var(--ring);}
+  .step.sm{width:112px;height:34px;border-radius:6px;}
+  .step.sm button{width:32px;font-size:17px;}
+  .step.sm input{font-size:14px;}
+
+  /* Choice cards (radio group) */
+  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;}
+  .opt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:12px 42px 12px 14px;border:1px solid var(--input);border-radius:10px;background:#fff;text-align:left;cursor:pointer;transition:border-color .12s,background .12s,box-shadow .12s;}
+  .opt:hover{border-color:var(--icon);background:#FAFBFC;}
+  .opt::after{content:'';position:absolute;top:13px;right:14px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--icon);background:#fff;box-sizing:border-box;}
+  .opt[aria-checked="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);background:#FFF8F7;}
+  .opt[aria-checked="true"]::after{border:5.5px solid var(--red);}
+  .opt[aria-disabled="true"]{opacity:.45;cursor:default;}
+  .opt-t{font-size:15px;font-weight:700;color:var(--text);}
+  .opt-s{font-size:13px;color:var(--muted);line-height:1.35;}
+  /* form-factor art from the Fortinet icon library (color version), only on form-factor choices */
+  .opt:has(.opt-ic){display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:2px;align-content:center;}
+  .opt:has(.opt-ic) > :not(.opt-ic){grid-column:2;}
+  .opt-ic{grid-row:1 / span 2;align-self:center;width:40px;height:40px;}
+
+  /* Checkbox rows */
+  .chk{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:10px 0;cursor:pointer;}
+  .chk input,.addon input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;flex-shrink:0;accent-color:var(--red);cursor:pointer;}
+  .chk-t{font-size:15px;font-weight:600;}
+  .chk-s{display:block;font-size:13px;font-weight:400;color:var(--muted);}
+
+  /* Callouts */
+  .callout{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border:1px solid;border-radius:10px;font-size:14px;line-height:1.45;}
+  .callout > svg{flex-shrink:0;width:16px;height:16px;margin-top:2px;}
+  .callout > div{flex:1;min-width:0;overflow-wrap:anywhere;}
+  .callout.info{background:var(--info-bg);border-color:var(--info-b);color:var(--info-ink);}
+  .callout.info > svg{color:var(--blue);}
+  .callout.warn{background:var(--warn-bg);border-color:var(--warn-b);color:var(--warn-ink);}
+  .callout.warn > svg{color:var(--warn-t);}
+
+  /* Comparison table */
+  .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  /* wide tables: a soft shadow on the right edge while there is more to scroll */
+  .cmp-wrap.wide{background:linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) 100% 0 / 40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(30,36,48,.16),transparent) 100% 0 / 14px 100% no-repeat scroll;}
+  .cmp-hint{display:none;}
+  .cmp-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 130px + 140px);}
+  .cmp-table th,.cmp-table td{padding:10px 12px;text-align:left;vertical-align:top;border-top:1px solid var(--line2);}
+  .cmp-table thead th{border-top:none;padding-top:0;font-size:13px;font-weight:600;color:var(--muted);}
+  .cmp-table th:first-child{padding-left:0;}
+  .cmp-table tbody th{width:30%;font-weight:600;color:var(--text);}
+  .cmp-table td{color:var(--label);}
+  .cmp-yes{color:var(--green);font-weight:600;}
+  .cmp-no{color:var(--faint);}
+  .cmp-wrap.wide th:first-child{position:sticky;left:0;z-index:1;background:#fff;}
+
+  /* Add-ons */
+  .addons{display:flex;flex-direction:column;}
+  .addon-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:6px;padding:16px 0;border-top:1px solid var(--line2);}
+  .addon-item:first-child{border-top:none;padding-top:0;}
+  .addon-item:last-child{padding-bottom:0;}
+  .addon-item > *{grid-column:1;}
+  .addon{display:flex;align-items:flex-start;gap:10px;cursor:pointer;}
+  .addon-label{font-size:15px;font-weight:600;color:var(--text);}
+  .addon-ctl{grid-column:2;grid-row:1 / span 4;align-self:start;}
+  .addon-ctl .sel{width:220px;max-width:100%;}
+  .addon-item:has(.addon input[type=checkbox]) > :is(.addon-desc,.addon-constraint,.addon-sku){margin-left:30px;}
+  .addon-desc{font-size:14px;line-height:1.45;color:var(--label);}
+  .addon-constraint{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.4;color:var(--warn-t);}
+  .addon-constraint svg{flex-shrink:0;margin-top:2px;}
+  .addon-sku{font-size:13px;color:var(--muted);}
+  .addon-item[aria-disabled="true"]{opacity:.45;}
+
+  /* Part numbers (click to open the app's part number card) */
+  .sk{font-family:'Courier New',monospace;font-size:14px;font-weight:700;line-height:20px;color:var(--blue);overflow-wrap:anywhere;}
+  button.sk{max-width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .12s;}
+  button.sk:hover{text-decoration-color:currentColor;}
+  .sk .dd{color:var(--faint);}
+  .addon-sku .sk{font-size:13px;}
+
+  /* Line items: what gets added, example BOMs */
+  .lines{list-style:none;display:flex;flex-direction:column;container:lines / inline-size;}
+  .ln-h,.ln{display:grid;grid-template-columns:minmax(0,1fr) 64px 116px;}
+  .lines.edit .ln-h,.lines.edit .ln{grid-template-columns:minmax(0,1fr) 128px 116px;}
+  .ln-h{padding-bottom:6px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);}
+  .ln-h > :nth-child(2){text-align:center;}
+  .ln{align-items:start;padding:12px 0;border-top:1px solid var(--line2);}
+  .ln-h + .ln,.ln-h + .ln-sec{border-top:none;}
+  .ln-main{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:16px;}
+  .ln-desc{font-size:14px;line-height:1.4;color:var(--label);overflow-wrap:anywhere;}
+  .ln-note{font-size:13px;line-height:1.4;color:var(--muted);}
+  .ln-qty{display:flex;justify-content:center;line-height:20px;font-weight:600;font-variant-numeric:tabular-nums;}
+  .ln-m{display:none;}
+  .ln-sec{padding:14px 0 2px;font-size:13px;font-weight:700;color:var(--label);border-top:1px solid var(--line2);}
+  .ln-call{padding:10px 0;border-top:1px solid var(--line2);}
+  .ln-empty{padding:18px 16px;border:1px dashed var(--input);border-radius:8px;text-align:center;color:var(--muted);}
+  .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;white-space:nowrap;}
+  .k-req{background:#fff;box-shadow:inset 0 0 0 1px #DDE1E9;color:var(--label);}
+  .k-opt,.k-inc{background:#EAF1FB;color:var(--blue);}
+  .k-mand{background:#FCEDEC;color:#A3271D;}
+  .k-excl{background:#F0F1F4;color:var(--muted);}
+  /* build report results (?qa=1 only) */
+  .k-ok{background:#E8F3EC;color:var(--green);}
+  .k-warn{background:var(--warn-bg);color:var(--warn-t);}
+  .k-bad{background:#FCEDEC;color:#A3271D;}
+  .lines > li:first-child{border-top:none;}
+  .lines.flat .ln{grid-template-columns:minmax(0,1fr);}
+  .lines.flat .ln-main{padding-right:0;}
+  .lines.flat .ln-m{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+  @container lines (max-width:560px){
+    .ln-h{display:none;}
+    .ln,.lines.edit .ln{grid-template-columns:minmax(0,1fr);}
+    .ln-main{padding-right:0;}
+    .ln > .ln-qty,.ln > .ln-type{display:none;}
+    .ln-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:4px;font-size:13px;color:var(--muted);}
+    .ln-m .k-req{display:none;}
+    .ln-m:empty{display:none;}
+    .lines.edit .ln > .ln-qty{display:flex;justify-content:flex-start;margin-top:8px;}
+    .ln-sec{padding-top:16px;}
+  }
+
+  /* Ordering notes */
+  .og-faq{background:#fff;border:1px solid var(--line);border-radius:10px;}
+  .og-faq summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;font-size:15px;font-weight:600;cursor:pointer;border-radius:10px;}
+  .og-faq summary::-webkit-details-marker{display:none;}
+  .og-faq summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--label);border-bottom:2px solid var(--label);transform:translateY(-2px) rotate(45deg);transition:transform .15s;}
+  .og-faq[open] summary::after{transform:translateY(2px) rotate(-135deg);}
+  .og-faq summary:focus-visible{outline-offset:-2px;}
+  .og-faq dl{display:flex;flex-direction:column;gap:12px;padding:14px 20px 18px;border-top:1px solid var(--line2);}
+  .og-faq dt{font-weight:600;}
+  .og-faq dd{margin-top:2px;color:var(--label);line-height:1.5;}
+
+  /* Build stamp */
+  .build-stamp{font-size:12px;line-height:1.5;color:var(--faint);overflow-wrap:anywhere;}
+  .build-stamp code{font-family:'Courier New',monospace;}
+
+  /* Add to BOM bar */
+  #foot{position:sticky;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E9;box-shadow:0 -4px 16px rgba(30,36,48,.06);}
+  .f-in{max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:12px var(--pad);display:flex;align-items:center;gap:12px 24px;min-height:64px;}
+  .f-sum{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;}
+  .f-t{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s.warn{color:var(--warn-t);font-weight:600;}
+  #add-btn{min-width:150px;}
+
+  /* Phones */
+  @media (max-width:600px){
+    :root{--pad:16px;}
+    .pg{padding-top:16px;padding-bottom:24px;gap:16px;}
+    .tab-panel{gap:16px;}
+    .pg-head h1{font-size:22px;line-height:1.25;}
+    .pg-ic{width:32px;height:32px;border-radius:8px;}
+    .card{padding:16px;gap:12px;}
+    .card-h h2{font-size:16px;}
+    .tab{padding:0 10px;}
+    .in,.step,.tb-btn{height:44px;}
+    .in,.step input{font-size:16px;}
+    .step button{width:44px;}
+    .step.sm{width:148px;height:44px;border-radius:8px;}
+    .step.sm button{width:44px;}
+    .step.sm input{font-size:16px;}
+    .cmp-wrap.wide + .cmp-hint{display:block;}
+    .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 120px + 112px);}
+    .cmp-wrap.wide th:first-child{width:112px;}
+    .addon-item{grid-template-columns:minmax(0,1fr);}
+    .addon-ctl{grid-column:1;grid-row:auto;margin-top:4px;}
+    .addon-ctl .sel{width:100%;}
+    .addon-item:has(.addon input[type=checkbox]) > .addon-ctl{margin-left:30px;}
+    .og-faq summary{padding:0 16px;}
+    .og-faq dl{padding:12px 16px 16px;}
+    .f-in{padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:12px;}
+    #add-btn{height:48px;min-width:0;padding:0 18px;font-size:15px;}
+  }
+  /* Smallest phones (320–360px): keep "Nothing to add yet" and the first problem whole.
+     The bar's button drops its glyph and keeps its width; the second line may wrap to two. */
+  @media (max-width:360px){
+    .f-in{gap:10px;}
+    #add-btn{flex-shrink:0;padding:0 14px;}
+    #add-btn svg{display:none;}
+    .f-s{white-space:normal;text-wrap:balance;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important;} }
+  @media print{ #foot,.tabs{display:none!important;} body{background:#fff;} }
+  /* ── end of kit ── */
+/* ── Product-specific ── */
+.fields:not(:has(> :not([hidden]))){display:none;}
+</style>
+</head>
+<body>
+<script type="application/json" id="fabricbom-page-meta">
+{
+  "schemaVersion": "2.0.2",
+  "spec": "fabricbom-bomgen-spec-v2.0.2",
+  "product": "FortiGate-VM",
+  "buildId": "fortigate-vm-bomgen-20261227-180000",
+  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "orderingGuide": "CNGFW-OG-R24-20260709",
+  "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
+  "tabs": [
+    {
+      "id": "builder",
+      "label": "Builder",
+      "default": true
+    },
+    {
+      "id": "buildreport",
+      "label": "Build report",
+      "default": false,
+      "qaOnly": true
+    }
+  ],
+  "actions": {
+    "addToProject": {
+      "selector": "[data-fb-role=add-to-project]",
+      "jsFn": "addToProjectBOM"
+    },
+    "resetForm": {
+      "selector": "[data-fb-role=reset-form]",
+      "jsFn": "resetForm"
+    },
+    "copyTsv": {
+      "selector": "[data-fb-role=copy-tsv]",
+      "jsFn": "copyTSV"
+    }
+  },
+  "form": {
+    "f-bundle": {
+      "label": "Services",
+      "kind": "radio-cards",
+      "values": [
+        "814",
+        "990",
+        "993",
+        "258"
+      ],
+      "required": true
+    },
+    "f-cpu": {
+      "label": "Virtual CPUs",
+      "kind": "select",
+      "required": true,
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "when": "v.bundle"
+    },
+    "f-u": {
+      "label": "Firewalls",
+      "kind": "number",
+      "min": 1,
+      "max": 999,
+      "when": "v.bundle"
+    },
+    "addon-ips": {
+      "label": "Intrusion prevention",
+      "kind": "checkbox"
+    },
+    "addon-amp": {
+      "label": "Advanced malware protection",
+      "kind": "checkbox"
+    },
+    "addon-web": {
+      "label": "URL, DNS and video filtering",
+      "kind": "checkbox"
+    },
+    "addon-box": {
+      "label": "Inline sandbox",
+      "kind": "checkbox"
+    },
+    "addon-data": {
+      "label": "AI data protection",
+      "kind": "checkbox"
+    },
+    "addon-att": {
+      "label": "Attack surface security",
+      "kind": "checkbox"
+    },
+    "addon-ot": {
+      "label": "OT security",
+      "kind": "checkbox"
+    },
+    "f-vd": {
+      "label": "Extra VDOMs",
+      "kind": "number",
+      "min": 0,
+      "max": 500
+    },
+    "addon-car": {
+      "label": "FortiCarrier upgrade",
+      "kind": "checkbox"
+    },
+    "addon-wan": {
+      "label": "SD-WAN monitoring",
+      "kind": "checkbox"
+    },
+    "addon-spa": {
+      "label": "FortiSASE private access",
+      "kind": "checkbox"
+    },
+    "f-mgt": {
+      "label": "FortiManagement Cloud",
+      "kind": "select",
+      "required": false
+    },
+    "addon-faz": {
+      "label": "FortiAnalyzer Cloud",
+      "kind": "checkbox"
+    },
+    "addon-soc": {
+      "label": "SOCaaS",
+      "kind": "checkbox"
+    },
+    "addon-noc": {
+      "label": "Managed FortiGate",
+      "kind": "checkbox"
+    },
+    "addon-conv": {
+      "label": "FortiConverter",
+      "kind": "checkbox"
+    },
+    "addon-elite": {
+      "label": "FortiCare Elite upgrade",
+      "kind": "checkbox"
+    }
+  },
+  "postMessage": {
+    "addType": "FABRICBOM_ADD",
+    "skuCardType": "FABRICBOM_SKU_CARD",
+    "footType": "FABRICBOM_FOOT"
+  }
+}
+</script>
+<div class="pg">
+<header class="pg-head" role="banner">
+<div class="pg-title">
+<span class="pg-ic" role="img" aria-label="FortiGate-VM" style="--ic:url('../forti-icons/FortiGate-VM-white.svg')"></span>
+<h1>FortiGate-VM</h1>
+</div>
+<p class="pg-sub">Pick services, size and add-ons. The part numbers go to your BOM.</p>
+<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide CNGFW-OG-R24-20260709 · Checked against the 2026Q4 price list</span></p>
+</header>
+<nav class="tabs" role="tablist" aria-label="FortiGate-VM BOM builder sections" data-fb-role="tablist">
+<button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
+<button type="button" role="tab" id="tab-buildreport" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" data-fb-role="tab" tabindex="-1" hidden onclick="switchTab('buildreport')">Build report</button>
+<button type="button" class="lnk tabs-end" data-fb-role="reset-form" data-builder-only onclick="resetForm()">Start over</button>
+</nav>
+<main id="main-content">
+<section id="panel-builder" class="tab-panel active" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel">
+<section class="card" data-fb-role="product-intro" aria-labelledby="h-intro">
+<div class="card-h"><h2 id="h-intro">What is FortiGate-VM?</h2></div>
+<p>FortiGate-VM is the FortiGate firewall as software. It runs on your own servers (VMware, KVM, Hyper-V, Nutanix or Xen) or in a public cloud such as AWS, Azure, Google Cloud or Oracle Cloud. Each license covers one virtual firewall, with FortiCare support included.</p>
+<div class="callout info" role="note"><i data-ic="info"></i><div><strong>Where to start:</strong> pick the security services, then a size with enough virtual CPUs.</div></div>
+</section>
+<section class="card" data-fb-role="comparison" aria-labelledby="h-cmp">
+<div class="card-h"><h2 id="h-cmp">Compare service bundles</h2></div>
+<div class="cmp-wrap wide" style="--cols:4">
+<table class="cmp-table" id="cmp">
+<caption class="visually-hidden">Compare service bundles</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">Enterprise</th><th scope="col">UTP</th><th scope="col">ATP</th><th scope="col">FortiCare only</th></tr></thead>
+<tbody>
+<tr><th scope="row">FortiCare Premium support</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Intrusion prevention, application control</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-no">Add-on</td></tr>
+<tr><th scope="row">Antivirus and cloud sandbox</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-no">Add-on</td></tr>
+<tr><th scope="row">URL, DNS and video filtering</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-no">Add-on</td><td class="cmp-no">Add-on</td></tr>
+<tr><th scope="row">IoT detection, security rating</th><td class="cmp-yes">Yes</td><td class="cmp-no">Add-on</td><td class="cmp-no">Add-on</td><td class="cmp-no">Add-on</td></tr>
+<tr><th scope="row">FortiConverter migration</th><td class="cmp-yes">Yes</td><td class="cmp-no">Add-on</td><td class="cmp-no">Add-on</td><td class="cmp-no">Add-on</td></tr>
+</tbody>
+</table>
+</div>
+<p class="hint cmp-hint">Swipe sideways to compare all 4.</p>
+</section>
+<section class="card" aria-labelledby="h-s1" id="card-s1" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">1</span><h2 id="h-s1">Subscriptions</h2></div>
+<fieldset class="fld" id="w-bundle" data-w>
+<legend class="visually-hidden">Services</legend>
+<div class="opts" role="radiogroup" aria-label="Services" id="f-bundle">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="814" data-fb-role="model-card" onclick="pick('bundle','814')"><span class="opt-t">Enterprise</span><span class="opt-s">Recommended. Full protection</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="990" data-fb-role="model-card" onclick="pick('bundle','990')"><span class="opt-t">UTP</span><span class="opt-s">Web, malware and intrusion</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="993" data-fb-role="model-card" onclick="pick('bundle','993')"><span class="opt-t">ATP</span><span class="opt-s">Malware and intrusion only</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="258" data-fb-role="model-card" onclick="pick('bundle','258')"><span class="opt-t">FortiCare only</span><span class="opt-s">Support; add services singly</span></button>
+</div>
+<p class="field-err" data-err-for="f-bundle" role="alert" hidden></p>
+</fieldset>
+</section>
+<section class="card" aria-labelledby="h-s2" id="card-s2" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">2</span><h2 id="h-s2">Size</h2></div>
+<p class="hint" data-wait>Choose the services first.</p>
+<div class="fields">
+<div class="fld" id="w-cpu" data-w hidden>
+<label for="f-cpu">Virtual CPUs<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-cpu" required aria-required="true" onchange="refresh()"><option value="">Choose a virtual CPUs</option><option value="1">1 CPU</option><option value="2">2 CPUs</option><option value="3">4 CPUs</option><option value="4">8 CPUs</option><option value="5">16 CPUs</option><option value="6">32 CPUs</option><option value="7">More than 32 CPUs</option></select><i data-ic="chev"></i></div>
+<p class="hint" id="h-cpu" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-cpu" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-u" data-w hidden>
+<label for="f-u">Firewalls</label>
+<div class="step"><button type="button" aria-label="Fewer firewalls" onclick="stepQty('f-u',-1)">−</button><input id="f-u" type="number" inputmode="numeric" min="1" max="999" value="1" data-fb-role="quantity-input" oninput="refresh()"><button type="button" aria-label="More firewalls" onclick="stepQty('f-u',1)">+</button></div>
+<p class="hint" id="h-u" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-u" role="alert" hidden></p>
+</div>
+</div>
+</section>
+<section class="card" aria-labelledby="h-s3" id="card-s3" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">3</span><h2 id="h-s3">Add-ons<span class="card-m"> · optional</span></h2></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="ips" id="w-ips" data-w>
+<label class="addon"><input type="checkbox" id="addon-ips" data-fb-role="addon" data-addon-id="ips" onchange="refresh()"><span class="addon-label">Intrusion prevention</span></label>
+<p class="addon-desc">FortiGuard IPS blocks known network attacks.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>For FortiCare only; the bundles include it.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-ips">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="amp" id="w-amp" data-w>
+<label class="addon"><input type="checkbox" id="addon-amp" data-fb-role="addon" data-addon-id="amp" onchange="refresh()"><span class="addon-label">Advanced malware protection</span></label>
+<p class="addon-desc">Antivirus, mobile malware and post-transfer sandbox detection.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>For FortiCare only; the bundles include it.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-amp">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="web" id="w-web" data-w>
+<label class="addon"><input type="checkbox" id="addon-web" data-fb-role="addon" data-addon-id="web" onchange="refresh()"><span class="addon-label">URL, DNS and video filtering</span></label>
+<p class="addon-desc">Blocks harmful and unwanted websites, domains and videos.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>For FortiCare only or ATP.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-web">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="box" id="w-box" data-w>
+<label class="addon"><input type="checkbox" id="addon-box" data-fb-role="addon" data-addon-id="box" onchange="refresh()"><span class="addon-label">Inline sandbox</span></label>
+<p class="addon-desc">Holds unknown files until the sandbox has checked them.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Not with Enterprise.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-box">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="data" id="w-data" data-w>
+<label class="addon"><input type="checkbox" id="addon-data" data-fb-role="addon" data-addon-id="data" onchange="refresh()"><span class="addon-label">AI data protection</span></label>
+<p class="addon-desc">Finds and stops sensitive data leaving, including to AI and SaaS apps.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Not with Enterprise.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-data">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="att" id="w-att" data-w>
+<label class="addon"><input type="checkbox" id="addon-att" data-fb-role="addon" data-addon-id="att" onchange="refresh()"><span class="addon-label">Attack surface security</span></label>
+<p class="addon-desc">Security rating, plus IoT device detection and vulnerability matching.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Not with Enterprise, which includes it.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-att">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="ot" id="w-ot" data-w>
+<label class="addon"><input type="checkbox" id="addon-ot" data-fb-role="addon" data-addon-id="ot" onchange="refresh()"><span class="addon-label">OT security</span></label>
+<p class="addon-desc">Detects industrial devices and applications, with reports and vulnerability correlation.</p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-ot">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="vd" id="w-vd" data-w>
+<label class="addon" for="f-vd"><span class="addon-label">Extra VDOMs</span></label>
+<p class="addon-desc">Splits one firewall into more virtual firewalls. Sold in fives, for each firewall.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Up to 500 for each firewall.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Extra VDOMs" onclick="stepQty('f-vd',-5)">−</button><input id="f-vd" type="number" inputmode="numeric" min="0" max="500" value="0" data-fb-role="addon" data-addon-id="vd" oninput="refresh()"><button type="button" aria-label="More Extra VDOMs" onclick="stepQty('f-vd',5)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-vd">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="car" id="w-car" data-w>
+<label class="addon"><input type="checkbox" id="addon-car" data-fb-role="addon" data-addon-id="car" onchange="refresh()"><span class="addon-label">FortiCarrier upgrade</span></label>
+<p class="addon-desc">Adds features for mobile and internet providers.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>8 CPUs or more.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-car">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="wan" id="w-wan" data-w>
+<label class="addon"><input type="checkbox" id="addon-wan" data-fb-role="addon" data-addon-id="wan" onchange="refresh()"><span class="addon-label">SD-WAN monitoring</span></label>
+<p class="addon-desc">Checks the health of your links and applications.</p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-wan">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="spa" id="w-spa" data-w>
+<label class="addon"><input type="checkbox" id="addon-spa" data-fb-role="addon" data-addon-id="spa" onchange="refresh()"><span class="addon-label">FortiSASE private access</span></label>
+<p class="addon-desc">Lets FortiSASE users reach apps behind this SD-WAN firewall.</p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-spa">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="mgt" id="w-mgt" data-w>
+<label class="addon" for="f-mgt"><span class="addon-label">FortiManagement Cloud</span></label>
+<p class="addon-desc">Manage the firewall from the cloud, with a year of logs. Formerly FortiGate Cloud.</p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-mgt" data-fb-role="addon" data-addon-id="mgt" onchange="refresh()"><option value="">None</option><option value="131">Standard</option><option value="1125">Advanced, adds SD-WAN overlays</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-mgt">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="faz" id="w-faz" data-w>
+<label class="addon"><input type="checkbox" id="addon-faz" data-fb-role="addon" data-addon-id="faz" onchange="refresh()"><span class="addon-label">FortiAnalyzer Cloud</span></label>
+<p class="addon-desc">Cloud logging and analytics for all FortiGate log types.</p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-faz">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="soc" id="w-soc" data-w>
+<label class="addon"><input type="checkbox" id="addon-soc" data-fb-role="addon" data-addon-id="soc" onchange="refresh()"><span class="addon-label">SOCaaS</span></label>
+<p class="addon-desc">Fortinet analysts watch your logs around the clock and escalate incidents.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Needs FortiAnalyzer, cloud or your own.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-soc">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="noc" id="w-noc" data-w>
+<label class="addon"><input type="checkbox" id="addon-noc" data-fb-role="addon" data-addon-id="noc" onchange="refresh()"><span class="addon-label">Managed FortiGate</span></label>
+<p class="addon-desc">Fortinet experts handle setup, network and policy changes.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Needs FortiOS 7.0.0 or later.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-noc">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="conv" id="w-conv" data-w>
+<label class="addon"><input type="checkbox" id="addon-conv" data-fb-role="addon" data-addon-id="conv" onchange="refresh()"><span class="addon-label">FortiConverter</span></label>
+<p class="addon-desc">Converts one configuration from an older firewall.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>One time per firewall. Enterprise includes it.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-conv">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="elite" id="w-elite" data-w>
+<label class="addon"><input type="checkbox" id="addon-elite" data-fb-role="addon" data-addon-id="elite" onchange="refresh()"><span class="addon-label">FortiCare Elite upgrade</span></label>
+<p class="addon-desc">Raises FortiCare Premium to Elite, for faster support responses.</p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-elite">—</span></p>
+</div>
+</div>
+</section>
+<details class="og-faq" data-fb-role="og-faq">
+<summary>Ordering notes</summary>
+<dl>
+<dt>Can I pay by the hour instead?</dt>
+<dd>Yes. AWS, Azure, Google Cloud, Oracle Cloud and Alibaba Cloud sell FortiGate-VM by the hour in their marketplaces. Those orders do not use these part numbers.</dd>
+<dt>What about FortiFlex?</dt>
+<dd>FortiFlex spends points each day, which suits firewalls that come and go. It has its own page here.</dd>
+<dt>How do Oracle CPUs count?</dt>
+<dd>On Intel and AMD, one Oracle CPU equals two virtual CPUs. On ARM, one equals one.</dd>
+<dt>Is it the same as a hardware FortiGate?</dt>
+<dd>It runs the same FortiOS software, including VPN and SD-WAN.</dd>
+</dl>
+</details>
+<section class="card" aria-labelledby="h-out" id="card-out">
+<div class="card-h"><h2 id="h-out">What gets added</h2><button type="button" class="tb-btn tb-sm" data-fb-role="copy-tsv" onclick="copyTSV()">Copy</button></div>
+<p class="hint">Support and license terms follow your BOM's term. Prices show in your BOM.</p>
+<ul class="lines" id="out" data-fb-role="preview-lines" aria-label="Part numbers this adds to your BOM"></ul>
+</section>
+</section>
+<section id="panel-buildreport" class="tab-panel" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" hidden>
+<section class="card" aria-labelledby="h-br">
+<div class="card-h"><h2 id="h-br">Build report</h2></div>
+<p class="hint">Ordering guide CNGFW-OG-R24-20260709 · Price list 2026Q4 Mid Price list AMER (effective 2026-12-07) · Generated 2026-12-27</p>
+<ul class="lines flat" id="br-list" aria-label="How each part number on this page was checked against the price list"></ul>
+</section>
+</section>
+</main>
+<footer class="build-stamp" role="contentinfo">Build <code>fortigate-vm-bomgen-20261227-180000</code> · Ordering guide CNGFW-OG-R24-20260709 · 2026Q4 price list</footer>
+</div>
+<div id="foot" role="region" aria-label="Add to BOM">
+<div class="f-in">
+<div class="f-sum"><span class="f-t" id="f-t">Nothing to add yet</span><span class="f-s" id="f-s"></span></div>
+<button type="button" class="tb-btn tb-primary" id="add-btn" data-fb-role="add-to-project" onclick="addToProjectBOM()"><i data-ic="plus"></i>Add to BOM</button>
+</div>
+</div>
+<p id="smsg" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-fb-role="status"></p>
+<script>
+// ── FabricBOM product page kit v2.0.1 (JS) ── paste verbatim ────────────────
+// Interface glyphs: the app's own set (same paths as index.html), so pages and app match.
+// Fortinet's icon library has no interface glyphs; product and form-factor art comes from it (§5.8).
+// In markup write <i data-ic="warn"></i>; drawIcons() swaps in the glyph. Never hand-write an <svg>.
+const IC = {
+  info: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.4v3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="5" r=".85" fill="currentColor"/></svg>',
+  warn: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5l6 10.5H2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 7v2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".8" fill="currentColor"/></svg>',
+  err:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.9v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10.9" r=".85" fill="currentColor"/></svg>',
+  plus: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  check:'<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  chev: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  doc:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.8h5.2l3 3v9.4H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 1.8v3h3.2M6 8.2h4.2M6 10.8h4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
+};
+function drawIcons(root = document) { root.querySelectorAll('i[data-ic]').forEach(i => { if (IC[i.dataset.ic]) i.outerHTML = IC[i.dataset.ic]; }); }
+const KIND_LABEL = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included', excl:'Excluded' };
+
+function toHub(msg) { if (window.parent && window.parent !== window) window.parent.postMessage(msg, '*'); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c])); }
+
+// Only rows with a real part number go to the BOM (see Cart filtering rule).
+function cartRowsFrom(rows) {
+  return rows.filter(r => {
+    if (r.section) return false;
+    if (!r.sku || typeof r.sku !== 'string') return false;
+    const s = r.sku.trim();
+    if (!s) return false;
+    if (/^[⚠!—\-?]+$/.test(s)) return false;
+    return true;
+  });
+}
+function lineCounts(rows) {
+  const items = cartRowsFrom(rows).filter(r => r.kind !== 'excl' && r.qty > 0);
+  return { lines: items.length, units: items.reduce((n, r) => n + r.qty, 0) };
+}
+function plural(n, one, many) { return `${n.toLocaleString()} ${n === 1 ? one : many}`; }
+
+function setDisabled(el, off) {
+  el.setAttribute('aria-disabled', String(off));
+  if ('disabled' in el) el.disabled = off;
+  if (off) el.setAttribute('tabindex', '-1'); else if (!el.matches('[role=radio]')) el.removeAttribute('tabindex');
+}
+
+// A part number as a button: the app opens its part number card (price, history, goes-with).
+function skuHtml(sku) {
+  const m = /^(.*?)(-DD)$/.exec(sku);
+  const txt = m ? `${esc(m[1])}<span class="dd" title="Term follows your BOM">${m[2]}</span>` : esc(sku);
+  return `<button type="button" class="sk" data-sku="${esc(sku)}" title="Show ${esc(sku)} details">${txt}</button>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-sku]');
+  if (b) toHub({ type: 'FABRICBOM_SKU_CARD', sku: b.dataset.sku });
+});
+
+// rows → line items. opts.edit = example id: quantities become steppers.
+function renderLines(el, rows, opts = {}) {
+  const ed = opts.edit;
+  const head = `<li class="ln-h" aria-hidden="true"><span>Part number</span><span>Qty</span><span>Type</span></li>`;
+  let html = '', n = 0;
+  rows.forEach((r, i) => {
+    if (r.section) { html += `<li class="ln-sec">${esc(r.section)}</li>`; return; }
+    if (!cartRowsFrom([r]).length) {   // warning / note pseudo-row: shown, never added
+      html += `<li class="ln-call"><div class="callout warn" role="note">${IC.warn}<div>${esc(r.desc)}</div></div></li>`; return;
+    }
+    n++;
+    const tag = KIND_LABEL[r.kind] ? `<span class="tag k-${r.kind}">${KIND_LABEL[r.kind]}</span>` : '';
+    const qty = ed
+      ? `<div class="step sm"><button type="button" aria-label="Fewer ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',-1)">−</button><input id="q-${ed}-${i}" type="number" inputmode="numeric" min="0" value="${r.qty}" aria-label="Quantity of ${esc(r.sku)}" data-ex="${esc(ed)}" data-i="${i}" oninput="onExampleQty(this)"><button type="button" aria-label="More ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',1)">+</button></div>`
+      : `<span>${r.qty.toLocaleString()}</span>`;
+    html += `<li class="ln"><div class="ln-main">${skuHtml(r.sku)}` +
+      (r.desc ? `<span class="ln-desc">${esc(r.desc)}</span>` : '') +
+      (r.note ? `<span class="ln-note">${esc(r.note)}</span>` : '') +
+      `<span class="ln-m">${ed ? '' : `<span>Qty ${r.qty.toLocaleString()}</span>`}${tag}</span></div>` +
+      `<div class="ln-qty">${qty}</div><div class="ln-type">${tag}</div></li>`;
+  });
+  el.innerHTML = n ? head + html : `<li class="ln-empty">${esc(opts.empty || 'Nothing to add yet.')}</li>`;
+}
+
+function stepQty(id, d) {
+  const el = document.getElementById(id); if (!el) return;
+  const min = el.min === '' ? 0 : +el.min, max = el.max === '' ? Infinity : +el.max;
+  el.value = String(Math.min(max, Math.max(min, (parseInt(el.value, 10) || 0) + d)));
+  el.dispatchEvent(new Event('input', { bubbles: true }));
+}
+
+function switchTab(id) {
+  document.querySelectorAll('[role="tab"]').forEach(t => {
+    const on = t.dataset.panel === id;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+  });
+  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
+    const on = p.id === 'panel-' + id;
+    p.classList.toggle('active', on);
+    p.hidden = !on;
+  });
+  const foot = document.getElementById('foot');
+  if (foot) foot.hidden = id !== 'builder';
+  document.querySelectorAll('[data-builder-only]').forEach(el => { el.hidden = id !== 'builder'; });
+  postFootHeight();
+}
+// Left/Right/Home/End move between tabs (WAI-ARIA tabs pattern).
+document.addEventListener('keydown', e => {
+  const t = e.target.closest('[role="tab"]'); if (!t) return;
+  const tabs = [...document.querySelectorAll('[role="tab"]:not([hidden])')];
+  let i = tabs.indexOf(t);
+  if (e.key === 'ArrowRight') i = (i + 1) % tabs.length; else if (e.key === 'ArrowLeft') i = (i - 1 + tabs.length) % tabs.length;
+  else if (e.key === 'Home') i = 0; else if (e.key === 'End') i = tabs.length - 1; else return;
+  e.preventDefault(); tabs[i].focus(); switchTab(tabs[i].dataset.panel);
+});
+
+// Radio cards: one role="radiogroup" of <button role="radio">; arrows move the choice.
+function selectRadio(groupEl, value) {
+  groupEl.querySelectorAll('[role="radio"]').forEach(b => {
+    const on = b.dataset.value === value;
+    b.setAttribute('aria-checked', String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  if (!groupEl.querySelector('[aria-checked="true"]')) {
+    const first = groupEl.querySelector('[role="radio"]:not([aria-disabled="true"])'); if (first) first.tabIndex = 0;
+  }
+}
+document.addEventListener('keydown', e => {
+  const r = e.target.closest('[role="radio"]'); if (!r || !['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)) return;
+  const all = [...r.closest('[role="radiogroup"]').querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+  const i = all.indexOf(r) + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1);
+  const next = all[(i + all.length) % all.length];
+  e.preventDefault(); next.focus(); next.click();
+});
+
+// Inline errors: errors = { fieldId: 'message' }. Fields without one are cleared.
+function showErrors(errors) {
+  document.querySelectorAll('[data-err-for]').forEach(p => {
+    const id = p.dataset.errFor, msg = errors[id];
+    const field = document.getElementById(id);
+    p.hidden = !msg;
+    if (msg) p.innerHTML = IC.err + `<span>${esc(msg)}</span>`;
+    if (field) { if (msg) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid'); }
+  });
+}
+function focusFirstError() {
+  const f = document.querySelector('.tab-panel:not([hidden]) [aria-invalid="true"]'); if (!f) return;
+  const target = f.matches('[role="radiogroup"]') ? f.querySelector('[role="radio"]:not([aria-disabled="true"])') : f;
+  target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  target.focus({ preventScroll: true });
+}
+
+// The sticky bar: summary on the left, Add to BOM on the right.
+// The label names the product (it travels alone into exports); the bar drops that, the header already says it.
+function renderFoot(label, rows, problem) {
+  const c = lineCounts(rows);
+  const short = label.startsWith(PRODUCT + ' ') ? label.slice(PRODUCT.length + 1).replace(/^·\s*/, '') : label;
+  document.getElementById('f-t').textContent = problem && !c.lines ? 'Nothing to add yet' : short;
+  const s = document.getElementById('f-s');
+  s.textContent = problem || `${plural(c.lines, 'line item', 'line items')} · ${plural(c.units, 'unit', 'units')}`;
+  s.classList.toggle('warn', !!problem);
+}
+function flashAdded(btn) {
+  if (!btn.dataset.html) btn.dataset.html = btn.innerHTML;
+  btn.classList.add('is-done');
+  btn.innerHTML = IC.check + 'Added';
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.classList.remove('is-done'); btn.innerHTML = btn.dataset.html; }, 1600);
+}
+function announce(msg) { const s = document.getElementById('smsg'); s.textContent = ''; setTimeout(() => { s.textContent = msg; }, 30); }
+
+// Tell the app how tall the bar is, so its "Added to BOM" toast sits above it.
+function postFootHeight() {
+  const f = document.getElementById('foot');
+  toHub({ type: 'FABRICBOM_FOOT', height: f && !f.hidden ? Math.round(f.getBoundingClientRect().height) : 0 });
+}
+addEventListener('load', () => {
+  postFootHeight();
+  const f = document.getElementById('foot');
+  if (f && 'ResizeObserver' in window) new ResizeObserver(postFootHeight).observe(f);
+});
+
+function copyTSV() {
+  const rows = cartRowsFrom(_lastRows.length ? _lastRows : buildRows().rows);
+  if (!rows.length) return;
+  const tsv = ['Part number\tDescription\tQty\tType', ...rows.map(r => [r.sku, r.desc, r.qty, KIND_LABEL[r.kind] || ''].join('\t'))].join('\n');
+  navigator.clipboard?.writeText(tsv).then(() => announce('Copied ' + plural(rows.length, 'line item', 'line items') + '.'), () => {});
+}
+drawIcons();
+// ── end of kit JS ──
+
+// ── Product-specific ────────────────────────────────────────────────────────
+const PRODUCT = "FortiGate-VM";
+const BUILD_ID = 'fortigate-vm-bomgen-20261227-180000';
+const MODEL_FIELD = 'f-bundle', QTY_FIELD = 'f-u';
+
+// Every part number this page can order: base → [term suffix, price list description, flag].
+// -DD follows the BOM's term; a literal suffix means the price list has only that term.
+const PN = {
+  "FC-10-FGVVS-948-02": ["-DD", "FortiCarrier Upgrade Subscription 1 Year FortiCarrier Upgrade Subscription License Certificate for supported FortiGate-VM S-Series (VM08-S, VM16-S, VM32-S and VMUL-S)."],
+  "FC1-10-FGVVS-100-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year Advanced Malware Protection (AMP) including Antivirus, Mobile Malware and Post-transfer Sandbox Detection Service"],
+  "FC1-10-FGVVS-108-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year FortiGuard IPS Service"],
+  "FC1-10-FGVVS-112-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year FortiGuard URL, DNS & Video Filtering Service"],
+  "FC1-10-FGVVS-1125-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Advanced Subscription, including Management, Analysis and 1 Year Log Retention plus SD-WAN Overlay-as-a-Service and extended SecOps"],
+  "FC1-10-FGVVS-131-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Standard Subscription, includes Management, Analysis and 1 Year Log Retention"],
+  "FC1-10-FGVVS-159-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year FortiGuard OT Security Service (OT dashboards and compliance reports, OT application and service detection, OT vulnerability correlation, OT virtual patching, OT signatures - Application Control and IPS rules)"],
+  "FC1-10-FGVVS-175-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year FortiGuard Attack Surface Security Service (Security, Compliance and Risk Ratings, IoT Detection and IoT Vulnerability Correlation)"],
+  "FC1-10-FGVVS-189-02": ["-12", "Subscription License for FortiGate-VM (1 CPU) 1 Year FortiConverter Service for one time configuration conversion service", "single-term"],
+  "FC1-10-FGVVS-204-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year Upgrade FortiCare Premium to Elite (Require FortiCare Premium)"],
+  "FC1-10-FGVVS-258-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year Subscriptions license for FortiGate-VM (1 CPU) with FortiCare premium support (only) included."],
+  "FC1-10-FGVVS-288-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year SDWAN Underlay and Application Monitoring"],
+  "FC1-10-FGVVS-464-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year SOCaaS: 24x7 cloud-based managed log monitoring, incident triage and SOC escalation service"],
+  "FC1-10-FGVVS-498-02": ["-DD", "VDOM Subscription License for FortiGate S Series 1 Year Subscription license for adding VDOMs to FortiGate-VM S-series running FortiOS 6.4.9/7.0.2 or higher. This is a seat-based SKU where each seat is equal to 5 vdoms and max number of seats is 100 (500 vdoms)"],
+  "FC1-10-FGVVS-577-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year FortiGuard Inline Sandbox Service"],
+  "FC1-10-FGVVS-585-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year FortiAnalyzer Cloud: cloud-Based central logging & analytics. Include All FortiGate log types, IOC Service, Security Automation Service and FortiGuard Outbreak Detection Service."],
+  "FC1-10-FGVVS-589-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year FortiGuard AI Data Protection Service (GenAI & SaaS Application DLP, Data-in-Motion Inspection, Predefined Pattern Library, Image/OCR Detection)"],
+  "FC1-10-FGVVS-660-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year Managed FortiGate service, available 24x7, with Fortinet NOC experts performing device setup, network, and policy change management"],
+  "FC1-10-FGVVS-662-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year FortiSASE Secure Private Access connector license for SD-WAN"],
+  "FC1-10-FGVVS-814-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year Subscriptions license for FortiGate-VM (1 CPU) with Enterprise Bundle included."],
+  "FC1-10-FGVVS-990-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year Subscriptions license for FortiGate-VM (1 CPU) with UTP Bundle included."],
+  "FC1-10-FGVVS-993-02": ["-DD", "Subscription License for FortiGate-VM (1 CPU) 1 Year Subscriptions license for FortiGate-VM (1 CPU) with ATP Protection Bundle included."],
+  "FC2-10-FGVVS-100-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year Advanced Malware Protection (AMP) including Antivirus, Mobile Malware and Post-transfer Sandbox Detection Service"],
+  "FC2-10-FGVVS-108-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year FortiGuard IPS Service"],
+  "FC2-10-FGVVS-112-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year FortiGuard URL, DNS & Video Filtering Service"],
+  "FC2-10-FGVVS-1125-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Advanced Subscription, including Management, Analysis and 1 Year Log Retention plus SD-WAN Overlay-as-a-Service and extended SecOps"],
+  "FC2-10-FGVVS-131-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Standard Subscription, includes Management, Analysis and 1 Year Log Retention"],
+  "FC2-10-FGVVS-159-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year FortiGuard OT Security Service (OT dashboards and compliance reports, OT application and service detection, OT vulnerability correlation, OT virtual patching, OT signatures - Application Control and IPS rules)"],
+  "FC2-10-FGVVS-175-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year FortiGuard Attack Surface Security Service (Security, Compliance and Risk Ratings, IoT Detection and IoT Vulnerability Correlation)"],
+  "FC2-10-FGVVS-189-02": ["-12", "Subscription License for FortiGate-VM (2 CPU) 1 Year FortiConverter Service for one time configuration conversion service", "single-term"],
+  "FC2-10-FGVVS-204-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year Upgrade FortiCare Premium to Elite (Require FortiCare Premium)"],
+  "FC2-10-FGVVS-258-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year Subscriptions license for FortiGate-VM (2 CPU) with FortiCare premium support (only) included."],
+  "FC2-10-FGVVS-288-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year SDWAN Underlay and Application Monitoring"],
+  "FC2-10-FGVVS-464-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year SOCaaS: 24x7 cloud-based managed log monitoring, incident triage and SOC escalation service"],
+  "FC2-10-FGVVS-577-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year FortiGuard Inline Sandbox Service"],
+  "FC2-10-FGVVS-585-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year FortiAnalyzer Cloud: cloud-Based central logging & analytics. Include All FortiGate log types, IOC Service, Security Automation Service and FortiGuard Outbreak Detection Service."],
+  "FC2-10-FGVVS-589-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year FortiGuard AI Data Protection Service (GenAI & SaaS Application DLP, Data-in-Motion Inspection, Predefined Pattern Library, Image/OCR Detection)"],
+  "FC2-10-FGVVS-660-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year Managed FortiGate service, available 24x7, with Fortinet NOC experts performing device setup, network, and policy change management"],
+  "FC2-10-FGVVS-662-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year FortiSASE Secure Private Access connector license for SD-WAN"],
+  "FC2-10-FGVVS-814-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year Subscriptions license for FortiGate-VM (2 CPU) with Enterprise Bundle included."],
+  "FC2-10-FGVVS-990-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year Subscriptions license for FortiGate-VM (2 CPU) with UTP Bundle included."],
+  "FC2-10-FGVVS-993-02": ["-DD", "Subscription License for FortiGate-VM (2 CPU) 1 Year Subscriptions license for FortiGate-VM (2 CPU) with ATP Protection Bundle included."],
+  "FC3-10-FGVVS-100-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year Advanced Malware Protection (AMP) including Antivirus, Mobile Malware and Post-transfer Sandbox Detection Service"],
+  "FC3-10-FGVVS-108-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year FortiGuard IPS Service"],
+  "FC3-10-FGVVS-112-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year FortiGuard URL, DNS & Video Filtering Service"],
+  "FC3-10-FGVVS-1125-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Advanced Subscription, including Management, Analysis and 1 Year Log Retention plus SD-WAN Overlay-as-a-Service and extended SecOps"],
+  "FC3-10-FGVVS-131-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Standard Subscription, includes Management, Analysis and 1 Year Log Retention"],
+  "FC3-10-FGVVS-159-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year FortiGuard OT Security Service (OT dashboards and compliance reports, OT application and service detection, OT vulnerability correlation, OT virtual patching, OT signatures - Application Control and IPS rules)"],
+  "FC3-10-FGVVS-175-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year FortiGuard Attack Surface Security Service (Security, Compliance and Risk Ratings, IoT Detection and IoT Vulnerability Correlation)"],
+  "FC3-10-FGVVS-189-02": ["-12", "Subscription License for FortiGate-VM (4 CPU) 1 Year FortiConverter Service for one time configuration conversion service", "single-term"],
+  "FC3-10-FGVVS-204-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year Upgrade FortiCare Premium to Elite (Require FortiCare Premium)"],
+  "FC3-10-FGVVS-258-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year Subscriptions license for FortiGate-VM (4 CPU) with FortiCare premium support (only) included."],
+  "FC3-10-FGVVS-288-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year SDWAN Underlay and Application Monitoring"],
+  "FC3-10-FGVVS-464-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year SOCaaS: 24x7 cloud-based managed log monitoring, incident triage and SOC escalation service"],
+  "FC3-10-FGVVS-577-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year FortiGuard Inline Sandbox Service"],
+  "FC3-10-FGVVS-585-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year FortiAnalyzer Cloud: cloud-Based central logging & analytics. Include All FortiGate log types, IOC Service, Security Automation Service and FortiGuard Outbreak Detection Service."],
+  "FC3-10-FGVVS-589-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year FortiGuard AI Data Protection Service (GenAI & SaaS Application DLP, Data-in-Motion Inspection, Predefined Pattern Library, Image/OCR Detection)"],
+  "FC3-10-FGVVS-660-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year Managed FortiGate service, available 24x7, with Fortinet NOC experts performing device setup, network, and policy change management"],
+  "FC3-10-FGVVS-662-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year FortiSASE Secure Private Access connector license for SD-WAN"],
+  "FC3-10-FGVVS-814-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year Subscriptions license for FortiGate-VM (4 CPU) with Enterprise Bundle included."],
+  "FC3-10-FGVVS-990-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year Subscriptions license for FortiGate-VM (4 CPU) with UTP Bundle included."],
+  "FC3-10-FGVVS-993-02": ["-DD", "Subscription License for FortiGate-VM (4 CPU) 1 Year Subscriptions license for FortiGate-VM (4 CPU) with ATP Protection Bundle included."],
+  "FC4-10-FGVVS-100-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year Advanced Malware Protection (AMP) including Antivirus, Mobile Malware and Post-transfer Sandbox Detection Service"],
+  "FC4-10-FGVVS-108-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year FortiGuard IPS Service"],
+  "FC4-10-FGVVS-112-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year FortiGuard URL, DNS & Video Filtering Service"],
+  "FC4-10-FGVVS-1125-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Advanced Subscription, including Management, Analysis and 1 Year Log Retention plus SD-WAN Overlay-as-a-Service and extended SecOps"],
+  "FC4-10-FGVVS-131-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Standard Subscription, includes Management, Analysis and 1 Year Log Retention"],
+  "FC4-10-FGVVS-159-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year FortiGuard OT Security Service (OT dashboards and compliance reports, OT application and service detection, OT vulnerability correlation, OT virtual patching, OT signatures - Application Control and IPS rules)"],
+  "FC4-10-FGVVS-175-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year FortiGuard Attack Surface Security Service (Security, Compliance and Risk Ratings, IoT Detection and IoT Vulnerability Correlation)"],
+  "FC4-10-FGVVS-189-02": ["-12", "Subscription License for FortiGate-VM (8 CPU) 1 Year FortiConverter Service for one time configuration conversion service", "single-term"],
+  "FC4-10-FGVVS-204-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year Upgrade FortiCare Premium to Elite (Require FortiCare Premium)"],
+  "FC4-10-FGVVS-258-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year Subscriptions license for FortiGate-VM (8 CPU) with FortiCare premium support (only) included."],
+  "FC4-10-FGVVS-288-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year SDWAN Underlay and Application Monitoring"],
+  "FC4-10-FGVVS-464-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year SOCaaS: 24x7 cloud-based managed log monitoring, incident triage and SOC escalation service"],
+  "FC4-10-FGVVS-577-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year FortiGuard Inline Sandbox Service"],
+  "FC4-10-FGVVS-585-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year FortiAnalyzer Cloud: cloud-Based central logging & analytics. Include All FortiGate log types, IOC Service, Security Automation Service and FortiGuard Outbreak Detection Service."],
+  "FC4-10-FGVVS-589-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year FortiGuard AI Data Protection Service (GenAI & SaaS Application DLP, Data-in-Motion Inspection, Predefined Pattern Library, Image/OCR Detection)"],
+  "FC4-10-FGVVS-660-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year Managed FortiGate service, available 24x7, with Fortinet NOC experts performing device setup, network, and policy change management"],
+  "FC4-10-FGVVS-662-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year FortiSASE Secure Private Access connector license for SD-WAN"],
+  "FC4-10-FGVVS-814-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year Subscriptions license for FortiGate-VM (8 CPU) with Enterprise Bundle included."],
+  "FC4-10-FGVVS-990-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year Subscriptions license for FortiGate-VM (8 CPU) with UTP Bundle included."],
+  "FC4-10-FGVVS-993-02": ["-DD", "Subscription License for FortiGate-VM (8 CPU) 1 Year Subscriptions license for FortiGate-VM (8 CPU) with ATP Protection Bundle included."],
+  "FC5-10-FGVVS-100-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year Advanced Malware Protection (AMP) including Antivirus, Mobile Malware and Post-transfer Sandbox Detection Service"],
+  "FC5-10-FGVVS-108-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year FortiGuard IPS Service"],
+  "FC5-10-FGVVS-112-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year FortiGuard URL, DNS & Video Filtering Service"],
+  "FC5-10-FGVVS-1125-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Advanced Subscription, including Management, Analysis and 1 Year Log Retention plus SD-WAN Overlay-as-a-Service and extended SecOps"],
+  "FC5-10-FGVVS-131-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Standard Subscription, includes Management, Analysis and 1 Year Log Retention"],
+  "FC5-10-FGVVS-159-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year FortiGuard OT Security Service (OT dashboards and compliance reports, OT application and service detection, OT vulnerability correlation, OT virtual patching, OT signatures - Application Control and IPS rules)"],
+  "FC5-10-FGVVS-175-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year FortiGuard Attack Surface Security Service (Security, Compliance and Risk Ratings, IoT Detection and IoT Vulnerability Correlation)"],
+  "FC5-10-FGVVS-189-02": ["-12", "Subscription License for FortiGate-VM (16 CPU) 1 Year FortiConverter Service for one time configuration conversion service", "single-term"],
+  "FC5-10-FGVVS-204-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year Upgrade FortiCare Premium to Elite (Require FortiCare Premium)"],
+  "FC5-10-FGVVS-258-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year Subscriptions license for FortiGate-VM (16 CPU) with FortiCare premium support (only) included."],
+  "FC5-10-FGVVS-288-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year SDWAN Underlay and Application Monitoring"],
+  "FC5-10-FGVVS-464-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year SOCaaS: 24x7 cloud-based managed log monitoring, incident triage and SOC escalation service"],
+  "FC5-10-FGVVS-577-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year FortiGuard Inline Sandbox Service"],
+  "FC5-10-FGVVS-585-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year FortiAnalyzer Cloud: cloud-Based central logging & analytics. Include All FortiGate log types, IOC Service, Security Automation Service and FortiGuard Outbreak Detection Service."],
+  "FC5-10-FGVVS-589-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year FortiGuard AI Data Protection Service (GenAI & SaaS Application DLP, Data-in-Motion Inspection, Predefined Pattern Library, Image/OCR Detection)"],
+  "FC5-10-FGVVS-660-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year Managed FortiGate service, available 24x7, with Fortinet NOC experts performing device setup, network, and policy change management"],
+  "FC5-10-FGVVS-662-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year FortiSASE Secure Private Access connector license for SD-WAN"],
+  "FC5-10-FGVVS-814-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year Subscriptions license for FortiGate-VM (16 CPU) with Enterprise Bundle included."],
+  "FC5-10-FGVVS-990-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year Subscriptions license for FortiGate-VM (16 CPU) with UTP Bundle included."],
+  "FC5-10-FGVVS-993-02": ["-DD", "Subscription License for FortiGate-VM (16 CPU) 1 Year Subscriptions license for FortiGate-VM (16 CPU) with ATP Protection Bundle included."],
+  "FC6-10-FGVVS-100-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year Advanced Malware Protection (AMP) including Antivirus, Mobile Malware and Post-transfer Sandbox Detection Service"],
+  "FC6-10-FGVVS-108-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year FortiGuard IPS Service"],
+  "FC6-10-FGVVS-112-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year FortiGuard URL, DNS & Video Filtering Service"],
+  "FC6-10-FGVVS-1125-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Advanced Subscription, including Management, Analysis and 1 Year Log Retention plus SD-WAN Overlay-as-a-Service and extended SecOps"],
+  "FC6-10-FGVVS-131-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Standard Subscription, includes Management, Analysis and 1 Year Log Retention"],
+  "FC6-10-FGVVS-159-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year FortiGuard OT Security Service (OT dashboards and compliance reports, OT application and service detection, OT vulnerability correlation, OT virtual patching, OT signatures - Application Control and IPS rules)"],
+  "FC6-10-FGVVS-175-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year FortiGuard Attack Surface Security Service (Security, Compliance and Risk Ratings, IoT Detection and IoT Vulnerability Correlation)"],
+  "FC6-10-FGVVS-189-02": ["-12", "Subscription License for FortiGate-VM (32 CPU) 1 Year FortiConverter Service for one time configuration conversion service", "single-term"],
+  "FC6-10-FGVVS-204-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year Upgrade FortiCare Premium to Elite (Require FortiCare Premium)"],
+  "FC6-10-FGVVS-258-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year Subscriptions license for FortiGate-VM (32 CPU) with FortiCare premium support (only) included."],
+  "FC6-10-FGVVS-288-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year SDWAN Underlay and Application Monitoring"],
+  "FC6-10-FGVVS-464-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year SOCaaS: 24x7 cloud-based managed log monitoring, incident triage and SOC escalation service"],
+  "FC6-10-FGVVS-577-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year FortiGuard Inline Sandbox Service"],
+  "FC6-10-FGVVS-585-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year FortiAnalyzer Cloud: cloud-Based central logging & analytics. Include All FortiGate log types, IOC Service, Security Automation Service and FortiGuard Outbreak Detection Service."],
+  "FC6-10-FGVVS-589-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year FortiGuard AI Data Protection Service (GenAI & SaaS Application DLP, Data-in-Motion Inspection, Predefined Pattern Library, Image/OCR Detection)"],
+  "FC6-10-FGVVS-660-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year Managed FortiGate service, available 24x7, with Fortinet NOC experts performing device setup, network, and policy change management"],
+  "FC6-10-FGVVS-662-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year FortiSASE Secure Private Access connector license for SD-WAN"],
+  "FC6-10-FGVVS-814-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year Subscriptions license for FortiGate-VM (32 CPU) with Enterprise Bundle included."],
+  "FC6-10-FGVVS-990-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year Subscriptions license for FortiGate-VM (32 CPU) with UTP Bundle included."],
+  "FC6-10-FGVVS-993-02": ["-DD", "Subscription License for FortiGate-VM (32 CPU) 1 Year Subscriptions license for FortiGate-VM (32 CPU) with ATP Protection Bundle included."],
+  "FC7-10-FGVVS-100-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year Advanced Malware Protection (AMP) including Antivirus, Mobile Malware and Post-transfer Sandbox Detection Service"],
+  "FC7-10-FGVVS-108-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year FortiGuard IPS Service"],
+  "FC7-10-FGVVS-112-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year FortiGuard URL, DNS & Video Filtering Service"],
+  "FC7-10-FGVVS-1125-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Advanced Subscription, including Management, Analysis and 1 Year Log Retention plus SD-WAN Overlay-as-a-Service and extended SecOps"],
+  "FC7-10-FGVVS-131-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year FortiManagement Cloud (previous FortiGate Cloud) Standard Subscription, includes Management, Analysis and 1 Year Log Retention"],
+  "FC7-10-FGVVS-159-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year FortiGuard OT Security Service (OT dashboards and compliance reports, OT application and service detection, OT vulnerability correlation, OT virtual patching, OT signatures - Application Control and IPS rules)"],
+  "FC7-10-FGVVS-175-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year FortiGuard Attack Surface Security Service (Security, Compliance and Risk Ratings, IoT Detection and IoT Vulnerability Correlation)"],
+  "FC7-10-FGVVS-189-02": ["-12", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year FortiConverter Service for one time configuration conversion service", "single-term"],
+  "FC7-10-FGVVS-204-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year Upgrade FortiCare Premium to Elite (Require FortiCare Premium)"],
+  "FC7-10-FGVVS-258-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year Subscriptions license for FortiGate-VM (unlimited CPU) with FortiCare premium support (only) included."],
+  "FC7-10-FGVVS-288-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year SDWAN Underlay and Application Monitoring"],
+  "FC7-10-FGVVS-464-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year SOCaaS: 24x7 cloud-based managed log monitoring, incident triage and SOC escalation service"],
+  "FC7-10-FGVVS-577-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year FortiGuard Inline Sandbox Service"],
+  "FC7-10-FGVVS-585-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year FortiAnalyzer Cloud: cloud-Based central logging & analytics. Include All FortiGate log types, IOC Service, Security Automation Service and FortiGuard Outbreak Detection Service."],
+  "FC7-10-FGVVS-589-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year FortiGuard AI Data Protection Service (GenAI & SaaS Application DLP, Data-in-Motion Inspection, Predefined Pattern Library, Image/OCR Detection)"],
+  "FC7-10-FGVVS-660-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year Managed FortiGate service, available 24x7, with Fortinet NOC experts performing device setup, network, and policy change management"],
+  "FC7-10-FGVVS-662-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year FortiSASE Secure Private Access connector license for SD-WAN"],
+  "FC7-10-FGVVS-814-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year Subscriptions license for FortiGate-VM (unlimited CPU) with Enterprise Bundle included."],
+  "FC7-10-FGVVS-990-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year Subscriptions license for FortiGate-VM (unlimited CPU) with UTP Bundle included."],
+  "FC7-10-FGVVS-993-02": ["-DD", "Subscription License for FortiGate-VM (unlimited CPU) 1 Year Subscriptions license for FortiGate-VM (unlimited CPU) with ATP Protection Bundle included."],
+};
+const CPU = ['', '1 CPU', '2 CPU', '4 CPU', '8 CPU', '16 CPU', '32 CPU', 'Unlimited'];
+const svc = (v, s) => `FC${v.cpu}-10-FGVVS-${s}-02`;
+function rules() { return {}; }
+function mainRows(v, add) { add(v.bundle === '258' ? 'Support' : 'Subscriptions', svc(v, v.bundle), v.u, 'req', 'One per firewall'); }
+const each = (s, section = 'Subscriptions') => (v, add) => v.cpu && add(section, svc(v, s), v.u, 'opt', 'One per firewall');
+const ADDONS = {
+  ips: each('108'), amp: each('100'), web: each('112'), box: each('577'), data: each('589'), att: each('175'), ot: each('159'),
+  vd: (v, add) => { const n = Math.ceil((v.vd || 1) / 5); add('Subscriptions', 'FC1-10-FGVVS-498-02', n * v.u, 'opt', '5 VDOMs each'); },
+  car: (v, add) => add('Subscriptions', 'FC-10-FGVVS-948-02', v.u, 'opt', 'One per firewall'),
+  wan: each('288'), spa: each('662'), mgt: (v, add) => v.mgt && v.cpu && add('Subscriptions', svc(v, v.mgt), v.u, 'opt', 'One per firewall'),
+  faz: each('585'), soc: each('464'), noc: each('660'), conv: each('189', 'Add-ons'), elite: each('204', 'Support'),
+};
+const labelOf = v => `${CPU[v.cpu]} ${{ 814: 'Enterprise', 990: 'UTP', 993: 'ATP', 258: 'FortiCare' }[v.bundle]} ×${v.u}`;
+
+// Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
+const FIELDS = [
+  { id:'bundle', t:'radio', err:"Choose the services" },
+  { id:'cpu', t:'sel', err:"Choose a virtual CPUs", val:"", req:true, ph:"Choose a virtual CPUs", when: v => v.bundle, hint: v => v.cpu && v.cpu < '4' ? 'Under 8 CPUs uses a smaller intrusion prevention database' : 'Match the CPUs of the server or cloud machine' },
+  { id:'u', t:'num', unit:"firewalls", min:1, max:999, val:1, when: v => v.bundle, hint: v => 'Each unit in a high availability pair needs its own license' },
+  { id:'ips', t:'chk', addon:true, avail: v => v.bundle==='258' },
+  { id:'amp', t:'chk', addon:true, avail: v => v.bundle==='258' },
+  { id:'web', t:'chk', addon:true, avail: v => v.bundle==='258' || v.bundle==='993' },
+  { id:'box', t:'chk', addon:true, avail: v => v.bundle && v.bundle!=='814' },
+  { id:'data', t:'chk', addon:true, avail: v => v.bundle && v.bundle!=='814' },
+  { id:'att', t:'chk', addon:true, avail: v => v.bundle && v.bundle!=='814' },
+  { id:'ot', t:'chk', addon:true, avail: v => v.bundle },
+  { id:'vd', t:'num', unit:"VDOMs", min:0, max:500, val:0, avail: v => v.bundle },
+  { id:'car', t:'chk', addon:true, avail: v => v.cpu > '3' },
+  { id:'wan', t:'chk', addon:true, avail: v => v.bundle },
+  { id:'spa', t:'chk', addon:true, avail: v => v.bundle },
+  { id:'mgt', t:'sel', val:"", req:false, ph:"None", avail: v => v.bundle },
+  { id:'faz', t:'chk', addon:true, avail: v => v.bundle },
+  { id:'soc', t:'chk', addon:true, avail: v => v.bundle },
+  { id:'noc', t:'chk', addon:true, avail: v => v.bundle },
+  { id:'conv', t:'chk', addon:true, avail: v => v.bundle && v.bundle!=='814' },
+  { id:'elite', t:'chk', addon:true, avail: v => v.bundle },
+];
+const CALLOUTS = [];
+
+// ── Shared page behavior ────────────────────────────────────────────────────
+let _lastRows = [], _lastLabel = '', _lastMeta = {}, _tried = false;
+const $ = id => document.getElementById(id);
+const fid = f => (f.t === 'chk' && f.addon ? 'addon-' : 'f-') + f.id;
+const EMPTY = { radio: null, sel: '', num: 0, chk: false };
+
+// A part number by its base (no term). PN holds only part numbers found in the price list.
+function part(base, qty, kind, note) {
+  const p = PN[base];
+  if (!p) throw new Error('Not in the price list: ' + base);
+  const row = { sku: base + p[0], desc: p[1], qty, kind };
+  if (note) row.note = note;
+  if (/^-\d\d$/.test(p[0])) row.keepTerm = true;   // sold in one term only
+  return row;
+}
+
+// Values → rows, label and problems. Everything the page shows or sends comes from here.
+const SECTIONS = ['Hardware', 'Support', 'Subscriptions', 'Licenses', 'Add-ons', 'Accessories'];
+function calc(v) {
+  const errors = {};
+  for (const f of FIELDS) {
+    if (f.when && !f.when(v)) continue;
+    if ((f.t === 'radio' || (f.t === 'sel' && f.req)) && !v[f.id]) errors[fid(f)] = f.err;
+    if (f.t === 'num' && !(v[f.id] >= f.min)) errors[fid(f)] = `Enter at least ${f.min.toLocaleString()} ${f.unit}`;
+    if (f.t === 'num' && v[f.id] > f.max) errors[fid(f)] = `Enter ${f.max.toLocaleString()} or fewer`;
+  }
+  Object.entries(rules(v)).forEach(([id, msg]) => { errors[id] ||= msg; });
+  const addonParts = {}, by = {};
+  let rows = [], label = PRODUCT;
+  if (!Object.keys(errors).length) {
+    const add = (section, base, qty, kind, note) => { if (qty > 0) (by[section] ||= []).push(part(base, qty, kind, note)); };
+    const warnings = [];
+    mainRows(v, add, text => warnings.push({ sku: '⚠', desc: text, qty: null, kind: 'note' }));
+    for (const [id, fn] of Object.entries(ADDONS)) {
+      const f = FIELDS.find(x => x.id === id);
+      if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) continue;
+      const out = [];
+      fn(v, (section, base, qty, kind, note) => { if (qty > 0) out.push([section, base, qty, kind, note]); });
+      addonParts[id] = out.map(o => part(o[1], o[2], o[3], o[4]));
+      if (v[id]) out.forEach(o => add(...o));
+    }
+    rows = [...SECTIONS.filter(s => by[s]).flatMap(s => [{ section: s }, ...by[s]]), ...warnings];
+    label = `${PRODUCT} ${labelOf(v)}`;
+  }
+  const meta = { buildId: BUILD_ID, ...Object.fromEntries(Object.entries(v).filter(([, x]) => x)) };
+  return { rows, label, meta, errors, addonParts };
+}
+
+function readValues() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) { v[f.id] = EMPTY[f.t]; continue; }
+    v[f.id] = f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+  }
+  return v;
+}
+function buildRows() { return calc(readValues()); }
+
+// Show, hide and refill controls to match the choices so far.
+function syncForm() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f)), on = !f.when || f.when(v), usable = on && (!f.avail || f.avail(v));
+    $('w-' + f.id).hidden = !on;
+    if (f.avail) { setDisabled(el, !usable); $('w-' + f.id).setAttribute('aria-disabled', String(!usable)); if (!usable && f.t === 'chk') el.checked = false; }
+    if (on && f.opts) {
+      const list = f.opts(v), key = JSON.stringify(list);
+      if (el.dataset.key !== key) {
+        const was = el.value;
+        el.innerHTML = (f.ph ? `<option value="">${esc(f.ph)}</option>` : '') + list.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');
+        el.dataset.key = key;
+        el.value = list.some(o => o[0] === was) ? was : f.ph ? '' : list[0]?.[0] ?? '';
+      }
+    }
+    if (on && f.off) el.querySelectorAll('[role=radio]').forEach(b => {
+      const off = f.off(v, b.dataset.value); setDisabled(b, off);
+      if (off && b.getAttribute('aria-checked') === 'true') selectRadio(el, null);
+    });
+    v[f.id] = !usable ? EMPTY[f.t] : f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+    if (f.hint) $('h-' + f.id).textContent = usable ? f.hint(v) || '' : '';
+  }
+  CALLOUTS.forEach(([id, when]) => { $(id).hidden = !when(v); });
+  document.querySelectorAll('[data-step]').forEach(card => {
+    const wait = card.querySelector('[data-wait]');
+    if (wait) wait.hidden = [...card.querySelectorAll('[data-w]')].some(w => !w.hidden);
+  });
+}
+
+function pick(group, v) { selectRadio($('f-' + group), v); refresh(); }
+
+function generateBOM() {
+  _tried = true;
+  const r = buildRows();
+  showErrors(r.errors);
+  if (Object.keys(r.errors).length) return false;
+  _lastRows = r.rows; _lastLabel = r.label; _lastMeta = r.meta;
+  return true;
+}
+
+function refresh() {
+  syncForm();
+  const r = buildRows();
+  _lastRows = r.rows;
+  if (_tried) showErrors(r.errors);
+  const first = Object.values(r.errors)[0];
+  renderLines($('out'), r.rows, { empty: first ? first + ' to see the part numbers.' : 'Nothing to add yet.' });
+  renderFoot(r.label, r.rows, first);
+  Object.keys(ADDONS).forEach(id => {
+    const parts = r.addonParts[id] || [];
+    $('sku-' + id).innerHTML = parts.length ? parts.map(p => skuHtml(p.sku) + (p.qty > 1 ? ` ×${p.qty.toLocaleString()}` : '')).join(', ') : '—';
+  });
+}
+
+function addToProjectBOM() {
+  if (!generateBOM()) { focusFirstError(); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:_lastLabel, rows:cartRowsFrom(_lastRows), meta:_lastMeta });
+  flashAdded($('add-btn'));
+  announce(`Added ${_lastLabel} to your BOM.`);
+  return true;
+}
+
+function resetForm() {
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if (f.t === 'radio') selectRadio(el, null); else if (f.t === 'chk') el.checked = false; else el.value = f.val;
+  }
+  _tried = false; showErrors({});
+  refresh();
+}
+
+function toggleCmp(btn) {
+  const rows = document.querySelectorAll('#cmp .cmp-extra'), show = rows[0].hidden;
+  rows.forEach(r => { r.hidden = !show; });
+  btn.textContent = show ? 'Show fewer rows' : btn.dataset.more;
+  btn.setAttribute('aria-expanded', String(show));
+}
+
+const _examples = {
+};
+const _exQty = {};
+function renderExamples() {
+  const el = $('ex-list'); if (!el) return;
+  el.innerHTML = Object.entries(_examples).map(([id, ex]) => {
+    const c = lineCounts(ex.rows);
+    return `<section class="card example-card" data-fb-role="example-card" data-example-id="${id}" aria-labelledby="h-ex-${id}">
+      <div class="card-h"><h2 id="h-ex-${id}">${esc(ex.title)}</h2><span class="card-m">${plural(c.lines, 'line item', 'line items')}</span></div>
+      <p>${esc(ex.scenario)}</p>
+      <ul class="lines edit" id="ex-${id}" aria-label="Part numbers in ${esc(ex.title)}"></ul>
+      <div class="acts">
+        <button type="button" class="tb-btn" data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')">${IC.plus}Add to BOM</button>
+        <button type="button" class="lnk" data-fb-role="reset-example" data-example-id="${id}" onclick="resetExample('${id}')">Reset quantities</button>
+      </div>
+    </section>`;
+  }).join('');
+  Object.entries(_examples).forEach(([id, ex]) => renderLines($('ex-' + id), ex.rows, { edit:id }));
+}
+function onExampleQty(inp) { (_exQty[inp.dataset.ex] ||= {})[inp.dataset.i] = Math.max(0, parseInt(inp.value, 10) || 0); }
+function readExampleRows(id) { const ex = _examples[id]; return ex ? ex.rows.map((r, i) => r.sku ? { ...r, qty: _exQty[id]?.[i] ?? r.qty } : r) : []; }
+function addExampleToProjectBOM(id) {
+  const ex = _examples[id]; if (!ex) return false;
+  const rows = cartRowsFrom(readExampleRows(id)).filter(r => r.qty > 0);
+  if (!rows.length) { announce('Set at least one quantity above zero.'); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:`${PRODUCT} · ${ex.title}`, rows, meta:{ buildId:BUILD_ID, source:'example', exampleId:id } });
+  flashAdded(document.querySelector(`[data-fb-role=add-example][data-example-id="${id}"]`));
+  announce(`Added ${ex.title} to your BOM.`);
+  return true;
+}
+function resetExample(id) { delete _exQty[id]; if (_examples[id]) renderLines($('ex-' + id), _examples[id].rows, { edit:id }); }
+
+// Build report (?qa=1): one entry per part number, from the same table the page orders from.
+const BUILD_REPORT = Object.entries(PN).map(([base, p]) => ({ sku: base + p[0], r: p[2] ? '⚠ ' + p[2] : '✓ exact', note: p[1] }));
+if (new URLSearchParams(location.search).get('qa') === '1') {
+  $('tab-buildreport').hidden = false;
+  $('br-list').innerHTML = BUILD_REPORT.map(x =>
+    `<li class="ln"><div class="ln-main"><span class="sk">${esc(x.sku)}</span><span class="ln-note">${esc(x.note)}</span><span class="ln-m"><span class="tag ${x.r[0] === '✓' ? 'k-ok' : 'k-warn'}">${esc(x.r)}</span></span></div></li>`).join('');
+}
+
+// For agents and tests: read the page and drive it without clicking.
+window.fabricbomPage = Object.freeze({
+  schemaVersion: '2.0.2',
+  product: PRODUCT,
+  buildId: BUILD_ID,
+  getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
+  getState() {
+    const r = buildRows();
+    return {
+      activeTab: document.querySelector('[role="tab"][aria-selected="true"]')?.dataset.panel || null,
+      fields: Object.fromEntries(Object.keys(this.getMeta().form).map(id => {
+        const el = $(id);
+        return [id, el.matches('[role=radiogroup]') ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null : el.type === 'checkbox' ? el.checked : el.value];
+      })),
+      label: r.label, rows: r.rows.map(x => ({ ...x })), problems: { ...r.errors },
+    };
+  },
+  setTab(id) { switchTab(id); },
+  setField(id, value) {
+    const el = $(id); if (!el || el.getAttribute('aria-disabled') === 'true' || el.disabled) return false;
+    if (el.matches('[role=radiogroup]')) { const b = el.querySelector(`[role=radio][data-value="${value}"]:not([aria-disabled="true"])`); if (!b) return false; b.click(); return true; }
+    if (el.type === 'checkbox') el.checked = !!value; else el.value = String(value);
+    el.dispatchEvent(new Event(el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'input', { bubbles:true }));
+    return true;
+  },
+  setModel(id) { return this.setField(MODEL_FIELD, id); },
+  setQuantity(n) { return this.setField(QTY_FIELD, n); },
+  setAddon(id, on) { return this.setField('addon-' + id, on); },
+  preview() { return generateBOM(); },
+  addToProject() { return addToProjectBOM(); },
+  reset() { resetForm(); },
+  listExamples() { return Object.keys(_examples); },
+  addExample(id) { return addExampleToProjectBOM(id); },
+});
+
+renderExamples();
+refresh();
+</script>
+</body>
+</html>
