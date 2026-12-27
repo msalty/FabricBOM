@@ -2,10 +2,10 @@
 <!--
   FabricBOM Build Report
   Product: FortiAIGate
-  Spec: fabricbom-bomgen-spec-v2.0.1
+  Spec: fabricbom-bomgen-spec-v2.0.3
   Source ordering guide: FAIG-OG-R08-20261023
   Price list verified against: 2026Q4 Mid Price list_AMER_FINAL_EFF 120726.xlsx
-  Generated: 2026-12-17
+  Generated: 2026-12-27
 
   Price list source (§4.2): the Null Price List CSV was not available for
   2026Q4, so 2026Q4 Mid Price list_AMER_FINAL_EFF 120726.xlsx (effective
@@ -61,8 +61,8 @@
 <title>FortiAIGate BOM builder — FabricBOM</title>
 <meta name="description" content="Build a FortiAIGate bill of materials: choose an edition and how many GPUs to license, then add the part numbers to your FabricBOM BOM.">
 <meta name="robots" content="noindex">
-<meta name="build-timestamp" content="2026-12-17T20:40:14Z">
-<meta name="build-id" content="fortiaigate-bomgen-20261217-204014">
+<meta name="build-timestamp" content="2026-12-27T20:00:00Z">
+<meta name="build-id" content="fortiaigate-bomgen-20261227-200000">
 <style>
   /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
      Paste verbatim. Product-specific CSS goes in the block marked
@@ -347,11 +347,11 @@
 <body>
 <script type="application/json" id="fabricbom-page-meta">
 {
-  "schemaVersion": "2.0.1",
-  "spec": "fabricbom-bomgen-spec-v2.0.1",
+  "schemaVersion": "2.0.3",
+  "spec": "fabricbom-bomgen-spec-v2.0.3",
   "product": "FortiAIGate",
-  "buildId": "fortiaigate-bomgen-20261217-204014",
-  "buildTimestamp": "2026-12-17T20:40:14Z",
+  "buildId": "fortiaigate-bomgen-20261227-200000",
+  "buildTimestamp": "2026-12-27T20:00:00Z",
   "orderingGuide": "FAIG-OG-R08-20261023",
   "priceList": "2026Q4 Mid Price list_AMER_FINAL_EFF 120726.xlsx",
   "tabs": [
@@ -377,7 +377,7 @@
       <h1>FortiAIGate</h1>
     </div>
     <p class="pg-sub">Pick an edition and a license count. The part numbers go to your BOM.</p>
-    <p class="pg-src"><i data-ic="doc"></i><span>Ordering guide FAIG-OG-R08-20261023 · Checked against the 2026Q4 price list</span></p>
+    <p class="pg-src"><i data-ic="doc"></i><span><a class="lnk" href="https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortiaigate.pdf" target="_blank" rel="noopener" data-fb-role="ordering-guide">Ordering guide FAIG-OG-R08-20261023 (PDF)<span class="visually-hidden"> (opens in a new tab)</span></a> · Checked against the 2026Q4 price list</span></p>
   </header>
 
   <nav class="tabs" role="tablist" aria-label="FortiAIGate BOM builder sections" data-fb-role="tablist">
@@ -467,13 +467,13 @@
     <section id="panel-buildreport" class="tab-panel" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" hidden>
       <section class="card" aria-labelledby="h-br">
         <div class="card-h"><h2 id="h-br">Build report</h2></div>
-        <p class="hint">Ordering guide FAIG-OG-R08-20261023 · Price list 2026Q4 Mid Price list_AMER_FINAL_EFF 120726.xlsx · Generated 2026-12-17</p>
+        <p class="hint">Ordering guide FAIG-OG-R08-20261023 · Price list 2026Q4 Mid Price list_AMER_FINAL_EFF 120726.xlsx · Generated 2026-12-27</p>
         <ul class="lines flat" id="br-list" aria-label="How each part number on this page was checked against the price list"></ul>
       </section>
     </section>
   </main>
 
-  <footer class="build-stamp" role="contentinfo">Build <code>fortiaigate-bomgen-20261217-204014</code> · Ordering guide FAIG-OG-R08-20261023 · 2026Q4 price list</footer>
+  <footer class="build-stamp" role="contentinfo">Build <code>fortiaigate-bomgen-20261227-200000</code> · Ordering guide FAIG-OG-R08-20261023 · 2026Q4 price list</footer>
 </div>
 
 <div id="foot" role="region" aria-label="Add to BOM">
@@ -673,7 +673,7 @@ drawIcons();
 
 // ── Product-specific ────────────────────────────────────────────────────────
 const PRODUCT = 'FortiAIGate';
-const BUILD_ID = 'fortiaigate-bomgen-20261217-204014';
+const BUILD_ID = 'fortiaigate-bomgen-20261227-200000';
 // Editions (2026Q4 price list, effective 2026-12-07): Standard FC-10-AIGCN-1316-02-DD and
 // Enterprise FC-10-AIGCN-1400-02-DD. Both are multi-term (-12/-36/-60 all present), so the
 // -DD suffix is emitted (§3). Descriptions are Description #1 from each -12 row, verbatim.
@@ -807,7 +807,7 @@ if (QA_MODE) {
 
 // For agents and tests: read the page and drive it without clicking.
 window.fabricbomPage = Object.freeze({
-  schemaVersion: '2.0.1',
+  schemaVersion: '2.0.3',
   product: PRODUCT,
   buildId: BUILD_ID,
   getMeta() { return JSON.parse(document.getElementById('fabricbom-page-meta').textContent); },

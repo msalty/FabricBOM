@@ -2,7 +2,7 @@
 <!--
   FabricBOM Build Report
   Product: FortiGate-VM
-  Spec: fabricbom-bomgen-spec-v2.0.2
+  Spec: fabricbom-bomgen-spec-v2.0.3
   Source ordering guide: CNGFW-OG-R24-20260709 (Cloud NGFW)
   Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
   Generated: 2026-12-27
@@ -167,8 +167,8 @@
 <title>FortiGate-VM BOM builder — FabricBOM</title>
 <meta name="description" content="Build a FortiGate-VM bill of materials: services, size and add-ons, then add the part numbers to your FabricBOM BOM.">
 <meta name="robots" content="noindex">
-<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
-<meta name="build-id" content="fortigate-vm-bomgen-20261227-180000">
+<meta name="build-timestamp" content="2026-12-27T20:00:00Z">
+<meta name="build-id" content="fortigate-vm-bomgen-20261227-200000">
 <style>
   /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
      Paste verbatim. Product-specific CSS goes in the block marked
@@ -454,11 +454,11 @@
 <body>
 <script type="application/json" id="fabricbom-page-meta">
 {
-  "schemaVersion": "2.0.2",
-  "spec": "fabricbom-bomgen-spec-v2.0.2",
+  "schemaVersion": "2.0.3",
+  "spec": "fabricbom-bomgen-spec-v2.0.3",
   "product": "FortiGate-VM",
-  "buildId": "fortigate-vm-bomgen-20261227-180000",
-  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "buildId": "fortigate-vm-bomgen-20261227-200000",
+  "buildTimestamp": "2026-12-27T20:00:00Z",
   "orderingGuide": "CNGFW-OG-R24-20260709",
   "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
   "tabs": [
@@ -608,7 +608,7 @@
 <h1>FortiGate-VM</h1>
 </div>
 <p class="pg-sub">Pick services, size and add-ons. The part numbers go to your BOM.</p>
-<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide CNGFW-OG-R24-20260709 · Checked against the 2026Q4 price list</span></p>
+<p class="pg-src"><i data-ic="doc"></i><span><a class="lnk" href="https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-cloud-next-generation-firewall.pdf" target="_blank" rel="noopener" data-fb-role="ordering-guide">Ordering guide CNGFW-OG-R24-20260709 (PDF)<span class="visually-hidden"> (opens in a new tab)</span></a> · Checked against the 2026Q4 price list</span></p>
 </header>
 <nav class="tabs" role="tablist" aria-label="FortiGate-VM BOM builder sections" data-fb-role="tablist">
 <button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
@@ -801,7 +801,7 @@
 </section>
 </section>
 </main>
-<footer class="build-stamp" role="contentinfo">Build <code>fortigate-vm-bomgen-20261227-180000</code> · Ordering guide CNGFW-OG-R24-20260709 · 2026Q4 price list</footer>
+<footer class="build-stamp" role="contentinfo">Build <code>fortigate-vm-bomgen-20261227-200000</code> · Ordering guide CNGFW-OG-R24-20260709 · 2026Q4 price list</footer>
 </div>
 <div id="foot" role="region" aria-label="Add to BOM">
 <div class="f-in">
@@ -999,7 +999,7 @@ drawIcons();
 
 // ── Product-specific ────────────────────────────────────────────────────────
 const PRODUCT = "FortiGate-VM";
-const BUILD_ID = 'fortigate-vm-bomgen-20261227-180000';
+const BUILD_ID = 'fortigate-vm-bomgen-20261227-200000';
 const MODEL_FIELD = 'f-bundle', QTY_FIELD = 'f-u';
 
 // Every part number this page can order: base → [term suffix, price list description, flag].
@@ -1369,7 +1369,7 @@ if (new URLSearchParams(location.search).get('qa') === '1') {
 
 // For agents and tests: read the page and drive it without clicking.
 window.fabricbomPage = Object.freeze({
-  schemaVersion: '2.0.2',
+  schemaVersion: '2.0.3',
   product: PRODUCT,
   buildId: BUILD_ID,
   getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
