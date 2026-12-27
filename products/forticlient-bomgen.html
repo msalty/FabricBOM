@@ -426,7 +426,7 @@
       "max": 250000,
       "when": "v.ed"
     },
-    "f-s": {
+    "f-users": {
       "label": "Users",
       "kind": "number",
       "min": 50,
@@ -525,11 +525,11 @@
 <p class="hint" id="h-n" role="status" aria-live="polite"></p>
 <p class="field-err" data-err-for="f-n" role="alert" hidden></p>
 </div>
-<div class="fld" id="w-s" data-w hidden>
-<label for="f-s">Users</label>
-<div class="step"><button type="button" aria-label="Fewer users" onclick="stepQty('f-s',-1)">−</button><input id="f-s" type="number" inputmode="numeric" min="50" max="250000" value="50" oninput="refresh()"><button type="button" aria-label="More users" onclick="stepQty('f-s',1)">+</button></div>
-<p class="hint" id="h-s" role="status" aria-live="polite"></p>
-<p class="field-err" data-err-for="f-s" role="alert" hidden></p>
+<div class="fld" id="w-users" data-w hidden>
+<label for="f-users">Users</label>
+<div class="step"><button type="button" aria-label="Fewer users" onclick="stepQty('f-users',-1)">−</button><input id="f-users" type="number" inputmode="numeric" min="50" max="250000" value="50" oninput="refresh()"><button type="button" aria-label="More users" onclick="stepQty('f-users',1)">+</button></div>
+<p class="hint" id="h-users" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-users" role="alert" hidden></p>
 </div>
 </div>
 </section>
@@ -850,21 +850,21 @@ function licenses(v, add, code, kind) {
   pack(v.n, PACKS).forEach(([p, n]) => add('Subscriptions', `FC${p}-10-EMS0${v.dep}-${code}-01`, n, kind, `${SIZE[p].toLocaleString()} devices each`));
 }
 function mainRows(v, add) {
-  if (v.dep === 'st') return add('Subscriptions', 'FC1-10-FCTST-1284-02', v.s, 'req', 'One per user');
+  if (v.dep === 'st') return add('Subscriptions', 'FC1-10-FCTST-1284-02', v.users, 'req', 'One per user');
   if (!v.fo) licenses(v, add, v.ed, 'req');
 }
 const ADDONS = {
   fo: (v, add) => licenses(v, add, FORENSICS[v.ed], 'req'),
   bps: (v, add) => add('Subscriptions', `FC${v.n >= 10000 ? 5 : v.n >= 1000 ? 2 : 1}-10-FCBPS-310-02`, 1, 'opt', 'One for the whole order'),
 };
-const labelOf = v => v.dep === 'st' ? `Standalone ×${v.s.toLocaleString()}` : `${v.dep === '5' ? 'Cloud ' : ''}${{ 428: 'VPN/ZTNA', 429: 'EPP/ATP', 485: 'Managed' }[v.ed]} ×${v.n.toLocaleString()}`;
+const labelOf = v => v.dep === 'st' ? `Standalone ×${v.users.toLocaleString()}` : `${v.dep === '5' ? 'Cloud ' : ''}${{ 428: 'VPN/ZTNA', 429: 'EPP/ATP', 485: 'Managed' }[v.ed]} ×${v.n.toLocaleString()}`;
 
 // Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
 const FIELDS = [
   { id:'dep', t:'radio', err:"Choose a deployment type" },
   { id:'ed', t:'radio', err:"Choose an edition", when: v => v.dep && v.dep!=='st', off: (v, o) => v.dep === '4' && o === '485' },
   { id:'n', t:'num', unit:"devices", min:25, max:250000, val:100, when: v => v.ed, hint: v => `Sold in packs of 25, 500, 2,000 and 10,000. Covers ${(Math.ceil(v.n / 25) * 25).toLocaleString()}.` },
-  { id:'s', t:'num', unit:"users", min:50, max:250000, val:50, when: v => v.dep==='st', hint: v => 'Minimum 50' },
+  { id:'users', t:'num', unit:"users", min:50, max:250000, val:50, when: v => v.dep==='st', hint: v => 'Minimum 50' },
   { id:'fo', t:'chk', addon:true, avail: v => v.ed },
   { id:'bps', t:'chk', addon:true, avail: v => v.ed && v.ed!=='485' },
 ];
