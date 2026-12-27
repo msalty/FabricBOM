@@ -1,965 +1,1098 @@
 <!DOCTYPE html>
+<!--
+  FabricBOM Build Report
+  Product: FortiRecon
+  Spec: fabricbom-bomgen-spec-v2.0.2
+  Source ordering guide: FRN-OG-R16-20261028
+  Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
+  Generated: 2026-12-27
+
+  SKU Reconciliation:
+  ✓  exact                           FC1-10-RNSVC-1300-02-DD
+  ✓  exact                           FC1-10-RNSVC-754-01-DD
+  ✓  exact                           FC1-10-RNSVC-755-01-DD
+  ✓  exact                           FC1-10-RNSVC-756-01-DD
+  ✓  exact                           FC2-10-RNSVC-533-02-DD
+  ✓  exact                           FC2-10-RNSVC-534-02-DD
+  ✓  exact                           FC2-10-RNSVC-535-02-DD
+  ✓  exact                           FC2-10-RNSVC-754-01-DD
+  ✓  exact                           FC2-10-RNSVC-755-01-DD
+  ✓  exact                           FC2-10-RNSVC-756-01-DD
+  ✓  exact                           FC3-10-RNSVC-533-02-DD
+  ✓  exact                           FC3-10-RNSVC-534-02-DD
+  ✓  exact                           FC3-10-RNSVC-535-02-DD
+  ✓  exact                           FC3-10-RNSVC-755-01-DD
+  ✓  exact                           FC3-10-RNSVC-756-01-DD
+  ✓  exact                           FC4-10-RNSVC-533-02-DD
+  ✓  exact                           FC4-10-RNSVC-534-02-DD
+  ✓  exact                           FC4-10-RNSVC-535-02-DD
+  ✓  exact                           FC5-10-RNSVC-533-02-DD
+  ✓  exact                           FC5-10-RNSVC-534-02-DD
+  ✓  exact                           FC5-10-RNSVC-535-02-DD
+  ✓  exact                           FC6-10-RNSVC-533-02-DD
+  ✓  exact                           FC6-10-RNSVC-534-02-DD
+  ✓  exact                           FC6-10-RNSVC-535-02-DD
+  ✓  exact                           FC7-10-RNSVC-533-02-DD
+  ✓  exact                           FC7-10-RNSVC-534-02-DD
+  ✓  exact                           FC7-10-RNSVC-535-02-DD
+  ✓  exact                           FC8-10-RNSVC-533-02-DD
+  ✓  exact                           FC8-10-RNSVC-534-02-DD
+  ✓  exact                           FC8-10-RNSVC-535-02-DD
+  ✓  exact                           FC9-10-RNSVC-533-02-DD
+  ✓  exact                           FC9-10-RNSVC-534-02-DD
+  ✓  exact                           FC9-10-RNSVC-535-02-DD
+  ✓  exact                           FCA-10-RNSVC-533-02-DD
+  ✓  exact                           FCA-10-RNSVC-534-02-DD
+  ✓  exact                           FCA-10-RNSVC-535-02-DD
+  ✓  exact                           FCB-10-RNSVC-533-02-DD
+  ✓  exact                           FCB-10-RNSVC-534-02-DD
+  ✓  exact                           FCB-10-RNSVC-535-02-DD
+  ✓  exact                           FRN-RT-L-1
+  ✓  exact                           FRN-RT-M-1
+  ✓  exact                           FRN-RT-S-1
+  ✓  exact                           FRN-RT-XL-1
+  ✓  exact                           FRN-RT-XS-1
+  ✓  exact                           FRN-TKD-10
+  ✓  exact                           FRN-TKD-5
+  ✓  exact                           FRN-TKD-50
+
+  Open questions:
+  - FCY-10-RNSVC-535-02 (20,000 assets, threat intelligence edition only) is on the price list but not in guide R16. Left off.
+-->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FortiRecon — FortiBOM</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FortiRecon BOM builder — FabricBOM</title>
+<meta name="description" content="Build a FortiRecon bill of materials: an edition and asset count, then add the part numbers to your FabricBOM BOM.">
+<meta name="robots" content="noindex">
+<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
+<meta name="build-id" content="fortirecon-bomgen-20261227-180000">
 <style>
-:root {
-  --forti-red:    #EE3124;
-  --forti-border: #DDE1E9;
-  --forti-bg:     #F2F4F7;
-  --forti-white:  #FFFFFF;
-  --forti-text:   #2A2F3A;
-  --forti-text-secondary: #6B7589;
-  --forti-text-muted:     #9BA5BA;
-  --forti-section-header: #F7F9FC;
-  --forti-input-border:   #C8CDD9;
-  --forti-table-head:     #EEF1F6;
-  --forti-table-stripe:   #F7F9FC;
-  --forti-info-bg:    #EEF3FF;
-  --forti-info-border:#B8CBF5;
-  --forti-info-text:  #3557A5;
-  --forti-warn-bg:    #FFF8EE;
-  --forti-warn-border:#F5D9A0;
-  --forti-warn-text:  #8A5800;
-}
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-body {
-  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--forti-text);
-  background: var(--forti-bg);
-  padding: 20px;
-}
-a { color: var(--forti-info-text); }
+  /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
+     Paste verbatim. Product-specific CSS goes in the block marked
+     "Product-specific" below it, and must use these tokens. */
+  :root{
+    --text:#2A2F3A; --label:#4A5168; --muted:#6B7589; --faint:#8C94A6; --icon:#AEB5C3;
+    --line:#E6E9EF; --line2:#EEF0F4; --input:#C8CDD9; --bg:#F2F4F7;
+    --red:#EE3124; --red-h:#D42A1E; --red-bg:#FDECEA; --link:#C0392B; --link-h:#962D22;
+    --blue:#1A4E82; --green:#1E7A45; --err:#B3261E;
+    --warn-bg:#FFF4E0; --warn-b:#F0D9A8; --warn-t:#8A5300; --warn-ink:#5C3A00;
+    --info-bg:#EEF3FB; --info-b:#CFDCEF; --info-ink:#1E3A5F;
+    --ring:0 0 0 3px rgba(238,49,36,.14);
+    --pad:32px; --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;}
+  [hidden]{display:none!important;}
+  button,input,select,textarea{font:inherit;color:inherit;}
+  fieldset{border:none;min-width:0;}
+  :focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  i[data-ic]{display:inline-block;width:14px;height:14px;flex-shrink:0;}   /* holds the space until drawIcons() runs */
 
-/* ── Cards ── */
-.card {
-  background: var(--forti-white);
-  border: 1px solid var(--forti-border);
-  border-radius: 4px;
-  margin-bottom: 14px;
-  overflow: hidden;
-}
-.card-header {
-  background: var(--forti-section-header);
-  border-bottom: 1px solid var(--forti-border);
-  padding: 9px 18px;
-  font-weight: 600;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: .05em;
-  color: var(--forti-text-secondary);
-}
-.card-body { padding: 16px 18px; }
+  /* Page frame */
+  .pg{width:100%;max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:28px var(--pad) 32px;display:flex;flex-direction:column;gap:20px;flex:1 0 auto;}
+  .tab-panel{display:flex;flex-direction:column;gap:20px;min-width:0;}
 
-/* ── Page header ── */
-.page-header {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 18px;
-}
-.icon-box {
-  width: 44px; height: 44px;
-  background: var(--forti-red);
-  border-radius: 6px;
-  display: flex; align-items: center; justify-content: center;
-  flex-shrink: 0;
-}
-.icon-box svg { width: 26px; height: 26px; fill: white; }
-.page-header h1 { font-size: 20px; font-weight: 700; color: var(--forti-text); }
-.page-header p  { font-size: 11px; color: var(--forti-text-muted); margin-top: 2px; }
+  /* Header (the app's breadcrumb sits above it) */
+  .pg-head{display:flex;flex-direction:column;gap:6px;}
+  .pg-title{display:flex;align-items:center;gap:12px;min-width:0;}
+  /* product icon: the library's white file on Fortinet red, the same file the app's sidebar shows */
+  .pg-ic{width:40px;height:40px;border-radius:10px;flex-shrink:0;background:var(--red) var(--ic,none) center/62% no-repeat;}
+  .pg-head h1{font-size:26px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;}
+  .pg-sub{font-size:14px;color:var(--label);max-width:720px;}
+  .pg-src{display:flex;align-items:flex-start;gap:6px;font-size:13px;color:var(--muted);}
+  .pg-src svg{flex-shrink:0;margin-top:2px;color:var(--faint);}
 
-/* ── Callouts ── */
-.callout { border-radius: 3px; padding: 9px 12px; font-size: 12px; line-height: 1.6; display: flex; gap: 8px; margin-bottom: 12px; }
-.info { background: var(--forti-info-bg); border: 1px solid var(--forti-info-border); color: var(--forti-info-text); }
-.warn { background: var(--forti-warn-bg); border: 1px solid var(--forti-warn-border); color: var(--forti-warn-text); }
-.callout-icon { font-size: 14px; flex-shrink: 0; line-height: 1.6; }
+  /* Buttons and links */
+  .tb-btn{height:40px;padding:0 14px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;font-weight:600;color:var(--text);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s;}
+  .tb-btn:hover{background:#F7F8FA;border-color:var(--icon);}
+  .tb-btn:disabled{opacity:.45;cursor:default;}
+  .tb-btn svg{flex-shrink:0;}
+  .tb-primary{background:var(--red);border-color:var(--red);color:#fff;}
+  .tb-primary:hover{background:var(--red-h);border-color:var(--red-h);}
+  .tb-btn.is-done{background:var(--green);border-color:var(--green);color:#fff;}
+  .tb-sm{height:34px;padding:0 12px;font-size:13px;border-radius:6px;}
+  .lnk{background:none;border:none;padding:6px 2px;font-weight:600;color:var(--link);cursor:pointer;border-radius:4px;}
+  .lnk:hover{color:var(--link-h);text-decoration:underline;}
 
-/* ── Form inputs ── */
-label { display: block; font-size: 12px; font-weight: 600; color: var(--forti-text-secondary); margin-bottom: 4px; }
-label .req { color: var(--forti-red); margin-left: 2px; }
-input[type=number], select {
-  background: white;
-  border: 1px solid var(--forti-input-border);
-  border-radius: 3px;
-  padding: 6px 9px;
-  font-size: 13px;
-  width: 100%;
-  color: var(--forti-text);
-  font-family: inherit;
-}
-input[type=number]:focus, select:focus {
-  outline: none;
-  border-color: var(--forti-red);
-  box-shadow: 0 0 0 2px rgba(238,49,36,.1);
-}
-input.invalid, select.invalid {
-  border-color: var(--forti-red);
-  box-shadow: 0 0 0 2px rgba(238,49,36,.15);
-}
-.err { display: none; font-size: 11px; color: var(--forti-red); margin-top: 3px; }
-.field-group { margin-bottom: 14px; }
+  /* Tabs */
+  /* the bottom rule is an inset shadow so the row can scroll sideways on narrow phones without clipping the red underline */
+  .tabs{display:flex;align-items:flex-end;gap:4px;box-shadow:inset 0 -1px 0 var(--line);overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{flex-shrink:0;height:44px;padding:0 14px;border:none;border-bottom:2px solid transparent;background:none;font-size:15px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;}
+  .tab:hover{color:var(--text);}
+  .tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--red);}
+  .tab:focus-visible{outline-offset:-2px;}
+  .tab-n{min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#E6E9EF;color:var(--label);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;}
+  .tabs-end{flex-shrink:0;margin:0 4px 0 auto;align-self:center;white-space:nowrap;}
 
-/* ── Grid ── */
-.grid-2 { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px,100%), 1fr)); gap: 14px; }
-.grid-3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(180px,100%), 1fr)); gap: 14px; }
+  /* Cards */
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;min-width:0;}
+  .card-h{display:flex;align-items:center;gap:10px;min-width:0;}
+  .card-h h2{flex:1;min-width:0;font-size:17px;line-height:1.3;font-weight:700;overflow-wrap:anywhere;}
+  .card-m{font-size:13px;color:var(--muted);font-weight:400;}
+  .sn{width:26px;height:26px;border-radius:50%;background:var(--red-bg);color:var(--link);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .card > p:not([class]),.prose{font-size:14px;line-height:1.5;color:var(--label);}
+  .card > p:not([class]) strong{color:var(--text);}
+  .card-h + .hint{margin-top:-6px;}
+  .acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;}
+  .stack{display:flex;flex-direction:column;gap:inherit;}
 
-/* ── Bundle tier cards ── */
-.tier-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-@media (max-width: 560px) { .tier-grid { grid-template-columns: 1fr; } }
-.tier-card {
-  border: 2px solid var(--forti-border);
-  border-radius: 4px;
-  padding: 12px 14px;
-  cursor: pointer;
-  background: white;
-  transition: border-color .15s, background .15s;
-}
-.tier-card:hover { border-color: #B8CBF5; background: #F8FAFE; }
-.tier-card.selected { border-color: var(--forti-red); background: #FEF8F8; }
-.tier-card .tc-name { font-weight: 700; font-size: 13px; color: var(--forti-text); }
-.tier-card .tc-code { font-size: 10px; color: var(--forti-text-muted); font-family: 'Courier New', monospace; margin-top: 2px; }
-.tier-card .tc-features { font-size: 11px; color: var(--forti-text-secondary); margin-top: 6px; line-height: 1.5; }
-.tier-card .tc-tag {
-  display: inline-block; font-size: 9px; font-weight: 700; text-transform: uppercase;
-  letter-spacing: .05em; border-radius: 2px; padding: 1px 5px; margin-top: 6px;
-}
-.tag-easm  { background: #E8F5E9; color: #2E7D32; border: 1px solid #A5D6A7; }
-.tag-bp    { background: #EEF3FF; color: #3557A5; border: 1px solid #B8CBF5; }
-.tag-aci   { background: #FFF8EE; color: #8A5800; border: 1px solid #F5D9A0; }
+  /* Fields */
+  .fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px 20px;}
+  .fld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .fld > label,.fld > legend,.fld-l{padding:0;font-size:13px;font-weight:600;color:var(--label);}
+  .fld > legend{margin-bottom:6px;}
+  .req{color:var(--red);}
+  .hint{font-size:13px;color:var(--muted);line-height:1.4;}
+  .in{width:100%;min-width:0;height:40px;padding:0 12px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;color:var(--text);}
+  .in:hover{border-color:var(--icon);}
+  .in:focus{outline:none;border-color:var(--red);box-shadow:var(--ring);}
+  .in[aria-invalid="true"],.step:has(input[aria-invalid="true"]){border-color:var(--err);background:#FFF8F7;}
+  .sel{position:relative;display:flex;min-width:0;}
+  .sel select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;text-overflow:ellipsis;}
+  .sel > svg{position:absolute;right:11px;top:50%;margin-top:-7px;width:14px;height:14px;pointer-events:none;color:var(--label);}
+  .field-err{display:flex;align-items:flex-start;gap:6px;font-size:13px;font-weight:600;color:var(--err);line-height:1.4;}
+  .field-err svg{flex-shrink:0;margin-top:2px;}
 
-/* ── Band indicator ── */
-.band-indicator {
-  display: none;
-  background: var(--forti-info-bg);
-  border: 1px solid var(--forti-info-border);
-  border-radius: 3px;
-  padding: 5px 10px;
-  font-size: 12px;
-  color: var(--forti-info-text);
-  margin-top: 5px;
-}
-.band-indicator code { font-family: 'Courier New', monospace; font-weight: 700; }
+  /* Quantity stepper */
+  .step{display:inline-flex;width:148px;max-width:100%;height:40px;border:1px solid var(--input);border-radius:8px;background:#fff;overflow:hidden;}
+  .step button{width:40px;flex-shrink:0;border:none;background:#F4F6F9;font-size:20px;line-height:1;color:var(--label);cursor:pointer;}
+  .step button:hover{background:#E9ECF1;color:var(--text);}
+  .step button:disabled{background:#F8F9FB;color:var(--icon);cursor:default;}
+  .step button:focus-visible{outline-offset:-2px;}
+  .step input{flex:1;min-width:0;width:100%;border:none;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;background:transparent;-moz-appearance:textfield;}
+  .step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+  .step input:focus{outline:none;}
+  .step:focus-within{border-color:var(--red);box-shadow:var(--ring);}
+  .step.sm{width:112px;height:34px;border-radius:6px;}
+  .step.sm button{width:32px;font-size:17px;}
+  .step.sm input{font-size:14px;}
 
-/* ── Comparison table ── */
-.cmp-table { width: 100%; border-collapse: collapse; font-size: 11px; }
-.cmp-table th {
-  background: var(--forti-table-head);
-  border: 1px solid var(--forti-border);
-  padding: 7px 10px;
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: .05em;
-  color: var(--forti-text-secondary);
-  text-align: center;
-}
-.cmp-table th.left { text-align: left; }
-.cmp-table td {
-  border: 1px solid var(--forti-border);
-  padding: 6px 10px;
-  vertical-align: top;
-  text-align: center;
-}
-.cmp-table tbody tr:nth-child(even) td { background: var(--forti-table-stripe); }
-.cmp-table td.left { text-align: left; }
-.cmp-table td.group { background: #EAECF3 !important; font-weight: 700; font-size: 10px; text-transform: uppercase; letter-spacing: .06em; color: var(--forti-text-secondary); }
-.cmp-table .chk { color: #2E7D32; font-size: 14px; }
-.cmp-table .dash { color: var(--forti-text-muted); }
-.cmp-table .note-cell { font-size: 10px; color: var(--forti-text-muted); text-align: left; }
+  /* Choice cards (radio group) */
+  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;}
+  .opt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:12px 42px 12px 14px;border:1px solid var(--input);border-radius:10px;background:#fff;text-align:left;cursor:pointer;transition:border-color .12s,background .12s,box-shadow .12s;}
+  .opt:hover{border-color:var(--icon);background:#FAFBFC;}
+  .opt::after{content:'';position:absolute;top:13px;right:14px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--icon);background:#fff;box-sizing:border-box;}
+  .opt[aria-checked="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);background:#FFF8F7;}
+  .opt[aria-checked="true"]::after{border:5.5px solid var(--red);}
+  .opt[aria-disabled="true"]{opacity:.45;cursor:default;}
+  .opt-t{font-size:15px;font-weight:700;color:var(--text);}
+  .opt-s{font-size:13px;color:var(--muted);line-height:1.35;}
+  /* form-factor art from the Fortinet icon library (color version), only on form-factor choices */
+  .opt:has(.opt-ic){display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:2px;align-content:center;}
+  .opt:has(.opt-ic) > :not(.opt-ic){grid-column:2;}
+  .opt-ic{grid-row:1 / span 2;align-self:center;width:40px;height:40px;}
 
-/* ── Add-on sections ── */
-.addon-row {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  padding: 10px 0;
-  border-bottom: 1px solid var(--forti-border);
-}
-.addon-row:last-child { border-bottom: none; }
-.addon-cb { flex-shrink: 0; margin-top: 2px; width: 15px; height: 15px; cursor: pointer; accent-color: var(--forti-red); }
-.addon-label { flex: 1; }
-.addon-label strong { font-size: 12px; display: block; }
-.addon-label span { font-size: 11px; color: var(--forti-text-muted); }
-.addon-controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
-.addon-qty { width: 72px !important; }
-.req-note { font-size: 10px; color: var(--forti-warn-text); background: var(--forti-warn-bg); border: 1px solid var(--forti-warn-border); border-radius: 2px; padding: 1px 5px; }
+  /* Checkbox rows */
+  .chk{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:10px 0;cursor:pointer;}
+  .chk input,.addon input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;flex-shrink:0;accent-color:var(--red);cursor:pointer;}
+  .chk-t{font-size:15px;font-weight:600;}
+  .chk-s{display:block;font-size:13px;font-weight:400;color:var(--muted);}
 
-/* ── Stack packing display ── */
-.pack-hint { font-size: 11px; color: var(--forti-info-text); margin-top: 4px; display: none; }
+  /* Callouts */
+  .callout{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border:1px solid;border-radius:10px;font-size:14px;line-height:1.45;}
+  .callout > svg{flex-shrink:0;width:16px;height:16px;margin-top:2px;}
+  .callout > div{flex:1;min-width:0;overflow-wrap:anywhere;}
+  .callout.info{background:var(--info-bg);border-color:var(--info-b);color:var(--info-ink);}
+  .callout.info > svg{color:var(--blue);}
+  .callout.warn{background:var(--warn-bg);border-color:var(--warn-b);color:var(--warn-ink);}
+  .callout.warn > svg{color:var(--warn-t);}
 
-/* ── Action buttons ── */
-.actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
-.btn {
-  padding: 8px 18px;
-  border: none;
-  border-radius: 3px;
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
-  font-family: inherit;
-  transition: opacity .15s;
-}
-.btn:hover { opacity: .85; }
-.btn-primary { background: var(--forti-red); color: white; }
-.btn-green   { background: #2E7D32; color: white; }
-.btn-ghost   { background: white; color: var(--forti-text-secondary); border: 1px solid var(--forti-border); }
-.btn-sm      { padding: 5px 12px; font-size: 11px; }
-#smsg { font-size: 12px; font-weight: 600; }
+  /* Comparison table */
+  .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  /* wide tables: a soft shadow on the right edge while there is more to scroll */
+  .cmp-wrap.wide{background:linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) 100% 0 / 40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(30,36,48,.16),transparent) 100% 0 / 14px 100% no-repeat scroll;}
+  .cmp-hint{display:none;}
+  .cmp-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 130px + 140px);}
+  .cmp-table th,.cmp-table td{padding:10px 12px;text-align:left;vertical-align:top;border-top:1px solid var(--line2);}
+  .cmp-table thead th{border-top:none;padding-top:0;font-size:13px;font-weight:600;color:var(--muted);}
+  .cmp-table th:first-child{padding-left:0;}
+  .cmp-table tbody th{width:30%;font-weight:600;color:var(--text);}
+  .cmp-table td{color:var(--label);}
+  .cmp-yes{color:var(--green);font-weight:600;}
+  .cmp-no{color:var(--faint);}
+  .cmp-wrap.wide th:first-child{position:sticky;left:0;z-index:1;background:#fff;}
 
-/* ── BOM preview table ── */
-#bom-section { display: none; }
-.bom-table { width: 100%; border-collapse: collapse; font-size: 12px; }
-.bom-table thead th {
-  background: var(--forti-table-head);
-  border: 1px solid var(--forti-border);
-  padding: 7px 11px;
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: .05em;
-  color: var(--forti-text-secondary);
-  text-align: left;
-}
-.bom-table tbody td { border: 1px solid var(--forti-border); padding: 7px 11px; vertical-align: top; }
-.bom-table tbody tr:nth-child(even) td { background: var(--forti-table-stripe); }
-.bom-table .section-row td {
-  background: #EAECF3 !important;
-  font-weight: 700;
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: .06em;
-  color: var(--forti-text-secondary);
-  padding: 5px 11px;
-  border-top: 2px solid #C5CAD9;
-}
-.sku-cell { font-family: 'Courier New', monospace; font-size: 11px; color: #1A4E82; white-space: nowrap; }
-.nc { color: var(--forti-text-muted); }
-.badge { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; border-radius: 2px; padding: 1px 4px; display: inline-block; white-space: nowrap; }
-.badge-req  { background: #FEF0EE; color: #C0392B; border: 1px solid #F5C6C2; }
-.badge-opt  { background: #EEF3FF; color: #3557A5; border: 1px solid #B8CBF5; }
-.badge-mand { background: #FFF8EE; color: #8A5800; border: 1px solid #F5D9A0; }
-.badge-inc  { background: #EEF3FF; color: #3557A5; border: 1px solid #B8CBF5; }
-.bom-actions { display: flex; gap: 8px; margin-bottom: 10px; }
+  /* Add-ons */
+  .addons{display:flex;flex-direction:column;}
+  .addon-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:6px;padding:16px 0;border-top:1px solid var(--line2);}
+  .addon-item:first-child{border-top:none;padding-top:0;}
+  .addon-item:last-child{padding-bottom:0;}
+  .addon-item > *{grid-column:1;}
+  .addon{display:flex;align-items:flex-start;gap:10px;cursor:pointer;}
+  .addon-label{font-size:15px;font-weight:600;color:var(--text);}
+  .addon-ctl{grid-column:2;grid-row:1 / span 4;align-self:start;}
+  .addon-ctl .sel{width:220px;max-width:100%;}
+  .addon-item:has(.addon input[type=checkbox]) > :is(.addon-desc,.addon-constraint,.addon-sku){margin-left:30px;}
+  .addon-desc{font-size:14px;line-height:1.45;color:var(--label);}
+  .addon-constraint{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.4;color:var(--warn-t);}
+  .addon-constraint svg{flex-shrink:0;margin-top:2px;}
+  .addon-sku{font-size:13px;color:var(--muted);}
+  .addon-item[aria-disabled="true"]{opacity:.45;}
+
+  /* Part numbers (click to open the app's part number card) */
+  .sk{font-family:'Courier New',monospace;font-size:14px;font-weight:700;line-height:20px;color:var(--blue);overflow-wrap:anywhere;}
+  button.sk{max-width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .12s;}
+  button.sk:hover{text-decoration-color:currentColor;}
+  .sk .dd{color:var(--faint);}
+  .addon-sku .sk{font-size:13px;}
+
+  /* Line items: what gets added, example BOMs */
+  .lines{list-style:none;display:flex;flex-direction:column;container:lines / inline-size;}
+  .ln-h,.ln{display:grid;grid-template-columns:minmax(0,1fr) 64px 116px;}
+  .lines.edit .ln-h,.lines.edit .ln{grid-template-columns:minmax(0,1fr) 128px 116px;}
+  .ln-h{padding-bottom:6px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);}
+  .ln-h > :nth-child(2){text-align:center;}
+  .ln{align-items:start;padding:12px 0;border-top:1px solid var(--line2);}
+  .ln-h + .ln,.ln-h + .ln-sec{border-top:none;}
+  .ln-main{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:16px;}
+  .ln-desc{font-size:14px;line-height:1.4;color:var(--label);overflow-wrap:anywhere;}
+  .ln-note{font-size:13px;line-height:1.4;color:var(--muted);}
+  .ln-qty{display:flex;justify-content:center;line-height:20px;font-weight:600;font-variant-numeric:tabular-nums;}
+  .ln-m{display:none;}
+  .ln-sec{padding:14px 0 2px;font-size:13px;font-weight:700;color:var(--label);border-top:1px solid var(--line2);}
+  .ln-call{padding:10px 0;border-top:1px solid var(--line2);}
+  .ln-empty{padding:18px 16px;border:1px dashed var(--input);border-radius:8px;text-align:center;color:var(--muted);}
+  .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;white-space:nowrap;}
+  .k-req{background:#fff;box-shadow:inset 0 0 0 1px #DDE1E9;color:var(--label);}
+  .k-opt,.k-inc{background:#EAF1FB;color:var(--blue);}
+  .k-mand{background:#FCEDEC;color:#A3271D;}
+  .k-excl{background:#F0F1F4;color:var(--muted);}
+  /* build report results (?qa=1 only) */
+  .k-ok{background:#E8F3EC;color:var(--green);}
+  .k-warn{background:var(--warn-bg);color:var(--warn-t);}
+  .k-bad{background:#FCEDEC;color:#A3271D;}
+  .lines > li:first-child{border-top:none;}
+  .lines.flat .ln{grid-template-columns:minmax(0,1fr);}
+  .lines.flat .ln-main{padding-right:0;}
+  .lines.flat .ln-m{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+  @container lines (max-width:560px){
+    .ln-h{display:none;}
+    .ln,.lines.edit .ln{grid-template-columns:minmax(0,1fr);}
+    .ln-main{padding-right:0;}
+    .ln > .ln-qty,.ln > .ln-type{display:none;}
+    .ln-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:4px;font-size:13px;color:var(--muted);}
+    .ln-m .k-req{display:none;}
+    .ln-m:empty{display:none;}
+    .lines.edit .ln > .ln-qty{display:flex;justify-content:flex-start;margin-top:8px;}
+    .ln-sec{padding-top:16px;}
+  }
+
+  /* Ordering notes */
+  .og-faq{background:#fff;border:1px solid var(--line);border-radius:10px;}
+  .og-faq summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;font-size:15px;font-weight:600;cursor:pointer;border-radius:10px;}
+  .og-faq summary::-webkit-details-marker{display:none;}
+  .og-faq summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--label);border-bottom:2px solid var(--label);transform:translateY(-2px) rotate(45deg);transition:transform .15s;}
+  .og-faq[open] summary::after{transform:translateY(2px) rotate(-135deg);}
+  .og-faq summary:focus-visible{outline-offset:-2px;}
+  .og-faq dl{display:flex;flex-direction:column;gap:12px;padding:14px 20px 18px;border-top:1px solid var(--line2);}
+  .og-faq dt{font-weight:600;}
+  .og-faq dd{margin-top:2px;color:var(--label);line-height:1.5;}
+
+  /* Build stamp */
+  .build-stamp{font-size:12px;line-height:1.5;color:var(--faint);overflow-wrap:anywhere;}
+  .build-stamp code{font-family:'Courier New',monospace;}
+
+  /* Add to BOM bar */
+  #foot{position:sticky;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E9;box-shadow:0 -4px 16px rgba(30,36,48,.06);}
+  .f-in{max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:12px var(--pad);display:flex;align-items:center;gap:12px 24px;min-height:64px;}
+  .f-sum{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;}
+  .f-t{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s.warn{color:var(--warn-t);font-weight:600;}
+  #add-btn{min-width:150px;}
+
+  /* Phones */
+  @media (max-width:600px){
+    :root{--pad:16px;}
+    .pg{padding-top:16px;padding-bottom:24px;gap:16px;}
+    .tab-panel{gap:16px;}
+    .pg-head h1{font-size:22px;line-height:1.25;}
+    .pg-ic{width:32px;height:32px;border-radius:8px;}
+    .card{padding:16px;gap:12px;}
+    .card-h h2{font-size:16px;}
+    .tab{padding:0 10px;}
+    .in,.step,.tb-btn{height:44px;}
+    .in,.step input{font-size:16px;}
+    .step button{width:44px;}
+    .step.sm{width:148px;height:44px;border-radius:8px;}
+    .step.sm button{width:44px;}
+    .step.sm input{font-size:16px;}
+    .cmp-wrap.wide + .cmp-hint{display:block;}
+    .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 120px + 112px);}
+    .cmp-wrap.wide th:first-child{width:112px;}
+    .addon-item{grid-template-columns:minmax(0,1fr);}
+    .addon-ctl{grid-column:1;grid-row:auto;margin-top:4px;}
+    .addon-ctl .sel{width:100%;}
+    .addon-item:has(.addon input[type=checkbox]) > .addon-ctl{margin-left:30px;}
+    .og-faq summary{padding:0 16px;}
+    .og-faq dl{padding:12px 16px 16px;}
+    .f-in{padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:12px;}
+    #add-btn{height:48px;min-width:0;padding:0 18px;font-size:15px;}
+  }
+  /* Smallest phones (320–360px): keep "Nothing to add yet" and the first problem whole.
+     The bar's button drops its glyph and keeps its width; the second line may wrap to two. */
+  @media (max-width:360px){
+    .f-in{gap:10px;}
+    #add-btn{flex-shrink:0;padding:0 14px;}
+    #add-btn svg{display:none;}
+    .f-s{white-space:normal;text-wrap:balance;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important;} }
+  @media print{ #foot,.tabs{display:none!important;} body{background:#fff;} }
+  /* ── end of kit ── */
+/* ── Product-specific ── */
+.fields:not(:has(> :not([hidden]))){display:none;}
 </style>
 </head>
 <body>
-
-<!-- ═══════════════════════════════════════════════════════════
-     PAGE HEADER
-════════════════════════════════════════════════════════════ -->
-<div class="page-header">
-  <div class="icon-box">
-    <!-- target/recon icon -->
-    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="12" cy="12" r="9" stroke="white" stroke-width="1.8" fill="none"/>
-      <circle cx="12" cy="12" r="5" stroke="white" stroke-width="1.8" fill="none"/>
-      <circle cx="12" cy="12" r="1.8" fill="white"/>
-      <line x1="12" y1="2" x2="12" y2="5.5" stroke="white" stroke-width="1.8"/>
-      <line x1="12" y1="18.5" x2="12" y2="22" stroke="white" stroke-width="1.8"/>
-      <line x1="2" y1="12" x2="5.5" y2="12" stroke="white" stroke-width="1.8"/>
-      <line x1="18.5" y1="12" x2="22" y2="12" stroke="white" stroke-width="1.8"/>
-    </svg>
-  </div>
-  <div>
-    <h1>FortiRecon</h1>
-    <p>Continuous Threat Exposure Management (CTEM) — BOM Generator · <strong>FRN-OG-R13-20260318</strong></p>
-  </div>
+<script type="application/json" id="fabricbom-page-meta">
+{
+  "schemaVersion": "2.0.2",
+  "spec": "fabricbom-bomgen-spec-v2.0.2",
+  "product": "FortiRecon",
+  "buildId": "fortirecon-bomgen-20261227-180000",
+  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "orderingGuide": "FRN-OG-R16-20261028",
+  "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
+  "tabs": [
+    {
+      "id": "builder",
+      "label": "Builder",
+      "default": true
+    },
+    {
+      "id": "buildreport",
+      "label": "Build report",
+      "default": false,
+      "qaOnly": true
+    }
+  ],
+  "actions": {
+    "addToProject": {
+      "selector": "[data-fb-role=add-to-project]",
+      "jsFn": "addToProjectBOM"
+    },
+    "resetForm": {
+      "selector": "[data-fb-role=reset-form]",
+      "jsFn": "resetForm"
+    },
+    "copyTsv": {
+      "selector": "[data-fb-role=copy-tsv]",
+      "jsFn": "copyTSV"
+    }
+  },
+  "form": {
+    "f-ed": {
+      "label": "Edition",
+      "kind": "radio-cards",
+      "values": [
+        "533",
+        "534",
+        "535"
+      ],
+      "required": true
+    },
+    "f-n": {
+      "label": "Monitored assets",
+      "kind": "number",
+      "min": 1,
+      "max": 1000000,
+      "when": "v.ed"
+    },
+    "f-iasm": {
+      "label": "Internal scanning",
+      "kind": "number",
+      "min": 0,
+      "max": 500
+    },
+    "f-so": {
+      "label": "More automation",
+      "kind": "number",
+      "min": 0,
+      "max": 99
+    },
+    "f-ex": {
+      "label": "More executives",
+      "kind": "number",
+      "min": 0,
+      "max": 1000
+    },
+    "f-td": {
+      "label": "More takedowns",
+      "kind": "number",
+      "min": 0,
+      "max": 1000
+    },
+    "f-vm": {
+      "label": "More vendors",
+      "kind": "number",
+      "min": 0,
+      "max": 1000
+    },
+    "f-rt": {
+      "label": "Red team exercise",
+      "kind": "select",
+      "required": false
+    }
+  },
+  "postMessage": {
+    "addType": "FABRICBOM_ADD",
+    "skuCardType": "FABRICBOM_SKU_CARD",
+    "footType": "FABRICBOM_FOOT"
+  }
+}
+</script>
+<div class="pg">
+<header class="pg-head" role="banner">
+<div class="pg-title">
+<span class="pg-ic" role="img" aria-label="FortiRecon" style="--ic:url('../forti-icons/FortiRecon-white.svg')"></span>
+<h1>FortiRecon</h1>
 </div>
-
-<!-- ═══════════════════════════════════════════════════════════
-     PRODUCT OVERVIEW / COMPARISON TABLE
-════════════════════════════════════════════════════════════ -->
-<div class="card">
-  <div class="card-header">Solution Bundle Comparison</div>
-  <div class="card-body" style="padding:0; overflow-x:auto;">
-    <table class="cmp-table">
-      <thead>
-        <tr>
-          <th class="left" style="width:220px;">Feature / Component</th>
-          <th>EASM<br><span style="font-weight:400;text-transform:none;letter-spacing:0;font-size:9px;">Code -533</span></th>
-          <th>EASM + BP<br><span style="font-weight:400;text-transform:none;letter-spacing:0;font-size:9px;">Code -534</span></th>
-          <th>EASM + BP + ACI<br><span style="font-weight:400;text-transform:none;letter-spacing:0;font-size:9px;">Code -535</span></th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td colspan="4" class="group left">External Attack Surface Management (EASM)</td></tr>
-        <tr><td class="left">Asset Discovery, Security Issues, Asset Mgmt</td><td class="chk">✓</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr><td class="left">Monthly Asset Identification</td><td class="chk">✓</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr><td class="left">Leaked Credentials, M&amp;A / Subsidiary Risk</td><td class="chk">✓</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr><td class="left">Web Security Assessment <sup>1</sup></td><td class="chk">✓</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr><td class="left">Continuous Asset Scanning</td><td class="dash">—</td><td class="dash">—</td><td class="chk">✓</td></tr>
-        <tr><td colspan="4" class="group left">Internal Attack Surface Management (IASM) <sup>add-on</sup></td></tr>
-        <tr><td class="left">Asset Discovery &amp; Security Issues (Internal)</td><td class="chk">✓</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr><td colspan="4" class="group left">Brand Protection (BP)</td></tr>
-        <tr><td class="left">Domain Threats (Typosquatting, Phishing, Impersonation)</td><td class="dash">—</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr><td class="left">Data Leakage (Source Code, Cloud Storage)</td><td class="dash">—</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr><td class="left">Rogue Mobile Application</td><td class="dash">—</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr><td class="left">Executive Monitoring <sup>2 (default 10)</sup></td><td class="dash">—</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr><td class="left">Social Media – Fraudulent Accounts</td><td class="dash">—</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr><td class="left">Takedowns <sup>3 (default 2)</sup></td><td class="dash">—</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr><td colspan="4" class="group left">Adversary Centric Intelligence (ACI)</td></tr>
-        <tr><td class="left">Intelligence Gathering (Darknet, OSINT, Technical, Threat Actors)</td><td class="dash">—</td><td class="dash">—</td><td class="chk">✓</td></tr>
-        <tr><td class="left">Darknet Marketplace Monitoring</td><td class="dash">—</td><td class="dash">—</td><td class="chk">✓</td></tr>
-        <tr><td class="left">Supply Chain Security (Vulnerability, Ransomware, Vendor Risk <sup>4</sup>)</td><td class="dash">—</td><td class="dash">—</td><td class="chk">✓</td></tr>
-        <tr><td class="left">IoC Reputation Lookup (IP/Domain/Hash/CVE)</td><td class="dash">—</td><td class="dash">—</td><td class="chk">✓</td></tr>
-        <tr><td colspan="4" class="group left">Delivery &amp; Integrations</td></tr>
-        <tr><td class="left">Executive Reporting, Portal 24×7, Open REST API</td><td class="chk">✓</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr><td class="left">Analyst Support, Realtime Alerting</td><td class="dash">—</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr><td class="left">Orchestration (SOAR) — 100 exec/mo default <sup>6</sup></td><td class="chk">✓</td><td class="chk">✓</td><td class="chk">✓</td></tr>
-        <tr>
-          <td colspan="4" class="note-cell" style="padding:7px 10px;">
-            <sup>1</sup> Surface scan only &nbsp;·&nbsp;
-            <sup>2</sup> Default 10 exec. monitoring; add more with FC1/FC2/FC3-10-RNSVC-755 &nbsp;·&nbsp;
-            <sup>3</sup> Default 2 takedowns; purchase FRN-TKD-5/10/50 for more &nbsp;·&nbsp;
-            <sup>4</sup> Default 25 vendor risk assessments &nbsp;·&nbsp;
-            <sup>6</sup> +2000 exec/mo add-on available
-          </td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+<p class="pg-sub">Pick an edition and asset count. The part numbers go to your BOM.</p>
+<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide FRN-OG-R16-20261028 · Checked against the 2026Q4 price list</span></p>
+</header>
+<nav class="tabs" role="tablist" aria-label="FortiRecon BOM builder sections" data-fb-role="tablist">
+<button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
+<button type="button" role="tab" id="tab-buildreport" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" data-fb-role="tab" tabindex="-1" hidden onclick="switchTab('buildreport')">Build report</button>
+<button type="button" class="lnk tabs-end" data-fb-role="reset-form" data-builder-only onclick="resetForm()">Start over</button>
+</nav>
+<main id="main-content">
+<section id="panel-builder" class="tab-panel active" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel">
+<section class="card" data-fb-role="product-intro" aria-labelledby="h-intro">
+<div class="card-h"><h2 id="h-intro">What is FortiRecon?</h2></div>
+<p>FortiRecon shows your organization the way an attacker sees it. It finds systems exposed to the internet, leaked passwords and known weaknesses. Higher editions also watch for fake websites and apps that use your brand, and follow what criminals say about you on the dark web.</p>
+<div class="callout info" role="note"><i data-ic="info"></i><div><strong>Where to start:</strong> pick an edition, then enter the number of internet-facing assets to watch.</div></div>
+</section>
+<section class="card" data-fb-role="comparison" aria-labelledby="h-cmp">
+<div class="card-h"><h2 id="h-cmp">Compare editions</h2></div>
+<div class="cmp-wrap wide" style="--cols:3">
+<table class="cmp-table" id="cmp">
+<caption class="visually-hidden">Compare editions</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">Attack surface</th><th scope="col">Plus brand protection</th><th scope="col">Plus threat intelligence</th></tr></thead>
+<tbody>
+<tr><th scope="row">Finds exposed systems</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Leaked passwords</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Fake sites, apps and accounts</th><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Executives watched</th><td class="cmp-no">No</td><td>10 included</td><td>10 included</td></tr>
+<tr><th scope="row">Takedowns</th><td class="cmp-no">No</td><td>2 included</td><td>2 included</td></tr>
+<tr><th scope="row">Dark web intelligence</th><td class="cmp-no">No</td><td class="cmp-no">No</td><td class="cmp-yes">Yes</td></tr>
+<tr class="cmp-extra" hidden><th scope="row">Vendor risk checks</th><td class="cmp-no">No</td><td class="cmp-no">No</td><td>25 included</td></tr>
+</tbody>
+</table>
 </div>
-
-<!-- ═══════════════════════════════════════════════════════════
-     CONFIGURATION — BUNDLE TIER
-════════════════════════════════════════════════════════════ -->
-<div class="card">
-  <div class="card-header">1 · Solution Bundle</div>
-  <div class="card-body">
-    <div class="callout info" style="margin-bottom:14px;">
-      <span class="callout-icon">ℹ</span>
-      <span>Asset tiers are <strong>not stackable</strong>. The SKU licenses up to the selected asset count ceiling. To increase assets after initial order, a co-term upgrade is required. Work with the Fortinet sales specialist to scope the correct asset count.</span>
-    </div>
-    <div class="field-group">
-      <label>Bundle Tier <span class="req">*</span></label>
-      <div class="tier-grid" id="tier-cards">
-        <div class="tier-card" onclick="selectTier('533')" id="tc-533">
-          <div class="tc-name">EASM</div>
-          <div class="tc-code">Service code -533</div>
-          <div class="tc-features">External attack surface management, leaked credentials, M&amp;A/subsidiary risk, web security assessment</div>
-          <span class="tc-tag tag-easm">EASM</span>
-        </div>
-        <div class="tier-card" onclick="selectTier('534')" id="tc-534">
-          <div class="tc-name">EASM + Brand Protect</div>
-          <div class="tc-code">Service code -534</div>
-          <div class="tc-features">EASM + domain threats, data leakage, rogue app, executive monitoring, social media, takedowns</div>
-          <span class="tc-tag tag-easm">EASM</span>
-          <span class="tc-tag tag-bp">BP</span>
-        </div>
-        <div class="tier-card" onclick="selectTier('535')" id="tc-535">
-          <div class="tc-name">EASM + BP + ACI</div>
-          <div class="tc-code">Service code -535</div>
-          <div class="tc-features">Full bundle: EASM + Brand Protection + Adversary Centric Intelligence + continuous asset scanning</div>
-          <span class="tc-tag tag-easm">EASM</span>
-          <span class="tc-tag tag-bp">BP</span>
-          <span class="tc-tag tag-aci">ACI</span>
-        </div>
-      </div>
-      <div class="err" id="err-tier">Please select a solution bundle tier.</div>
-    </div>
-
-    <div class="field-group" style="margin-top:16px;">
-      <label>Monitored Asset Count <span class="req">*</span></label>
-      <input type="number" id="f-assets" min="1" oninput="updateAssetBand()" placeholder="e.g. 1500">
-      <div class="band-indicator" id="band-box">
-        Band: <code id="band-code">FC4</code> · <span id="band-range">up to 2,000 assets</span>
-        &nbsp;·&nbsp; SKU prefix: <code id="band-sku-preview">—</code>
-      </div>
-      <div class="err" id="err-assets">Please enter the number of monitored assets (minimum 1).</div>
-    </div>
-  </div>
+<p class="hint cmp-hint">Swipe sideways to compare all 3.</p>
+<button type="button" class="lnk" data-more="Show all 7 rows" aria-expanded="false" onclick="toggleCmp(this)">Show all 7 rows</button>
+</section>
+<section class="card" aria-labelledby="h-s1" id="card-s1" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">1</span><h2 id="h-s1">Edition</h2></div>
+<fieldset class="fld" id="w-ed" data-w>
+<legend class="visually-hidden">Edition</legend>
+<div class="opts" role="radiogroup" aria-label="Edition" id="f-ed">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="533" data-fb-role="model-card" onclick="pick('ed','533')"><span class="opt-t">Attack surface</span><span class="opt-s">Finds exposed systems</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="534" data-fb-role="model-card" onclick="pick('ed','534')"><span class="opt-t">Plus brand protection</span><span class="opt-s">Adds fake sites and executives</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="535" data-fb-role="model-card" onclick="pick('ed','535')"><span class="opt-t">Plus threat intelligence</span><span class="opt-s">Adds dark web and vendor risk</span></button>
 </div>
-
-<!-- ═══════════════════════════════════════════════════════════
-     ADD-ON SERVICES
-════════════════════════════════════════════════════════════ -->
-<div class="card">
-  <div class="card-header">2 · Add-On Services</div>
-  <div class="card-body">
-
-    <!-- IASM -->
-    <div class="addon-row">
-      <input type="checkbox" class="addon-cb" id="ao-iasm" onchange="toggleAddon('iasm')">
-      <div class="addon-label">
-        <strong>Internal Attack Surface Management (IASM)</strong>
-        <span>Deploy IASM Agent (Docker) for internal subnet scanning. FC1 = 1× /24 network; FC2 = 5× /24 networks. Stackable.</span>
-      </div>
-      <div class="addon-controls" id="ctrl-iasm" style="display:none;">
-        <div>
-          <label style="margin-bottom:2px;">Networks (/24)</label>
-          <input type="number" class="addon-qty" id="ao-iasm-qty" min="1" value="1" oninput="updateIasmHint()">
-          <div class="pack-hint" id="hint-iasm"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Executive Monitoring (only relevant for BP / ACI tiers) -->
-    <div class="addon-row" id="row-exec">
-      <input type="checkbox" class="addon-cb" id="ao-exec" onchange="toggleAddon('exec')">
-      <div class="addon-label">
-        <strong>Additional Executive Monitoring</strong>
-        <span>Default 10 executives included with BP/ACI bundles. Add in packs of 5 (FC1), 10 (FC2), or 50 (FC3). Stackable.</span>
-      </div>
-      <div class="addon-controls" id="ctrl-exec" style="display:none;">
-        <div>
-          <label style="margin-bottom:2px;">Additional Executives</label>
-          <input type="number" class="addon-qty" id="ao-exec-qty" min="1" value="5" oninput="updateExecHint()">
-          <div class="pack-hint" id="hint-exec"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Vendor Risk Assessment (only relevant for ACI) -->
-    <div class="addon-row" id="row-vendor">
-      <input type="checkbox" class="addon-cb" id="ao-vendor" onchange="toggleAddon('vendor')">
-      <div class="addon-label">
-        <strong>Additional Vendor Monitoring</strong>
-        <span>Default 25 vendor risk assessments included with ACI bundle. Add in packs of 5 (FC1), 10 (FC2), or 50 (FC3). Stackable.</span>
-      </div>
-      <div class="addon-controls" id="ctrl-vendor" style="display:none;">
-        <div>
-          <label style="margin-bottom:2px;">Additional Vendors</label>
-          <input type="number" class="addon-qty" id="ao-vendor-qty" min="1" value="5" oninput="updateVendorHint()">
-          <div class="pack-hint" id="hint-vendor"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Takedowns (only relevant for BP / ACI tiers) -->
-    <div class="addon-row" id="row-tkd">
-      <input type="checkbox" class="addon-cb" id="ao-tkd" onchange="toggleAddon('tkd')">
-      <div class="addon-label">
-        <strong>Takedown Service Credits</strong>
-        <span>Default 2 takedowns included with BP/ACI bundles. Credits purchased as FRN-TKD-5/10/50. Activate within 1 year; credits expire 3 years post-activation. <strong>No term suffix — perpetual credits.</strong></span>
-      </div>
-      <div class="addon-controls" id="ctrl-tkd" style="display:none;">
-        <div>
-          <label style="margin-bottom:2px;">Additional Takedowns</label>
-          <input type="number" class="addon-qty" id="ao-tkd-qty" min="1" value="5" oninput="updateTkdHint()">
-          <div class="pack-hint" id="hint-tkd"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Security Orchestration -->
-    <div class="addon-row">
-      <input type="checkbox" class="addon-cb" id="ao-so" onchange="toggleAddon('so')">
-      <div class="addon-label">
-        <strong>Security Orchestration — Additional Playbook Executions</strong>
-        <span>Default 100 playbook executions/month included. Each add-on unit adds 2,000 executions/month. Stackable.</span>
-      </div>
-      <div class="addon-controls" id="ctrl-so" style="display:none;">
-        <div>
-          <label style="margin-bottom:2px;">Units (+2,000 exec/mo each)</label>
-          <input type="number" class="addon-qty" id="ao-so-qty" min="1" value="1">
-        </div>
-      </div>
-    </div>
-
-  </div>
+<p class="field-err" data-err-for="f-ed" role="alert" hidden></p>
+</fieldset>
+</section>
+<section class="card" aria-labelledby="h-s2" id="card-s2" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">2</span><h2 id="h-s2">Size</h2></div>
+<p class="hint" data-wait>Choose an edition first.</p>
+<div class="fields">
+<div class="fld" id="w-n" data-w hidden>
+<label for="f-n">Monitored assets</label>
+<div class="step"><button type="button" aria-label="Fewer monitored assets" onclick="stepQty('f-n',-1)">−</button><input id="f-n" type="number" inputmode="numeric" min="1" max="1000000" value="500" data-fb-role="quantity-input" oninput="refresh()"><button type="button" aria-label="More monitored assets" onclick="stepQty('f-n',1)">+</button></div>
+<p class="hint">Count every internet address, domain, subdomain and network number that answers. Addresses that are scanned but do not answer count as one tenth.</p>
+<p class="hint" id="h-n" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-n" role="alert" hidden></p>
 </div>
-
-<!-- ═══════════════════════════════════════════════════════════
-     ACTIONS
-════════════════════════════════════════════════════════════ -->
-<div class="actions">
-  <button class="btn btn-primary" onclick="generateBOM()">Preview BOM</button>
-  <button class="btn btn-green"   onclick="addToProjectBOM()">Add to BOM</button>
-  <button class="btn btn-ghost"   onclick="resetForm()">Reset</button>
-  <span id="smsg"></span>
 </div>
-
-<!-- ═══════════════════════════════════════════════════════════
-     BOM PREVIEW
-════════════════════════════════════════════════════════════ -->
-<div id="bom-section" class="card">
-  <div class="card-header" style="display:flex;align-items:center;justify-content:space-between;">
-    <span>BOM Preview</span>
-    <div class="bom-actions">
-      <button class="btn btn-ghost btn-sm" onclick="copyTSV()">Copy TSV</button>
-      <button class="btn btn-ghost btn-sm" onclick="window.print()">Print</button>
-    </div>
-  </div>
-  <div class="card-body" style="padding:0; overflow-x:auto;">
-    <table class="bom-table">
-      <thead>
-        <tr>
-          <th style="width:230px;">Part Number</th>
-          <th>Description</th>
-          <th style="width:50px;text-align:center;">Qty</th>
-          <th style="width:80px;text-align:center;">Type</th>
-          <th style="width:180px;">Notes</th>
-        </tr>
-      </thead>
-      <tbody id="bom-body"></tbody>
-    </table>
-  </div>
+<div class="callout info" role="note" aria-live="polite" id="c1" hidden><i data-ic="info"></i><div><strong>FortiCare Premium is included</strong> with every edition.</div></div>
+</section>
+<section class="card" aria-labelledby="h-s3" id="card-s3" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">3</span><h2 id="h-s3">Add-ons<span class="card-m"> · optional</span></h2></div>
+<p class="hint" data-wait>Enter your asset count first.</p>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="iasm" id="w-iasm" data-w>
+<label class="addon" for="f-iasm"><span class="addon-label">Internal scanning</span></label>
+<p class="addon-desc">Finds devices and weaknesses inside your network.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>One per network of 256 addresses.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Internal scanning" onclick="stepQty('f-iasm',-1)">−</button><input id="f-iasm" type="number" inputmode="numeric" min="0" max="500" value="0" data-fb-role="addon" data-addon-id="iasm" oninput="refresh()"><button type="button" aria-label="More Internal scanning" onclick="stepQty('f-iasm',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-iasm">—</span></p>
 </div>
-
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="so" id="w-so" data-w>
+<label class="addon" for="f-so"><span class="addon-label">More automation</span></label>
+<p class="addon-desc">2,000 more playbook runs a month per unit.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>100 runs a month are included.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer More automation" onclick="stepQty('f-so',-1)">−</button><input id="f-so" type="number" inputmode="numeric" min="0" max="99" value="0" data-fb-role="addon" data-addon-id="so" oninput="refresh()"><button type="button" aria-label="More More automation" onclick="stepQty('f-so',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-so">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="ex" id="w-ex" data-w>
+<label class="addon" for="f-ex"><span class="addon-label">More executives</span></label>
+<p class="addon-desc">Watches for leaked personal data of key people.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Needs brand protection. Blocks of 5.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer More executives" onclick="stepQty('f-ex',-5)">−</button><input id="f-ex" type="number" inputmode="numeric" min="0" max="1000" value="0" data-fb-role="addon" data-addon-id="ex" oninput="refresh()"><button type="button" aria-label="More More executives" onclick="stepQty('f-ex',5)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-ex">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="td" id="w-td" data-w>
+<label class="addon" for="f-td"><span class="addon-label">More takedowns</span></label>
+<p class="addon-desc">Removes fake websites, apps and accounts.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Needs brand protection. Blocks of 5.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer More takedowns" onclick="stepQty('f-td',-5)">−</button><input id="f-td" type="number" inputmode="numeric" min="0" max="1000" value="0" data-fb-role="addon" data-addon-id="td" oninput="refresh()"><button type="button" aria-label="More More takedowns" onclick="stepQty('f-td',5)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-td">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="vm" id="w-vm" data-w>
+<label class="addon" for="f-vm"><span class="addon-label">More vendors</span></label>
+<p class="addon-desc">Watches the risk of companies you depend on.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Needs threat intelligence. Blocks of 5.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer More vendors" onclick="stepQty('f-vm',-5)">−</button><input id="f-vm" type="number" inputmode="numeric" min="0" max="1000" value="0" data-fb-role="addon" data-addon-id="vm" oninput="refresh()"><button type="button" aria-label="More More vendors" onclick="stepQty('f-vm',5)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-vm">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="rt" id="w-rt" data-w>
+<label class="addon" for="f-rt"><span class="addon-label">Red team exercise</span></label>
+<p class="addon-desc">Fortinet experts attack your organization safely to find ways in.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Count assets plus employees.</span></p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-rt" data-fb-role="addon" data-addon-id="rt" onchange="refresh()"><option value="">None</option><option value="XS">Up to 1,000</option><option value="S">Up to 1,800</option><option value="M">Up to 9,000</option><option value="L">Up to 17,000</option><option value="XL">Up to 35,000</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-rt">—</span></p>
+</div>
+</div>
+</section>
+<details class="og-faq" data-fb-role="og-faq">
+<summary>Ordering notes</summary>
+<dl>
+<dt>How do I count my assets?</dt>
+<dd>Count the internet addresses, domains and subdomains you own. A Fortinet specialist can scan and size this with you.</dd>
+<dt>Can I add assets later?</dt>
+<dd>Yes, but sizes do not add together. You move to the next size up, and Fortinet support handles the change.</dd>
+<dt>When do unused takedowns expire?</dt>
+<dd>Activate them within one year of purchase. Unused takedowns expire three years after that.</dd>
+</dl>
+</details>
+<section class="card" aria-labelledby="h-out" id="card-out">
+<div class="card-h"><h2 id="h-out">What gets added</h2><button type="button" class="tb-btn tb-sm" data-fb-role="copy-tsv" onclick="copyTSV()">Copy</button></div>
+<p class="hint">Support and license terms follow your BOM's term. Prices show in your BOM.</p>
+<ul class="lines" id="out" data-fb-role="preview-lines" aria-label="Part numbers this adds to your BOM"></ul>
+</section>
+</section>
+<section id="panel-buildreport" class="tab-panel" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" hidden>
+<section class="card" aria-labelledby="h-br">
+<div class="card-h"><h2 id="h-br">Build report</h2></div>
+<p class="hint">Ordering guide FRN-OG-R16-20261028 · Price list 2026Q4 Mid Price list AMER (effective 2026-12-07) · Generated 2026-12-27</p>
+<ul class="lines flat" id="br-list" aria-label="How each part number on this page was checked against the price list"></ul>
+</section>
+</section>
+</main>
+<footer class="build-stamp" role="contentinfo">Build <code>fortirecon-bomgen-20261227-180000</code> · Ordering guide FRN-OG-R16-20261028 · 2026Q4 price list</footer>
+</div>
+<div id="foot" role="region" aria-label="Add to BOM">
+<div class="f-in">
+<div class="f-sum"><span class="f-t" id="f-t">Nothing to add yet</span><span class="f-s" id="f-s"></span></div>
+<button type="button" class="tb-btn tb-primary" id="add-btn" data-fb-role="add-to-project" onclick="addToProjectBOM()"><i data-ic="plus"></i>Add to BOM</button>
+</div>
+</div>
+<p id="smsg" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-fb-role="status"></p>
 <script>
-/* ═══════════════════════════════════════════════════════════
-   DATA MODELS
-═══════════════════════════════════════════════════════════ */
-
-// Solution bundle tiers
-const BUNDLES = {
-  '533': { name: 'FortiRecon EASM',               svcCode: '533' },
-  '534': { name: 'FortiRecon EASM & Brand Protect', svcCode: '534' },
-  '535': { name: 'FortiRecon EASM, BP & ACI',       svcCode: '535' },
+// ── FabricBOM product page kit v2.0.1 (JS) ── paste verbatim ────────────────
+// Interface glyphs: the app's own set (same paths as index.html), so pages and app match.
+// Fortinet's icon library has no interface glyphs; product and form-factor art comes from it (§5.8).
+// In markup write <i data-ic="warn"></i>; drawIcons() swaps in the glyph. Never hand-write an <svg>.
+const IC = {
+  info: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.4v3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="5" r=".85" fill="currentColor"/></svg>',
+  warn: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5l6 10.5H2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 7v2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".8" fill="currentColor"/></svg>',
+  err:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.9v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10.9" r=".85" fill="currentColor"/></svg>',
+  plus: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  check:'<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  chev: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  doc:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.8h5.2l3 3v9.4H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 1.8v3h3.2M6 8.2h4.2M6 10.8h4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
 };
+function drawIcons(root = document) { root.querySelectorAll('i[data-ic]').forEach(i => { if (IC[i.dataset.ic]) i.outerHTML = IC[i.dataset.ic]; }); }
+const KIND_LABEL = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included', excl:'Excluded' };
 
-// Asset bands — largest first, per ordering guide
-const ASSET_BANDS = [
-  { band: 'FCB', max: 1000000,  label: 'up to 1,000,000 assets' },
-  { band: 'FCA', max:  750000,  label: 'up to 750,000 assets'   },
-  { band: 'FC9', max:  500000,  label: 'up to 500,000 assets'   },
-  { band: 'FC8', max:  250000,  label: 'up to 250,000 assets'   },
-  { band: 'FC7', max:  100000,  label: 'up to 100,000 assets'   },
-  { band: 'FC6', max:   50000,  label: 'up to 50,000 assets'    },
-  { band: 'FC5', max:   10000,  label: 'up to 10,000 assets'    },
-  { band: 'FC4', max:    2000,  label: 'up to 2,000 assets'     },
-  { band: 'FC3', max:    1000,  label: 'up to 1,000 assets'     },
-  { band: 'FC2', max:     500,  label: 'up to 500 assets'       },
-];
+function toHub(msg) { if (window.parent && window.parent !== window) window.parent.postMessage(msg, '*'); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c])); }
 
-// IASM networks — pack: FC1=1×/24, FC2=5×/24
-const IASM_TIERS = [
-  { size: 5, band: 'FC2', sku: 'FC2-10-RNSVC-754-01-DD', desc: 'FortiRecon Internal Attack Surface Monitoring - 5 x /24 Networks' },
-  { size: 1, band: 'FC1', sku: 'FC1-10-RNSVC-754-01-DD', desc: 'FortiRecon Internal Attack Surface Monitoring - 1 x /24 Network'  },
-];
-
-// Executive monitoring — pack: FC1=5, FC2=10, FC3=50
-const EXEC_TIERS = [
-  { size: 50, band: 'FC3', sku: 'FC3-10-RNSVC-755-01-DD', desc: 'FortiRecon Executive Monitoring - Additional 50 Executives (Stackable)' },
-  { size: 10, band: 'FC2', sku: 'FC2-10-RNSVC-755-01-DD', desc: 'FortiRecon Executive Monitoring - Additional 10 Executives (Stackable)' },
-  { size:  5, band: 'FC1', sku: 'FC1-10-RNSVC-755-01-DD', desc: 'FortiRecon Executive Monitoring - Additional 5 Executives (Stackable)'  },
-];
-
-// Vendor monitoring — pack: FC1=5, FC2=10, FC3=50
-const VENDOR_TIERS = [
-  { size: 50, band: 'FC3', sku: 'FC3-10-RNSVC-756-01-DD', desc: 'FortiRecon Vendor Monitoring - Additional 50 Vendors (Stackable)' },
-  { size: 10, band: 'FC2', sku: 'FC2-10-RNSVC-756-01-DD', desc: 'FortiRecon Vendor Monitoring - Additional 10 Vendors (Stackable)' },
-  { size:  5, band: 'FC1', sku: 'FC1-10-RNSVC-756-01-DD', desc: 'FortiRecon Vendor Monitoring - Additional 5 Vendors (Stackable)'  },
-];
-
-// Takedown packs — greedy largest-first; no -DD suffix (perpetual credits)
-const TKD_TIERS = [
-  { size: 50, sku: 'FRN-TKD-50', desc: 'FortiRecon Takedown Service Credits - 50 Takedowns' },
-  { size: 10, sku: 'FRN-TKD-10', desc: 'FortiRecon Takedown Service Credits - 10 Takedowns' },
-  { size:  5, sku: 'FRN-TKD-5',  desc: 'FortiRecon Takedown Service Credits - 5 Takedowns'  },
-];
-
-/* ═══════════════════════════════════════════════════════════
-   STATE
-═══════════════════════════════════════════════════════════ */
-let _selectedTier = null;
-let _lastRows  = [];
-let _lastLabel = '';
-let _lastMeta  = {};
-
-/* ═══════════════════════════════════════════════════════════
-   UTILITY — greedy largest-first packing
-═══════════════════════════════════════════════════════════ */
-function packGreedy(total, tiers) {
-  let remaining = total;
-  const result = [];
-  for (const t of tiers) {
-    const qty = Math.floor(remaining / t.size);
-    if (qty > 0) {
-      result.push({ ...t, qty });
-      remaining -= qty * t.size;
-    }
-  }
-  if (remaining > 0) {
-    const smallest = tiers[tiers.length - 1];
-    const existing = result.find(r => r.sku === smallest.sku);
-    if (existing) existing.qty++;
-    else result.push({ ...smallest, qty: 1 });
-  }
-  return result;
-}
-
-function getAssetBand(count) {
-  for (const b of ASSET_BANDS) {
-    if (count <= b.max) return b;
-  }
-  return null; // above 1M — out of range
-}
-
-/* ═══════════════════════════════════════════════════════════
-   UX — TIER SELECTION
-═══════════════════════════════════════════════════════════ */
-function selectTier(code) {
-  _selectedTier = code;
-  document.querySelectorAll('.tier-card').forEach(c => c.classList.remove('selected'));
-  document.getElementById('tc-' + code).classList.add('selected');
-  document.getElementById('err-tier').style.display = 'none';
-  // Show/hide BP-specific and ACI-specific add-ons
-  const hasBP  = (code === '534' || code === '535');
-  const hasACI = (code === '535');
-  setAddonRowAvail('row-exec',   hasBP,  'Requires EASM + Brand Protect (or ACI) bundle');
-  setAddonRowAvail('row-tkd',    hasBP,  'Requires EASM + Brand Protect (or ACI) bundle');
-  setAddonRowAvail('row-vendor', hasACI, 'Requires EASM + BP + ACI bundle');
-  clearMsg();
-}
-
-function setAddonRowAvail(rowId, avail, reason) {
-  const row = document.getElementById(rowId);
-  if (avail) {
-    row.style.opacity = '1';
-    row.style.pointerEvents = 'auto';
-  } else {
-    row.style.opacity = '0.4';
-    row.style.pointerEvents = 'none';
-    // uncheck and hide controls
-    const cb = row.querySelector('.addon-cb');
-    if (cb) cb.checked = false;
-    const ctrl = row.querySelector('[id^="ctrl-"]');
-    if (ctrl) ctrl.style.display = 'none';
-  }
-}
-
-/* ═══════════════════════════════════════════════════════════
-   UX — ASSET BAND INDICATOR
-═══════════════════════════════════════════════════════════ */
-function updateAssetBand() {
-  const val = parseInt(document.getElementById('f-assets').value, 10);
-  const box = document.getElementById('band-box');
-  if (!val || val < 1) { box.style.display = 'none'; return; }
-  if (val > 1000000) {
-    box.style.display = 'block';
-    box.style.background = 'var(--forti-warn-bg)';
-    box.style.borderColor = 'var(--forti-warn-border)';
-    box.style.color = 'var(--forti-warn-text)';
-    document.getElementById('band-code').textContent = '—';
-    document.getElementById('band-range').textContent = 'exceeds maximum 1,000,000 — contact Fortinet sales';
-    document.getElementById('band-sku-preview').textContent = '—';
-    return;
-  }
-  const b = getAssetBand(val);
-  box.style.display = 'block';
-  box.style.background = 'var(--forti-info-bg)';
-  box.style.borderColor = 'var(--forti-info-border)';
-  box.style.color = 'var(--forti-info-text)';
-  document.getElementById('band-code').textContent = b.band;
-  document.getElementById('band-range').textContent = b.label;
-  const code = _selectedTier || '5xx';
-  document.getElementById('band-sku-preview').textContent =
-    b.band + '-10-RNSVC-' + code + '-02-DD';
-  clearMsg();
-}
-
-/* ═══════════════════════════════════════════════════════════
-   UX — ADD-ON TOGGLES
-═══════════════════════════════════════════════════════════ */
-function toggleAddon(id) {
-  const cb   = document.getElementById('ao-' + id);
-  const ctrl = document.getElementById('ctrl-' + id);
-  ctrl.style.display = cb.checked ? 'flex' : 'none';
-}
-
-/* Pack hints for add-ons */
-function packHintText(total, tiers, unit) {
-  const packed = packGreedy(total, tiers);
-  if (!packed.length) return '';
-  return 'Packs: ' + packed.map(p => p.qty + '× ' + p.sku.split('-').slice(0,1)[0] + ' (' + (p.size * p.qty) + ' ' + unit + ')').join(' + ');
-}
-
-function updateIasmHint() {
-  const v = parseInt(document.getElementById('ao-iasm-qty').value, 10);
-  if (!v || v < 1) { document.getElementById('hint-iasm').style.display='none'; return; }
-  const packed = packGreedy(v, IASM_TIERS);
-  const text = 'Packs: ' + packed.map(p => p.qty + '× ' + p.band + ' (' + (p.size * p.qty) + ' /24s)').join(' + ');
-  showHint('hint-iasm', text);
-}
-function updateExecHint() {
-  const v = parseInt(document.getElementById('ao-exec-qty').value, 10);
-  if (!v || v < 1) { document.getElementById('hint-exec').style.display='none'; return; }
-  const packed = packGreedy(v, EXEC_TIERS);
-  const text = 'Packs: ' + packed.map(p => p.qty + '× ' + p.band + ' (' + (p.size * p.qty) + ' execs)').join(' + ');
-  showHint('hint-exec', text);
-}
-function updateVendorHint() {
-  const v = parseInt(document.getElementById('ao-vendor-qty').value, 10);
-  if (!v || v < 1) { document.getElementById('hint-vendor').style.display='none'; return; }
-  const packed = packGreedy(v, VENDOR_TIERS);
-  const text = 'Packs: ' + packed.map(p => p.qty + '× ' + p.band + ' (' + (p.size * p.qty) + ' vendors)').join(' + ');
-  showHint('hint-vendor', text);
-}
-function updateTkdHint() {
-  const v = parseInt(document.getElementById('ao-tkd-qty').value, 10);
-  if (!v || v < 1) { document.getElementById('hint-tkd').style.display='none'; return; }
-  const packed = packGreedy(v, TKD_TIERS);
-  const text = 'Packs: ' + packed.map(p => p.qty + '× ' + p.sku + ' (' + (p.size * p.qty) + ' credits)').join(' + ');
-  showHint('hint-tkd', text);
-}
-function showHint(id, text) {
-  const el = document.getElementById(id);
-  el.textContent = text;
-  el.style.display = 'block';
-}
-
-/* ═══════════════════════════════════════════════════════════
-   VALIDATION
-═══════════════════════════════════════════════════════════ */
-function validate(fieldId, errId, condition) {
-  const field = document.getElementById(fieldId);
-  const err   = document.getElementById(errId);
-  if (!condition) {
-    if (field) field.classList.add('invalid');
-    err.style.display = 'block';
-    return false;
-  }
-  if (field) field.classList.remove('invalid');
-  err.style.display = 'none';
-  return true;
-}
-
-/* ═══════════════════════════════════════════════════════════
-   GENERATE BOM
-═══════════════════════════════════════════════════════════ */
-function generateBOM() {
-  clearMsg();
-
-  // Validate
-  const assetVal = parseInt(document.getElementById('f-assets').value, 10);
-  let ok = true;
-  if (!_selectedTier)           { document.getElementById('err-tier').style.display = 'block';  ok = false; }
-  if (!validate('f-assets', 'err-assets', assetVal && assetVal >= 1)) ok = false;
-  if (assetVal > 1000000)       { document.getElementById('err-assets').textContent = 'Asset count exceeds maximum of 1,000,000. Contact Fortinet sales.'; document.getElementById('err-assets').style.display='block'; ok = false; }
-  if (!ok) return false;
-
-  const bundle  = BUNDLES[_selectedTier];
-  const bandObj = getAssetBand(assetVal);
-  const mainSku = bandObj.band + '-10-RNSVC-' + bundle.svcCode + '-02-DD';
-
-  const rows = [];
-  const hasBP  = (_selectedTier === '534' || _selectedTier === '535');
-  const hasACI = (_selectedTier === '535');
-
-  // ── Solution Bundle ──
-  rows.push({ section: 'Solution Bundle' });
-  rows.push({
-    sku:  mainSku,
-    desc: bundle.name + ' - ' + bandObj.label,
-    qty:  1,
-    kind: 'req',
-    note: 'Asset tier · ' + bandObj.band + ' band'
-  });
-
-  // ── IASM Add-On ──
-  if (document.getElementById('ao-iasm').checked) {
-    rows.push({ section: 'Internal Attack Surface Management (IASM)' });
-    const nets = parseInt(document.getElementById('ao-iasm-qty').value, 10) || 1;
-    const packed = packGreedy(nets, IASM_TIERS);
-    for (const p of packed) {
-      rows.push({ sku: p.sku, desc: p.desc, qty: p.qty, kind: 'opt', note: 'IASM add-on · stackable' });
-    }
-  }
-
-  // ── Executive Monitoring Add-On ──
-  if (hasBP && document.getElementById('ao-exec').checked) {
-    rows.push({ section: 'Executive Monitoring Add-On' });
-    const execs = parseInt(document.getElementById('ao-exec-qty').value, 10) || 5;
-    const packed = packGreedy(execs, EXEC_TIERS);
-    for (const p of packed) {
-      rows.push({ sku: p.sku, desc: p.desc, qty: p.qty, kind: 'opt', note: 'Add-on · stackable' });
-    }
-  }
-
-  // ── Vendor Monitoring Add-On ──
-  if (hasACI && document.getElementById('ao-vendor').checked) {
-    rows.push({ section: 'Vendor Monitoring Add-On' });
-    const vendors = parseInt(document.getElementById('ao-vendor-qty').value, 10) || 5;
-    const packed = packGreedy(vendors, VENDOR_TIERS);
-    for (const p of packed) {
-      rows.push({ sku: p.sku, desc: p.desc, qty: p.qty, kind: 'opt', note: 'Add-on · stackable' });
-    }
-  }
-
-  // ── Takedown Credits ──
-  if (hasBP && document.getElementById('ao-tkd').checked) {
-    rows.push({ section: 'Takedown Service Credits' });
-    const tkds = parseInt(document.getElementById('ao-tkd-qty').value, 10) || 5;
-    const packed = packGreedy(tkds, TKD_TIERS);
-    rows.push({
-      sku: '⚠', desc: 'Takedown credits are perpetual — no term suffix. Activate within 1 year; credits expire 3 years after activation.',
-      qty: null, kind: 'note', note: ''
-    });
-    for (const p of packed) {
-      rows.push({ sku: p.sku, desc: p.desc, qty: p.qty, kind: 'opt', note: 'Perpetual · no -DD suffix' });
-    }
-  }
-
-  // ── Security Orchestration ──
-  if (document.getElementById('ao-so').checked) {
-    rows.push({ section: 'Security Orchestration Add-On' });
-    const soQty = parseInt(document.getElementById('ao-so-qty').value, 10) || 1;
-    rows.push({
-      sku:  'FC1-10-RNSVC-1300-02-DD',
-      desc: 'FortiRecon Security Orchestration - Additional 2,000 playbook executions per month (Stackable)',
-      qty:  soQty,
-      kind: 'opt',
-      note: 'Add-on · ' + (soQty * 2000).toLocaleString() + ' exec/mo · stackable'
-    });
-  }
-
-  // ── Populate state ──
-  _lastRows = rows;
-  _lastLabel = bundle.name + ' · ' + bandObj.label;
-  _lastMeta  = {
-    Bundle:  bundle.name,
-    'Asset Band': bandObj.band,
-    'Asset Ceiling': bandObj.label,
-    'Main SKU': mainSku,
-  };
-
-  renderBOM(rows);
-  document.getElementById('bom-section').style.display = 'block';
-  document.getElementById('bom-section').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-  return true;
-}
-
-/* ═══════════════════════════════════════════════════════════
-   RENDER BOM
-═══════════════════════════════════════════════════════════ */
-function renderBOM(rows) {
-  const tbody = document.getElementById('bom-body');
-  tbody.innerHTML = '';
-  let oddEven = 0;
-  for (const r of rows) {
-    const tr = document.createElement('tr');
-    if (r.section !== undefined) {
-      tr.className = 'section-row';
-      tr.innerHTML = '<td colspan="5">' + esc(r.section) + '</td>';
-    } else {
-      if (oddEven++ % 2 === 1) tr.style.background = 'var(--forti-table-stripe)';
-      const badgeHtml = badgeFor(r.kind);
-      const skuHtml   = r.sku === '⚠'
-        ? '<span style="font-size:14px;">⚠</span>'
-        : '<span class="sku-cell">' + esc(r.sku) + '</span>';
-      tr.innerHTML =
-        '<td>' + skuHtml + '</td>' +
-        '<td class="nc">' + esc(r.desc) + '</td>' +
-        '<td style="text-align:center;">' + (r.qty !== null ? r.qty : '') + '</td>' +
-        '<td style="text-align:center;">' + badgeHtml + '</td>' +
-        '<td class="nc">' + esc(r.note || '') + '</td>';
-    }
-    tbody.appendChild(tr);
-  }
-}
-
-function badgeFor(kind) {
-  if (kind === 'req')  return '<span class="badge badge-req">Required</span>';
-  if (kind === 'opt')  return '<span class="badge badge-opt">Optional</span>';
-  if (kind === 'mand') return '<span class="badge badge-mand">Mandatory</span>';
-  if (kind === 'inc')  return '<span class="badge badge-inc">Included</span>';
-  return '';
-}
-function esc(s) {
-  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-}
-
-/* ═══════════════════════════════════════════════════════════
-   ADD TO PROJECT BOM
-═══════════════════════════════════════════════════════════ */
-function addToProjectBOM() {
-  if (!generateBOM()) return;
-  if (window.parent && window.parent !== window) {
-    window.parent.postMessage({
-      type:    'FORTIBOM_ADD',
-      product: 'FortiRecon',
-      label:   _lastLabel,
-      rows:    _lastRows,
-      meta:    _lastMeta
-    }, '*');
-  }
-  const smsg = document.getElementById('smsg');
-  smsg.textContent = '✓ Added to BOM.';
-  smsg.style.color = '#2E7D32';
-}
-
-/* ═══════════════════════════════════════════════════════════
-   COPY TSV
-═══════════════════════════════════════════════════════════ */
-function copyTSV() {
-  if (!_lastRows.length) return;
-  const lines = ['Part Number\tDescription\tQty\tType\tNotes'];
-  for (const r of _lastRows) {
-    if (r.section !== undefined) {
-      lines.push('### ' + r.section + '\t\t\t\t');
-    } else {
-      lines.push([r.sku, r.desc, r.qty ?? '', r.kind ?? '', r.note ?? ''].join('\t'));
-    }
-  }
-  navigator.clipboard.writeText(lines.join('\n')).then(() => {
-    const smsg = document.getElementById('smsg');
-    smsg.textContent = '✓ TSV copied to clipboard.';
-    smsg.style.color = '#2E7D32';
+// Only rows with a real part number go to the BOM (see Cart filtering rule).
+function cartRowsFrom(rows) {
+  return rows.filter(r => {
+    if (r.section) return false;
+    if (!r.sku || typeof r.sku !== 'string') return false;
+    const s = r.sku.trim();
+    if (!s) return false;
+    if (/^[⚠!—\-?]+$/.test(s)) return false;
+    return true;
   });
 }
+function lineCounts(rows) {
+  const items = cartRowsFrom(rows).filter(r => r.kind !== 'excl' && r.qty > 0);
+  return { lines: items.length, units: items.reduce((n, r) => n + r.qty, 0) };
+}
+function plural(n, one, many) { return `${n.toLocaleString()} ${n === 1 ? one : many}`; }
 
-/* ═══════════════════════════════════════════════════════════
-   RESET
-═══════════════════════════════════════════════════════════ */
-function resetForm() {
-  _selectedTier = null;
-  _lastRows = [];
-  _lastLabel = '';
-  _lastMeta = {};
-
-  document.querySelectorAll('.tier-card').forEach(c => c.classList.remove('selected'));
-  document.getElementById('f-assets').value = '';
-  document.getElementById('band-box').style.display = 'none';
-  document.getElementById('err-tier').style.display = 'none';
-  document.getElementById('err-assets').style.display = 'none';
-  document.getElementById('f-assets').classList.remove('invalid');
-
-  // Reset add-ons
-  ['iasm','exec','vendor','tkd','so'].forEach(id => {
-    const cb = document.getElementById('ao-' + id);
-    if (cb) { cb.checked = false; }
-    const ctrl = document.getElementById('ctrl-' + id);
-    if (ctrl) ctrl.style.display = 'none';
-  });
-  document.getElementById('ao-iasm-qty').value   = '1';
-  document.getElementById('ao-exec-qty').value   = '5';
-  document.getElementById('ao-vendor-qty').value = '5';
-  document.getElementById('ao-tkd-qty').value    = '5';
-  document.getElementById('ao-so-qty').value     = '1';
-  ['hint-iasm','hint-exec','hint-vendor','hint-tkd'].forEach(id => {
-    const el = document.getElementById(id);
-    if (el) { el.style.display = 'none'; el.textContent = ''; }
-  });
-
-  // Reset BP/ACI row availability
-  ['row-exec','row-tkd','row-vendor'].forEach(id => {
-    const row = document.getElementById(id);
-    row.style.opacity = '0.4';
-    row.style.pointerEvents = 'none';
-  });
-
-  document.getElementById('bom-section').style.display = 'none';
-  document.getElementById('bom-body').innerHTML = '';
-  clearMsg();
+function setDisabled(el, off) {
+  el.setAttribute('aria-disabled', String(off));
+  if ('disabled' in el) el.disabled = off;
+  if (off) el.setAttribute('tabindex', '-1'); else if (!el.matches('[role=radio]')) el.removeAttribute('tabindex');
 }
 
-function clearMsg() {
-  const smsg = document.getElementById('smsg');
-  smsg.textContent = '';
+// A part number as a button: the app opens its part number card (price, history, goes-with).
+function skuHtml(sku) {
+  const m = /^(.*?)(-DD)$/.exec(sku);
+  const txt = m ? `${esc(m[1])}<span class="dd" title="Term follows your BOM">${m[2]}</span>` : esc(sku);
+  return `<button type="button" class="sk" data-sku="${esc(sku)}" title="Show ${esc(sku)} details">${txt}</button>`;
 }
-
-/* ── Initial state: BP/ACI rows greyed until tier selected ── */
-document.addEventListener('DOMContentLoaded', () => {
-  ['row-exec','row-tkd','row-vendor'].forEach(id => {
-    const row = document.getElementById(id);
-    row.style.opacity = '0.4';
-    row.style.pointerEvents = 'none';
-  });
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-sku]');
+  if (b) toHub({ type: 'FABRICBOM_SKU_CARD', sku: b.dataset.sku });
 });
+
+// rows → line items. opts.edit = example id: quantities become steppers.
+function renderLines(el, rows, opts = {}) {
+  const ed = opts.edit;
+  const head = `<li class="ln-h" aria-hidden="true"><span>Part number</span><span>Qty</span><span>Type</span></li>`;
+  let html = '', n = 0;
+  rows.forEach((r, i) => {
+    if (r.section) { html += `<li class="ln-sec">${esc(r.section)}</li>`; return; }
+    if (!cartRowsFrom([r]).length) {   // warning / note pseudo-row: shown, never added
+      html += `<li class="ln-call"><div class="callout warn" role="note">${IC.warn}<div>${esc(r.desc)}</div></div></li>`; return;
+    }
+    n++;
+    const tag = KIND_LABEL[r.kind] ? `<span class="tag k-${r.kind}">${KIND_LABEL[r.kind]}</span>` : '';
+    const qty = ed
+      ? `<div class="step sm"><button type="button" aria-label="Fewer ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',-1)">−</button><input id="q-${ed}-${i}" type="number" inputmode="numeric" min="0" value="${r.qty}" aria-label="Quantity of ${esc(r.sku)}" data-ex="${esc(ed)}" data-i="${i}" oninput="onExampleQty(this)"><button type="button" aria-label="More ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',1)">+</button></div>`
+      : `<span>${r.qty.toLocaleString()}</span>`;
+    html += `<li class="ln"><div class="ln-main">${skuHtml(r.sku)}` +
+      (r.desc ? `<span class="ln-desc">${esc(r.desc)}</span>` : '') +
+      (r.note ? `<span class="ln-note">${esc(r.note)}</span>` : '') +
+      `<span class="ln-m">${ed ? '' : `<span>Qty ${r.qty.toLocaleString()}</span>`}${tag}</span></div>` +
+      `<div class="ln-qty">${qty}</div><div class="ln-type">${tag}</div></li>`;
+  });
+  el.innerHTML = n ? head + html : `<li class="ln-empty">${esc(opts.empty || 'Nothing to add yet.')}</li>`;
+}
+
+function stepQty(id, d) {
+  const el = document.getElementById(id); if (!el) return;
+  const min = el.min === '' ? 0 : +el.min, max = el.max === '' ? Infinity : +el.max;
+  el.value = String(Math.min(max, Math.max(min, (parseInt(el.value, 10) || 0) + d)));
+  el.dispatchEvent(new Event('input', { bubbles: true }));
+}
+
+function switchTab(id) {
+  document.querySelectorAll('[role="tab"]').forEach(t => {
+    const on = t.dataset.panel === id;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+  });
+  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
+    const on = p.id === 'panel-' + id;
+    p.classList.toggle('active', on);
+    p.hidden = !on;
+  });
+  const foot = document.getElementById('foot');
+  if (foot) foot.hidden = id !== 'builder';
+  document.querySelectorAll('[data-builder-only]').forEach(el => { el.hidden = id !== 'builder'; });
+  postFootHeight();
+}
+// Left/Right/Home/End move between tabs (WAI-ARIA tabs pattern).
+document.addEventListener('keydown', e => {
+  const t = e.target.closest('[role="tab"]'); if (!t) return;
+  const tabs = [...document.querySelectorAll('[role="tab"]:not([hidden])')];
+  let i = tabs.indexOf(t);
+  if (e.key === 'ArrowRight') i = (i + 1) % tabs.length; else if (e.key === 'ArrowLeft') i = (i - 1 + tabs.length) % tabs.length;
+  else if (e.key === 'Home') i = 0; else if (e.key === 'End') i = tabs.length - 1; else return;
+  e.preventDefault(); tabs[i].focus(); switchTab(tabs[i].dataset.panel);
+});
+
+// Radio cards: one role="radiogroup" of <button role="radio">; arrows move the choice.
+function selectRadio(groupEl, value) {
+  groupEl.querySelectorAll('[role="radio"]').forEach(b => {
+    const on = b.dataset.value === value;
+    b.setAttribute('aria-checked', String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  if (!groupEl.querySelector('[aria-checked="true"]')) {
+    const first = groupEl.querySelector('[role="radio"]:not([aria-disabled="true"])'); if (first) first.tabIndex = 0;
+  }
+}
+document.addEventListener('keydown', e => {
+  const r = e.target.closest('[role="radio"]'); if (!r || !['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)) return;
+  const all = [...r.closest('[role="radiogroup"]').querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+  const i = all.indexOf(r) + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1);
+  const next = all[(i + all.length) % all.length];
+  e.preventDefault(); next.focus(); next.click();
+});
+
+// Inline errors: errors = { fieldId: 'message' }. Fields without one are cleared.
+function showErrors(errors) {
+  document.querySelectorAll('[data-err-for]').forEach(p => {
+    const id = p.dataset.errFor, msg = errors[id];
+    const field = document.getElementById(id);
+    p.hidden = !msg;
+    if (msg) p.innerHTML = IC.err + `<span>${esc(msg)}</span>`;
+    if (field) { if (msg) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid'); }
+  });
+}
+function focusFirstError() {
+  const f = document.querySelector('.tab-panel:not([hidden]) [aria-invalid="true"]'); if (!f) return;
+  const target = f.matches('[role="radiogroup"]') ? f.querySelector('[role="radio"]:not([aria-disabled="true"])') : f;
+  target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  target.focus({ preventScroll: true });
+}
+
+// The sticky bar: summary on the left, Add to BOM on the right.
+// The label names the product (it travels alone into exports); the bar drops that, the header already says it.
+function renderFoot(label, rows, problem) {
+  const c = lineCounts(rows);
+  const short = label.startsWith(PRODUCT + ' ') ? label.slice(PRODUCT.length + 1).replace(/^·\s*/, '') : label;
+  document.getElementById('f-t').textContent = problem && !c.lines ? 'Nothing to add yet' : short;
+  const s = document.getElementById('f-s');
+  s.textContent = problem || `${plural(c.lines, 'line item', 'line items')} · ${plural(c.units, 'unit', 'units')}`;
+  s.classList.toggle('warn', !!problem);
+}
+function flashAdded(btn) {
+  if (!btn.dataset.html) btn.dataset.html = btn.innerHTML;
+  btn.classList.add('is-done');
+  btn.innerHTML = IC.check + 'Added';
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.classList.remove('is-done'); btn.innerHTML = btn.dataset.html; }, 1600);
+}
+function announce(msg) { const s = document.getElementById('smsg'); s.textContent = ''; setTimeout(() => { s.textContent = msg; }, 30); }
+
+// Tell the app how tall the bar is, so its "Added to BOM" toast sits above it.
+function postFootHeight() {
+  const f = document.getElementById('foot');
+  toHub({ type: 'FABRICBOM_FOOT', height: f && !f.hidden ? Math.round(f.getBoundingClientRect().height) : 0 });
+}
+addEventListener('load', () => {
+  postFootHeight();
+  const f = document.getElementById('foot');
+  if (f && 'ResizeObserver' in window) new ResizeObserver(postFootHeight).observe(f);
+});
+
+function copyTSV() {
+  const rows = cartRowsFrom(_lastRows.length ? _lastRows : buildRows().rows);
+  if (!rows.length) return;
+  const tsv = ['Part number\tDescription\tQty\tType', ...rows.map(r => [r.sku, r.desc, r.qty, KIND_LABEL[r.kind] || ''].join('\t'))].join('\n');
+  navigator.clipboard?.writeText(tsv).then(() => announce('Copied ' + plural(rows.length, 'line item', 'line items') + '.'), () => {});
+}
+drawIcons();
+// ── end of kit JS ──
+
+// ── Product-specific ────────────────────────────────────────────────────────
+const PRODUCT = "FortiRecon";
+const BUILD_ID = 'fortirecon-bomgen-20261227-180000';
+const MODEL_FIELD = 'f-ed', QTY_FIELD = 'f-n';
+
+// Every part number this page can order: base → [term suffix, price list description, flag].
+// -DD follows the BOM's term; a literal suffix means the price list has only that term.
+const PN = {
+  "FC1-10-RNSVC-1300-02": ["-DD", "FortiRecon Security Orchestration 1 Year FortiRecon Security Orchestration Service providing 2000 playbooks executions per month capacity. Increase quantity to enable additional playbooks executions."],
+  "FC1-10-RNSVC-754-01": ["-DD", "FortiRecon internal Attack Surface Monitoring 1 Year FortiRecon internal Attack Surface Monitoring - 1 x /24 Network"],
+  "FC1-10-RNSVC-755-01": ["-DD", "FortiRecon Executive Monitoring 1 Year FortiRecon Executive Monitoring. Additional 5 Executives (stackable)"],
+  "FC1-10-RNSVC-756-01": ["-DD", "FortiRecon Vendor Monitoring 1 Year FortiRecon Vendor Monitoring. Additional 5 Vendors (stackable)"],
+  "FC2-10-RNSVC-533-02": ["-DD", "FortiRecon External Attack Surface Monitoring Service 1 Year FortiRecon External Attack Surface Monitoring - up to 500 monitored assets. FortiCare Premium Support included."],
+  "FC2-10-RNSVC-534-02": ["-DD", "FortiRecon External Attack Surface Monitoring & Brand Protect 1 Year FortiRecon External Attack Surface Monitoring & Brand Protect - up to 500 monitored assets. FortiCare Premium Support included."],
+  "FC2-10-RNSVC-535-02": ["-DD", "FortiRecon External Attack Surface Monitoring Brand Protect & Adversary Centric Intelligence 1 Year FortiRecon External Attack Surface Monitoring, Brand Protect & Adversary Centric Intelligence - up to 500 monitored assets. FortiCare Premium Support included."],
+  "FC2-10-RNSVC-754-01": ["-DD", "FortiRecon internal Attack Surface Monitoring 1 Year FortiRecon internal Attack Surface Monitoring - 5 x /24 Networks"],
+  "FC2-10-RNSVC-755-01": ["-DD", "FortiRecon Executive Monitoring 1 Year FortiRecon Executive Monitoring. Additional 10 Executives (stackable)"],
+  "FC2-10-RNSVC-756-01": ["-DD", "FortiRecon Vendor Monitoring 1 Year FortiRecon Vendor Monitoring. Additional 10 Vendors (stackable)"],
+  "FC3-10-RNSVC-533-02": ["-DD", "FortiRecon External Attack Surface Monitoring Service 1 Year FortiRecon External Attack Surface Monitoring - up to 1,000 monitored assets. FortiCare Premium Support included."],
+  "FC3-10-RNSVC-534-02": ["-DD", "FortiRecon External Attack Surface Monitoring & Brand Protect 1 Year FortiRecon External Attack Surface Monitoring & Brand Protect - up to 1,000 monitored assets. FortiCare Premium Support included."],
+  "FC3-10-RNSVC-535-02": ["-DD", "FortiRecon External Attack Surface Monitoring Brand Protect & Adversary Centric Intelligence 1 Year FortiRecon External Attack Surface Monitoring, Brand Protect & Adversary Centric Intelligence - up to 1,000 monitored assets. FortiCare Premium Support included."],
+  "FC3-10-RNSVC-755-01": ["-DD", "FortiRecon Executive Monitoring 1 Year FortiRecon Executive Monitoring. Additional 50 Executives (stackable)"],
+  "FC3-10-RNSVC-756-01": ["-DD", "FortiRecon Vendor Monitoring 1 Year FortiRecon Vendor Monitoring. Additional 50 Vendors (stackable)"],
+  "FC4-10-RNSVC-533-02": ["-DD", "FortiRecon External Attack Surface Monitoring Service 1 Year FortiRecon External Attack Surface Monitoring - up to 2,000 monitored assets. FortiCare Premium Support included."],
+  "FC4-10-RNSVC-534-02": ["-DD", "FortiRecon External Attack Surface Monitoring & Brand Protect 1 Year FortiRecon External Attack Surface Monitoring & Brand Protect - up to 2,000 monitored assets. FortiCare Premium Support included."],
+  "FC4-10-RNSVC-535-02": ["-DD", "FortiRecon External Attack Surface Monitoring Brand Protect & Adversary Centric Intelligence 1 Year FortiRecon External Attack Surface Monitoring, Brand Protect & Adversary Centric Intelligence - up to 2,000 monitored assets. FortiCare Premium Support included."],
+  "FC5-10-RNSVC-533-02": ["-DD", "FortiRecon External Attack Surface Monitoring Service 1 Year FortiRecon External Attack Surface Monitoring - up to 10,000 monitored assets. FortiCare Premium Support included."],
+  "FC5-10-RNSVC-534-02": ["-DD", "FortiRecon External Attack Surface Monitoring & Brand Protect 1 Year FortiRecon External Attack Surface Monitoring & Brand Protect - up to 10,000 monitored assets. FortiCare Premium Support included."],
+  "FC5-10-RNSVC-535-02": ["-DD", "FortiRecon External Attack Surface Monitoring Brand Protect & Adversary Centric Intelligence 1 Year FortiRecon External Attack Surface Monitoring, Brand Protect & Adversary Centric Intelligence - up to 10,000 monitored assets. FortiCare Premium Support included."],
+  "FC6-10-RNSVC-533-02": ["-DD", "FortiRecon External Attack Surface Monitoring Service 1 Year FortiRecon External Attack Surface Monitoring - up to 50,000 monitored assets. FortiCare Premium Support included."],
+  "FC6-10-RNSVC-534-02": ["-DD", "FortiRecon External Attack Surface Monitoring & Brand Protect 1 Year FortiRecon External Attack Surface Monitoring & Brand Protect - up to 50,000 monitored assets. FortiCare Premium Support included."],
+  "FC6-10-RNSVC-535-02": ["-DD", "FortiRecon External Attack Surface Monitoring Brand Protect & Adversary Centric Intelligence 1 Year FortiRecon External Attack Surface Monitoring, Brand Protect & Adversary Centric Intelligence - up to 50,000 monitored assets. FortiCare Premium Support included."],
+  "FC7-10-RNSVC-533-02": ["-DD", "FortiRecon External Attack Surface Monitoring Service 1 Year FortiRecon External Attack Surface Monitoring - up to 100,000 monitored assets. FortiCare Premium Support included."],
+  "FC7-10-RNSVC-534-02": ["-DD", "FortiRecon External Attack Surface Monitoring & Brand Protect 1 Year FortiRecon External Attack Surface Monitoring & Brand Protect - up to 100,000 monitored assets. FortiCare Premium Support included."],
+  "FC7-10-RNSVC-535-02": ["-DD", "FortiRecon External Attack Surface Monitoring Brand Protect & Adversary Centric Intelligence 1 Year FortiRecon External Attack Surface Monitoring, Brand Protect & Adversary Centric Intelligence - up to 100,000 monitored assets. FortiCare Premium Support included."],
+  "FC8-10-RNSVC-533-02": ["-DD", "FortiRecon External Attack Surface Monitoring Service 1 Year FortiRecon External Attack Surface Monitoring - 1 to 250,000 monitored assets. FortiCare Premium Support included."],
+  "FC8-10-RNSVC-534-02": ["-DD", "FortiRecon External Attack Surface Monitoring & Brand Protect 1 Year FortiRecon External Attack Surface Monitoring & Brand Protect - 1 to 250,000 monitored assets. FortiCare Premium Support included."],
+  "FC8-10-RNSVC-535-02": ["-DD", "FortiRecon External Attack Surface Monitoring Brand Protect & Adversary Centric Intelligence 1 Year FortiRecon External Attack Surface Monitoring, Brand Protect & Adversary Centric Intelligence - 1 to 250,000 monitored assets. FortiCare Premium Support included."],
+  "FC9-10-RNSVC-533-02": ["-DD", "FortiRecon External Attack Surface Monitoring Service 1 Year FortiRecon External Attack Surface Monitoring - 1 to 500,000 monitored assets. FortiCare Premium Support included."],
+  "FC9-10-RNSVC-534-02": ["-DD", "FortiRecon External Attack Surface Monitoring & Brand Protect 1 Year FortiRecon External Attack Surface Monitoring & Brand Protect - 1 to 500,000 monitored assets. FortiCare Premium Support included."],
+  "FC9-10-RNSVC-535-02": ["-DD", "FortiRecon External Attack Surface Monitoring Brand Protect & Adversary Centric Intelligence 1 Year FortiRecon External Attack Surface Monitoring, Brand Protect & Adversary Centric Intelligence - 1 to 500,000 monitored assets. FortiCare Premium Support included."],
+  "FCA-10-RNSVC-533-02": ["-DD", "FortiRecon External Attack Surface Monitoring Service 1 Year FortiRecon External Attack Surface Monitoring - 1 to 750,000 monitored assets. FortiCare Premium Support included."],
+  "FCA-10-RNSVC-534-02": ["-DD", "FortiRecon External Attack Surface Monitoring & Brand Protect 1 Year FortiRecon External Attack Surface Monitoring & Brand Protect - 1 to 750,000 monitored assets. FortiCare Premium Support included."],
+  "FCA-10-RNSVC-535-02": ["-DD", "FortiRecon External Attack Surface Monitoring Brand Protect & Adversary Centric Intelligence 1 Year FortiRecon External Attack Surface Monitoring, Brand Protect & Adversary Centric Intelligence - 1 to 750,000 monitored assets. FortiCare Premium Support included."],
+  "FCB-10-RNSVC-533-02": ["-DD", "FortiRecon External Attack Surface Monitoring Service 1 Year FortiRecon External Attack Surface Monitoring - 1 to 1M monitored assets. FortiCare Premium Support included."],
+  "FCB-10-RNSVC-534-02": ["-DD", "FortiRecon External Attack Surface Monitoring & Brand Protect 1 Year FortiRecon External Attack Surface Monitoring & Brand Protect - 1 to 1M monitored assets. FortiCare Premium Support included."],
+  "FCB-10-RNSVC-535-02": ["-DD", "FortiRecon External Attack Surface Monitoring Brand Protect & Adversary Centric Intelligence 1 Year FortiRecon External Attack Surface Monitoring, Brand Protect & Adversary Centric Intelligence - 1 to 1M monitored assets. FortiCare Premium Support included."],
+  "FRN-RT-L-1": ["", "Fortinet Red Teaming - Adversary Emulation service - up to 17000 combination of billable assets as per FortiRecon EASM and organization headcount."],
+  "FRN-RT-M-1": ["", "Fortinet Red Teaming - Adversary Emulation service - up to 9000 combination of billable assets as per FortiRecon EASM and organization headcount."],
+  "FRN-RT-S-1": ["", "Fortinet Red Teaming - Adversary Emulation service - up to 1800 combination of billable assets as per FortiRecon EASM and organization headcount."],
+  "FRN-RT-XL-1": ["", "Fortinet Red Teaming - Adversary Emulation service - up to 35000 combination of billable assets as per FortiRecon EASM and organization headcount."],
+  "FRN-RT-XS-1": ["", "Fortinet Red Teaming - Adversary Emulation service - up to 1000 combination of billable assets as per FortiRecon EASM and organization headcount."],
+  "FRN-TKD-10": ["", "FortiRecon Takedown Service FortiRecon Takedown Service Credits - 10 Takedowns. License must be activated within one year of purchase. Unused Takedowns credits expire three years after the date of activation."],
+  "FRN-TKD-5": ["", "FortiRecon Takedown Service FortiRecon Takedown Service Credits - 5 Takedowns. License must be activated within one year of purchase. Unused Takedown credits expire three years after the date of activation."],
+  "FRN-TKD-50": ["", "FortiRecon Takedown Service FortiRecon Takedown Service Credits - 50 Takedowns. License must be activated within one year of purchase. Unused Takedowns credits expire three years after the date of activation."],
+};
+// Fill the largest pack first; round the remainder up with the smallest.
+function pack(total, tiers) {
+  let left = total; const out = [];
+  for (const [size, base] of tiers) { const n = Math.floor(left / size); if (n) { out.push([base, n]); left -= n * size; } }
+  if (left > 0) { const s = tiers[tiers.length - 1][1], hit = out.find(o => o[0] === s); if (hit) hit[1]++; else out.push([s, 1]); }
+  return out;
+}
+const TIERS = [['2', 500], ['3', 1000], ['4', 2000], ['5', 10000], ['6', 50000], ['7', 100000], ['8', 250000], ['9', 500000], ['A', 750000], ['B', 1000000]];
+const tier = n => TIERS.find(t => n <= t[1]);
+const BLOCKS = [[50, 3], [10, 2], [5, 1]];
+const blocks = (add, n, code, unit) => pack(n, BLOCKS).forEach(([b, q]) => add('Add-ons', `FC${b}-10-RNSVC-${code}-01`, q, 'opt', `${{ 3: 50, 2: 10, 1: 5 }[b]} ${unit} each`));
+const rules = () => ({});
+function mainRows(v, add) { add('Subscriptions', `FC${tier(v.n)[0]}-10-RNSVC-${v.ed}-02`, 1, 'req'); }
+const ADDONS = {
+  iasm: (v, add) => pack(v.iasm, [[5, 2], [1, 1]]).forEach(([b, q]) => add('Add-ons', `FC${b}-10-RNSVC-754-01`, q, 'opt', b === 2 ? '5 networks each' : '1 network each')),
+  so: (v, add) => add('Add-ons', 'FC1-10-RNSVC-1300-02', v.so, 'opt'),
+  ex: (v, add) => blocks(add, v.ex, 755, 'people'),
+  td: (v, add) => pack(v.td, [[50, 50], [10, 10], [5, 5]]).forEach(([b, q]) => add('Add-ons', 'FRN-TKD-' + b, q, 'opt')),
+  vm: (v, add) => blocks(add, v.vm, 756, 'vendors'),
+  rt: (v, add) => v.rt && add('Add-ons', `FRN-RT-${v.rt}-1`, 1, 'opt'),
+};
+const labelOf = v => `${{ 533: 'EASM', 534: 'EASM + BP', 535: 'EASM + BP + ACI' }[v.ed]} · ${tier(v.n)[1].toLocaleString()}`;
+
+// Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
+const FIELDS = [
+  { id:'ed', t:'radio', err:"Choose an edition" },
+  { id:'n', t:'num', unit:"assets", min:1, max:1000000, val:500, when: v => v.ed, hint: v => v.n ? 'Covers up to ' + tier(v.n)[1].toLocaleString() + ' assets' : '' },
+  { id:'iasm', t:'num', unit:"networks", min:0, max:500, val:0, avail: v => v.n > 0 },
+  { id:'so', t:'num', unit:"× 2,000 runs", min:0, max:99, val:0, avail: v => v.n > 0 },
+  { id:'ex', t:'num', unit:"people", min:0, max:1000, val:0, avail: v => v.n > 0 && v.ed!=='533' },
+  { id:'td', t:'num', unit:"takedowns", min:0, max:1000, val:0, avail: v => v.n > 0 && v.ed!=='533' },
+  { id:'vm', t:'num', unit:"vendors", min:0, max:1000, val:0, avail: v => v.n > 0 && v.ed==='535' },
+  { id:'rt', t:'sel', val:"", req:false, ph:"None", avail: v => v.n > 0 },
+];
+const CALLOUTS = [['c1', v => v.ed]];
+
+// ── Shared page behavior ────────────────────────────────────────────────────
+let _lastRows = [], _lastLabel = '', _lastMeta = {}, _tried = false;
+const $ = id => document.getElementById(id);
+const fid = f => (f.t === 'chk' && f.addon ? 'addon-' : 'f-') + f.id;
+const EMPTY = { radio: null, sel: '', num: 0, chk: false };
+
+// A part number by its base (no term). PN holds only part numbers found in the price list.
+function part(base, qty, kind, note) {
+  const p = PN[base];
+  if (!p) throw new Error('Not in the price list: ' + base);
+  const row = { sku: base + p[0], desc: p[1], qty, kind };
+  if (note) row.note = note;
+  if (/^-\d\d$/.test(p[0])) row.keepTerm = true;   // sold in one term only
+  return row;
+}
+
+// Values → rows, label and problems. Everything the page shows or sends comes from here.
+const SECTIONS = ['Hardware', 'Support', 'Subscriptions', 'Licenses', 'Add-ons', 'Accessories'];
+function calc(v) {
+  const errors = {};
+  for (const f of FIELDS) {
+    if (f.when && !f.when(v)) continue;
+    if ((f.t === 'radio' || (f.t === 'sel' && f.req)) && !v[f.id]) errors[fid(f)] = f.err;
+    if (f.t === 'num' && !(v[f.id] >= f.min)) errors[fid(f)] = `Enter at least ${f.min.toLocaleString()} ${f.unit}`;
+    if (f.t === 'num' && v[f.id] > f.max) errors[fid(f)] = `Enter ${f.max.toLocaleString()} or fewer`;
+  }
+  Object.entries(rules(v)).forEach(([id, msg]) => { errors[id] ||= msg; });
+  const addonParts = {}, by = {};
+  let rows = [], label = PRODUCT;
+  if (!Object.keys(errors).length) {
+    const add = (section, base, qty, kind, note) => { if (qty > 0) (by[section] ||= []).push(part(base, qty, kind, note)); };
+    const warnings = [];
+    mainRows(v, add, text => warnings.push({ sku: '⚠', desc: text, qty: null, kind: 'note' }));
+    for (const [id, fn] of Object.entries(ADDONS)) {
+      const f = FIELDS.find(x => x.id === id);
+      if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) continue;
+      const out = [];
+      fn(v, (section, base, qty, kind, note) => { if (qty > 0) out.push([section, base, qty, kind, note]); });
+      addonParts[id] = out.map(o => part(o[1], o[2], o[3], o[4]));
+      if (v[id]) out.forEach(o => add(...o));
+    }
+    rows = [...SECTIONS.filter(s => by[s]).flatMap(s => [{ section: s }, ...by[s]]), ...warnings];
+    label = `${PRODUCT} ${labelOf(v)}`;
+  }
+  const meta = { buildId: BUILD_ID, ...Object.fromEntries(Object.entries(v).filter(([, x]) => x)) };
+  return { rows, label, meta, errors, addonParts };
+}
+
+function readValues() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) { v[f.id] = EMPTY[f.t]; continue; }
+    v[f.id] = f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+  }
+  return v;
+}
+function buildRows() { return calc(readValues()); }
+
+// Show, hide and refill controls to match the choices so far.
+function syncForm() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f)), on = !f.when || f.when(v), usable = on && (!f.avail || f.avail(v));
+    $('w-' + f.id).hidden = !on;
+    if (f.avail) { setDisabled(el, !usable); $('w-' + f.id).setAttribute('aria-disabled', String(!usable)); if (!usable && f.t === 'chk') el.checked = false; }
+    if (on && f.opts) {
+      const list = f.opts(v), key = JSON.stringify(list);
+      if (el.dataset.key !== key) {
+        const was = el.value;
+        el.innerHTML = (f.ph ? `<option value="">${esc(f.ph)}</option>` : '') + list.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');
+        el.dataset.key = key;
+        el.value = list.some(o => o[0] === was) ? was : f.ph ? '' : list[0]?.[0] ?? '';
+      }
+    }
+    if (on && f.off) el.querySelectorAll('[role=radio]').forEach(b => {
+      const off = f.off(v, b.dataset.value); setDisabled(b, off);
+      if (off && b.getAttribute('aria-checked') === 'true') selectRadio(el, null);
+    });
+    v[f.id] = !usable ? EMPTY[f.t] : f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+    if (f.hint) $('h-' + f.id).textContent = usable ? f.hint(v) || '' : '';
+  }
+  CALLOUTS.forEach(([id, when]) => { $(id).hidden = !when(v); });
+  document.querySelectorAll('[data-step]').forEach(card => {
+    const wait = card.querySelector('[data-wait]');
+    if (wait) wait.hidden = [...card.querySelectorAll('[data-w]')].some(w => !w.hidden);
+  });
+}
+
+function pick(group, v) { selectRadio($('f-' + group), v); refresh(); }
+
+function generateBOM() {
+  _tried = true;
+  const r = buildRows();
+  showErrors(r.errors);
+  if (Object.keys(r.errors).length) return false;
+  _lastRows = r.rows; _lastLabel = r.label; _lastMeta = r.meta;
+  return true;
+}
+
+function refresh() {
+  syncForm();
+  const r = buildRows();
+  _lastRows = r.rows;
+  if (_tried) showErrors(r.errors);
+  const first = Object.values(r.errors)[0];
+  renderLines($('out'), r.rows, { empty: first ? first + ' to see the part numbers.' : 'Nothing to add yet.' });
+  renderFoot(r.label, r.rows, first);
+  Object.keys(ADDONS).forEach(id => {
+    const parts = r.addonParts[id] || [];
+    $('sku-' + id).innerHTML = parts.length ? parts.map(p => skuHtml(p.sku) + (p.qty > 1 ? ` ×${p.qty.toLocaleString()}` : '')).join(', ') : '—';
+  });
+}
+
+function addToProjectBOM() {
+  if (!generateBOM()) { focusFirstError(); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:_lastLabel, rows:cartRowsFrom(_lastRows), meta:_lastMeta });
+  flashAdded($('add-btn'));
+  announce(`Added ${_lastLabel} to your BOM.`);
+  return true;
+}
+
+function resetForm() {
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if (f.t === 'radio') selectRadio(el, null); else if (f.t === 'chk') el.checked = false; else el.value = f.val;
+  }
+  _tried = false; showErrors({});
+  refresh();
+}
+
+function toggleCmp(btn) {
+  const rows = document.querySelectorAll('#cmp .cmp-extra'), show = rows[0].hidden;
+  rows.forEach(r => { r.hidden = !show; });
+  btn.textContent = show ? 'Show fewer rows' : btn.dataset.more;
+  btn.setAttribute('aria-expanded', String(show));
+}
+
+const _examples = {
+};
+const _exQty = {};
+function renderExamples() {
+  const el = $('ex-list'); if (!el) return;
+  el.innerHTML = Object.entries(_examples).map(([id, ex]) => {
+    const c = lineCounts(ex.rows);
+    return `<section class="card example-card" data-fb-role="example-card" data-example-id="${id}" aria-labelledby="h-ex-${id}">
+      <div class="card-h"><h2 id="h-ex-${id}">${esc(ex.title)}</h2><span class="card-m">${plural(c.lines, 'line item', 'line items')}</span></div>
+      <p>${esc(ex.scenario)}</p>
+      <ul class="lines edit" id="ex-${id}" aria-label="Part numbers in ${esc(ex.title)}"></ul>
+      <div class="acts">
+        <button type="button" class="tb-btn" data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')">${IC.plus}Add to BOM</button>
+        <button type="button" class="lnk" data-fb-role="reset-example" data-example-id="${id}" onclick="resetExample('${id}')">Reset quantities</button>
+      </div>
+    </section>`;
+  }).join('');
+  Object.entries(_examples).forEach(([id, ex]) => renderLines($('ex-' + id), ex.rows, { edit:id }));
+}
+function onExampleQty(inp) { (_exQty[inp.dataset.ex] ||= {})[inp.dataset.i] = Math.max(0, parseInt(inp.value, 10) || 0); }
+function readExampleRows(id) { const ex = _examples[id]; return ex ? ex.rows.map((r, i) => r.sku ? { ...r, qty: _exQty[id]?.[i] ?? r.qty } : r) : []; }
+function addExampleToProjectBOM(id) {
+  const ex = _examples[id]; if (!ex) return false;
+  const rows = cartRowsFrom(readExampleRows(id)).filter(r => r.qty > 0);
+  if (!rows.length) { announce('Set at least one quantity above zero.'); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:`${PRODUCT} · ${ex.title}`, rows, meta:{ buildId:BUILD_ID, source:'example', exampleId:id } });
+  flashAdded(document.querySelector(`[data-fb-role=add-example][data-example-id="${id}"]`));
+  announce(`Added ${ex.title} to your BOM.`);
+  return true;
+}
+function resetExample(id) { delete _exQty[id]; if (_examples[id]) renderLines($('ex-' + id), _examples[id].rows, { edit:id }); }
+
+// Build report (?qa=1): one entry per part number, from the same table the page orders from.
+const BUILD_REPORT = Object.entries(PN).map(([base, p]) => ({ sku: base + p[0], r: p[2] ? '⚠ ' + p[2] : '✓ exact', note: p[1] }));
+if (new URLSearchParams(location.search).get('qa') === '1') {
+  $('tab-buildreport').hidden = false;
+  $('br-list').innerHTML = BUILD_REPORT.map(x =>
+    `<li class="ln"><div class="ln-main"><span class="sk">${esc(x.sku)}</span><span class="ln-note">${esc(x.note)}</span><span class="ln-m"><span class="tag ${x.r[0] === '✓' ? 'k-ok' : 'k-warn'}">${esc(x.r)}</span></span></div></li>`).join('');
+}
+
+// For agents and tests: read the page and drive it without clicking.
+window.fabricbomPage = Object.freeze({
+  schemaVersion: '2.0.2',
+  product: PRODUCT,
+  buildId: BUILD_ID,
+  getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
+  getState() {
+    const r = buildRows();
+    return {
+      activeTab: document.querySelector('[role="tab"][aria-selected="true"]')?.dataset.panel || null,
+      fields: Object.fromEntries(Object.keys(this.getMeta().form).map(id => {
+        const el = $(id);
+        return [id, el.matches('[role=radiogroup]') ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null : el.type === 'checkbox' ? el.checked : el.value];
+      })),
+      label: r.label, rows: r.rows.map(x => ({ ...x })), problems: { ...r.errors },
+    };
+  },
+  setTab(id) { switchTab(id); },
+  setField(id, value) {
+    const el = $(id); if (!el || el.getAttribute('aria-disabled') === 'true' || el.disabled) return false;
+    if (el.matches('[role=radiogroup]')) { const b = el.querySelector(`[role=radio][data-value="${value}"]:not([aria-disabled="true"])`); if (!b) return false; b.click(); return true; }
+    if (el.type === 'checkbox') el.checked = !!value; else el.value = String(value);
+    el.dispatchEvent(new Event(el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'input', { bubbles:true }));
+    return true;
+  },
+  setModel(id) { return this.setField(MODEL_FIELD, id); },
+  setQuantity(n) { return this.setField(QTY_FIELD, n); },
+  setAddon(id, on) { return this.setField('addon-' + id, on); },
+  preview() { return generateBOM(); },
+  addToProject() { return addToProjectBOM(); },
+  reset() { resetForm(); },
+  listExamples() { return Object.keys(_examples); },
+  addExample(id) { return addExampleToProjectBOM(id); },
+});
+
+renderExamples();
+refresh();
 </script>
 </body>
 </html>
