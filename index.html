@@ -1154,16 +1154,25 @@
     body{background:#fff;overflow:auto;height:auto;}
     #top-bar,#sidebar,#ch,#toast,#pfw,#copy-menu,#project-menu,#add-menu,#act-menu,#kind-popover,#sheet-backdrop,#ri-modal,#skc,#plc,#bph,#notif-panel{display:none!important;}
     #main{display:block;}
-    #pbv{display:block!important;overflow:visible;}
+    #pbv{display:block!important;overflow:visible;background:#fff;}
     .pbv-inner{padding:0;max-width:none;gap:16px;}
     #sbar,#ro-banner,.kebab,.bgr-add,.bg-edit,.drag-handle,.row-grip,.bi-act,.bi-open,.bgr-toggle,.bi-head .bi-ic,
     #pi-edit-btn,#pi-expand-btn,.ph-term-wrap,#proj-info-card .lcb,.bi-note-ed,.bom-drop-sentinel{display:none!important;}
     .ph-term-print{display:inline!important;}
     .bi-term{display:none!important;}
     .ph-notes-text{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;}
-    .bg{break-inside:avoid;border-color:#CCD1DA;}
-    .bom-group-row{break-after:avoid;}
-    .bt-head,.bi{--c-grip:10px!important;--c-act:8px!important;--c-qty:52px!important;--c-type:100px!important;--c-price:96px!important;--c-total:104px!important;}
+    /* Products may split across pages, but only between line items: a heading
+       stays with its first row, and a product's last row is never left alone */
+    #bgc{display:block;}
+    /* Collapsed sections print in full: their products are in the total */
+    .bg{display:block!important;margin-bottom:14px;border-color:#CCD1DA;-webkit-box-decoration-break:clone;box-decoration-break:clone;}
+    .bom-group-row,.bgh,.bt-head,.bi{break-inside:avoid;}
+    .bom-group-row,.bgh,.bt-head,.bi.bi-head{break-after:avoid;}
+    .bg > .bi:last-child{break-before:avoid;}
+    #bf-noprice{display:none!important;}
+    .bi{padding:7px 0;}
+    .bi.bi-head{padding:7px 6px 0 0;}
+    .bt-head,.bi{--c-grip:10px!important;--c-act:8px!important;--c-qty:52px!important;--c-type:100px!important;--c-price:96px!important;--c-total:126px!important;}
     #bgc.no-pricing .bt-head,#bgc.no-pricing .bi{--c-price:0px!important;--c-total:0px!important;}
     #bgc:not(.no-pricing) .bi-price,#bgc:not(.no-pricing) .c-price{display:block!important;}
     .qty-input,.label-input{border-color:transparent!important;background:transparent!important;box-shadow:none!important;}
