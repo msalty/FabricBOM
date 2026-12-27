@@ -52,6 +52,8 @@ Table cells that couldn't be read are printed as they are, to check by hand.
 and the PDF link is read from there on every run. If Fortinet renames or drops a guide, the check
 fails and says which one. New product pages need an entry; the check fails without one.
 FortiPresence has no ordering guide, so it links straight to its datasheet.
+FortiNDR's guide has no document id, so its page cites the date stored in the PDF
+(`dated 2026-11-03`).
 FortiAP's guide is tracked, but its datasheet (`FAP-DAT-…`) is not.
 
 GitHub pauses scheduled workflows in public repositories after 60 days without activity; it
