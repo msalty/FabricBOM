@@ -8,6 +8,7 @@ See README.md in this directory. Needs pdfplumber.
 """
 import argparse
 import hashlib
+import html as htmllib
 import io
 import json
 import re
@@ -19,6 +20,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 PRODUCTS = HERE.parent.parent / "products"
 BASELINES = HERE / "baselines"
+# The source of truth: Fortinet's own list of its current ordering guides
+INDEX = "https://docs.fortinet.com/ordering-guides"
 
 # FDD-OG-R13-20261020. FortiAP's guide uses "OS"; FortiPresence only has a datasheet.
 REVISION = r"[A-Z]{2,8}-%s-R\d+-\d{7,8}"
@@ -68,11 +71,25 @@ def part_numbers(chunks):
     return services, other
 
 
+def fetch(url):
+    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    return urllib.request.urlopen(request, timeout=60).read()
+
+
+def read_index():
+    """Guide title → PDF link, as listed on docs.fortinet.com."""
+    page = fetch(INDEX).decode("utf-8", "replace")
+    links = re.findall(r'<a\s[^>]*href="([^"]+\.pdf)"[^>]*>([^<]+)</a>', page)
+    index = {" ".join(htmllib.unescape(title).split()): htmllib.unescape(url) for url, title in links}
+    if not index:
+        raise ValueError(f"no guides found on {INDEX}")
+    return index
+
+
 def read_guide(url):
     import pdfplumber
 
-    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    data = urllib.request.urlopen(request, timeout=60).read()
+    data = fetch(url)
     if not data.startswith(b"%PDF"):
         raise ValueError("the link no longer returns a PDF")
     cells, lines = [], []
@@ -138,9 +155,15 @@ def compare_with_baseline(guide, base):
     }
 
 
-def check(name, url):
-    result = {"page": name, "url": url, "status": "error"}
+def check(name, guide_name, index):
+    result = {"page": name, "status": "error"}
     try:
+        url = guide_name
+        if guide_name and not guide_name.startswith("https://"):
+            if guide_name not in index:
+                raise ValueError(f'"{guide_name}" is not listed on {INDEX}')
+            url = index[guide_name]
+        result["url"] = url
         html = (PRODUCTS / f"{name}-bomgen.html").read_text(encoding="utf-8")
         result["on_page"] = find_revision(html)
         if not url:
@@ -244,8 +267,9 @@ def main():
         parser.error("--accept needs the pages you updated")
     names = args.pages or list(guides)
 
+    index = read_index()
     with ProcessPoolExecutor(max_workers=4) as pool:
-        results = list(pool.map(check, names, [guides[n] for n in names]))
+        results = list(pool.map(check, names, [guides[n] for n in names], [index] * len(names)))
 
     if args.accept:
         return 0 if all([accept(r) for r in results]) else 1

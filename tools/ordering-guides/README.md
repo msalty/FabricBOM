@@ -1,7 +1,8 @@
 # Ordering guide checks
 
 Every product page is built from a Fortinet ordering guide and cites its revision
-(for example `FDD-OG-R12-20260323`). `check.py` downloads the current guides, compares
+(for example `FDD-OG-R12-20260323`). `check.py` finds the current guides on
+https://docs.fortinet.com/ordering-guides, the source of truth, downloads them, compares
 revisions, and lists the part numbers that differ. The page's own text is the only place
 its revision is written down.
 
@@ -47,9 +48,10 @@ Table cells that couldn't be read are printed as they are, to check by hand.
 
 ## Guide links
 
-`guides.json` maps each page to its PDF. New product pages need an entry; the check fails without
-one. `null` means the link isn't known and the page has to be checked by hand (currently
-FortiMail Workspace). FortiPresence has no ordering guide, so its datasheet is used.
+`guides.json` maps each page to the guide's title on https://docs.fortinet.com/ordering-guides,
+and the PDF link is read from there on every run. If Fortinet renames or drops a guide, the check
+fails and says which one. New product pages need an entry; the check fails without one.
+FortiPresence has no ordering guide, so it links straight to its datasheet.
 FortiAP's guide is tracked, but its datasheet (`FAP-DAT-…`) is not.
 
 GitHub pauses scheduled workflows in public repositories after 60 days without activity; it
