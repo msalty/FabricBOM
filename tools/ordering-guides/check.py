@@ -173,6 +173,8 @@ def check(name, guide_name, index):
         if not url:
             result["status"] = "untracked"
             return result
+        href = re.search(r'<a\s[^>]*href="([^"]+)"[^>]*data-fb-role="ordering-guide"', html)
+        result["page_link"] = htmllib.unescape(href.group(1)) if href else None
         guide = read_guide(url)
         result["current"] = guide["revision"]
         baseline = BASELINES / f"{name}.json"
@@ -210,6 +212,10 @@ def accept(result):
     return True
 
 
+def wrong_links(results):
+    return [r for r in results if "page_link" in r and r["page_link"] != r["url"]]
+
+
 def report(results):
     groups = {s: [r for r in results if r["status"] == s] for s in ("stale", "error", "untracked", "current")}
     out = [f"**{len(groups['stale'])} out of date, {len(groups['current'])} current, "
@@ -225,6 +231,10 @@ def report(results):
     if groups["error"]:
         out += ["**Could not be checked**", ""]
         out += [f"- {r['page']}: {r['error']}" for r in groups["error"]] + [""]
+    if wrong_links(results):
+        out += ["**Guide link at the top of the page is missing or wrong**", ""]
+        out += [f"- {r['page']}: {r['page_link'] or 'no link'}, should be {r['url']}"
+                for r in wrong_links(results)] + [""]
     if groups["untracked"]:
         out += ["**No guide link in guides.json, check by hand**", ""]
         out += [f"- {r['page']}: built from {r['on_page']}" for r in groups["untracked"]] + [""]
@@ -291,8 +301,8 @@ def main():
         args.summary.write_text(summary)
     print(summary)
     print(details(results))
-    # Out-of-date pages are the normal output; only a check that didn't run is a failure
-    return 2 if any(r["status"] == "error" for r in results) else 0
+    # Out-of-date pages are the normal output; a check that didn't run or a wrong link is a failure
+    return 2 if any(r["status"] == "error" for r in results) or wrong_links(results) else 0
 
 
 if __name__ == "__main__":

@@ -7,7 +7,7 @@ gh label create "$label" --description "Product pages behind Fortinet's ordering
 issue=$(gh issue list --label "$label" --state open --limit 1 --json number --jq '.[0].number // empty')
 
 # The third column of the table: the current guide of each out-of-date page
-stale_guides() { { grep -oE '\| \[[A-Z0-9-]+\]\(' || true; } | tr -d '|[]( ' | sort -u; }
+stale_guides() { { grep -oE '\| \[[A-Za-z0-9 -]+\]\(' || true; } | tr -d '|[]( ' | sort -u; }
 stale_guides < summary.md > new.txt
 
 if [ ! -s new.txt ]; then

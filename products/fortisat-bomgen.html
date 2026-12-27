@@ -2,7 +2,7 @@
 <!--
   FabricBOM Build Report
   Product: FortiSAT
-  Spec: fabricbom-bomgen-spec-v2.0.2
+  Spec: fabricbom-bomgen-spec-v2.0.3
   Source ordering guide: FSAT-OG-R1-20260310
   Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
   Generated: 2026-12-27
@@ -37,8 +37,8 @@
 <title>FortiSAT BOM builder — FabricBOM</title>
 <meta name="description" content="Build a FortiSAT bill of materials: a plan and number of users, then add the part numbers to your FabricBOM BOM.">
 <meta name="robots" content="noindex">
-<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
-<meta name="build-id" content="fortisat-bomgen-20261227-180000">
+<meta name="build-timestamp" content="2026-12-27T20:30:00Z">
+<meta name="build-id" content="fortisat-bomgen-20261227-203000">
 <style>
   /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
      Paste verbatim. Product-specific CSS goes in the block marked
@@ -324,11 +324,11 @@
 <body>
 <script type="application/json" id="fabricbom-page-meta">
 {
-  "schemaVersion": "2.0.2",
-  "spec": "fabricbom-bomgen-spec-v2.0.2",
+  "schemaVersion": "2.0.3",
+  "spec": "fabricbom-bomgen-spec-v2.0.3",
   "product": "FortiSAT",
-  "buildId": "fortisat-bomgen-20261227-180000",
-  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "buildId": "fortisat-bomgen-20261227-203000",
+  "buildTimestamp": "2026-12-27T20:30:00Z",
   "orderingGuide": "FSAT-OG-R1-20260310",
   "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
   "tabs": [
@@ -400,7 +400,7 @@
 <h1>FortiSAT</h1>
 </div>
 <p class="pg-sub">Pick a plan and number of users. The part numbers go to your BOM.</p>
-<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide FSAT-OG-R1-20260310 · Checked against the 2026Q4 price list</span></p>
+<p class="pg-src"><i data-ic="doc"></i><span><a class="lnk" href="https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortisat.pdf" target="_blank" rel="noopener" data-fb-role="ordering-guide">Ordering guide (PDF)<span class="visually-hidden"> (opens in a new tab)</span></a></span></p>
 </header>
 <nav class="tabs" role="tablist" aria-label="FortiSAT BOM builder sections" data-fb-role="tablist">
 <button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
@@ -485,7 +485,7 @@
 </section>
 </section>
 </main>
-<footer class="build-stamp" role="contentinfo">Build <code>fortisat-bomgen-20261227-180000</code> · Ordering guide FSAT-OG-R1-20260310 · 2026Q4 price list</footer>
+<footer class="build-stamp" role="contentinfo">Ordering guide FSAT-OG-R1-20260310 · Checked against the 2026Q4 price list · Build <code>fortisat-bomgen-20261227-203000</code></footer>
 </div>
 <div id="foot" role="region" aria-label="Add to BOM">
 <div class="f-in">
@@ -683,7 +683,7 @@ drawIcons();
 
 // ── Product-specific ────────────────────────────────────────────────────────
 const PRODUCT = "FortiSAT";
-const BUILD_ID = 'fortisat-bomgen-20261227-180000';
+const BUILD_ID = 'fortisat-bomgen-20261227-203000';
 const MODEL_FIELD = 'f-ed', QTY_FIELD = 'f-n';
 
 // Every part number this page can order: base → [term suffix, price list description, flag].
@@ -910,7 +910,7 @@ if (new URLSearchParams(location.search).get('qa') === '1') {
 
 // For agents and tests: read the page and drive it without clicking.
 window.fabricbomPage = Object.freeze({
-  schemaVersion: '2.0.2',
+  schemaVersion: '2.0.3',
   product: PRODUCT,
   buildId: BUILD_ID,
   getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },

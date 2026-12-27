@@ -2,7 +2,7 @@
 <!--
   FabricBOM Build Report
   Product: FortiDDoS
-  Spec: fabricbom-bomgen-spec-v2.0.2
+  Spec: fabricbom-bomgen-spec-v2.0.3
   Source ordering guide: FDD-OG-R13-20261020
   Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
   Generated: 2026-12-27
@@ -76,8 +76,8 @@
 <title>FortiDDoS BOM builder — FabricBOM</title>
 <meta name="description" content="Build a FortiDDoS bill of materials: a deployment, model and support, then add the part numbers to your FabricBOM BOM.">
 <meta name="robots" content="noindex">
-<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
-<meta name="build-id" content="fortiddos-bomgen-20261227-180000">
+<meta name="build-timestamp" content="2026-12-27T20:30:00Z">
+<meta name="build-id" content="fortiddos-bomgen-20261227-203000">
 <style>
   /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
      Paste verbatim. Product-specific CSS goes in the block marked
@@ -363,11 +363,11 @@
 <body>
 <script type="application/json" id="fabricbom-page-meta">
 {
-  "schemaVersion": "2.0.2",
-  "spec": "fabricbom-bomgen-spec-v2.0.2",
+  "schemaVersion": "2.0.3",
+  "spec": "fabricbom-bomgen-spec-v2.0.3",
   "product": "FortiDDoS",
-  "buildId": "fortiddos-bomgen-20261227-180000",
-  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "buildId": "fortiddos-bomgen-20261227-203000",
+  "buildTimestamp": "2026-12-27T20:30:00Z",
   "orderingGuide": "FDD-OG-R13-20261020",
   "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
   "tabs": [
@@ -454,7 +454,7 @@
 <h1>FortiDDoS</h1>
 </div>
 <p class="pg-sub">Pick a deployment, model and support. The part numbers go to your BOM.</p>
-<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide FDD-OG-R13-20261020 · Checked against the 2026Q4 price list</span></p>
+<p class="pg-src"><i data-ic="doc"></i><span><a class="lnk" href="https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortiddos.pdf" target="_blank" rel="noopener" data-fb-role="ordering-guide">Ordering guide (PDF)<span class="visually-hidden"> (opens in a new tab)</span></a></span></p>
 </header>
 <nav class="tabs" role="tablist" aria-label="FortiDDoS BOM builder sections" data-fb-role="tablist">
 <button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
@@ -582,7 +582,7 @@
 </section>
 </section>
 </main>
-<footer class="build-stamp" role="contentinfo">Build <code>fortiddos-bomgen-20261227-180000</code> · Ordering guide FDD-OG-R13-20261020 · 2026Q4 price list</footer>
+<footer class="build-stamp" role="contentinfo">Ordering guide FDD-OG-R13-20261020 · Checked against the 2026Q4 price list · Build <code>fortiddos-bomgen-20261227-203000</code></footer>
 </div>
 <div id="foot" role="region" aria-label="Add to BOM">
 <div class="f-in">
@@ -780,7 +780,7 @@ drawIcons();
 
 // ── Product-specific ────────────────────────────────────────────────────────
 const PRODUCT = "FortiDDoS";
-const BUILD_ID = 'fortiddos-bomgen-20261227-180000';
+const BUILD_ID = 'fortiddos-bomgen-20261227-203000';
 const MODEL_FIELD = 'f-model', QTY_FIELD = 'f-qty';
 
 // Every part number this page can order: base → [term suffix, price list description, flag].
@@ -1053,7 +1053,7 @@ if (new URLSearchParams(location.search).get('qa') === '1') {
 
 // For agents and tests: read the page and drive it without clicking.
 window.fabricbomPage = Object.freeze({
-  schemaVersion: '2.0.2',
+  schemaVersion: '2.0.3',
   product: PRODUCT,
   buildId: BUILD_ID,
   getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
