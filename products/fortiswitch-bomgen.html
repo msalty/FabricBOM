@@ -1,942 +1,1581 @@
 <!DOCTYPE html>
+<!--
+  FabricBOM Build Report
+  Product: FortiSwitch
+  Spec: fabricbom-bomgen-spec-v2.0.2
+  Source ordering guide: FSW-OG-R24-20260921
+  Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
+  Generated: 2026-12-27
+
+  SKU Reconciliation:
+  ✓  exact                           FC-10-148FF-210-02-DD
+  ✓  exact                           FC-10-148FF-211-02-DD
+  ✓  exact                           FC-10-148FF-212-02-DD
+  ✓  exact                           FC-10-148FF-247-02-DD
+  ✓  exact                           FC-10-148FF-284-02-DD
+  ✓  exact                           FC-10-148FF-301-02-DD
+  ✓  exact                           FC-10-148FF-314-02-DD
+  ✓  exact                           FC-10-148FN-210-02-DD
+  ✓  exact                           FC-10-148FN-211-02-DD
+  ✓  exact                           FC-10-148FN-212-02-DD
+  ✓  exact                           FC-10-148FN-247-02-DD
+  ✓  exact                           FC-10-148FN-284-02-DD
+  ✓  exact                           FC-10-148FN-301-02-DD
+  ✓  exact                           FC-10-148FN-314-02-DD
+  ✓  exact                           FC-10-148FP-210-02-DD
+  ✓  exact                           FC-10-148FP-211-02-DD
+  ✓  exact                           FC-10-148FP-212-02-DD
+  ✓  exact                           FC-10-148FP-247-02-DD
+  ✓  exact                           FC-10-148FP-284-02-DD
+  ✓  exact                           FC-10-148FP-301-02-DD
+  ✓  exact                           FC-10-148FP-314-02-DD
+  ✓  exact                           FC-10-324G1-210-02-DD
+  ✓  exact                           FC-10-324G1-211-02-DD
+  ✓  exact                           FC-10-324G1-212-02-DD
+  ✓  exact                           FC-10-324G1-247-02-DD
+  ✓  exact                           FC-10-324G1-284-02-DD
+  ✓  exact                           FC-10-324G1-301-02-DD
+  ✓  exact                           FC-10-324G1-314-02-DD
+  ✓  exact                           FC-10-324GE-210-02-DD
+  ✓  exact                           FC-10-324GE-211-02-DD
+  ✓  exact                           FC-10-324GE-212-02-DD
+  ✓  exact                           FC-10-324GE-247-02-DD
+  ✓  exact                           FC-10-324GE-284-02-DD
+  ✓  exact                           FC-10-324GE-301-02-DD
+  ✓  exact                           FC-10-324GE-314-02-DD
+  ✓  exact                           FC-10-324GF-210-02-DD
+  ✓  exact                           FC-10-324GF-211-02-DD
+  ✓  exact                           FC-10-324GF-212-02-DD
+  ✓  exact                           FC-10-324GF-247-02-DD
+  ✓  exact                           FC-10-324GF-284-02-DD
+  ✓  exact                           FC-10-324GF-301-02-DD
+  ✓  exact                           FC-10-324GF-314-02-DD
+  ✓  exact                           FC-10-324GI-210-02-DD
+  ✓  exact                           FC-10-324GI-211-02-DD
+  ✓  exact                           FC-10-324GI-212-02-DD
+  ✓  exact                           FC-10-324GI-247-02-DD
+  ✓  exact                           FC-10-324GI-284-02-DD
+  ✓  exact                           FC-10-324GI-301-02-DD
+  ✓  exact                           FC-10-324GI-314-02-DD
+  ✓  exact                           FC-10-324GN-210-02-DD
+  ✓  exact                           FC-10-324GN-211-02-DD
+  ✓  exact                           FC-10-324GN-212-02-DD
+  ✓  exact                           FC-10-324GN-247-02-DD
+  ✓  exact                           FC-10-324GN-284-02-DD
+  ✓  exact                           FC-10-324GN-301-02-DD
+  ✓  exact                           FC-10-324GN-314-02-DD
+  ✓  exact                           FC-10-348GF-210-02-DD
+  ✓  exact                           FC-10-348GF-211-02-DD
+  ✓  exact                           FC-10-348GF-212-02-DD
+  ✓  exact                           FC-10-348GF-247-02-DD
+  ✓  exact                           FC-10-348GF-284-02-DD
+  ✓  exact                           FC-10-348GF-301-02-DD
+  ✓  exact                           FC-10-348GF-314-02-DD
+  ✓  exact                           FC-10-348GN-210-02-DD
+  ✓  exact                           FC-10-348GN-211-02-DD
+  ✓  exact                           FC-10-348GN-212-02-DD
+  ✓  exact                           FC-10-348GN-247-02-DD
+  ✓  exact                           FC-10-348GN-284-02-DD
+  ✓  exact                           FC-10-348GN-301-02-DD
+  ✓  exact                           FC-10-348GN-314-02-DD
+  ✓  exact                           FC-10-624FF-210-02-DD
+  ✓  exact                           FC-10-624FF-211-02-DD
+  ✓  exact                           FC-10-624FF-212-02-DD
+  ✓  exact                           FC-10-624FF-247-02-DD
+  ✓  exact                           FC-10-624FF-284-02-DD
+  ✓  exact                           FC-10-624FF-301-02-DD
+  ✓  exact                           FC-10-624FF-314-02-DD
+  ✓  exact                           FC-10-624FN-210-02-DD
+  ✓  exact                           FC-10-624FN-211-02-DD
+  ✓  exact                           FC-10-624FN-212-02-DD
+  ✓  exact                           FC-10-624FN-247-02-DD
+  ✓  exact                           FC-10-624FN-284-02-DD
+  ✓  exact                           FC-10-624FN-301-02-DD
+  ✓  exact                           FC-10-624FN-314-02-DD
+  ✓  exact                           FC-10-648FF-210-02-DD
+  ✓  exact                           FC-10-648FF-211-02-DD
+  ✓  exact                           FC-10-648FF-212-02-DD
+  ✓  exact                           FC-10-648FF-247-02-DD
+  ✓  exact                           FC-10-648FF-284-02-DD
+  ✓  exact                           FC-10-648FF-301-02-DD
+  ✓  exact                           FC-10-648FF-314-02-DD
+  ✓  exact                           FC-10-648FN-210-02-DD
+  ✓  exact                           FC-10-648FN-211-02-DD
+  ✓  exact                           FC-10-648FN-212-02-DD
+  ✓  exact                           FC-10-648FN-247-02-DD
+  ✓  exact                           FC-10-648FN-284-02-DD
+  ✓  exact                           FC-10-648FN-301-02-DD
+  ✓  exact                           FC-10-648FN-314-02-DD
+  ✓  exact                           FC-10-F108F-210-02-DD
+  ✓  exact                           FC-10-F108F-211-02-DD
+  ✓  exact                           FC-10-F108F-212-02-DD
+  ✓  exact                           FC-10-F108F-247-02-DD
+  ✓  exact                           FC-10-F108F-284-02-DD
+  ✓  exact                           FC-10-F108F-301-02-DD
+  ✓  exact                           FC-10-F108F-314-02-DD
+  ✓  exact                           FC-10-F108N-210-02-DD
+  ✓  exact                           FC-10-F108N-211-02-DD
+  ✓  exact                           FC-10-F108N-212-02-DD
+  ✓  exact                           FC-10-F108N-247-02-DD
+  ✓  exact                           FC-10-F108N-284-02-DD
+  ✓  exact                           FC-10-F108N-301-02-DD
+  ✓  exact                           FC-10-F108N-314-02-DD
+  ✓  exact                           FC-10-F108P-210-02-DD
+  ✓  exact                           FC-10-F108P-211-02-DD
+  ✓  exact                           FC-10-F108P-212-02-DD
+  ✓  exact                           FC-10-F108P-247-02-DD
+  ✓  exact                           FC-10-F108P-284-02-DD
+  ✓  exact                           FC-10-F108P-301-02-DD
+  ✓  exact                           FC-10-F108P-314-02-DD
+  ✓  exact                           FC-10-FS3G2-210-02-DD
+  ✓  exact                           FC-10-FS3G2-211-02-DD
+  ✓  exact                           FC-10-FS3G2-212-02-DD
+  ✓  exact                           FC-10-FS3G2-247-02-DD
+  ✓  exact                           FC-10-FS3G2-284-02-DD
+  ✓  exact                           FC-10-FS3G2-301-02-DD
+  ✓  exact                           FC-10-FS3G2-314-02-DD
+  ✓  exact                           FC-10-FSG48-210-02-DD
+  ✓  exact                           FC-10-FSG48-211-02-DD
+  ✓  exact                           FC-10-FSG48-212-02-DD
+  ✓  exact                           FC-10-FSG48-247-02-DD
+  ✓  exact                           FC-10-FSG48-284-02-DD
+  ✓  exact                           FC-10-FSG48-301-02-DD
+  ✓  exact                           FC-10-FSG48-314-02-DD
+  ✓  exact                           FC-10-M10GF-210-02-DD
+  ✓  exact                           FC-10-M10GF-211-02-DD
+  ✓  exact                           FC-10-M10GF-212-02-DD
+  ✓  exact                           FC-10-M10GF-247-02-DD
+  ✓  exact                           FC-10-M10GF-284-02-DD
+  ✓  exact                           FC-10-M10GF-301-02-DD
+  ✓  exact                           FC-10-M10GF-314-02-DD
+  ✓  exact                           FC-10-M426E-210-02-DD
+  ✓  exact                           FC-10-M426E-211-02-DD
+  ✓  exact                           FC-10-M426E-212-02-DD
+  ✓  exact                           FC-10-M426E-247-02-DD
+  ✓  exact                           FC-10-M426E-284-02-DD
+  ✓  exact                           FC-10-M426E-301-02-DD
+  ✓  exact                           FC-10-M426E-314-02-DD
+  ✓  exact                           FC-10-MGT1S-628-02-DD
+  ✓  exact                           FC-10-MGT2S-628-02-DD
+  ✓  exact                           FC-10-MGT3S-628-02-DD
+  ✓  exact                           FC-10-MGT4S-628-02-DD
+  ✓  exact                           FC-10-MGT5S-628-02-DD
+  ✓  exact                           FC-10-MGT6S-628-02-DD
+  ✓  exact                           FC-10-R24FP-210-02-DD
+  ✓  exact                           FC-10-R24FP-211-02-DD
+  ✓  exact                           FC-10-R24FP-212-02-DD
+  ✓  exact                           FC-10-R24FP-247-02-DD
+  ✓  exact                           FC-10-R24FP-284-02-DD
+  ✓  exact                           FC-10-R24FP-301-02-DD
+  ✓  exact                           FC-10-R24FP-314-02-DD
+  ✓  exact                           FC-10-S08FN-210-02-DD
+  ✓  exact                           FC-10-S08FN-211-02-DD
+  ✓  exact                           FC-10-S08FN-212-02-DD
+  ✓  exact                           FC-10-S08FN-247-02-DD
+  ✓  exact                           FC-10-S08FN-284-02-DD
+  ✓  exact                           FC-10-S08FN-301-02-DD
+  ✓  exact                           FC-10-S08FN-314-02-DD
+  ✓  exact                           FC-10-S124F-210-02-DD
+  ✓  exact                           FC-10-S124F-211-02-DD
+  ✓  exact                           FC-10-S124F-212-02-DD
+  ✓  exact                           FC-10-S124F-247-02-DD
+  ✓  exact                           FC-10-S124F-284-02-DD
+  ✓  exact                           FC-10-S124F-301-02-DD
+  ✓  exact                           FC-10-S124F-314-02-DD
+  ✓  exact                           FC-10-S124N-210-02-DD
+  ✓  exact                           FC-10-S124N-211-02-DD
+  ✓  exact                           FC-10-S124N-212-02-DD
+  ✓  exact                           FC-10-S124N-247-02-DD
+  ✓  exact                           FC-10-S124N-284-02-DD
+  ✓  exact                           FC-10-S124N-301-02-DD
+  ✓  exact                           FC-10-S124N-314-02-DD
+  ✓  exact                           FC-10-S124P-210-02-DD
+  ✓  exact                           FC-10-S124P-211-02-DD
+  ✓  exact                           FC-10-S124P-212-02-DD
+  ✓  exact                           FC-10-S124P-247-02-DD
+  ✓  exact                           FC-10-S124P-284-02-DD
+  ✓  exact                           FC-10-S124P-301-02-DD
+  ✓  exact                           FC-10-S124P-314-02-DD
+  ✓  exact                           FC-10-S1E24-210-02-DD
+  ✓  exact                           FC-10-S1E24-211-02-DD
+  ✓  exact                           FC-10-S1E24-212-02-DD
+  ✓  exact                           FC-10-S1E24-247-02-DD
+  ✓  exact                           FC-10-S1E24-284-02-DD
+  ✓  exact                           FC-10-S1E24-301-02-DD
+  ✓  exact                           FC-10-S1E24-314-02-DD
+  ✓  exact                           FC-10-S24GF-210-02-DD
+  ✓  exact                           FC-10-S24GF-211-02-DD
+  ✓  exact                           FC-10-S24GF-212-02-DD
+  ✓  exact                           FC-10-S24GF-247-02-DD
+  ✓  exact                           FC-10-S24GF-284-02-DD
+  ✓  exact                           FC-10-S24GF-301-02-DD
+  ✓  exact                           FC-10-S24GF-314-02-DD
+  ✓  exact                           FC-10-S24GN-210-02-DD
+  ✓  exact                           FC-10-S24GN-211-02-DD
+  ✓  exact                           FC-10-S24GN-212-02-DD
+  ✓  exact                           FC-10-S24GN-247-02-DD
+  ✓  exact                           FC-10-S24GN-284-02-DD
+  ✓  exact                           FC-10-S24GN-301-02-DD
+  ✓  exact                           FC-10-S24GN-314-02-DD
+  ✓  exact                           FC-10-S2F48-210-02-DD
+  ✓  exact                           FC-10-S2F48-211-02-DD
+  ✓  exact                           FC-10-S2F48-212-02-DD
+  ✓  exact                           FC-10-S2F48-247-02-DD
+  ✓  exact                           FC-10-S2F48-284-02-DD
+  ✓  exact                           FC-10-S2F48-301-02-DD
+  ✓  exact                           FC-10-S2F48-314-02-DD
+  ✓  exact                           FC-10-SR16F-210-02-DD
+  ✓  exact                           FC-10-SR16F-211-02-DD
+  ✓  exact                           FC-10-SR16F-212-02-DD
+  ✓  exact                           FC-10-SR16F-247-02-DD
+  ✓  exact                           FC-10-SR16F-284-02-DD
+  ✓  exact                           FC-10-SR16F-301-02-DD
+  ✓  exact                           FC-10-SR16F-314-02-DD
+  ✓  exact                           FC-10-SR2FP-210-02-DD
+  ✓  exact                           FC-10-SR2FP-211-02-DD
+  ✓  exact                           FC-10-SR2FP-212-02-DD
+  ✓  exact                           FC-10-SR2FP-247-02-DD
+  ✓  exact                           FC-10-SR2FP-284-02-DD
+  ✓  exact                           FC-10-SR2FP-301-02-DD
+  ✓  exact                           FC-10-SR2FP-314-02-DD
+  ✓  exact                           FC-10-T1E24-210-02-DD
+  ✓  exact                           FC-10-T1E24-211-02-DD
+  ✓  exact                           FC-10-T1E24-212-02-DD
+  ✓  exact                           FC-10-T1E24-247-02-DD
+  ✓  exact                           FC-10-T1E24-284-02-DD
+  ✓  exact                           FC-10-T1E24-301-02-DD
+  ✓  exact                           FC-10-T1E24-314-02-DD
+  ✓  exact                           FC-10-TF124-210-02-DD
+  ✓  exact                           FC-10-TF124-211-02-DD
+  ✓  exact                           FC-10-TF124-212-02-DD
+  ✓  exact                           FC-10-TF124-247-02-DD
+  ✓  exact                           FC-10-TF124-284-02-DD
+  ✓  exact                           FC-10-TF124-301-02-DD
+  ✓  exact                           FC-10-TF124-314-02-DD
+  ✓  exact                           FC-10-W0226-210-02-DD
+  ✓  exact                           FC-10-W0226-211-02-DD
+  ✓  exact                           FC-10-W0226-212-02-DD
+  ✓  exact                           FC-10-W0226-247-02-DD
+  ✓  exact                           FC-10-W0226-284-02-DD
+  ✓  exact                           FC-10-W0226-301-02-DD
+  ✓  exact                           FC-10-W0226-314-02-DD
+  ✓  exact                           FC-10-W0300-210-02-DD
+  ✓  exact                           FC-10-W0300-211-02-DD
+  ✓  exact                           FC-10-W0300-212-02-DD
+  ✓  exact                           FC-10-W0300-247-02-DD
+  ✓  exact                           FC-10-W0300-284-02-DD
+  ✓  exact                           FC-10-W0300-301-02-DD
+  ✓  exact                           FC-10-W0300-314-02-DD
+  ✓  exact                           FC-10-W0301-210-02-DD
+  ✓  exact                           FC-10-W0301-211-02-DD
+  ✓  exact                           FC-10-W0301-212-02-DD
+  ✓  exact                           FC-10-W0301-247-02-DD
+  ✓  exact                           FC-10-W0301-284-02-DD
+  ✓  exact                           FC-10-W0301-301-02-DD
+  ✓  exact                           FC-10-W0301-314-02-DD
+  ✓  exact                           FC-10-W248D-210-02-DD
+  ✓  exact                           FC-10-W248D-211-02-DD
+  ✓  exact                           FC-10-W248D-212-02-DD
+  ✓  exact                           FC-10-W248D-247-02-DD
+  ✓  exact                           FC-10-W248D-284-02-DD
+  ✓  exact                           FC-10-W248D-301-02-DD
+  ✓  exact                           FC-10-W248D-314-02-DD
+  ✓  exact                           FC-10-W248E-210-02-DD
+  ✓  exact                           FC-10-W248E-211-02-DD
+  ✓  exact                           FC-10-W248E-212-02-DD
+  ✓  exact                           FC-10-W248E-247-02-DD
+  ✓  exact                           FC-10-W248E-284-02-DD
+  ✓  exact                           FC-10-W248E-301-02-DD
+  ✓  exact                           FC-10-W248E-314-02-DD
+  ✓  exact                           FC-10-WP248-210-02-DD
+  ✓  exact                           FC-10-WP248-211-02-DD
+  ✓  exact                           FC-10-WP248-212-02-DD
+  ✓  exact                           FC-10-WP248-247-02-DD
+  ✓  exact                           FC-10-WP248-284-02-DD
+  ✓  exact                           FC-10-WP248-301-02-DD
+  ✓  exact                           FC-10-WP248-314-02-DD
+  ✓  exact                           FN-TRAN-FX
+  ✓  exact                           FN-TRAN-GC
+  ✓  exact                           FN-TRAN-LX
+  ✓  exact                           FN-TRAN-QSFP+ER
+  ✓  exact                           FN-TRAN-QSFP+LR
+  ✓  exact                           FN-TRAN-QSFP+SR
+  ✓  exact                           FN-TRAN-QSFP28-BIDI
+  ✓  exact                           FN-TRAN-QSFP28-DR
+  ✓  exact                           FN-TRAN-QSFP28-ER
+  ✓  exact                           FN-TRAN-QSFP28-LR
+  ✓  exact                           FN-TRAN-QSFP28-SR
+  ✓  exact                           FN-TRAN-SFP+BD27
+  ✓  exact                           FN-TRAN-SFP+BD33
+  ✓  exact                           FN-TRAN-SFP+LR
+  ✓  exact                           FN-TRAN-SFP+SR
+  ✓  exact                           FN-TRAN-SFP2-LX
+  ✓  exact                           FN-TRAN-SFP2-SX
+  ✓  exact                           FN-TRAN-SFP28-LR
+  ✓  exact                           FN-TRAN-SFP28-SR
+  ✓  exact                           FN-TRAN-SFX
+  ✓  exact                           FN-TRAN-SX
+  ✓  exact                           FRPS-740-FS
+  ✓  exact                           FS-1024E
+  ✓  exact                           FS-1048G
+  ✓  exact                           FS-108F
+  ✓  exact                           FS-108F-FPOE
+  ✓  exact                           FS-108F-POE
+  ✓  exact                           FS-110G-FPOE
+  ✓  exact                           FS-110G-PSU-250-4PACK
+  ✓  exact                           FS-124F
+  ✓  exact                           FS-124F-FPOE
+  ✓  exact                           FS-124F-POE
+  ✓  exact                           FS-124G
+  ✓  exact                           FS-124G-FPOE
+  ✓  exact                           FS-148F
+  ✓  exact                           FS-148F-FPOE
+  ✓  exact                           FS-148F-POE
+  ✓  exact                           FS-1K3KG-PSU-650-F2B-2PACK
+  ✓  exact                           FS-2048-PSU-650
+  ✓  exact                           FS-2048F
+  ✓  exact                           FS-2048F-B2F
+  ✓  exact                           FS-2048F-PSU-650-B2F-2PACK
+  ✓  exact                           FS-224D-FPOE
+  ✓  exact                           FS-224E
+  ✓  exact                           FS-224E-POE
+  ✓  exact                           FS-248D
+  ✓  exact                           FS-248E-FPOE
+  ✓  exact                           FS-248E-POE
+  ✓  exact                           FS-3032G
+  ✓  exact                           FS-324G
+  ✓  exact                           FS-324G-1G
+  ✓  exact                           FS-324G-1G-FIBER
+  ✓  exact                           FS-324G-FPOE
+  ✓  exact                           FS-324G-FPOE-1G
+  ✓  exact                           FS-348G
+  ✓  exact                           FS-348G-FPOE
+  ✓  exact                           FS-600-PSU-1200
+  ✓  exact                           FS-600-PSU-350
+  ✓  exact                           FS-624F
+  ✓  exact                           FS-624F-FPOE
+  ✓  exact                           FS-648F
+  ✓  exact                           FS-648F-FPOE
+  ✓  exact                           FS-M426E-FPOE
+  ✓  exact                           FS-PSU-300
+  ✓  exact                           FS-SW-LIC-1000
+  ✓  exact                           FS-SW-LIC-200
+  ✓  exact                           FS-SW-LIC-2000
+  ✓  exact                           FS-SW-LIC-300
+  ✓  exact                           FS-SW-LIC-3000
+  ✓  exact                           FS-SW-LIC-400
+  ✓  exact                           FS-SW-LIC-600
+  ✓  exact                           FS-T1024E
+  ✓  exact                           FS-T1024F-FPOE
+  ✓  exact                           FS-T1024F-PSU-1200
+  ✓  exact                           FSR-108F
+  ✓  exact                           FSR-112F-POE
+  ✓  exact                           FSR-216F-POE
+  ✓  exact                           FSR-424F-POE
+
+  Open questions:
+  - FS-424E models, FS-1048E and FSR-112D-POE are in guide R24, but the 2026Q4 price list has only 12-month support for them. Their hardware is left off.
+  - 10 Gbps 80 km transceivers (FN-TRAN-SFP+ZR) are in guide R24, but the price list has only the industrial two-pack, FN-TRAN-SFP+ZRI-2PACK. Left off.
+  - FN-TRAN-ZX for the Rugged 108F and 112F (guide: FR-TRAN-ZX) is on the price list only as a four-pack (FN-TRAN-ZX-4PACK). Left off.
+  - FortiSwitch AX9000G chassis and the FortiSwitch SASE-124G models are on the price list but not in guide R24. Left off.
+
+  Notes:
+  - The 324G models are on the price list but not in the guide. Included with the 300 series, in the cloud tier the price list gives for the 200 to 400 series.
+  - Power supplies follow the price list part numbers: the guide prints FS-PSU-350 and FS-PSU-1200 for FS-600-PSU-350 and FS-600-PSU-1200, and FS-3032G FS-1K3KG for FS-1K3KG.
+  - BD27 and BD33 transceivers follow the price list (FN-TRAN-SFP+BD27 and SFP+BD33); the guide prints SFP-BD27 and SFP-BD33.
+  - The guide lists FortiCare Essential (314) for the 3032G and Premium (247) for the rest. Every current model has both on the price list, so the page offers both.
+-->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FortiSwitch – BOM Generator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FortiSwitch BOM builder — FabricBOM</title>
+<meta name="description" content="Build a FortiSwitch bill of materials: a model, support and accessories, then add the part numbers to your FabricBOM BOM.">
+<meta name="robots" content="noindex">
+<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
+<meta name="build-id" content="fortiswitch-bomgen-20261227-180000">
 <style>
-  :root {
-    --red:#EE3124; --border:#DDE1E9; --bg:#F2F4F7; --white:#FFFFFF;
-    --text:#2A2F3A; --text2:#6B7589; --textm:#9BA5BA;
-    --sh:#F7F9FC; --ib:#C8CDD9; --th:#EEF1F6; --ts:#F7F9FC;
-    --info-bg:#EEF3FF; --info-b:#B8CBF5; --info-t:#3557A5;
-    --warn-bg:#FFF8EE; --warn-b:#F5D9A0; --warn-t:#8A5800;
-    --ok-bg:#F0FAF0; --ok-b:#9FD8A0; --ok-t:#1E6B20;
+  /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
+     Paste verbatim. Product-specific CSS goes in the block marked
+     "Product-specific" below it, and must use these tokens. */
+  :root{
+    --text:#2A2F3A; --label:#4A5168; --muted:#6B7589; --faint:#8C94A6; --icon:#AEB5C3;
+    --line:#E6E9EF; --line2:#EEF0F4; --input:#C8CDD9; --bg:#F2F4F7;
+    --red:#EE3124; --red-h:#D42A1E; --red-bg:#FDECEA; --link:#C0392B; --link-h:#962D22;
+    --blue:#1A4E82; --green:#1E7A45; --err:#B3261E;
+    --warn-bg:#FFF4E0; --warn-b:#F0D9A8; --warn-t:#8A5300; --warn-ink:#5C3A00;
+    --info-bg:#EEF3FB; --info-b:#CFDCEF; --info-ink:#1E3A5F;
+    --ring:0 0 0 3px rgba(238,49,36,.14);
+    --pad:32px; --max:1180px;
   }
   *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:13px;line-height:1.5;padding:20px;min-height:100vh;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;}
+  [hidden]{display:none!important;}
+  button,input,select,textarea{font:inherit;color:inherit;}
+  fieldset{border:none;min-width:0;}
+  :focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  i[data-ic]{display:inline-block;width:14px;height:14px;flex-shrink:0;}   /* holds the space until drawIcons() runs */
 
-  .ph{background:var(--white);border:1px solid var(--border);border-radius:4px;padding:14px 20px;margin-bottom:14px;display:flex;align-items:center;gap:14px;}
-  .ph-icon{width:36px;height:36px;background:var(--red);border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-  .ph-icon svg{width:20px;height:20px;}
-  .ph h1{font-size:16px;font-weight:600;}
-  .ph .sub{font-size:11px;color:var(--text2);margin-top:2px;}
+  /* Page frame */
+  .pg{width:100%;max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:28px var(--pad) 32px;display:flex;flex-direction:column;gap:20px;flex:1 0 auto;}
+  .tab-panel{display:flex;flex-direction:column;gap:20px;min-width:0;}
 
-  .card{background:var(--white);border:1px solid var(--border);border-radius:4px;margin-bottom:14px;overflow:hidden;}
-  .ch{background:var(--sh);border-bottom:1px solid var(--border);padding:9px 18px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
-  .ch h2{font-size:11px;font-weight:700;color:var(--text);letter-spacing:.04em;text-transform:uppercase;}
-  .ch .badge{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;background:var(--red);color:#fff;border-radius:2px;padding:1px 6px;margin-left:auto;}
-  .cb{padding:18px;}
+  /* Header (the app's breadcrumb sits above it) */
+  .pg-head{display:flex;flex-direction:column;gap:6px;}
+  .pg-title{display:flex;align-items:center;gap:12px;min-width:0;}
+  /* product icon: the library's white file on Fortinet red, the same file the app's sidebar shows */
+  .pg-ic{width:40px;height:40px;border-radius:10px;flex-shrink:0;background:var(--red) var(--ic,none) center/62% no-repeat;}
+  .pg-head h1{font-size:26px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;}
+  .pg-sub{font-size:14px;color:var(--label);max-width:720px;}
+  .pg-src{display:flex;align-items:flex-start;gap:6px;font-size:13px;color:var(--muted);}
+  .pg-src svg{flex-shrink:0;margin-top:2px;color:var(--faint);}
 
-  /* SEGMENT FILTER BUTTONS */
-  .seg-bar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;}
-  .seg-btn{padding:5px 12px;border-radius:3px;border:1px solid var(--ib);background:var(--white);color:var(--text2);font-size:12px;cursor:pointer;font-family:inherit;transition:all .12s;}
-  .seg-btn:hover{background:var(--sh);border-color:#9BA5BA;}
-  .seg-btn.active{background:var(--red);border-color:var(--red);color:#fff;font-weight:500;}
+  /* Buttons and links */
+  .tb-btn{height:40px;padding:0 14px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;font-weight:600;color:var(--text);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s;}
+  .tb-btn:hover{background:#F7F8FA;border-color:var(--icon);}
+  .tb-btn:disabled{opacity:.45;cursor:default;}
+  .tb-btn svg{flex-shrink:0;}
+  .tb-primary{background:var(--red);border-color:var(--red);color:#fff;}
+  .tb-primary:hover{background:var(--red-h);border-color:var(--red-h);}
+  .tb-btn.is-done{background:var(--green);border-color:var(--green);color:#fff;}
+  .tb-sm{height:34px;padding:0 12px;font-size:13px;border-radius:6px;}
+  .lnk{background:none;border:none;padding:6px 2px;font-weight:600;color:var(--link);cursor:pointer;border-radius:4px;}
+  .lnk:hover{color:var(--link-h);text-decoration:underline;}
 
-  /* MODEL CARDS */
-  .model-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:8px;}
-  .mc{border:1px solid var(--border);border-radius:3px;padding:10px 12px;cursor:pointer;background:var(--white);transition:all .12s;}
-  .mc:hover{border-color:#9BA5BA;background:#FAFBFC;}
-  .mc.selected{border-color:var(--red);border-width:2px;background:#FEF8F8;}
-  .mc .mn{font-size:13px;font-weight:600;color:var(--text);}
-  .mc .ms{font-size:11px;color:var(--text2);margin-top:2px;line-height:1.4;}
-  .mc .mt{display:flex;flex-wrap:wrap;gap:3px;margin-top:5px;}
-  .mc .tag{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;background:var(--th);color:var(--text2);border:1px solid var(--border);border-radius:2px;padding:1px 5px;}
-  .mc .tag.poe{background:#FEF0EE;color:#8A2020;border-color:#F5C6C2;}
-  .mc .tag.mgig{background:var(--info-bg);color:var(--info-t);border-color:var(--info-b);}
-  .mc .tag.l3{background:var(--ok-bg);color:var(--ok-t);border-color:var(--ok-b);}
-  .mc .tag.ot{background:var(--warn-bg);color:var(--warn-t);border-color:var(--warn-b);}
-  .mc.hidden{display:none;}
+  /* Tabs */
+  /* the bottom rule is an inset shadow so the row can scroll sideways on narrow phones without clipping the red underline */
+  .tabs{display:flex;align-items:flex-end;gap:4px;box-shadow:inset 0 -1px 0 var(--line);overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{flex-shrink:0;height:44px;padding:0 14px;border:none;border-bottom:2px solid transparent;background:none;font-size:15px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;}
+  .tab:hover{color:var(--text);}
+  .tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--red);}
+  .tab:focus-visible{outline-offset:-2px;}
+  .tab-n{min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#E6E9EF;color:var(--label);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;}
+  .tabs-end{flex-shrink:0;margin:0 4px 0 auto;align-self:center;white-space:nowrap;}
 
-  /* FORM */
-  .fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;}
-  .grp{display:flex;flex-direction:column;gap:4px;}
-  label.lbl{font-size:10px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;}
-  label.lbl .r{color:var(--red);margin-left:2px;}
-  input[type=number],select{background:var(--white);border:1px solid var(--ib);border-radius:3px;padding:6px 9px;font-size:13px;color:var(--text);font-family:inherit;outline:none;transition:border-color .15s;width:100%;}
-  input:focus,select:focus{border-color:var(--red);box-shadow:0 0 0 2px rgba(238,49,36,.1);}
-  .invalid{border-color:var(--red)!important;}
-  .err{display:none;font-size:11px;color:#C0392B;margin-top:2px;}
+  /* Cards */
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;min-width:0;}
+  .card-h{display:flex;align-items:center;gap:10px;min-width:0;}
+  .card-h h2{flex:1;min-width:0;font-size:17px;line-height:1.3;font-weight:700;overflow-wrap:anywhere;}
+  .card-m{font-size:13px;color:var(--muted);font-weight:400;}
+  .sn{width:26px;height:26px;border-radius:50%;background:var(--red-bg);color:var(--link);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .card > p:not([class]),.prose{font-size:14px;line-height:1.5;color:var(--label);}
+  .card > p:not([class]) strong{color:var(--text);}
+  .card-h + .hint{margin-top:-6px;}
+  .acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;}
+  .stack{display:flex;flex-direction:column;gap:inherit;}
 
-  .trow{display:flex;align-items:flex-start;gap:8px;cursor:pointer;padding:5px 8px;border-radius:3px;margin-bottom:2px;transition:background .1s;}
-  .trow:hover{background:var(--sh);}
-  .trow input[type=checkbox]{accent-color:var(--red);width:14px;height:14px;margin-top:1px;flex-shrink:0;}
-  .tl{font-size:13px;color:var(--text);}
-  .tn{font-size:11px;color:var(--textm);}
+  /* Fields */
+  .fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px 20px;}
+  .fld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .fld > label,.fld > legend,.fld-l{padding:0;font-size:13px;font-weight:600;color:var(--label);}
+  .fld > legend{margin-bottom:6px;}
+  .req{color:var(--red);}
+  .hint{font-size:13px;color:var(--muted);line-height:1.4;}
+  .in{width:100%;min-width:0;height:40px;padding:0 12px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;color:var(--text);}
+  .in:hover{border-color:var(--icon);}
+  .in:focus{outline:none;border-color:var(--red);box-shadow:var(--ring);}
+  .in[aria-invalid="true"],.step:has(input[aria-invalid="true"]){border-color:var(--err);background:#FFF8F7;}
+  .sel{position:relative;display:flex;min-width:0;}
+  .sel select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;text-overflow:ellipsis;}
+  .sel > svg{position:absolute;right:11px;top:50%;margin-top:-7px;width:14px;height:14px;pointer-events:none;color:var(--label);}
+  .field-err{display:flex;align-items:flex-start;gap:6px;font-size:13px;font-weight:600;color:var(--err);line-height:1.4;}
+  .field-err svg{flex-shrink:0;margin-top:2px;}
 
-  .callout{border-radius:3px;padding:9px 12px;font-size:12px;line-height:1.6;display:flex;gap:8px;align-items:flex-start;margin-bottom:14px;}
-  .callout svg{flex-shrink:0;margin-top:1px;}
-  .callout.info{background:var(--info-bg);border:1px solid var(--info-b);color:var(--info-t);}
-  .callout.warn{background:var(--warn-bg);border:1px solid var(--warn-b);color:var(--warn-t);}
+  /* Quantity stepper */
+  .step{display:inline-flex;width:148px;max-width:100%;height:40px;border:1px solid var(--input);border-radius:8px;background:#fff;overflow:hidden;}
+  .step button{width:40px;flex-shrink:0;border:none;background:#F4F6F9;font-size:20px;line-height:1;color:var(--label);cursor:pointer;}
+  .step button:hover{background:#E9ECF1;color:var(--text);}
+  .step button:disabled{background:#F8F9FB;color:var(--icon);cursor:default;}
+  .step button:focus-visible{outline-offset:-2px;}
+  .step input{flex:1;min-width:0;width:100%;border:none;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;background:transparent;-moz-appearance:textfield;}
+  .step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+  .step input:focus{outline:none;}
+  .step:focus-within{border-color:var(--red);box-shadow:var(--ring);}
+  .step.sm{width:112px;height:34px;border-radius:6px;}
+  .step.sm button{width:32px;font-size:17px;}
+  .step.sm input{font-size:14px;}
 
-  .divider{height:1px;background:var(--border);margin:14px 0;}
-  .sec-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--textm);margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid var(--border);}
+  /* Choice cards (radio group) */
+  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;}
+  .opt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:12px 42px 12px 14px;border:1px solid var(--input);border-radius:10px;background:#fff;text-align:left;cursor:pointer;transition:border-color .12s,background .12s,box-shadow .12s;}
+  .opt:hover{border-color:var(--icon);background:#FAFBFC;}
+  .opt::after{content:'';position:absolute;top:13px;right:14px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--icon);background:#fff;box-sizing:border-box;}
+  .opt[aria-checked="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);background:#FFF8F7;}
+  .opt[aria-checked="true"]::after{border:5.5px solid var(--red);}
+  .opt[aria-disabled="true"]{opacity:.45;cursor:default;}
+  .opt-t{font-size:15px;font-weight:700;color:var(--text);}
+  .opt-s{font-size:13px;color:var(--muted);line-height:1.35;}
+  /* form-factor art from the Fortinet icon library (color version), only on form-factor choices */
+  .opt:has(.opt-ic){display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:2px;align-content:center;}
+  .opt:has(.opt-ic) > :not(.opt-ic){grid-column:2;}
+  .opt-ic{grid-row:1 / span 2;align-self:center;width:40px;height:40px;}
 
-  /* TRANSCEIVER TABLE */
-  .tran-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px;}
-  .tran-row{display:flex;align-items:center;gap:8px;padding:4px 8px;border:1px solid var(--border);border-radius:3px;background:var(--white);}
-  .tran-row input[type=checkbox]{accent-color:var(--red);flex-shrink:0;}
-  .tran-row .tr-info{flex:1;}
-  .tran-row .tr-desc{font-size:12px;color:var(--text);}
-  .tran-row .tr-sku{font-family:'Courier New',monospace;font-size:10px;color:var(--info-t);}
-  .tran-qty{width:52px;padding:4px 6px;font-size:12px;}
+  /* Checkbox rows */
+  .chk{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:10px 0;cursor:pointer;}
+  .chk input,.addon input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;flex-shrink:0;accent-color:var(--red);cursor:pointer;}
+  .chk-t{font-size:15px;font-weight:600;}
+  .chk-s{display:block;font-size:13px;font-weight:400;color:var(--muted);}
 
-  /* ACTIONS */
-  .actions{display:flex;gap:10px;align-items:center;padding:12px 18px;background:var(--sh);border-top:1px solid var(--border);}
-  .btn{display:inline-flex;align-items:center;gap:6px;padding:7px 16px;border-radius:3px;font-size:13px;font-weight:500;cursor:pointer;border:1px solid transparent;font-family:inherit;transition:background .12s;}
-  .btn svg{width:13px;height:13px;flex-shrink:0;}
-  .btn-p{background:var(--red);color:#fff;border-color:var(--red);}
-  .btn-p:hover{background:#d42a1e;}
-  .btn-s{background:var(--white);color:var(--text);border-color:var(--ib);}
-  .btn-s:hover{background:var(--sh);}
-  #smsg{font-size:11px;margin-left:6px;}
+  /* Callouts */
+  .callout{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border:1px solid;border-radius:10px;font-size:14px;line-height:1.45;}
+  .callout > svg{flex-shrink:0;width:16px;height:16px;margin-top:2px;}
+  .callout > div{flex:1;min-width:0;overflow-wrap:anywhere;}
+  .callout.info{background:var(--info-bg);border-color:var(--info-b);color:var(--info-ink);}
+  .callout.info > svg{color:var(--blue);}
+  .callout.warn{background:var(--warn-bg);border-color:var(--warn-b);color:var(--warn-ink);}
+  .callout.warn > svg{color:var(--warn-t);}
 
-  /* BOM */
-  #bom-section{display:none;}
-  .bom-meta{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:14px;}
-  .bom-meta-item .ml{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--textm);}
-  .bom-meta-item .mv{font-size:13px;font-weight:500;color:var(--text);}
-  .bt-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
-  table.bt{width:100%;border-collapse:collapse;font-size:12px;min-width:580px;}
-  table.bt thead th{background:var(--th);border:1px solid var(--border);padding:7px 11px;text-align:left;font-weight:700;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--text2);white-space:nowrap;}
-  table.bt tbody td{border:1px solid var(--border);padding:7px 11px;vertical-align:top;}
-  table.bt tbody tr:nth-child(even) td{background:var(--ts);}
-  table.bt tbody tr:hover td{background:#EEF1F6;}
-  .rs td{background:#EAECF3!important;font-weight:700;font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--text2);padding:5px 11px;border-top:2px solid #C5CAD9;}
-  .sk{font-family:'Courier New',monospace;font-size:11.5px;color:#1A4E82;font-weight:700;white-space:nowrap;}
-  .qc{text-align:center;font-weight:700;}
-  .nc{color:var(--textm);font-size:11px;}
-  .br{display:inline-block;font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:2px;padding:1px 5px;}
-  .br-r{background:#FEF0EE;color:#C0392B;border:1px solid #F5C6C2;}
-  .br-o{background:var(--info-bg);color:var(--info-t);border:1px solid var(--info-b);}
-  .bom-totals{margin-top:12px;display:flex;gap:12px;flex-wrap:wrap;}
-  .tc{background:var(--sh);border:1px solid var(--border);border-radius:3px;padding:9px 14px;min-width:120px;}
-  .tc .tl{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--textm);margin-bottom:3px;}
-  .tc .tv{font-size:18px;font-weight:600;color:var(--text);}
-  .tc.hi .tv{color:var(--red);}
+  /* Comparison table */
+  .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  /* wide tables: a soft shadow on the right edge while there is more to scroll */
+  .cmp-wrap.wide{background:linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) 100% 0 / 40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(30,36,48,.16),transparent) 100% 0 / 14px 100% no-repeat scroll;}
+  .cmp-hint{display:none;}
+  .cmp-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 130px + 140px);}
+  .cmp-table th,.cmp-table td{padding:10px 12px;text-align:left;vertical-align:top;border-top:1px solid var(--line2);}
+  .cmp-table thead th{border-top:none;padding-top:0;font-size:13px;font-weight:600;color:var(--muted);}
+  .cmp-table th:first-child{padding-left:0;}
+  .cmp-table tbody th{width:30%;font-weight:600;color:var(--text);}
+  .cmp-table td{color:var(--label);}
+  .cmp-yes{color:var(--green);font-weight:600;}
+  .cmp-no{color:var(--faint);}
+  .cmp-wrap.wide th:first-child{position:sticky;left:0;z-index:1;background:#fff;}
 
-  @media print{body{background:#fff;padding:0;}#config-section,.actions{display:none!important;}#bom-section{display:block!important;}}
+  /* Add-ons */
+  .addons{display:flex;flex-direction:column;}
+  .addon-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:6px;padding:16px 0;border-top:1px solid var(--line2);}
+  .addon-item:first-child{border-top:none;padding-top:0;}
+  .addon-item:last-child{padding-bottom:0;}
+  .addon-item > *{grid-column:1;}
+  .addon{display:flex;align-items:flex-start;gap:10px;cursor:pointer;}
+  .addon-label{font-size:15px;font-weight:600;color:var(--text);}
+  .addon-ctl{grid-column:2;grid-row:1 / span 4;align-self:start;}
+  .addon-ctl .sel{width:220px;max-width:100%;}
+  .addon-item:has(.addon input[type=checkbox]) > :is(.addon-desc,.addon-constraint,.addon-sku){margin-left:30px;}
+  .addon-desc{font-size:14px;line-height:1.45;color:var(--label);}
+  .addon-constraint{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.4;color:var(--warn-t);}
+  .addon-constraint svg{flex-shrink:0;margin-top:2px;}
+  .addon-sku{font-size:13px;color:var(--muted);}
+  .addon-item[aria-disabled="true"]{opacity:.45;}
+
+  /* Part numbers (click to open the app's part number card) */
+  .sk{font-family:'Courier New',monospace;font-size:14px;font-weight:700;line-height:20px;color:var(--blue);overflow-wrap:anywhere;}
+  button.sk{max-width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .12s;}
+  button.sk:hover{text-decoration-color:currentColor;}
+  .sk .dd{color:var(--faint);}
+  .addon-sku .sk{font-size:13px;}
+
+  /* Line items: what gets added, example BOMs */
+  .lines{list-style:none;display:flex;flex-direction:column;container:lines / inline-size;}
+  .ln-h,.ln{display:grid;grid-template-columns:minmax(0,1fr) 64px 116px;}
+  .lines.edit .ln-h,.lines.edit .ln{grid-template-columns:minmax(0,1fr) 128px 116px;}
+  .ln-h{padding-bottom:6px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);}
+  .ln-h > :nth-child(2){text-align:center;}
+  .ln{align-items:start;padding:12px 0;border-top:1px solid var(--line2);}
+  .ln-h + .ln,.ln-h + .ln-sec{border-top:none;}
+  .ln-main{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:16px;}
+  .ln-desc{font-size:14px;line-height:1.4;color:var(--label);overflow-wrap:anywhere;}
+  .ln-note{font-size:13px;line-height:1.4;color:var(--muted);}
+  .ln-qty{display:flex;justify-content:center;line-height:20px;font-weight:600;font-variant-numeric:tabular-nums;}
+  .ln-m{display:none;}
+  .ln-sec{padding:14px 0 2px;font-size:13px;font-weight:700;color:var(--label);border-top:1px solid var(--line2);}
+  .ln-call{padding:10px 0;border-top:1px solid var(--line2);}
+  .ln-empty{padding:18px 16px;border:1px dashed var(--input);border-radius:8px;text-align:center;color:var(--muted);}
+  .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;white-space:nowrap;}
+  .k-req{background:#fff;box-shadow:inset 0 0 0 1px #DDE1E9;color:var(--label);}
+  .k-opt,.k-inc{background:#EAF1FB;color:var(--blue);}
+  .k-mand{background:#FCEDEC;color:#A3271D;}
+  .k-excl{background:#F0F1F4;color:var(--muted);}
+  /* build report results (?qa=1 only) */
+  .k-ok{background:#E8F3EC;color:var(--green);}
+  .k-warn{background:var(--warn-bg);color:var(--warn-t);}
+  .k-bad{background:#FCEDEC;color:#A3271D;}
+  .lines > li:first-child{border-top:none;}
+  .lines.flat .ln{grid-template-columns:minmax(0,1fr);}
+  .lines.flat .ln-main{padding-right:0;}
+  .lines.flat .ln-m{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+  @container lines (max-width:560px){
+    .ln-h{display:none;}
+    .ln,.lines.edit .ln{grid-template-columns:minmax(0,1fr);}
+    .ln-main{padding-right:0;}
+    .ln > .ln-qty,.ln > .ln-type{display:none;}
+    .ln-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:4px;font-size:13px;color:var(--muted);}
+    .ln-m .k-req{display:none;}
+    .ln-m:empty{display:none;}
+    .lines.edit .ln > .ln-qty{display:flex;justify-content:flex-start;margin-top:8px;}
+    .ln-sec{padding-top:16px;}
+  }
+
+  /* Ordering notes */
+  .og-faq{background:#fff;border:1px solid var(--line);border-radius:10px;}
+  .og-faq summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;font-size:15px;font-weight:600;cursor:pointer;border-radius:10px;}
+  .og-faq summary::-webkit-details-marker{display:none;}
+  .og-faq summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--label);border-bottom:2px solid var(--label);transform:translateY(-2px) rotate(45deg);transition:transform .15s;}
+  .og-faq[open] summary::after{transform:translateY(2px) rotate(-135deg);}
+  .og-faq summary:focus-visible{outline-offset:-2px;}
+  .og-faq dl{display:flex;flex-direction:column;gap:12px;padding:14px 20px 18px;border-top:1px solid var(--line2);}
+  .og-faq dt{font-weight:600;}
+  .og-faq dd{margin-top:2px;color:var(--label);line-height:1.5;}
+
+  /* Build stamp */
+  .build-stamp{font-size:12px;line-height:1.5;color:var(--faint);overflow-wrap:anywhere;}
+  .build-stamp code{font-family:'Courier New',monospace;}
+
+  /* Add to BOM bar */
+  #foot{position:sticky;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E9;box-shadow:0 -4px 16px rgba(30,36,48,.06);}
+  .f-in{max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:12px var(--pad);display:flex;align-items:center;gap:12px 24px;min-height:64px;}
+  .f-sum{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;}
+  .f-t{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s.warn{color:var(--warn-t);font-weight:600;}
+  #add-btn{min-width:150px;}
+
+  /* Phones */
+  @media (max-width:600px){
+    :root{--pad:16px;}
+    .pg{padding-top:16px;padding-bottom:24px;gap:16px;}
+    .tab-panel{gap:16px;}
+    .pg-head h1{font-size:22px;line-height:1.25;}
+    .pg-ic{width:32px;height:32px;border-radius:8px;}
+    .card{padding:16px;gap:12px;}
+    .card-h h2{font-size:16px;}
+    .tab{padding:0 10px;}
+    .in,.step,.tb-btn{height:44px;}
+    .in,.step input{font-size:16px;}
+    .step button{width:44px;}
+    .step.sm{width:148px;height:44px;border-radius:8px;}
+    .step.sm button{width:44px;}
+    .step.sm input{font-size:16px;}
+    .cmp-wrap.wide + .cmp-hint{display:block;}
+    .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 120px + 112px);}
+    .cmp-wrap.wide th:first-child{width:112px;}
+    .addon-item{grid-template-columns:minmax(0,1fr);}
+    .addon-ctl{grid-column:1;grid-row:auto;margin-top:4px;}
+    .addon-ctl .sel{width:100%;}
+    .addon-item:has(.addon input[type=checkbox]) > .addon-ctl{margin-left:30px;}
+    .og-faq summary{padding:0 16px;}
+    .og-faq dl{padding:12px 16px 16px;}
+    .f-in{padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:12px;}
+    #add-btn{height:48px;min-width:0;padding:0 18px;font-size:15px;}
+  }
+  /* Smallest phones (320–360px): keep "Nothing to add yet" and the first problem whole.
+     The bar's button drops its glyph and keeps its width; the second line may wrap to two. */
+  @media (max-width:360px){
+    .f-in{gap:10px;}
+    #add-btn{flex-shrink:0;padding:0 14px;}
+    #add-btn svg{display:none;}
+    .f-s{white-space:normal;text-wrap:balance;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important;} }
+  @media print{ #foot,.tabs{display:none!important;} body{background:#fff;} }
+  /* ── end of kit ── */
+/* ── Product-specific ── */
+.fields:not(:has(> :not([hidden]))){display:none;}
 </style>
 </head>
 <body>
-
-<div class="ph">
-  <div class="ph-icon">
-    <svg viewBox="0 0 20 20" fill="none"><rect x="1" y="6" width="18" height="8" rx="1.5" stroke="white" stroke-width="1.4"/><circle cx="5" cy="10" r="1.2" fill="white"/><circle cx="8.5" cy="10" r="1.2" fill="white"/><circle cx="12" cy="10" r="1.2" fill="white"/><path d="M15 8.5v3" stroke="white" stroke-width="1.4" stroke-linecap="round"/></svg>
-  </div>
-  <div>
-    <h1>FortiSwitch – BOM Generator</h1>
-    <div class="sub">Secure Access / Campus / Data Center / Industrial OT · FortiGate-Managed · Based on FSW-OG-R18-20251017</div>
-  </div>
+<script type="application/json" id="fabricbom-page-meta">
+{
+  "schemaVersion": "2.0.2",
+  "spec": "fabricbom-bomgen-spec-v2.0.2",
+  "product": "FortiSwitch",
+  "buildId": "fortiswitch-bomgen-20261227-180000",
+  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "orderingGuide": "FSW-OG-R24-20260921",
+  "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
+  "tabs": [
+    {
+      "id": "builder",
+      "label": "Builder",
+      "default": true
+    },
+    {
+      "id": "buildreport",
+      "label": "Build report",
+      "default": false,
+      "qaOnly": true
+    }
+  ],
+  "actions": {
+    "addToProject": {
+      "selector": "[data-fb-role=add-to-project]",
+      "jsFn": "addToProjectBOM"
+    },
+    "resetForm": {
+      "selector": "[data-fb-role=reset-form]",
+      "jsFn": "resetForm"
+    },
+    "copyTsv": {
+      "selector": "[data-fb-role=copy-tsv]",
+      "jsFn": "copyTSV"
+    }
+  },
+  "form": {
+    "f-site": {
+      "label": "Kind of site",
+      "kind": "radio-cards",
+      "values": [
+        "s1",
+        "s2",
+        "s6",
+        "r"
+      ],
+      "required": true
+    },
+    "f-model": {
+      "label": "Model",
+      "kind": "select",
+      "required": true,
+      "when": "v.site"
+    },
+    "f-qty": {
+      "label": "Switches",
+      "kind": "number",
+      "min": 1,
+      "max": 999,
+      "when": "v.site"
+    },
+    "f-sup": {
+      "label": "Support and management",
+      "kind": "radio-cards",
+      "values": [
+        "247",
+        "284",
+        "314",
+        "628"
+      ],
+      "required": true
+    },
+    "addon-lic": {
+      "label": "Advanced Features license",
+      "kind": "checkbox"
+    },
+    "f-rma": {
+      "label": "Priority RMA",
+      "kind": "select",
+      "required": false
+    },
+    "f-psu": {
+      "label": "Redundant or spare power supply",
+      "kind": "number",
+      "min": 0,
+      "max": 999
+    },
+    "f-tx": {
+      "label": "Transceiver",
+      "kind": "select",
+      "required": false,
+      "when": "v.model"
+    },
+    "f-txq": {
+      "label": "Transceivers",
+      "kind": "number",
+      "min": 1,
+      "max": 9999,
+      "when": "v.tx"
+    },
+    "f-ty": {
+      "label": "Second transceiver",
+      "kind": "select",
+      "required": false,
+      "when": "v.tx"
+    },
+    "f-tyq": {
+      "label": "Second transceivers",
+      "kind": "number",
+      "min": 1,
+      "max": 9999,
+      "when": "v.ty"
+    }
+  },
+  "postMessage": {
+    "addType": "FABRICBOM_ADD",
+    "skuCardType": "FABRICBOM_SKU_CARD",
+    "footType": "FABRICBOM_FOOT"
+  }
+}
+</script>
+<div class="pg">
+<header class="pg-head" role="banner">
+<div class="pg-title">
+<span class="pg-ic" role="img" aria-label="FortiSwitch" style="--ic:url('../forti-icons/FortiSwitch-white.svg')"></span>
+<h1>FortiSwitch</h1>
 </div>
-
-<div id="config-section">
-
-<!-- ══ MODEL SELECTION ═══════════════════════════════════════════════════ -->
-<div class="card">
-  <div class="ch">
-    <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><rect x="1" y="3" width="11" height="7" rx="1" stroke="#6B7589" stroke-width="1.2"/><path d="M4 3V2M9 3V2" stroke="#6B7589" stroke-width="1.2" stroke-linecap="round"/></svg>
-    <h2>Switch Model Selection</h2><span class="badge">Step 1 — Select one model</span>
-  </div>
-  <div class="cb">
-
-    <div class="callout info">
-      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="#3557A5" stroke-width="1.2"/><path d="M7 6.5v3.5M7 4.5v.5" stroke="#3557A5" stroke-width="1.4" stroke-linecap="round"/></svg>
-      <div>All FortiSwitch models are <strong>FortiGate-managed via FortiLink</strong>. FortiCare 24×7 support is available for every model. The Cloud Management License (<code>FC-10-FSW{tier}-628-02-DD</code>) adds FortiEdge Cloud management — it includes FortiCare only when FortiEdge Cloud manages the unit. The Advanced Switching License enables dynamic routing protocols in standalone mode (available on select models only).</div>
-    </div>
-
-    <!-- Segment filter -->
-    <div class="seg-bar">
-      <button class="seg-btn active" onclick="filterSeg(this,'all')">All Models</button>
-      <button class="seg-btn" onclick="filterSeg(this,'retail')">Retail / Branch</button>
-      <button class="seg-btn" onclick="filterSeg(this,'medium')">Medium Campus</button>
-      <button class="seg-btn" onclick="filterSeg(this,'large')">Large Campus / DC</button>
-      <button class="seg-btn" onclick="filterSeg(this,'ot')">Industrial / OT</button>
-    </div>
-
-    <div class="model-grid" id="model-grid"></div>
-    <span class="err" id="err-model" style="margin-top:6px;">Please select a switch model</span>
-  </div>
+<p class="pg-sub">Pick a model, support and accessories. The part numbers go to your BOM.</p>
+<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide FSW-OG-R24-20260921 · Checked against the 2026Q4 price list</span></p>
+</header>
+<nav class="tabs" role="tablist" aria-label="FortiSwitch BOM builder sections" data-fb-role="tablist">
+<button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
+<button type="button" role="tab" id="tab-buildreport" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" data-fb-role="tab" tabindex="-1" hidden onclick="switchTab('buildreport')">Build report</button>
+<button type="button" class="lnk tabs-end" data-fb-role="reset-form" data-builder-only onclick="resetForm()">Start over</button>
+</nav>
+<main id="main-content">
+<section id="panel-builder" class="tab-panel active" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel">
+<section class="card" data-fb-role="product-intro" aria-labelledby="h-intro">
+<div class="card-h"><h2 id="h-intro">What is FortiSwitch?</h2></div>
+<p>FortiSwitch connects computers, phones, cameras and access points to the network. A FortiGate can manage it directly over FortiLink, so switch ports get the same security policies as the firewall. Models run from 8-port desktop switches to 100G data center switches, with rugged versions for industrial sites.</p>
+<div class="callout info" role="note"><i data-ic="info"></i><div><strong>Where to start:</strong> pick the kind of site, then the switch with the ports, speed and PoE you need.</div></div>
+</section>
+<section class="card" data-fb-role="comparison" aria-labelledby="h-cmp">
+<div class="card-h"><h2 id="h-cmp">Compare switch series</h2></div>
+<div class="cmp-wrap wide" style="--cols:5">
+<table class="cmp-table" id="cmp">
+<caption class="visually-hidden">Compare switch series</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">100</th><th scope="col">200, 300 and 400</th><th scope="col">600</th><th scope="col">1000 to 3000</th><th scope="col">Rugged</th></tr></thead>
+<tbody>
+<tr><th scope="row">Typical site</th><td>Retail, branch</td><td>Branch, campus</td><td>Campus</td><td>Campus, data center</td><td>Industrial</td></tr>
+<tr><th scope="row">Ports</th><td>8 to 48</td><td>24 to 48</td><td>24 to 48</td><td>24 to 48</td><td>8 to 24</td></tr>
+<tr><th scope="row">Fastest port</th><td>5G</td><td>5G</td><td>5G</td><td>100G</td><td>2.5G</td></tr>
+<tr><th scope="row">Fastest uplink</th><td>10G</td><td>10G</td><td>25G</td><td>100G</td><td>40G</td></tr>
+<tr><th scope="row">PoE models</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td>T1024F only</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">Routing</th><td>Layer 2</td><td>Layer 2 and 3</td><td>Layer 2 and 3</td><td>Layer 2 and 3</td><td>Layer 3 on 216F, 424F</td></tr>
+</tbody>
+</table>
 </div>
-
-<!-- ══ CONFIGURATION ═════════════════════════════════════════════════════ -->
-<div class="card">
-  <div class="ch">
-    <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><circle cx="6.5" cy="6.5" r="5" stroke="#6B7589" stroke-width="1.2"/><path d="M4 6.5h5M6.5 4v5" stroke="#6B7589" stroke-width="1.2" stroke-linecap="round"/></svg>
-    <h2>Configuration</h2><span class="badge">Step 2</span>
-  </div>
-  <div class="cb">
-    <div class="fg" style="margin-bottom:14px;">
-      <div class="grp">
-        <label class="lbl">Quantity <span class="r">*</span></label>
-        <input type="number" id="f-qty" min="1" max="9999" value="1">
-        <span class="err" id="err-qty">Enter at least 1</span>
-      </div>
-      <div class="grp">
-        <label class="lbl">PoE Variant</label>
-        <select id="f-poe" onchange="onPoeChange()">
-          <option value="none">Non-PoE (standard)</option>
-          <option value="poe">PoE (af/at)</option>
-          <option value="fpoe">FPoE / Full PoE (af/at + bt on supported)</option>
-        </select>
-        <div id="poe-avail-note" style="font-size:10px;color:var(--textm);margin-top:3px;"></div>
-      </div>
-    </div>
-
-    <div class="divider"></div>
-    <div class="sec-label">Add-on Licenses</div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:4px;">
-      <label class="trow"><input type="checkbox" id="f-cloud"><div>
-        <div class="tl">Cloud Management License</div>
-        <div class="tn" id="cloud-sku-hint">FC-10-FSW{tier}-628-02-DD — FortiEdge Cloud management (FortiCare included when cloud-managed)</div>
-      </div></label>
-      <label class="trow" id="row-adv-lic"><input type="checkbox" id="f-adv"><div>
-        <div class="tl">Advanced Switching License</div>
-        <div class="tn" id="adv-sku-hint">Enables dynamic routing protocols in standalone mode</div>
-      </div></label>
-      <label class="trow"><input type="checkbox" id="f-psu"><div>
-        <div class="tl">Redundant / Spare Power Supply</div>
-        <div class="tn" id="psu-hint">Model-specific PSU — see below</div>
-      </div></label>
-    </div>
-  </div>
+<p class="hint cmp-hint">Swipe sideways to compare all 5.</p>
+</section>
+<section class="card" aria-labelledby="h-s1" id="card-s1" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">1</span><h2 id="h-s1">Deployment</h2></div>
+<fieldset class="fld" id="w-site" data-w>
+<legend class="visually-hidden">Kind of site</legend>
+<div class="opts" role="radiogroup" aria-label="Kind of site" id="f-site">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="s1" data-fb-role="model-card" onclick="pick('site','s1')"><span class="opt-t">Retail or branch</span><span class="opt-s">100 series</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="s2" data-fb-role="model-card" onclick="pick('site','s2')"><span class="opt-t">Large branch or campus</span><span class="opt-s">200, 300 and 400 series</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="s6" data-fb-role="model-card" onclick="pick('site','s6')"><span class="opt-t">Campus core or data center</span><span class="opt-s">600 to 3000 series</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="r" data-fb-role="model-card" onclick="pick('site','r')"><span class="opt-t">Industrial</span><span class="opt-s">FortiSwitch Rugged</span></button>
 </div>
-
-<!-- ══ TRANSCEIVERS ══════════════════════════════════════════════════════ -->
-<div class="card">
-  <div class="ch">
-    <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M2 6.5h9M8 3.5l3 3-3 3" stroke="#6B7589" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <h2>SFP / QSFP Transceivers (Optional)</h2>
-  </div>
-  <div class="cb">
-    <div class="callout warn" style="margin-bottom:10px;">
-      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 2L13 12H1L7 2Z" stroke="#8A5800" stroke-width="1.2" stroke-linejoin="round"/><path d="M7 6v3M7 10.5v.5" stroke="#8A5800" stroke-width="1.4" stroke-linecap="round"/></svg>
-      <div>Transceiver availability varies by model. <strong>FN-TRAN-SFP-BD27 and FN-TRAN-SFP-BD33 must always be ordered as a pair</strong> — they only work connected to each other. Only transceivers supported by the selected model family are shown.</div>
-    </div>
-    <div class="tran-grid" id="tran-grid"></div>
-    <div id="tran-empty" style="font-size:12px;color:var(--textm);padding:8px;">Select a model to see available transceivers.</div>
-  </div>
+<p class="field-err" data-err-for="f-site" role="alert" hidden></p>
+</fieldset>
+</section>
+<section class="card" aria-labelledby="h-s2" id="card-s2" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">2</span><h2 id="h-s2">Model</h2></div>
+<p class="hint" data-wait>Choose a kind of site first.</p>
+<div class="fields">
+<div class="fld" id="w-model" data-w hidden>
+<label for="f-model">Model<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-model" required aria-required="true" onchange="refresh()"></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-model" role="alert" hidden></p>
 </div>
-
-<!-- ══ ACTIONS ═══════════════════════════════════════════════════════════ -->
-<div class="card">
-  <div class="actions">
-    <button class="btn btn-p" onclick="generateBOM()">
-      <svg viewBox="0 0 13 13" fill="none"><path d="M1.5 6.5h10M7 2l4.5 4.5L7 11" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Preview BOM
-    </button>
-    <button class="btn btn-p" onclick="addToProjectBOM()" style="background:#2E7D32;border-color:#2E7D32;">
-      <svg viewBox="0 0 13 13" fill="none"><path d="M6.5 1v8M3.5 6l3 3 3-3" stroke="white" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M1 10v1a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-1" stroke="white" stroke-width="1.3" stroke-linecap="round"/></svg>
-      Add to BOM
-    </button>
-    <button class="btn btn-s" onclick="resetForm()">
-      <svg viewBox="0 0 13 13" fill="none"><path d="M1.5 6.5a5 5 0 1 0 1.2-3.2L1.5 2v3h3" stroke="#6B7589" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Reset
-    </button>
-    <span id="smsg" style="color:#C0392B;"></span>
-  </div>
+<div class="fld" id="w-qty" data-w hidden>
+<label for="f-qty">Switches</label>
+<div class="step"><button type="button" aria-label="Fewer switches" onclick="stepQty('f-qty',-1)">−</button><input id="f-qty" type="number" inputmode="numeric" min="1" max="999" value="1" data-fb-role="quantity-input" oninput="refresh()"><button type="button" aria-label="More switches" onclick="stepQty('f-qty',1)">+</button></div>
+<p class="field-err" data-err-for="f-qty" role="alert" hidden></p>
 </div>
-
-</div><!-- end config-section -->
-
-<!-- ══ BOM OUTPUT ════════════════════════════════════════════════════════ -->
-<div class="card" id="bom-section">
-  <div class="ch">
-    <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><rect x="1" y="1.5" width="11" height="10" rx="1.5" stroke="#6B7589" stroke-width="1.2"/><path d="M3.5 5h6M3.5 7h6M3.5 9h3.5" stroke="#6B7589" stroke-width="1.2" stroke-linecap="round"/></svg>
-    <h2>Bill of Materials — FortiSwitch</h2>
-    <div style="margin-left:auto;display:flex;gap:8px;">
-      <button class="btn btn-s" onclick="copyTSV()" style="padding:4px 10px;font-size:11px;">
-        <svg viewBox="0 0 13 13" fill="none"><rect x="3.5" y="1" width="8" height="9" rx="1" stroke="#6B7589" stroke-width="1.1"/><rect x="1" y="3" width="8" height="9" rx="1" stroke="#6B7589" stroke-width="1.1"/></svg>Copy TSV
-      </button>
-      <button class="btn btn-s" onclick="window.print()" style="padding:4px 10px;font-size:11px;">
-        <svg viewBox="0 0 13 13" fill="none"><rect x="1.5" y="4" width="10" height="6" rx="1" stroke="#6B7589" stroke-width="1.1"/><path d="M3.5 4V2h6v2M3.5 10h6" stroke="#6B7589" stroke-width="1.1" stroke-linecap="round"/></svg>Print
-      </button>
-    </div>
-  </div>
-  <div class="cb">
-    <div class="bom-meta" id="bom-meta"></div>
-    <div class="bt-wrap"><table class="bt" id="bom-table">
-      <thead><tr>
-        <th style="width:215px;">Part Number</th>
-        <th>Description</th>
-        <th style="width:55px;text-align:center;">Qty</th>
-        <th style="width:75px;">Type</th>
-        <th>Notes</th>
-      </tr></thead>
-      <tbody id="bom-tbody"></tbody>
-    </table></div>
-    <div class="bom-totals" id="bom-totals"></div>
-  </div>
 </div>
-
+</section>
+<section class="card" aria-labelledby="h-s3" id="card-s3" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">3</span><h2 id="h-s3">Support</h2></div>
+<fieldset class="fld" id="w-sup" data-w>
+<legend class="visually-hidden">Support and management</legend>
+<div class="opts" role="radiogroup" aria-label="Support and management" id="f-sup">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="247" data-fb-role="model-card" onclick="pick('sup','247')"><span class="opt-t">FortiCare Premium</span><span class="opt-s">FortiGate-managed or standalone</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="284" data-fb-role="model-card" onclick="pick('sup','284')"><span class="opt-t">FortiCare Elite</span><span class="opt-s">Highest support level</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="314" data-fb-role="model-card" onclick="pick('sup','314')"><span class="opt-t">FortiCare Essential</span><span class="opt-s">Basic support</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="628" data-fb-role="model-card" onclick="pick('sup','628')"><span class="opt-t">FortiManagement Cloud</span><span class="opt-s">Cloud management with FortiCare</span></button>
+</div>
+<p class="field-err" data-err-for="f-sup" role="alert" hidden></p>
+</fieldset>
+<div class="callout info" role="note" aria-live="polite" id="c1" hidden><i data-ic="info"></i><div><strong>FortiCare comes with cloud management.</strong> It applies only while FortiManagement Cloud manages the switch.</div></div>
+</section>
+<section class="card" aria-labelledby="h-s4" id="card-s4" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">4</span><h2 id="h-s4">Add-ons<span class="card-m"> · optional</span></h2></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="lic" id="w-lic" data-w>
+<label class="addon"><input type="checkbox" id="addon-lic" data-fb-role="addon" data-addon-id="lic" onchange="refresh()"><span class="addon-label">Advanced Features license</span></label>
+<p class="addon-desc">Turns on dynamic routing protocols when the switch runs standalone.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>200 series and up, and Rugged 424F. One per switch.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-lic">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="rma" id="w-rma" data-w>
+<label class="addon" for="f-rma"><span class="addon-label">Priority RMA</span></label>
+<p class="addon-desc">Faster hardware replacement than standard support, or keep failed drives and units on site with Secure RMA.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Needs FortiCare Premium or Elite.</span></p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-rma" data-fb-role="addon" data-addon-id="rma" onchange="refresh()"><option value="">None</option><option value="210">Next calendar day delivery</option><option value="211">4-hour hardware delivery</option><option value="212">4-hour hardware and onsite engineer</option><option value="301">Secure RMA (keep the failed unit)</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-rma">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="psu" id="w-psu" data-w>
+<label class="addon" for="f-psu"><span class="addon-label">Redundant or spare power supply</span></label>
+<p class="addon-desc">Keeps the switch running if a power supply fails.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Not for fanless and single-supply models.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Redundant or spare power supply" onclick="stepQty('f-psu',-1)">−</button><input id="f-psu" type="number" inputmode="numeric" min="0" max="999" value="0" data-fb-role="addon" data-addon-id="psu" oninput="refresh()"><button type="button" aria-label="More Redundant or spare power supply" onclick="stepQty('f-psu',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-psu">—</span></p>
+</div>
+</div>
+</section>
+<section class="card" aria-labelledby="h-s5" id="card-s5" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">5</span><h2 id="h-s5">Accessories</h2></div>
+<p class="hint" data-wait>Choose a model first.</p>
+<div class="fields">
+<div class="fld" id="w-tx" data-w hidden>
+<label for="f-tx">Transceiver</label>
+<div class="sel"><select class="in" id="f-tx" onchange="refresh()"></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-tx" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-txq" data-w hidden>
+<label for="f-txq">Transceivers</label>
+<div class="step"><button type="button" aria-label="Fewer transceivers" onclick="stepQty('f-txq',-1)">−</button><input id="f-txq" type="number" inputmode="numeric" min="1" max="9999" value="2" oninput="refresh()"><button type="button" aria-label="More transceivers" onclick="stepQty('f-txq',1)">+</button></div>
+<p class="field-err" data-err-for="f-txq" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-ty" data-w hidden>
+<label for="f-ty">Second transceiver</label>
+<div class="sel"><select class="in" id="f-ty" onchange="refresh()"></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-ty" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-tyq" data-w hidden>
+<label for="f-tyq">Second transceivers</label>
+<div class="step"><button type="button" aria-label="Fewer second transceivers" onclick="stepQty('f-tyq',-1)">−</button><input id="f-tyq" type="number" inputmode="numeric" min="1" max="9999" value="2" oninput="refresh()"><button type="button" aria-label="More second transceivers" onclick="stepQty('f-tyq',1)">+</button></div>
+<p class="field-err" data-err-for="f-tyq" role="alert" hidden></p>
+</div>
+</div>
+<div class="callout info" role="note" aria-live="polite" id="c2" hidden><i data-ic="info"></i><div><strong>BD27 and BD33 work as a pair.</strong> Put one at each end of the link.</div></div>
+</section>
+<details class="og-faq" data-fb-role="og-faq">
+<summary>Ordering notes</summary>
+<dl>
+<dt>Can a FortiGate manage these switches?</dt>
+<dd>Yes. Every model here works with FortiLink, which lets a FortiGate configure and monitor the switch.</dd>
+<dt>Does the external power supply cover more than one switch?</dt>
+<dd>FRPS-740-FS backs up to two of the 224D-FPOE, 224E-POE, 248E-POE and 248E-FPOE.</dd>
+<dt>Which power supplies come in packs?</dt>
+<dd>The 110G-FPOE supply is sold in fours. The 1048G, 3032G and 2048F-B2F supplies are sold in twos.</dd>
+</dl>
+</details>
+<section class="card" aria-labelledby="h-out" id="card-out">
+<div class="card-h"><h2 id="h-out">What gets added</h2><button type="button" class="tb-btn tb-sm" data-fb-role="copy-tsv" onclick="copyTSV()">Copy</button></div>
+<p class="hint">Support and license terms follow your BOM's term. Prices show in your BOM.</p>
+<ul class="lines" id="out" data-fb-role="preview-lines" aria-label="Part numbers this adds to your BOM"></ul>
+</section>
+</section>
+<section id="panel-buildreport" class="tab-panel" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" hidden>
+<section class="card" aria-labelledby="h-br">
+<div class="card-h"><h2 id="h-br">Build report</h2></div>
+<p class="hint">Ordering guide FSW-OG-R24-20260921 · Price list 2026Q4 Mid Price list AMER (effective 2026-12-07) · Generated 2026-12-27</p>
+<ul class="lines flat" id="br-list" aria-label="How each part number on this page was checked against the price list"></ul>
+</section>
+</section>
+</main>
+<footer class="build-stamp" role="contentinfo">Build <code>fortiswitch-bomgen-20261227-180000</code> · Ordering guide FSW-OG-R24-20260921 · 2026Q4 price list</footer>
+</div>
+<div id="foot" role="region" aria-label="Add to BOM">
+<div class="f-in">
+<div class="f-sum"><span class="f-t" id="f-t">Nothing to add yet</span><span class="f-s" id="f-s"></span></div>
+<button type="button" class="tb-btn tb-primary" id="add-btn" data-fb-role="add-to-project" onclick="addToProjectBOM()"><i data-ic="plus"></i>Add to BOM</button>
+</div>
+</div>
+<p id="smsg" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-fb-role="status"></p>
 <script>
-// ── MODEL DATABASE ────────────────────────────────────────────────────────────
-// Fields: id, seg, desc, ports, uplink, downlink, features[],
-//   hwSku, careSku, careSku_poe (if different), careSku_fpoe (if different),
-//   poeSku (PoE variant hw sku), fpoeSku (FPoE variant hw sku),
-//   advLicSku (Advanced Switching License), cloudTier (FSW tier code for cloud sku),
-//   psu (PSU sku or null), psuLabel, tranProfile (transceiver set key)
-const MODELS = [
-  // ── RETAIL / BRANCH ────────────────────────────────────────────────────────
-  {
-    id:'FS-108F', seg:'retail', desc:'8-port 1G RJ45, 2x GE SFP uplink — Retail/Branch', ports:'8', uplink:'1G SFP',
-    features:['FortiLink','Access Security'],
-    hwSku:'FS-108F', careSku:'FC-10-F108N-247-02-DD',
-    poeSku:'FS-108F-POE', carePoe:'FC-10-F108P-247-02-DD',
-    fpoeSku:'FS-108F-FPOE', careFpoe:'FC-10-F108F-247-02-DD',
-    advLicSku:null, cloudTier:'00', psu:null,
-    tranProfile:'1g',
-  },
-  {
-    id:'FS-110G-FPOE', seg:'retail', desc:'8-port 1G RJ45 + 2-port 2.5G/5G + 2x 10G SFP+ uplink — MultiGig Branch', ports:'10', uplink:'10G SFP+',
-    features:['FortiLink','Access Security','MultiGig','Netflow'],
-    hwSku:null, careSku:null,
-    fpoeSku:'FS-110G-FPOE', careFpoe:'FC-10-M10GF-247-02-DD',
-    poeSku:null, carePoe:null,
-    advLicSku:null, cloudTier:'00',
-    psuLabel:'External RPS (FRPS-740-FS compatible)', psu:'FRPS-740-FS',
-    tranProfile:'10g',
-  },
-  {
-    id:'FS-224E', seg:'retail', desc:'24-port 1G RJ45, 4x GE SFP uplink — Branch', ports:'24', uplink:'1G SFP',
-    features:['FortiLink','Access Security','Netflow'],
-    hwSku:'FS-224E', careSku:'FC-10-W0300-247-02-DD',
-    poeSku:null, carePoe:null,
-    fpoeSku:'FS-224D-FPOE', careFpoe:'FC-10-W0226-247-02-DD',
-    advLicSku:null, cloudTier:'00',
-    psuLabel:'FRPS-740-FS — Redundant AC PSU for FS-224D-FPOE / 248E-POE / 248E-FPOE', psu:'FRPS-740-FS',
-    tranProfile:'1g',
-  },
-  {
-    id:'FS-248D', seg:'retail', desc:'48-port 1G RJ45, 4x GE SFP uplink — Branch', ports:'48', uplink:'1G SFP',
-    features:['FortiLink','Access Security','Netflow'],
-    hwSku:'FS-248D', careSku:'FC-10-W248D-247-02-DD',
-    poeSku:'FS-248E-POE', carePoe:'FC-10-WP248-247-02-DD',
-    fpoeSku:'FS-248E-FPOE', careFpoe:'FC-10-W248E-247-02-DD',
-    advLicSku:null, cloudTier:'00',
-    psuLabel:'FRPS-740-FS — Redundant AC PSU for FS-248E-POE / FS-248E-FPOE', psu:'FRPS-740-FS',
-    tranProfile:'1g',
-  },
-  // ── MEDIUM CAMPUS ─────────────────────────────────────────────────────────
-  {
-    id:'FS-124F', seg:'medium', desc:'24-port 1G RJ45, 4x 10G SFP+ uplink — Medium Campus', ports:'24', uplink:'10G SFP+',
-    features:['FortiLink','Access Security','Netflow','Multitier'],
-    hwSku:'FS-124F', careSku:'FC-10-S124N-247-02-DD',
-    poeSku:'FS-124F-POE', carePoe:'FC-10-S124P-247-02-DD',
-    fpoeSku:'FS-124F-FPOE', careFpoe:'FC-10-S124F-247-02-DD',
-    advLicSku:null, cloudTier:'00',
-    psu:null, tranProfile:'10g',
-  },
-  {
-    id:'FS-148F', seg:'medium', desc:'48-port 1G RJ45, 4x 10G SFP+ uplink — Medium Campus', ports:'48', uplink:'10G SFP+',
-    features:['FortiLink','Access Security','Netflow','Multitier'],
-    hwSku:'FS-148F', careSku:'FC-10-148FN-247-02-DD',
-    poeSku:'FS-148F-POE', carePoe:'FC-10-148FP-247-02-DD',
-    fpoeSku:'FS-148F-FPOE', careFpoe:'FC-10-148FF-247-02-DD',
-    advLicSku:null, cloudTier:'00',
-    psu:null, tranProfile:'10g',
-  },
-  {
-    id:'FS-124G', seg:'medium', desc:'24-port 1G/2.5G copper, 4x 10G SFP+ uplink — Medium Campus MultiGig', ports:'24', uplink:'10G SFP+',
-    features:['FortiLink','Access Security','Netflow','MultiGig','Multitier'],
-    hwSku:'FS-124G', careSku:'FC-10-S24GN-247-02-DD',
-    poeSku:null, carePoe:null,
-    fpoeSku:'FS-124G-FPOE', careFpoe:'FC-10-S24GF-247-02-DD',
-    advLicSku:null, cloudTier:'00',
-    psu:null, tranProfile:'10g',
-  },
-  {
-    id:'FS-424E', seg:'medium', desc:'24-port 1G RJ45, 4x 10G SFP+ uplink — Medium Campus', ports:'24', uplink:'10G SFP+',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','Multitier'],
-    hwSku:'FS-424E', careSku:'FC-10-S424E-247-02-DD',
-    poeSku:'FS-424E-POE', carePoe:'FC-10-S424P-247-02-DD',
-    fpoeSku:'FS-424E-FPOE', careFpoe:'FC-10-S424F-247-02-DD',
-    advLicSku:'FS-SW-LIC-400', cloudTier:'10',
-    psu:null, tranProfile:'10g',
-  },
-  {
-    id:'FS-424E-FIBER', seg:'medium', desc:'24-port 1G SFP fiber, 4x 10G SFP+ uplink — Medium Campus Fiber', ports:'24', uplink:'10G SFP+',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','Multitier'],
-    hwSku:'FS-424E-FIBER', careSku:'FC-10-S424I-247-02-DD',
-    poeSku:null, carePoe:null, fpoeSku:null, careFpoe:null,
-    advLicSku:'FS-SW-LIC-400', cloudTier:'10',
-    psu:null, tranProfile:'10g',
-  },
-  {
-    id:'FS-448E', seg:'medium', desc:'48-port 1G RJ45, 4x 10G SFP+ uplink — Medium Campus', ports:'48', uplink:'10G SFP+',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','Multitier'],
-    hwSku:'FS-448E', careSku:'FC-10-S448N-247-02-DD',
-    poeSku:'FS-448E-POE', carePoe:'FC-10-S448P-247-02-DD',
-    fpoeSku:'FS-448E-FPOE', careFpoe:'FC-10-S448F-247-02-DD',
-    advLicSku:'FS-SW-LIC-400', cloudTier:'10',
-    psu:null, tranProfile:'10g',
-  },
-  {
-    id:'FS-M426E-FPOE', seg:'medium', desc:'24-port 1G RJ45 FPoE + 2x 10G SFP+ uplink — Medium Campus FPoE', ports:'24', uplink:'10G SFP+',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','MultiGig'],
-    hwSku:null, careSku:null,
-    poeSku:null, carePoe:null,
-    fpoeSku:'FS-M426E-FPOE', careFpoe:'FC-10-M426E-247-02-DD',
-    advLicSku:null, cloudTier:'10',
-    psu:null, tranProfile:'10g',
-  },
-  {
-    id:'FS-1024E', seg:'medium', desc:'24-port 1G RJ45, 4x 10G SFP+ uplink — Medium Campus High-port', ports:'24', uplink:'10G SFP+',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','Multitier'],
-    hwSku:'FS-1024E', careSku:'FC-10-S1E24-247-02-DD',
-    poeSku:null, carePoe:null, fpoeSku:null, careFpoe:null,
-    advLicSku:'FS-SW-LIC-1000', cloudTier:'30',
-    psuLabel:'FS-PSU-460 — AC spare PSU for FS-1024E/1048E', psu:'FS-PSU-460',
-    tranProfile:'10g_100g',
-  },
-  {
-    id:'FS-1048E', seg:'medium', desc:'48-port 1G RJ45, 4x 10G SFP+ uplink — Medium Campus High-port', ports:'48', uplink:'10G SFP+',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','Multitier'],
-    hwSku:'FS-1048E', careSku:'FC-10-1E48F-247-02-DD',
-    poeSku:null, carePoe:null, fpoeSku:null, careFpoe:null,
-    advLicSku:'FS-SW-LIC-1000', cloudTier:'30',
-    psuLabel:'FS-PSU-460 — AC spare PSU for FS-1024E/1048E', psu:'FS-PSU-460',
-    tranProfile:'10g_100g',
-  },
-  {
-    id:'FS-1048G', seg:'medium', desc:'48-port 1G RJ45, 4x 100G QSFP28 uplink — Medium Campus 100G uplink', ports:'48', uplink:'100G QSFP28',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','Multitier'],
-    hwSku:'FS-1048G', careSku:'FC-10-FSG48-247-02-DD',
-    poeSku:null, carePoe:null, fpoeSku:null, careFpoe:null,
-    advLicSku:'FS-SW-LIC-1000', cloudTier:'30',
-    psu:null, tranProfile:'10g_100g',
-  },
-  {
-    id:'FS-T1024E', seg:'medium', desc:'24-port 1G/2.5G/5G/10G copper MultiGig, 4x 100G QSFP28 uplink', ports:'24', uplink:'100G QSFP28',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','MultiGig','Multitier'],
-    hwSku:'FS-T1024E', careSku:'FC-10-T1E24-247-02-DD',
-    poeSku:null, carePoe:null,
-    fpoeSku:'FS-T1024F-FPOE', careFpoe:'FC-10-TF124-247-02-DD',
-    advLicSku:'FS-SW-LIC-1000', cloudTier:'30',
-    psuLabel:'FS-PSU-300 — AC redundant PSU for FS-1024E/T1024E', psu:'FS-PSU-300',
-    tranProfile:'10g_100g',
-  },
-  // ── LARGE CAMPUS / DATA CENTER ────────────────────────────────────────────
-  {
-    id:'FS-548D', seg:'large', desc:'48-port 1G RJ45, 4x 10G SFP+ + 2x 40G QSFP uplink', ports:'48', uplink:'10G SFP+ / 40G QSFP',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','Multitier'],
-    hwSku:'FS-548D', careSku:'FC-10-W0548-247-02-DD',
-    poeSku:null, carePoe:null,
-    fpoeSku:'FS-548D-FPOE', careFpoe:'FC-10-W0501-247-02-DD',
-    advLicSku:'FS-SW-LIC-500', cloudTier:'20',
-    psuLabel:'FS-PSU-150 — AC redundant PSU for FS-548D / FS-524D; FS-PSU-920 — POE PSU for FS-548D-FPOE', psu:'FS-PSU-150',
-    tranProfile:'40g',
-  },
-  {
-    id:'FS-624F', seg:'large', desc:'24-port 1G/2.5G/5G MultiGig RJ45, 4x 25G SFP28 uplink', ports:'24', uplink:'25G SFP28',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','MultiGig','Multitier'],
-    hwSku:'FS-624F', careSku:'FC-10-624FN-247-02-DD',
-    poeSku:null, carePoe:null,
-    fpoeSku:'FS-624F-FPOE', careFpoe:'FC-10-624FF-247-02-DD',
-    advLicSku:'FS-SW-LIC-600', cloudTier:'20',
-    psuLabel:'FS-PSU-350 — AC redundant PSU for FS-624F/648F; FS-PSU-1200 — for FS-624F-FPOE/648F-FPOE', psu:'FS-PSU-350',
-    tranProfile:'25g_100g',
-  },
-  {
-    id:'FS-648F', seg:'large', desc:'32-port 1G/2.5G + 16-port 1G/2.5G/5G MultiGig RJ45, 4x 25G SFP28 uplink', ports:'48', uplink:'25G SFP28',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','MultiGig','Multitier'],
-    hwSku:'FS-648F', careSku:'FC-10-648FN-247-02-DD',
-    poeSku:null, carePoe:null,
-    fpoeSku:'FS-648F-FPOE', careFpoe:'FC-10-648FF-247-02-DD',
-    advLicSku:'FS-SW-LIC-600', cloudTier:'20',
-    psuLabel:'FS-PSU-350 — AC redundant PSU for FS-624F/648F; FS-PSU-1200 — for FS-624F-FPOE/648F-FPOE', psu:'FS-PSU-350',
-    tranProfile:'25g_100g',
-  },
-  {
-    id:'FS-2048F', seg:'large', desc:'48-port 25G SFP28 + 8x 100G QSFP28 uplink — Data Center', ports:'48x25G', uplink:'100G QSFP28',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','Multitier'],
-    hwSku:'FS-2048F', careSku:'FC-10-S2F48-247-02-DD',
-    poeSku:null, carePoe:null, fpoeSku:null, careFpoe:null,
-    advLicSku:'FS-SW-LIC-2000', cloudTier:'30',
-    psuLabel:'FS-2048-PSU-650 — AC redundant PSU for FS-2048F', psu:'FS-2048-PSU-650',
-    tranProfile:'25g_100g',
-  },
-  {
-    id:'FS-3032G', seg:'large', desc:'32-port 100G QSFP28 — Data Center Core', ports:'32x100G', uplink:'100G QSFP28',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','Multitier'],
-    hwSku:'FS-3032G', careSku:'FC-10-FS3G2-314-02-DD',
-    poeSku:null, carePoe:null, fpoeSku:null, careFpoe:null,
-    advLicSku:'FS-SW-LIC-3000', cloudTier:'30',
-    psu:null, tranProfile:'100g',
-  },
-  // ── INDUSTRIAL / OT ───────────────────────────────────────────────────────
-  {
-    id:'FSR-108F', seg:'ot', desc:'8-port 1G RJ45, 2x GE SFP — Industrial DIN-rail (Rugged)', ports:'8', uplink:'1G SFP',
-    features:['FortiLink','Access Security','Redundant DC Input'],
-    hwSku:'FSR-108F', careSku:'FC-10-S08FN-247-02-DD',
-    poeSku:null, carePoe:null, fpoeSku:null, careFpoe:null,
-    advLicSku:null, cloudTier:'10',
-    psu:null, tranProfile:'1g_ot',
-  },
-  {
-    id:'FSR-112F-POE', seg:'ot', desc:'8-port 1G RJ45 PoE (af/at) + 2x GE SFP — Industrial DIN-rail (Rugged)', ports:'8+2', uplink:'1G SFP',
-    features:['FortiLink','Access Security','PoE (af/at)','Redundant DC Input'],
-    hwSku:null, careSku:null,
-    poeSku:'FSR-112F-POE', carePoe:'FC-10-SR2FP-247-02-DD',
-    fpoeSku:null, careFpoe:null,
-    advLicSku:null, cloudTier:'10',
-    psu:null, tranProfile:'1g_ot',
-  },
-  {
-    id:'FSR-216F-POE', seg:'ot', desc:'16-port 1G RJ45 FPoE (af/at/bt) + 2x 1G SFP — Industrial DIN-rail (Rugged)', ports:'16+2', uplink:'1G SFP',
-    features:['FortiLink','Access Security','FPoE (af/at/bt)','Redundant DC Input'],
-    hwSku:null, careSku:null,
-    poeSku:null, carePoe:null,
-    fpoeSku:'FSR-216F-POE', careFpoe:'FC-10-SR16F-247-02-DD',
-    advLicSku:null, cloudTier:'10',
-    psu:null, tranProfile:'1g_ot',
-  },
-  {
-    id:'FSR-424F-POE', seg:'ot', desc:'24-port 1G RJ45 PoE (af/at) + 4x 10G SFP+ — Industrial Rackmount (Rugged)', ports:'24+4', uplink:'10G SFP+',
-    features:['FortiLink','Access Security','Netflow','MCLAG','L3','PoE (af/at)','MultiGig','Redundant DC Input'],
-    hwSku:null, careSku:null,
-    poeSku:'FSR-424F-POE', carePoe:'FC-10-R24FP-247-02-12',
-    fpoeSku:null, careFpoe:null,
-    advLicSku:'FS-SW-LIC-400', cloudTier:'10',
-    psu:null, tranProfile:'10g_ot',
-  },
-];
+// ── FabricBOM product page kit v2.0.1 (JS) ── paste verbatim ────────────────
+// Interface glyphs: the app's own set (same paths as index.html), so pages and app match.
+// Fortinet's icon library has no interface glyphs; product and form-factor art comes from it (§5.8).
+// In markup write <i data-ic="warn"></i>; drawIcons() swaps in the glyph. Never hand-write an <svg>.
+const IC = {
+  info: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.4v3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="5" r=".85" fill="currentColor"/></svg>',
+  warn: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5l6 10.5H2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 7v2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".8" fill="currentColor"/></svg>',
+  err:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.9v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10.9" r=".85" fill="currentColor"/></svg>',
+  plus: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  check:'<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  chev: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  doc:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.8h5.2l3 3v9.4H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 1.8v3h3.2M6 8.2h4.2M6 10.8h4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
+};
+function drawIcons(root = document) { root.querySelectorAll('i[data-ic]').forEach(i => { if (IC[i.dataset.ic]) i.outerHTML = IC[i.dataset.ic]; }); }
+const KIND_LABEL = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included', excl:'Excluded' };
 
-// ── TRANSCEIVER PROFILES ──────────────────────────────────────────────────────
-const TRAN_PROFILES = {
-  '1g': [
-    { sku:'FN-TRAN-SX',     desc:'1Gbps SFP, 220m (multimode)' },
-    { sku:'FN-TRAN-LX',     desc:'1Gbps SFP, 10km (single-mode)' },
-    { sku:'FN-TRAN-GC',     desc:'1000Base-T RJ45 SFP, 100m' },
-    { sku:'FN-TRAN-SFP2-SX',desc:'2.5Gbps SFP, 300m' },
-    { sku:'FN-TRAN-SFP2-LX',desc:'2.5Gbps SFP, 20km' },
+function toHub(msg) { if (window.parent && window.parent !== window) window.parent.postMessage(msg, '*'); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c])); }
+
+// Only rows with a real part number go to the BOM (see Cart filtering rule).
+function cartRowsFrom(rows) {
+  return rows.filter(r => {
+    if (r.section) return false;
+    if (!r.sku || typeof r.sku !== 'string') return false;
+    const s = r.sku.trim();
+    if (!s) return false;
+    if (/^[⚠!—\-?]+$/.test(s)) return false;
+    return true;
+  });
+}
+function lineCounts(rows) {
+  const items = cartRowsFrom(rows).filter(r => r.kind !== 'excl' && r.qty > 0);
+  return { lines: items.length, units: items.reduce((n, r) => n + r.qty, 0) };
+}
+function plural(n, one, many) { return `${n.toLocaleString()} ${n === 1 ? one : many}`; }
+
+function setDisabled(el, off) {
+  el.setAttribute('aria-disabled', String(off));
+  if ('disabled' in el) el.disabled = off;
+  if (off) el.setAttribute('tabindex', '-1'); else if (!el.matches('[role=radio]')) el.removeAttribute('tabindex');
+}
+
+// A part number as a button: the app opens its part number card (price, history, goes-with).
+function skuHtml(sku) {
+  const m = /^(.*?)(-DD)$/.exec(sku);
+  const txt = m ? `${esc(m[1])}<span class="dd" title="Term follows your BOM">${m[2]}</span>` : esc(sku);
+  return `<button type="button" class="sk" data-sku="${esc(sku)}" title="Show ${esc(sku)} details">${txt}</button>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-sku]');
+  if (b) toHub({ type: 'FABRICBOM_SKU_CARD', sku: b.dataset.sku });
+});
+
+// rows → line items. opts.edit = example id: quantities become steppers.
+function renderLines(el, rows, opts = {}) {
+  const ed = opts.edit;
+  const head = `<li class="ln-h" aria-hidden="true"><span>Part number</span><span>Qty</span><span>Type</span></li>`;
+  let html = '', n = 0;
+  rows.forEach((r, i) => {
+    if (r.section) { html += `<li class="ln-sec">${esc(r.section)}</li>`; return; }
+    if (!cartRowsFrom([r]).length) {   // warning / note pseudo-row: shown, never added
+      html += `<li class="ln-call"><div class="callout warn" role="note">${IC.warn}<div>${esc(r.desc)}</div></div></li>`; return;
+    }
+    n++;
+    const tag = KIND_LABEL[r.kind] ? `<span class="tag k-${r.kind}">${KIND_LABEL[r.kind]}</span>` : '';
+    const qty = ed
+      ? `<div class="step sm"><button type="button" aria-label="Fewer ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',-1)">−</button><input id="q-${ed}-${i}" type="number" inputmode="numeric" min="0" value="${r.qty}" aria-label="Quantity of ${esc(r.sku)}" data-ex="${esc(ed)}" data-i="${i}" oninput="onExampleQty(this)"><button type="button" aria-label="More ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',1)">+</button></div>`
+      : `<span>${r.qty.toLocaleString()}</span>`;
+    html += `<li class="ln"><div class="ln-main">${skuHtml(r.sku)}` +
+      (r.desc ? `<span class="ln-desc">${esc(r.desc)}</span>` : '') +
+      (r.note ? `<span class="ln-note">${esc(r.note)}</span>` : '') +
+      `<span class="ln-m">${ed ? '' : `<span>Qty ${r.qty.toLocaleString()}</span>`}${tag}</span></div>` +
+      `<div class="ln-qty">${qty}</div><div class="ln-type">${tag}</div></li>`;
+  });
+  el.innerHTML = n ? head + html : `<li class="ln-empty">${esc(opts.empty || 'Nothing to add yet.')}</li>`;
+}
+
+function stepQty(id, d) {
+  const el = document.getElementById(id); if (!el) return;
+  const min = el.min === '' ? 0 : +el.min, max = el.max === '' ? Infinity : +el.max;
+  el.value = String(Math.min(max, Math.max(min, (parseInt(el.value, 10) || 0) + d)));
+  el.dispatchEvent(new Event('input', { bubbles: true }));
+}
+
+function switchTab(id) {
+  document.querySelectorAll('[role="tab"]').forEach(t => {
+    const on = t.dataset.panel === id;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+  });
+  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
+    const on = p.id === 'panel-' + id;
+    p.classList.toggle('active', on);
+    p.hidden = !on;
+  });
+  const foot = document.getElementById('foot');
+  if (foot) foot.hidden = id !== 'builder';
+  document.querySelectorAll('[data-builder-only]').forEach(el => { el.hidden = id !== 'builder'; });
+  postFootHeight();
+}
+// Left/Right/Home/End move between tabs (WAI-ARIA tabs pattern).
+document.addEventListener('keydown', e => {
+  const t = e.target.closest('[role="tab"]'); if (!t) return;
+  const tabs = [...document.querySelectorAll('[role="tab"]:not([hidden])')];
+  let i = tabs.indexOf(t);
+  if (e.key === 'ArrowRight') i = (i + 1) % tabs.length; else if (e.key === 'ArrowLeft') i = (i - 1 + tabs.length) % tabs.length;
+  else if (e.key === 'Home') i = 0; else if (e.key === 'End') i = tabs.length - 1; else return;
+  e.preventDefault(); tabs[i].focus(); switchTab(tabs[i].dataset.panel);
+});
+
+// Radio cards: one role="radiogroup" of <button role="radio">; arrows move the choice.
+function selectRadio(groupEl, value) {
+  groupEl.querySelectorAll('[role="radio"]').forEach(b => {
+    const on = b.dataset.value === value;
+    b.setAttribute('aria-checked', String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  if (!groupEl.querySelector('[aria-checked="true"]')) {
+    const first = groupEl.querySelector('[role="radio"]:not([aria-disabled="true"])'); if (first) first.tabIndex = 0;
+  }
+}
+document.addEventListener('keydown', e => {
+  const r = e.target.closest('[role="radio"]'); if (!r || !['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)) return;
+  const all = [...r.closest('[role="radiogroup"]').querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+  const i = all.indexOf(r) + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1);
+  const next = all[(i + all.length) % all.length];
+  e.preventDefault(); next.focus(); next.click();
+});
+
+// Inline errors: errors = { fieldId: 'message' }. Fields without one are cleared.
+function showErrors(errors) {
+  document.querySelectorAll('[data-err-for]').forEach(p => {
+    const id = p.dataset.errFor, msg = errors[id];
+    const field = document.getElementById(id);
+    p.hidden = !msg;
+    if (msg) p.innerHTML = IC.err + `<span>${esc(msg)}</span>`;
+    if (field) { if (msg) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid'); }
+  });
+}
+function focusFirstError() {
+  const f = document.querySelector('.tab-panel:not([hidden]) [aria-invalid="true"]'); if (!f) return;
+  const target = f.matches('[role="radiogroup"]') ? f.querySelector('[role="radio"]:not([aria-disabled="true"])') : f;
+  target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  target.focus({ preventScroll: true });
+}
+
+// The sticky bar: summary on the left, Add to BOM on the right.
+// The label names the product (it travels alone into exports); the bar drops that, the header already says it.
+function renderFoot(label, rows, problem) {
+  const c = lineCounts(rows);
+  const short = label.startsWith(PRODUCT + ' ') ? label.slice(PRODUCT.length + 1).replace(/^·\s*/, '') : label;
+  document.getElementById('f-t').textContent = problem && !c.lines ? 'Nothing to add yet' : short;
+  const s = document.getElementById('f-s');
+  s.textContent = problem || `${plural(c.lines, 'line item', 'line items')} · ${plural(c.units, 'unit', 'units')}`;
+  s.classList.toggle('warn', !!problem);
+}
+function flashAdded(btn) {
+  if (!btn.dataset.html) btn.dataset.html = btn.innerHTML;
+  btn.classList.add('is-done');
+  btn.innerHTML = IC.check + 'Added';
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.classList.remove('is-done'); btn.innerHTML = btn.dataset.html; }, 1600);
+}
+function announce(msg) { const s = document.getElementById('smsg'); s.textContent = ''; setTimeout(() => { s.textContent = msg; }, 30); }
+
+// Tell the app how tall the bar is, so its "Added to BOM" toast sits above it.
+function postFootHeight() {
+  const f = document.getElementById('foot');
+  toHub({ type: 'FABRICBOM_FOOT', height: f && !f.hidden ? Math.round(f.getBoundingClientRect().height) : 0 });
+}
+addEventListener('load', () => {
+  postFootHeight();
+  const f = document.getElementById('foot');
+  if (f && 'ResizeObserver' in window) new ResizeObserver(postFootHeight).observe(f);
+});
+
+function copyTSV() {
+  const rows = cartRowsFrom(_lastRows.length ? _lastRows : buildRows().rows);
+  if (!rows.length) return;
+  const tsv = ['Part number\tDescription\tQty\tType', ...rows.map(r => [r.sku, r.desc, r.qty, KIND_LABEL[r.kind] || ''].join('\t'))].join('\n');
+  navigator.clipboard?.writeText(tsv).then(() => announce('Copied ' + plural(rows.length, 'line item', 'line items') + '.'), () => {});
+}
+drawIcons();
+// ── end of kit JS ──
+
+// ── Product-specific ────────────────────────────────────────────────────────
+const PRODUCT = "FortiSwitch";
+const BUILD_ID = 'fortiswitch-bomgen-20261227-180000';
+const MODEL_FIELD = 'f-model', QTY_FIELD = 'f-qty';
+
+// Every part number this page can order: base → [term suffix, price list description, flag].
+// -DD follows the BOM's term; a literal suffix means the price list has only that term.
+const PN = {
+  "FN-TRAN-FX": ["", "100Mb SFP transceiver module, 2km range over MMF"],
+  "FN-TRAN-GC": ["", "1GE SFP RJ45 transceiver module"],
+  "FN-TRAN-LX": ["", "1GE SFP LX transceiver module"],
+  "FN-TRAN-QSFP+ER": ["", "40GE QSFP+ transceiver module"],
+  "FN-TRAN-QSFP+LR": ["", "40GE QSFP+ transceivers, long range"],
+  "FN-TRAN-QSFP+SR": ["", "40GE QSFP+ transceivers, short range"],
+  "FN-TRAN-QSFP28-BIDI": ["", "100 GE QSFP28 Transceiver module, short range, BIDI"],
+  "FN-TRAN-QSFP28-DR": ["", "100GE QSFP28 transceivers"],
+  "FN-TRAN-QSFP28-ER": ["", "100 GE QSFP28 transceivers"],
+  "FN-TRAN-QSFP28-LR": ["", "100 GE QSFP28 transceivers"],
+  "FN-TRAN-QSFP28-SR": ["", "100GE QSFP28 transceivers"],
+  "FN-TRAN-SFP+BD27": ["", "10GE SFP+ transceiver module, 30KM long range"],
+  "FN-TRAN-SFP+BD33": ["", "10GE SFP+ transceiver module, (connects to FN-TRAN-SFP+BD27, ordered separately)"],
+  "FN-TRAN-SFP+LR": ["", "10GE SFP+ transceiver module, long range"],
+  "FN-TRAN-SFP+SR": ["", "10GE SFP+ transceiver module, short range"],
+  "FN-TRAN-SFP2-LX": ["", "2.5GE SFP transceiver module, 25km range"],
+  "FN-TRAN-SFP2-SX": ["", "2.5GE SFP transceiver module, short range"],
+  "FN-TRAN-SFP28-LR": ["", "25GE SFP28 transceiver module"],
+  "FN-TRAN-SFP28-SR": ["", "25GE SFP28 transceiver module"],
+  "FN-TRAN-SFX": ["", "100M SFP transceiver module, long range 2km"],
+  "FN-TRAN-SX": ["", "1GE SFP SX transceiver module"],
+  "FRPS-740-FS": ["", "External redundant AC power supply"],
+  "FS-1024E": ["", "FortiSwitch-1024E"],
+  "FS-1048G": ["", "FortiSwitch-1048G"],
+  "FS-108F": ["", "FortiSwitch-108F"],
+  "FS-108F-FPOE": ["", "FortiSwitch-108F-FPOE"],
+  "FS-108F-POE": ["", "FortiSwitch-108F-POE"],
+  "FS-110G-FPOE": ["", "FortiSwitch-110G-FPOE"],
+  "FS-110G-PSU-250-4PACK": ["", "Power Supply Unit"],
+  "FS-124F": ["", "FortiSwitch-124F"],
+  "FS-124F-FPOE": ["", "FortiSwitch-124F-FPOE"],
+  "FS-124F-POE": ["", "FortiSwitch-124F-POE"],
+  "FS-124G": ["", "FortiSwitch-124G"],
+  "FS-124G-FPOE": ["", "FortiSwitch-124G-FPOE"],
+  "FS-148F": ["", "FortiSwitch-148F"],
+  "FS-148F-FPOE": ["", "FortiSwitch-148F-FPOE"],
+  "FS-148F-POE": ["", "FortiSwitch-148F-POE"],
+  "FS-1K3KG-PSU-650-F2B-2PACK": ["", "AC Power Supply Unit"],
+  "FS-2048-PSU-650": ["", "FortiSwitch AC Power Supply"],
+  "FS-2048F": ["", "FortiSwitch-2048F"],
+  "FS-2048F-B2F": ["", "FortiSwitch-2048F-B2F"],
+  "FS-2048F-PSU-650-B2F-2PACK": ["", "AC Power Supply Unit"],
+  "FS-224D-FPOE": ["", "FortiSwitch-224D-FPOE"],
+  "FS-224E": ["", "FortiSwitch-224E"],
+  "FS-224E-POE": ["", "FortiSwitch-224E-POE"],
+  "FS-248D": ["", "FortiSwitch-248D"],
+  "FS-248E-FPOE": ["", "FortiSwitch-248E-FPOE"],
+  "FS-248E-POE": ["", "FortiSwitch-248E-POE"],
+  "FS-3032G": ["", "FortiSwitch-3032G"],
+  "FS-324G": ["", "FortiSwitch-324G"],
+  "FS-324G-1G": ["", "FortiSwitch-324G-1G"],
+  "FS-324G-1G-FIBER": ["", "FortiSwitch-324G-1G-Fiber"],
+  "FS-324G-FPOE": ["", "FortiSwitch-324G-FPOE"],
+  "FS-324G-FPOE-1G": ["", "FortiSwitch-324G-FPOE-1G"],
+  "FS-348G": ["", "FortiSwitch-348G"],
+  "FS-348G-FPOE": ["", "FortiSwitch-348G-FPOE"],
+  "FS-600-PSU-1200": ["", "FortiSwitch AC Power Supply"],
+  "FS-600-PSU-350": ["", "FortiSwitch AC Power Supply"],
+  "FS-624F": ["", "FortiSwitch-624F"],
+  "FS-624F-FPOE": ["", "FortiSwitch-624F-FPOE"],
+  "FS-648F": ["", "FortiSwitch-648F"],
+  "FS-648F-FPOE": ["", "FortiSwitch-648F-FPOE"],
+  "FS-M426E-FPOE": ["", "FortiSwitch-M426E-FPOE"],
+  "FS-PSU-300": ["", "FortiSwitch AC Power Supply"],
+  "FS-SW-LIC-1000": ["", "FortiSwitch Advanced Features License SW License for FS-1000 Series Switches to activate Advanced Features"],
+  "FS-SW-LIC-200": ["", "FortiSwitch Advanced Features License SW License for FS-200 Series Switches to activate Advanced Features"],
+  "FS-SW-LIC-2000": ["", "FortiSwitch Advanced Features License SW License for FS-2000 Series Switches to activate Advanced Features"],
+  "FS-SW-LIC-300": ["", "FortiSwitch Advanced Features License SW License for FS-300 Series Switches to activate Advanced Features."],
+  "FS-SW-LIC-3000": ["", "FortiSwitch Advanced Features License SW License for FS-3000 Series Switches to activate Advanced Features"],
+  "FS-SW-LIC-400": ["", "FortiSwitch Advanced Features License SW License for FS-400 Series Switches to activate Advanced Features"],
+  "FS-SW-LIC-600": ["", "FortiSwitch Advanced Features License SW License for FS-600 Series Switches to activate Advanced Features"],
+  "FS-T1024E": ["", "FortiSwitch-T1024E"],
+  "FS-T1024F-FPOE": ["", "FortiSwitch-T1024F-FPOE"],
+  "FS-T1024F-PSU-1200": ["", "FS-T1024F-PSU-1200"],
+  "FSR-108F": ["", "FortiSwitchRugged-108F"],
+  "FSR-112F-POE": ["", "FortiSwitchRugged-112F-POE"],
+  "FSR-216F-POE": ["", "FortiSwitchRugged-216F-POE"],
+  "FSR-424F-POE": ["", "FortiSwitchRugged-424F-POE"],
+};
+// Services priced per model: the same part number pattern and description for each model code.
+// NAMES: model code → name in the price list. SERVICES: [prefix, suffix, [term, description], model codes].
+const NAMES = {
+  "148FF": "FortiSwitch-148F-FPOE", "148FN": "FortiSwitch-148F", "148FP": "FortiSwitch-148F-POE", "324G1": "FortiSwitch-324G-1G",
+  "324GE": "FortiSwitch-324G-FPOE-1G", "324GF": "FortiSwitch-324G-FPOE", "324GI": "FortiSwitch-324G-1G-Fiber", "324GN": "FortiSwitch-324G",
+  "348GF": "FortiSwitch-348G-FPOE", "348GN": "FortiSwitch-348G", "624FF": "FortiSwitch-624F-FPOE", "624FN": "FortiSwitch-624F",
+  "648FF": "FortiSwitch-648F-FPOE", "648FN": "FortiSwitch-648F", "F108F": "FortiSwitch-108F-FPOE", "F108N": "FortiSwitch-108F",
+  "F108P": "FortiSwitch-108F-POE", "FS3G2": "FortiSwitch-3032G", "FSG48": "FortiSwitch-1048G", "M10GF": "FortiSwitch-110G-FPOE",
+  "M426E": "FortiSwitch-M426E-FPOE", "MGT1S": "FortiManagement", "MGT2S": "FortiManagement", "MGT3S": "FortiManagement",
+  "MGT4S": "FortiManagement", "MGT5S": "FortiManagement", "MGT6S": "FortiManagement", "R24FP": "FortiSwitchRugged-424F-POE",
+  "S08FN": "FortiSwitchRugged-108F", "S124F": "FortiSwitch-124F-FPOE", "S124N": "FortiSwitch-124F", "S124P": "FortiSwitch-124F-POE",
+  "S1E24": "FortiSwitch-1024E", "S24GF": "FortiSwitch-124G-FPOE", "S24GN": "FortiSwitch-124G", "S2F48": "FortiSwitch-2048F",
+  "SR16F": "FortiSwitchRugged-216F-POE", "SR2FP": "FortiSwitchRugged-112F-POE", "T1E24": "FortiSwitch-T1024E", "TF124": "FortiSwitch-T1024F-FPOE",
+  "W0226": "FortiSwitch-224D-FPOE", "W0300": "FortiSwitch-224E", "W0301": "FortiSwitch-224E-POE", "W248D": "FortiSwitch-248D",
+  "W248E": "FortiSwitch-248E-FPOE", "WP248": "FortiSwitch-248E-POE",
+};
+const SERVICES = [
+  ["FC-10-", "-210-02", ["-DD", "1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"], "148FF 148FN 148FP 324G1 324GE 324GF 324GI 324GN 348GF 348GN 624FF 624FN 648FF 648FN F108F F108N F108P FS3G2 FSG48 M10GF M426E R24FP S08FN S124F S124N S124P S1E24 S24GF S24GN S2F48 SR16F SR2FP T1E24 TF124 W0226 W0300 W0301 W248D W248E WP248"],
+  ["FC-10-", "-211-02", ["-DD", "1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"], "148FF 148FN 148FP 324G1 324GE 324GF 324GI 324GN 348GF 348GN 624FF 624FN 648FF 648FN F108F F108N F108P FS3G2 FSG48 M10GF M426E R24FP S08FN S124F S124N S124P S1E24 S24GF S24GN S2F48 SR16F SR2FP T1E24 TF124 W0226 W0300 W0301 W248D W248E WP248"],
+  ["FC-10-", "-212-02", ["-DD", "1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"], "148FF 148FN 148FP 324G1 324GE 324GF 324GI 324GN 348GF 348GN 624FF 624FN 648FF 648FN F108F F108N F108P FS3G2 FSG48 M10GF M426E R24FP S08FN S124F S124N S124P S1E24 S24GF S24GN S2F48 SR16F SR2FP T1E24 TF124 W0226 W0300 W0301 W248D W248E WP248"],
+  ["FC-10-", "-247-02", ["-DD", "1 Year FortiCare Premium Support"], "148FF 148FN 148FP 324G1 324GE 324GF 324GI 324GN 348GF 348GN 624FF 624FN 648FF 648FN F108F F108N F108P FS3G2 FSG48 M10GF M426E R24FP S08FN S124F S124N S124P S1E24 S24GF S24GN S2F48 SR16F SR2FP T1E24 TF124 W0226 W0300 W0301 W248D W248E WP248"],
+  ["FC-10-", "-284-02", ["-DD", "1 Year FortiCare Elite Support"], "148FF 148FN 148FP 324G1 324GE 324GF 324GI 324GN 348GF 348GN 624FF 624FN 648FF 648FN F108F F108N F108P FS3G2 FSG48 M10GF M426E R24FP S08FN S124F S124N S124P S1E24 S24GF S24GN S2F48 SR16F SR2FP T1E24 TF124 W0226 W0300 W0301 W248D W248E WP248"],
+  ["FC-10-", "-301-02", ["-DD", "1 Year Secure RMA Service"], "148FF 148FN 148FP 324G1 324GE 324GF 324GI 324GN 348GF 348GN 624FF 624FN 648FF 648FN F108F F108N F108P FS3G2 FSG48 M10GF M426E R24FP S08FN S124F S124N S124P S1E24 S24GF S24GN S2F48 SR16F SR2FP T1E24 TF124 W0226 W0300 W0301 W248D W248E WP248"],
+  ["FC-10-", "-314-02", ["-DD", "1 Year FortiCare Essential Support for FortiSwitch. Available only for renewal and not with initial hardware purchase"], "148FF 148FN 148FP 324G1 324GE 324GF 324GI 324GN 348GF 348GN 624FF 624FN 648FF 648FN F108F F108N F108P FS3G2 FSG48 M10GF M426E R24FP S08FN S124F S124N S124P S1E24 S24GF S24GN S2F48 SR16F SR2FP T1E24 TF124 W0226 W0300 W0301 W248D W248E WP248"],
+  ["FC-10-", "-628-02", ["-DD", "Cloud For FortiSwitch 1 Year FortiManagement Cloud Standard Subscription for FortiSwitch 100 Series with less than 24 Access ports. Includes cloud management,1-year log retention and FortiCare Premium"], "MGT1S"],
+  ["FC-10-", "-628-02", ["-DD", "Cloud For FortiSwitch 1 Year FortiManagement Cloud Standard Subscription for FortiSwitch 100 Series with less than 48 Access ports. Includes cloud management,1-year log retention and FortiCare Premium"], "MGT2S"],
+  ["FC-10-", "-628-02", ["-DD", "Cloud For FortiSwitch 1 Year FortiManagement Cloud Standard Subscription for FortiSwitch 100 Series with 48 Access ports and more, including all 100 series Rugged Models. Includes cloud management,1-year log retention and FortiCare Premium"], "MGT3S"],
+  ["FC-10-", "-628-02", ["-DD", "Cloud For FortiSwitch 1 Year FortiManagement Cloud Standard Subscription for FortiSwitch 200-400 Series, including Rugged Models. Includes cloud management,1-year log retention and FortiCare Premium"], "MGT4S"],
+  ["FC-10-", "-628-02", ["-DD", "Cloud For FortiSwitch 1 Year FortiManagement Cloud Standard Subscription for FortiSwitch 500-900 series. Includes cloud management, 1-year log retention and FortiCare Premium"], "MGT5S"],
+  ["FC-10-", "-628-02", ["-DD", "Cloud For FortiSwitch 1 Year FortiManagement Cloud Standard Subscription for FortiSwitch 1000 series and above. Includes cloud management, 1-year log retention and FortiCare Premium"], "MGT6S"],
+];
+SERVICES.forEach(([a, z, d, codes]) => codes.split(' ').forEach(c => { PN[a + c + z] = [d[0], NAMES[c] + ' ' + d[1], ...d.slice(2)]; }));
+// site → models: [part number, support code, label, FortiManagement Cloud tier, license series, transceiver group, power supply]
+const MODELS = {
+  s1: [
+    ["FS-108F", "F108N", "108F · 8 × 1G", 1, "", "a", ""],
+    ["FS-108F-POE", "F108P", "108F-POE · 8 × 1G, 65 W PoE", 1, "", "a", ""],
+    ["FS-108F-FPOE", "F108F", "108F-FPOE · 8 × 1G, 130 W PoE", 1, "", "a", ""],
+    ["FS-110G-FPOE", "M10GF", "110G-FPOE · 8 × 2.5G and 2 × 5G, 200 W PoE", 1, "", "b", "FS-110G-PSU-250-4PACK"],
+    ["FS-124F", "S124N", "124F · 24 × 1G", 2, "", "b", ""],
+    ["FS-124F-POE", "S124P", "124F-POE · 24 × 1G, 185 W PoE", 2, "", "b", ""],
+    ["FS-124F-FPOE", "S124F", "124F-FPOE · 24 × 1G, 370 W PoE", 2, "", "b", ""],
+    ["FS-124G", "S24GN", "124G · 24 × 2.5G", 2, "", "b", ""],
+    ["FS-124G-FPOE", "S24GF", "124G-FPOE · 24 × 2.5G, 780 W PoE", 2, "", "b", ""],
+    ["FS-148F", "148FN", "148F · 48 × 1G", 3, "", "b", ""],
+    ["FS-148F-POE", "148FP", "148F-POE · 48 × 1G, 370 W PoE", 3, "", "b", ""],
+    ["FS-148F-FPOE", "148FF", "148F-FPOE · 48 × 1G, 740 W PoE", 3, "", "b", ""],
   ],
-  '10g': [
-    { sku:'FN-TRAN-SX',      desc:'1Gbps SFP, 220m' },
-    { sku:'FN-TRAN-LX',      desc:'1Gbps SFP, 10km' },
-    { sku:'FN-TRAN-GC',      desc:'1000Base-T RJ45 SFP, 100m' },
-    { sku:'FN-TRAN-SFP2-SX', desc:'2.5Gbps SFP, 300m' },
-    { sku:'FN-TRAN-SFP2-LX', desc:'2.5Gbps SFP, 20km' },
-    { sku:'FN-TRAN-SFP+SR',  desc:'10Gbps SFP+, 300m (OM3/OM4)' },
-    { sku:'FN-TRAN-SFP+LR',  desc:'10Gbps SFP+, 10km' },
-    { sku:'FN-TRAN-SFP-BD27',desc:'10Gbps SFP BiDi TX1270, 30km ⚠ must pair with BD33' },
-    { sku:'FN-TRAN-SFP-BD33',desc:'10Gbps SFP BiDi TX1330, 30km ⚠ must pair with BD27' },
-    { sku:'FN-TRAN-SFP+ZR',  desc:'10Gbps SFP+, 80km' },
+  s2: [
+    ["FS-224E", "W0300", "224E · 24 × 1G", 4, "200", "a", ""],
+    ["FS-224E-POE", "W0301", "224E-POE · 24 × 1G, 180 W PoE", 4, "200", "a", "FRPS-740-FS"],
+    ["FS-224D-FPOE", "W0226", "224D-FPOE · 24 × 1G, 370 W PoE", 4, "200", "a", "FRPS-740-FS"],
+    ["FS-248D", "W248D", "248D · 48 × 1G", 4, "200", "a", ""],
+    ["FS-248E-POE", "WP248", "248E-POE · 48 × 1G, 370 W PoE", 4, "200", "a", "FRPS-740-FS"],
+    ["FS-248E-FPOE", "W248E", "248E-FPOE · 48 × 1G, 740 W PoE", 4, "200", "a", "FRPS-740-FS"],
+    ["FS-324G", "324GN", "324G · 24 × 2.5G", 4, "300", "b", ""],
+    ["FS-324G-FPOE", "324GF", "324G-FPOE · 24 × 2.5G, 420 W PoE", 4, "300", "b", ""],
+    ["FS-324G-1G", "324G1", "324G-1G · 24 × 1G", 4, "300", "b", ""],
+    ["FS-324G-FPOE-1G", "324GE", "324G-FPOE-1G · 24 × 1G, 420 W PoE", 4, "300", "b", ""],
+    ["FS-324G-1G-FIBER", "324GI", "324G-1G-Fiber · 24 × 1G SFP", 4, "300", "b", ""],
+    ["FS-348G", "348GN", "348G · 24 × 1G and 24 × 2.5G", 4, "300", "b", ""],
+    ["FS-348G-FPOE", "348GF", "348G-FPOE · 24 × 1G, 24 × 2.5G, 1560 W PoE", 4, "300", "b", ""],
+    ["FS-M426E-FPOE", "M426E", "M426E-FPOE · 1G, 2.5G and 5G, PoE", 4, "400", "b", ""],
   ],
-  '10g_100g': [
-    { sku:'FN-TRAN-SX',       desc:'1Gbps SFP, 220m' },
-    { sku:'FN-TRAN-LX',       desc:'1Gbps SFP, 10km' },
-    { sku:'FN-TRAN-GC',       desc:'1000Base-T RJ45 SFP, 100m' },
-    { sku:'FN-TRAN-SFP2-SX',  desc:'2.5Gbps SFP, 300m' },
-    { sku:'FN-TRAN-SFP2-LX',  desc:'2.5Gbps SFP, 20km' },
-    { sku:'FN-TRAN-SFP+SR',   desc:'10Gbps SFP+, 300m' },
-    { sku:'FN-TRAN-SFP+LR',   desc:'10Gbps SFP+, 10km' },
-    { sku:'FN-TRAN-SFP-BD27', desc:'10Gbps SFP BiDi TX1270, 30km ⚠ must pair with BD33' },
-    { sku:'FN-TRAN-SFP-BD33', desc:'10Gbps SFP BiDi TX1330, 30km ⚠ must pair with BD27' },
-    { sku:'FN-TRAN-SFP+ZR',   desc:'10Gbps SFP+, 80km' },
-    { sku:'FN-TRAN-QSFP+SR',  desc:'40Gbps QSFP+, 150m (OM4)' },
-    { sku:'FN-TRAN-QSFP+LR',  desc:'40Gbps QSFP+, 10km' },
-    { sku:'FN-TRAN-QSFP+ER',  desc:'40Gbps QSFP+, 40km' },
-    { sku:'FN-TRAN-QSFP28-SR',  desc:'100Gbps QSFP28, 100m' },
-    { sku:'FN-TRAN-QSFP28-BIDI',desc:'100Gbps QSFP28 BiDi, 100m' },
-    { sku:'FN-TRAN-QSFP28-DR',  desc:'100Gbps QSFP28, 500m' },
-    { sku:'FN-TRAN-QSFP28-LR',  desc:'100Gbps QSFP28, 10km' },
-    { sku:'FN-TRAN-QSFP28-ER',  desc:'100Gbps QSFP28, 20km' },
+  s6: [
+    ["FS-624F", "624FN", "624F · 24 × 5G", 5, "600", "e", "FS-600-PSU-350"],
+    ["FS-624F-FPOE", "624FF", "624F-FPOE · 24 × 5G, 1400 W PoE", 5, "600", "e", "FS-600-PSU-1200"],
+    ["FS-648F", "648FN", "648F · 32 × 2.5G and 16 × 5G", 5, "600", "e", "FS-600-PSU-350"],
+    ["FS-648F-FPOE", "648FF", "648F-FPOE · 32 × 2.5G, 16 × 5G, 1800 W PoE", 5, "600", "e", "FS-600-PSU-1200"],
+    ["FS-1024E", "S1E24", "1024E · 24 × 10G SFP+", 6, "1000", "c", "FS-PSU-300"],
+    ["FS-T1024E", "T1E24", "T1024E · 24 × 10G RJ45", 6, "1000", "d", "FS-PSU-300"],
+    ["FS-T1024F-FPOE", "TF124", "T1024F-FPOE · 24 × 10G RJ45, 1440 W PoE", 6, "1000", "d", "FS-T1024F-PSU-1200"],
+    ["FS-1048G", "FSG48", "1048G · 48 × 10G SFP+", 6, "1000", "c", "FS-1K3KG-PSU-650-F2B-2PACK"],
+    ["FS-2048F", "S2F48", "2048F · 48 × 25G SFP28", 6, "2000", "f", "FS-2048-PSU-650"],
+    ["FS-2048F-B2F", "S2F48", "2048F-B2F · 48 × 25G, back-to-front air", 6, "2000", "f", "FS-2048F-PSU-650-B2F-2PACK"],
+    ["FS-3032G", "FS3G2", "3032G · 32 × 100G QSFP28", 6, "3000", "g", "FS-1K3KG-PSU-650-F2B-2PACK"],
   ],
-  '25g_100g': [
-    { sku:'FN-TRAN-SX',        desc:'1Gbps SFP, 220m' },
-    { sku:'FN-TRAN-LX',        desc:'1Gbps SFP, 10km' },
-    { sku:'FN-TRAN-GC',        desc:'1000Base-T RJ45 SFP, 100m' },
-    { sku:'FN-TRAN-SFP2-SX',   desc:'2.5Gbps SFP, 300m' },
-    { sku:'FN-TRAN-SFP2-LX',   desc:'2.5Gbps SFP, 20km' },
-    { sku:'FN-TRAN-SFP+SR',    desc:'10Gbps SFP+, 300m' },
-    { sku:'FN-TRAN-SFP+LR',    desc:'10Gbps SFP+, 10km' },
-    { sku:'FN-TRAN-SFP-BD27',  desc:'10Gbps SFP BiDi TX1270, 30km ⚠ must pair with BD33' },
-    { sku:'FN-TRAN-SFP-BD33',  desc:'10Gbps SFP BiDi TX1330, 30km ⚠ must pair with BD27' },
-    { sku:'FN-TRAN-SFP+ZR',    desc:'10Gbps SFP+, 80km' },
-    { sku:'FN-TRAN-SFP28-SR',  desc:'25Gbps SFP28, 100m' },
-    { sku:'FN-TRAN-SFP28-LR',  desc:'25Gbps SFP28, 10km' },
-    { sku:'FN-TRAN-QSFP+SR',   desc:'40Gbps QSFP+, 150m (OM4)' },
-    { sku:'FN-TRAN-QSFP+LR',   desc:'40Gbps QSFP+, 10km' },
-    { sku:'FN-TRAN-QSFP+ER',   desc:'40Gbps QSFP+, 40km' },
-    { sku:'FN-TRAN-QSFP28-SR',   desc:'100Gbps QSFP28, 100m' },
-    { sku:'FN-TRAN-QSFP28-BIDI', desc:'100Gbps QSFP28 BiDi, 100m' },
-    { sku:'FN-TRAN-QSFP28-DR',   desc:'100Gbps QSFP28, 500m' },
-    { sku:'FN-TRAN-QSFP28-LR',   desc:'100Gbps QSFP28, 10km' },
-    { sku:'FN-TRAN-QSFP28-ER',   desc:'100Gbps QSFP28, 20km' },
-  ],
-  '40g': [
-    { sku:'FN-TRAN-SX',       desc:'1Gbps SFP, 220m' },
-    { sku:'FN-TRAN-LX',       desc:'1Gbps SFP, 10km' },
-    { sku:'FN-TRAN-GC',       desc:'1000Base-T RJ45 SFP, 100m' },
-    { sku:'FN-TRAN-SFP2-SX',  desc:'2.5Gbps SFP, 300m' },
-    { sku:'FN-TRAN-SFP2-LX',  desc:'2.5Gbps SFP, 20km' },
-    { sku:'FN-TRAN-SFP+SR',   desc:'10Gbps SFP+, 300m' },
-    { sku:'FN-TRAN-SFP+LR',   desc:'10Gbps SFP+, 10km' },
-    { sku:'FN-TRAN-SFP-BD27', desc:'10Gbps SFP BiDi TX1270, 30km ⚠ must pair with BD33' },
-    { sku:'FN-TRAN-SFP-BD33', desc:'10Gbps SFP BiDi TX1330, 30km ⚠ must pair with BD27' },
-    { sku:'FN-TRAN-SFP+ZR',   desc:'10Gbps SFP+, 80km' },
-    { sku:'FN-TRAN-QSFP+SR',  desc:'40Gbps QSFP+, 150m (OM4)' },
-    { sku:'FN-TRAN-QSFP+LR',  desc:'40Gbps QSFP+, 10km' },
-    { sku:'FN-TRAN-QSFP+ER',  desc:'40Gbps QSFP+, 40km' },
-  ],
-  '100g': [
-    { sku:'FN-TRAN-SFP+SR',     desc:'10Gbps SFP+, 300m' },
-    { sku:'FN-TRAN-SFP+LR',     desc:'10Gbps SFP+, 10km' },
-    { sku:'FN-TRAN-SFP-BD27',   desc:'10Gbps SFP BiDi TX1270, 30km ⚠ must pair with BD33' },
-    { sku:'FN-TRAN-SFP-BD33',   desc:'10Gbps SFP BiDi TX1330, 30km ⚠ must pair with BD27' },
-    { sku:'FN-TRAN-SFP+ZR',     desc:'10Gbps SFP+, 80km' },
-    { sku:'FN-TRAN-QSFP+SR',    desc:'40Gbps QSFP+, 150m (OM4)' },
-    { sku:'FN-TRAN-QSFP+LR',    desc:'40Gbps QSFP+, 10km' },
-    { sku:'FN-TRAN-QSFP+ER',    desc:'40Gbps QSFP+, 40km' },
-    { sku:'FN-TRAN-QSFP28-SR',  desc:'100Gbps QSFP28, 100m' },
-    { sku:'FN-TRAN-QSFP28-BIDI',desc:'100Gbps QSFP28 BiDi, 100m' },
-    { sku:'FN-TRAN-QSFP28-DR',  desc:'100Gbps QSFP28, 500m' },
-    { sku:'FN-TRAN-QSFP28-LR',  desc:'100Gbps QSFP28, 10km' },
-    { sku:'FN-TRAN-QSFP28-ER',  desc:'100Gbps QSFP28, 20km' },
-  ],
-  '1g_ot': [
-    { sku:'FN-TRAN-SFX',    desc:'100Mbps SFP FX, 2km' },
-    { sku:'FN-TRAN-SX',     desc:'1Gbps SFP, 220m' },
-    { sku:'FN-TRAN-LX',     desc:'1Gbps SFP, 10km' },
-    { sku:'FN-TRAN-GC',     desc:'1000Base-T RJ45 SFP, 100m' },
-    { sku:'FN-TRAN-SFP2-SX',desc:'2.5Gbps SFP, 300m' },
-    { sku:'FN-TRAN-SFP2-LX',desc:'2.5Gbps SFP, 20km' },
-  ],
-  '10g_ot': [
-    { sku:'FN-TRAN-SFX',     desc:'100Mbps SFP FX, 2km' },
-    { sku:'FN-TRAN-SX',      desc:'1Gbps SFP, 220m' },
-    { sku:'FN-TRAN-LX',      desc:'1Gbps SFP, 10km' },
-    { sku:'FN-TRAN-GC',      desc:'1000Base-T RJ45 SFP, 100m' },
-    { sku:'FN-TRAN-SFP2-SX', desc:'2.5Gbps SFP, 300m' },
-    { sku:'FN-TRAN-SFP2-LX', desc:'2.5Gbps SFP, 20km' },
-    { sku:'FN-TRAN-SFP+SR',  desc:'10Gbps SFP+, 300m' },
-    { sku:'FN-TRAN-SFP+LR',  desc:'10Gbps SFP+, 10km' },
-    { sku:'FN-TRAN-SFP-BD27',desc:'10Gbps SFP BiDi TX1270, 30km ⚠ must pair with BD33' },
-    { sku:'FN-TRAN-SFP-BD33',desc:'10Gbps SFP BiDi TX1330, 30km ⚠ must pair with BD27' },
-    { sku:'FN-TRAN-SFP+ZR',  desc:'10Gbps SFP+, 80km' },
-    { sku:'FN-TRAN-QSFP+SR', desc:'40Gbps QSFP+, 150m (OM4)' },
-    { sku:'FN-TRAN-QSFP+LR', desc:'40Gbps QSFP+, 10km' },
-    { sku:'FN-TRAN-QSFP+ER', desc:'40Gbps QSFP+, 40km' },
+  r: [
+    ["FSR-108F", "S08FN", "108F · 6 × 1G RJ45, 2 × SFP", 4, "", "r8", ""],
+    ["FSR-112F-POE", "SR2FP", "112F-POE · 8 × 1G, 240 W PoE", 4, "", "r11", ""],
+    ["FSR-216F-POE", "SR16F", "216F-POE · 16 × 1G, 360 W PoE", 4, "", "r21", ""],
+    ["FSR-424F-POE", "R24FP", "424F-POE · 24 × 2.5G, 421 W PoE", 4, "400", "r42", ""],
   ],
 };
+const TX = {"a": ["SX", "LX", "GC", "SFP2-SX", "SFP2-LX"], "b": ["SX", "LX", "GC", "SFP2-SX", "SFP2-LX", "SFP+SR", "SFP+LR", "SFP+BD27", "SFP+BD33"], "c": ["SX", "LX", "GC", "SFP2-SX", "SFP2-LX", "SFP+SR", "SFP+LR", "SFP+BD27", "SFP+BD33", "QSFP+SR", "QSFP+LR", "QSFP+ER", "QSFP28-SR", "QSFP28-BIDI", "QSFP28-DR", "QSFP28-LR", "QSFP28-ER"], "d": ["QSFP+SR", "QSFP+LR", "QSFP+ER", "QSFP28-SR", "QSFP28-BIDI", "QSFP28-DR", "QSFP28-LR", "QSFP28-ER"], "e": ["SX", "LX", "GC", "SFP2-SX", "SFP2-LX", "SFP+SR", "SFP+LR", "SFP+BD27", "SFP+BD33", "SFP28-SR", "SFP28-LR"], "f": ["SX", "LX", "GC", "SFP2-SX", "SFP2-LX", "SFP+SR", "SFP+LR", "SFP+BD27", "SFP+BD33", "SFP28-SR", "SFP28-LR", "QSFP+SR", "QSFP+LR", "QSFP+ER", "QSFP28-SR", "QSFP28-BIDI", "QSFP28-DR", "QSFP28-LR", "QSFP28-ER"], "g": ["QSFP+SR", "QSFP+LR", "QSFP+ER", "QSFP28-SR", "QSFP28-BIDI", "QSFP28-DR", "QSFP28-LR", "QSFP28-ER"], "r8": ["SFX", "SX", "LX", "GC", "SFP2-SX", "SFP2-LX"], "r11": ["SFX", "SX", "LX", "GC"], "r21": ["SFX", "SX", "LX", "GC", "SFP2-SX", "SFP2-LX", "SFP+SR", "SFP+LR", "SFP+BD27", "SFP+BD33"], "r42": ["FX", "SX", "LX", "GC", "SFP2-SX", "SFP2-LX", "SFP+SR", "SFP+LR", "SFP+BD27", "SFP+BD33", "QSFP+SR", "QSFP+LR", "QSFP+ER"]};
+const TN = {"SFX": "100 Mbps, 2 km", "FX": "100 Mbps, 2 km multimode", "SX": "1 Gbps, 220 m", "LX": "1 Gbps, 10 km", "GC": "1 Gbps copper RJ45, 100 m", "SFP2-SX": "2.5 Gbps, 300 m", "SFP2-LX": "2.5 Gbps, 20 km", "SFP+SR": "10 Gbps, 300 m", "SFP+LR": "10 Gbps, 10 km", "SFP+BD27": "10 Gbps, 30 km, BD27", "SFP+BD33": "10 Gbps, 30 km, BD33", "SFP28-SR": "25 Gbps, 100 m", "SFP28-LR": "25 Gbps, 10 km", "QSFP+SR": "40 Gbps, 150 m", "QSFP+LR": "40 Gbps, 10 km", "QSFP+ER": "40 Gbps, 40 km", "QSFP28-SR": "100 Gbps, 100 m", "QSFP28-BIDI": "100 Gbps, 100 m, BIDI", "QSFP28-DR": "100 Gbps, 500 m", "QSFP28-LR": "100 Gbps, 10 km", "QSFP28-ER": "100 Gbps, 20 km"};
+const unit = v => MODELS[v.site].find(m => m[0] === v.model) || [];
+function rules() { return {}; }
+function mainRows(v, add) {
+  const m = unit(v);
+  add('Hardware', m[0], v.qty, 'req');
+  if (v.sup === '628') add('Subscriptions', `FC-10-MGT${m[3]}S-628-02`, v.qty, 'mand', 'One per switch');
+  else add('Support', `FC-10-${m[1]}-${v.sup}-02`, v.qty, 'mand', 'One per switch');
+  if (v.tx) add('Accessories', 'FN-TRAN-' + v.tx, v.txq, 'opt');
+  if (v.ty) add('Accessories', 'FN-TRAN-' + v.ty, v.tyq, 'opt');
+}
+const ADDONS = {
+  lic: (v, add) => add('Licenses', 'FS-SW-LIC-' + unit(v)[4], v.qty, 'opt', 'One per switch'),
+  rma: (v, add) => v.rma && add('Support', `FC-10-${unit(v)[1]}-${v.rma}-02`, v.qty, 'opt', 'One per switch'),
+  psu: (v, add) => add('Accessories', unit(v)[6], v.psu, 'opt'),
+};
+const labelOf = v => `${v.model.replace(/^FS-/, '').replace(/^FSR-/, 'Rugged ')} ×${v.qty}`;
 
-// ── STATE ─────────────────────────────────────────────────────────────────────
-let selectedModel = null;
-let _lastRows = [], _lastLabel = '', _lastMeta = {};
+// Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
+const FIELDS = [
+  { id:'site', t:'radio', err:"Choose a kind of site" },
+  { id:'model', t:'sel', err:"Choose a model", val:"", req:true, ph:"Choose a model", when: v => v.site, opts: v => (MODELS[v.site] || []).map(m => [m[0], m[2]]) },
+  { id:'qty', t:'num', unit:"switch", min:1, max:999, val:1, when: v => v.site },
+  { id:'sup', t:'radio', err:"Choose the support" },
+  { id:'lic', t:'chk', addon:true, avail: v => v.model && unit(v)[4] },
+  { id:'rma', t:'sel', val:"", req:false, ph:"None", avail: v => v.sup==='247' || v.sup==='284' },
+  { id:'psu', t:'num', unit:"unit", min:0, max:999, val:0, avail: v => v.model && unit(v)[6] },
+  { id:'tx', t:'sel', err:"Choose a transceiver", val:"", req:false, ph:"None", when: v => v.model, opts: v => (v.model ? TX[unit(v)[5]] : []).map(t => [t, TN[t]]) },
+  { id:'txq', t:'num', unit:"transceiver", min:1, max:9999, val:2, when: v => v.tx },
+  { id:'ty', t:'sel', err:"Choose a second transceiver", val:"", req:false, ph:"None", when: v => v.tx, opts: v => (v.model ? TX[unit(v)[5]] : []).filter(t => t !== v.tx).map(t => [t, TN[t]]) },
+  { id:'tyq', t:'num', unit:"transceiver", min:1, max:9999, val:2, when: v => v.ty },
+];
+const CALLOUTS = [['c1', v => v.sup==='628'], ['c2', v => /BD/.test(v.tx + v.ty)]];
 
-// ── BUILD MODEL GRID ─────────────────────────────────────────────────────────
-function buildModelGrid() {
-  const grid = document.getElementById('model-grid');
-  const SEG_LABEL = { retail:'Retail / Branch', medium:'Medium Campus', large:'Large Campus / DC', ot:'Industrial OT' };
-  grid.innerHTML = MODELS.map(m => {
-    const tags = [];
-    if (m.fpoeSku || m.id.includes('FPOE')) tags.push('<span class="tag poe">FPoE</span>');
-    else if (m.poeSku || m.id.includes('POE')) tags.push('<span class="tag poe">PoE</span>');
-    if (m.features.includes('MultiGig')) tags.push('<span class="tag mgig">MultiGig</span>');
-    if (m.features.includes('L3')) tags.push('<span class="tag l3">L3</span>');
-    if (m.seg === 'ot') tags.push('<span class="tag ot">Rugged</span>');
-    return `<div class="mc" id="mc-${m.id.replace(/[^a-zA-Z0-9]/g,'-')}" data-seg="${m.seg}" onclick="selectModel('${m.id}')">
-      <div class="mn">${m.id}</div>
-      <div class="ms">${m.desc.split(' — ')[0]}</div>
-      <div class="ms" style="margin-top:2px;">↑ ${m.uplink}</div>
-      <div class="mt">${tags.join('')}<span class="tag">${SEG_LABEL[m.seg]}</span></div>
-    </div>`;
-  }).join('');
+// ── Shared page behavior ────────────────────────────────────────────────────
+let _lastRows = [], _lastLabel = '', _lastMeta = {}, _tried = false;
+const $ = id => document.getElementById(id);
+const fid = f => (f.t === 'chk' && f.addon ? 'addon-' : 'f-') + f.id;
+const EMPTY = { radio: null, sel: '', num: 0, chk: false };
+
+// A part number by its base (no term). PN holds only part numbers found in the price list.
+function part(base, qty, kind, note) {
+  const p = PN[base];
+  if (!p) throw new Error('Not in the price list: ' + base);
+  const row = { sku: base + p[0], desc: p[1], qty, kind };
+  if (note) row.note = note;
+  if (/^-\d\d$/.test(p[0])) row.keepTerm = true;   // sold in one term only
+  return row;
 }
 
-function selectModel(id) {
-  selectedModel = MODELS.find(m => m.id === id);
-  document.querySelectorAll('.mc').forEach(c => c.classList.remove('selected'));
-  document.getElementById('mc-' + id.replace(/[^a-zA-Z0-9]/g,'-')).classList.add('selected');
-  document.getElementById('err-model').style.display = 'none';
-  updatePoEOptions();
-  updateAddonsForModel();
-  buildTransceiverGrid();
-}
-
-function filterSeg(btn, seg) {
-  document.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelectorAll('.mc').forEach(c => {
-    const show = seg === 'all' || c.dataset.seg === seg;
-    c.classList.toggle('hidden', !show);
-  });
-}
-
-function updatePoEOptions() {
-  if (!selectedModel) return;
-  const m = selectedModel;
-  const sel = document.getElementById('f-poe');
-  const note = document.getElementById('poe-avail-note');
-  // Reset
-  sel.options[0].disabled = false;
-  sel.options[1].disabled = false;
-  sel.options[2].disabled = false;
-  // Determine what's available
-  const hasNonPoe = !!(m.hwSku);
-  const hasPoe = !!(m.poeSku);
-  const hasFpoe = !!(m.fpoeSku);
-  if (!hasNonPoe) { sel.options[0].disabled = true; if (sel.value === 'none') sel.value = hasPoe ? 'poe' : 'fpoe'; }
-  if (!hasPoe) sel.options[1].disabled = true;
-  if (!hasFpoe) sel.options[2].disabled = true;
-  // First enabled option
-  if (sel.value === 'none' && !hasNonPoe) sel.value = hasPoe ? 'poe' : 'fpoe';
-  if (sel.value === 'poe' && !hasPoe) sel.value = hasNonPoe ? 'none' : 'fpoe';
-  if (sel.value === 'fpoe' && !hasFpoe) sel.value = hasNonPoe ? 'none' : 'poe';
-  const notes = [];
-  if (!hasNonPoe) notes.push('No non-PoE variant for this model');
-  if (!hasPoe) notes.push('No POE variant');
-  if (!hasFpoe) notes.push('No FPOE variant');
-  note.textContent = notes.join(' · ');
-}
-
-function onPoeChange() { /* nothing needed — generated at BOM time */ }
-
-function updateAddonsForModel() {
-  if (!selectedModel) return;
-  const m = selectedModel;
-  // Advanced Switching License
-  const rowAdv = document.getElementById('row-adv-lic');
-  const advHint = document.getElementById('adv-sku-hint');
-  rowAdv.style.opacity = m.advLicSku ? '1' : '0.4';
-  rowAdv.style.pointerEvents = m.advLicSku ? '' : 'none';
-  advHint.textContent = m.advLicSku
-    ? `${m.advLicSku} — enables dynamic routing protocols in standalone mode`
-    : 'No Advanced Switching License available for this model';
-  if (!m.advLicSku) document.getElementById('f-adv').checked = false;
-  // Cloud Management
-  document.getElementById('cloud-sku-hint').textContent =
-    `FC-10-FSW${m.cloudTier}-628-02-DD — FortiEdge Cloud management (FortiCare included when cloud-managed)`;
-  // PSU hint
-  const psuHint = document.getElementById('psu-hint');
-  const psuRow = document.querySelector('label[for="f-psu"]');
-  if (m.psu || m.psuLabel) {
-    psuHint.textContent = m.psuLabel || m.psu;
-    document.querySelector('.trow:last-child').style.opacity = '1';
-    document.querySelector('.trow:last-child').style.pointerEvents = '';
-  } else {
-    psuHint.textContent = 'No optional PSU available for this model';
-    document.getElementById('f-psu').checked = false;
-    document.querySelectorAll('.trow').forEach(r => {
-      if (r.querySelector('#f-psu')) { r.style.opacity='0.4'; r.style.pointerEvents='none'; }
-    });
+// Values → rows, label and problems. Everything the page shows or sends comes from here.
+const SECTIONS = ['Hardware', 'Support', 'Subscriptions', 'Licenses', 'Add-ons', 'Accessories'];
+function calc(v) {
+  const errors = {};
+  for (const f of FIELDS) {
+    if (f.when && !f.when(v)) continue;
+    if ((f.t === 'radio' || (f.t === 'sel' && f.req)) && !v[f.id]) errors[fid(f)] = f.err;
+    if (f.t === 'num' && !(v[f.id] >= f.min)) errors[fid(f)] = `Enter at least ${f.min.toLocaleString()} ${f.unit}`;
+    if (f.t === 'num' && v[f.id] > f.max) errors[fid(f)] = `Enter ${f.max.toLocaleString()} or fewer`;
   }
-}
-
-function buildTransceiverGrid() {
-  const grid = document.getElementById('tran-grid');
-  const empty = document.getElementById('tran-empty');
-  if (!selectedModel) { grid.innerHTML=''; empty.style.display=''; return; }
-  empty.style.display = 'none';
-  const trans = TRAN_PROFILES[selectedModel.tranProfile] || [];
-  grid.innerHTML = trans.map(t => `
-    <div class="tran-row">
-      <input type="checkbox" class="tran-cb" data-sku="${t.sku}">
-      <div class="tr-info">
-        <div class="tr-desc">${t.desc}</div>
-        <div class="tr-sku">${t.sku}</div>
-      </div>
-      <input type="number" class="tran-qty" min="1" value="1" data-sku="${t.sku}">
-    </div>`).join('');
-}
-
-// ── SHARED STATE ──────────────────────────────────────────────────────────────
-function addToProjectBOM() {
-  if (!generateBOM()) return;
-  if (window.parent && window.parent !== window) {
-    window.parent.postMessage({ type:'FORTIBOM_ADD', product:'FortiSwitch', label:_lastLabel, rows:_lastRows, meta:_lastMeta }, '*');
-    document.getElementById('smsg').textContent = '✓ Added to BOM.';
-    document.getElementById('smsg').style.color = '#2E7D32';
-  }
-}
-
-// ── GENERATE ──────────────────────────────────────────────────────────────────
-function generateBOM() {
-  if (!selectedModel) {
-    document.getElementById('err-model').style.display = 'block';
-    document.getElementById('smsg').textContent = '⚠ Please select a switch model.';
-    document.getElementById('smsg').style.color = '#C0392B';
-    return false;
-  }
-  const qty = parseInt(document.getElementById('f-qty').value, 10) || 0;
-  if (qty < 1) {
-    document.getElementById('f-qty').classList.add('invalid');
-    document.getElementById('err-qty').style.display = 'block';
-    document.getElementById('smsg').textContent = '⚠ Enter a valid quantity.';
-    document.getElementById('smsg').style.color = '#C0392B';
-    return false;
-  }
-  document.getElementById('f-qty').classList.remove('invalid');
-  document.getElementById('err-qty').style.display = 'none';
-  document.getElementById('smsg').textContent = '';
-
-  const m = selectedModel;
-  const poeChoice = document.getElementById('f-poe').value;
-  const incCloud = document.getElementById('f-cloud').checked;
-  const incAdv = document.getElementById('f-adv').checked && !!m.advLicSku;
-  const incPsu = document.getElementById('f-psu').checked && (m.psu || m.psuLabel);
-
-  // Determine actual SKUs based on PoE choice
-  let hwSku, careSku, poeLabel;
-  if (poeChoice === 'fpoe' && m.fpoeSku) {
-    hwSku = m.fpoeSku; careSku = m.careFpoe; poeLabel = 'FPoE';
-  } else if (poeChoice === 'poe' && m.poeSku) {
-    hwSku = m.poeSku; careSku = m.carePoe; poeLabel = 'PoE';
-  } else {
-    hwSku = m.hwSku; careSku = m.careSku; poeLabel = 'Non-PoE';
-  }
-
-  // Guard — if chosen variant not available
-  if (!hwSku) {
-    document.getElementById('smsg').textContent = '⚠ Selected PoE variant not available for this model — please choose a different option.';
-    document.getElementById('smsg').style.color = '#C0392B';
-    return false;
-  }
-
-  const rows = [];
-  const SEG_LABEL = { retail:'Secure Access — Retail/Branch', medium:'Secure Campus — Medium Campus', large:'Campus Core / Data Center', ot:'Industrial / OT' };
-
-  rows.push({ section: `${SEG_LABEL[m.seg]} · ${hwSku}${qty > 1 ? ` ×${qty}` : ''}` });
-
-  // Hardware
-  rows.push({
-    sku: hwSku, qty, kind:'req',
-    desc: `${hwSku} — ${m.desc}. ${m.features.join(', ')}.`,
-    note: `${poeLabel} · ${m.ports} ports · ↑ ${m.uplink}`,
-  });
-
-  // FortiCare 24×7 — always recommended
-  rows.push({
-    sku: careSku || '—',
-    qty, kind:'req',
-    desc: `24×7 FortiCare Support for ${hwSku} — co-term date-driven (-DD suffix)`,
-    note: `Required for firmware updates, support tickets · co-term -DD`,
-  });
-
-  // Cloud Management License
-  if (incCloud) {
-    rows.push({
-      sku: `FC-10-FSW${m.cloudTier}-628-02-DD`,
-      qty, kind:'opt',
-      desc: `Cloud Management License for ${hwSku} — FortiEdge Cloud management. Note: includes FortiCare only when FortiEdge Cloud is the managing entity.`,
-      note: `FSW${m.cloudTier} tier · co-term -DD`,
-    });
-  }
-
-  // Advanced Switching License
-  if (incAdv) {
-    rows.push({
-      sku: m.advLicSku, qty, kind:'opt',
-      desc: `Advanced Switching License for ${hwSku} — enables dynamic routing protocols (OSPF, BGP, etc.) in standalone mode`,
-      note: 'Per switch unit',
-    });
-  }
-
-  // PSU
-  if (incPsu) {
-    const psuSku = m.psu || 'See note';
-    rows.push({
-      sku: psuSku, qty, kind:'opt',
-      desc: `Redundant/Spare Power Supply for ${hwSku}`,
-      note: m.psuLabel || psuSku,
-    });
-  }
-
-  // Transceivers
-  const tranChecked = [...document.querySelectorAll('.tran-cb:checked')];
-  if (tranChecked.length > 0) {
-    rows.push({ section: 'SFP / QSFP Transceivers' });
-    for (const cb of tranChecked) {
-      const tSku = cb.dataset.sku;
-      const tQtyEl = document.querySelector(`.tran-qty[data-sku="${tSku}"]`);
-      const tQty = parseInt(tQtyEl?.value, 10) || 1;
-      const tInfo = TRAN_PROFILES[m.tranProfile]?.find(t => t.sku === tSku);
-      rows.push({
-        sku: tSku, qty: tQty, kind:'opt',
-        desc: tInfo ? `${tInfo.desc}` : tSku,
-        note: tSku.includes('BD27') || tSku.includes('BD33') ? '⚠ Must be ordered and connected as BD27+BD33 pair' : '',
-      });
+  Object.entries(rules(v)).forEach(([id, msg]) => { errors[id] ||= msg; });
+  const addonParts = {}, by = {};
+  let rows = [], label = PRODUCT;
+  if (!Object.keys(errors).length) {
+    const add = (section, base, qty, kind, note) => { if (qty > 0) (by[section] ||= []).push(part(base, qty, kind, note)); };
+    const warnings = [];
+    mainRows(v, add, text => warnings.push({ sku: '⚠', desc: text, qty: null, kind: 'note' }));
+    for (const [id, fn] of Object.entries(ADDONS)) {
+      const f = FIELDS.find(x => x.id === id);
+      if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) continue;
+      const out = [];
+      fn(v, (section, base, qty, kind, note) => { if (qty > 0) out.push([section, base, qty, kind, note]); });
+      addonParts[id] = out.map(o => part(o[1], o[2], o[3], o[4]));
+      if (v[id]) out.forEach(o => add(...o));
     }
+    rows = [...SECTIONS.filter(s => by[s]).flatMap(s => [{ section: s }, ...by[s]]), ...warnings];
+    label = `${PRODUCT} ${labelOf(v)}`;
   }
+  const meta = { buildId: BUILD_ID, ...Object.fromEntries(Object.entries(v).filter(([, x]) => x)) };
+  return { rows, label, meta, errors, addonParts };
+}
 
-  _lastLabel = `${hwSku} ×${qty} — ${poeLabel}${incCloud ? ' + Cloud' : ''}`;
-  _lastRows  = rows;
-  _lastMeta  = { model: m.id, hwSku, qty, poe: poeLabel };
-  renderBOM(rows, _lastMeta);
+function readValues() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) { v[f.id] = EMPTY[f.t]; continue; }
+    v[f.id] = f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+  }
+  return v;
+}
+function buildRows() { return calc(readValues()); }
+
+// Show, hide and refill controls to match the choices so far.
+function syncForm() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f)), on = !f.when || f.when(v), usable = on && (!f.avail || f.avail(v));
+    $('w-' + f.id).hidden = !on;
+    if (f.avail) { setDisabled(el, !usable); $('w-' + f.id).setAttribute('aria-disabled', String(!usable)); if (!usable && f.t === 'chk') el.checked = false; }
+    if (on && f.opts) {
+      const list = f.opts(v), key = JSON.stringify(list);
+      if (el.dataset.key !== key) {
+        const was = el.value;
+        el.innerHTML = (f.ph ? `<option value="">${esc(f.ph)}</option>` : '') + list.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');
+        el.dataset.key = key;
+        el.value = list.some(o => o[0] === was) ? was : f.ph ? '' : list[0]?.[0] ?? '';
+      }
+    }
+    if (on && f.off) el.querySelectorAll('[role=radio]').forEach(b => {
+      const off = f.off(v, b.dataset.value); setDisabled(b, off);
+      if (off && b.getAttribute('aria-checked') === 'true') selectRadio(el, null);
+    });
+    v[f.id] = !usable ? EMPTY[f.t] : f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+    if (f.hint) $('h-' + f.id).textContent = usable ? f.hint(v) || '' : '';
+  }
+  CALLOUTS.forEach(([id, when]) => { $(id).hidden = !when(v); });
+  document.querySelectorAll('[data-step]').forEach(card => {
+    const wait = card.querySelector('[data-wait]');
+    if (wait) wait.hidden = [...card.querySelectorAll('[data-w]')].some(w => !w.hidden);
+  });
+}
+
+function pick(group, v) { selectRadio($('f-' + group), v); refresh(); }
+
+function generateBOM() {
+  _tried = true;
+  const r = buildRows();
+  showErrors(r.errors);
+  if (Object.keys(r.errors).length) return false;
+  _lastRows = r.rows; _lastLabel = r.label; _lastMeta = r.meta;
   return true;
 }
 
-function renderBOM(rows, meta) {
-  document.getElementById('bom-meta').innerHTML = [
-    { label:'Model',   value: meta.hwSku },
-    { label:'Qty',     value: meta.qty },
-    { label:'PoE',     value: meta.poe },
-    { label:'SKU Suffix', value:'-DD (co-term)' },
-  ].map(m=>`<div class="bom-meta-item"><div class="ml">${m.label}</div><div class="mv">${m.value}</div></div>`).join('');
+function refresh() {
+  syncForm();
+  const r = buildRows();
+  _lastRows = r.rows;
+  if (_tried) showErrors(r.errors);
+  const first = Object.values(r.errors)[0];
+  renderLines($('out'), r.rows, { empty: first ? first + ' to see the part numbers.' : 'Nothing to add yet.' });
+  renderFoot(r.label, r.rows, first);
+  Object.keys(ADDONS).forEach(id => {
+    const parts = r.addonParts[id] || [];
+    $('sku-' + id).innerHTML = parts.length ? parts.map(p => skuHtml(p.sku) + (p.qty > 1 ? ` ×${p.qty.toLocaleString()}` : '')).join(', ') : '—';
+  });
+}
 
-  const tbody = document.getElementById('bom-tbody');
-  tbody.innerHTML = '';
-  let lines=0, totalQty=0;
-  for (const row of rows) {
-    const tr = document.createElement('tr');
-    if (row.section !== undefined) {
-      tr.className = 'rs';
-      tr.innerHTML = `<td colspan="5">${row.section}</td>`;
-    } else {
-      lines++;
-      if (typeof row.qty === 'number') totalQty += row.qty;
-      const bm={req:'<span class="br br-r">Required</span>',opt:'<span class="br br-o">Optional</span>'};
-      tr.innerHTML = `<td><span class="sk">${row.sku}</span></td><td>${row.desc}</td><td class="qc">${row.qty??''}</td><td>${bm[row.kind]||''}</td><td class="nc">${row.note||''}</td>`;
-    }
-    tbody.appendChild(tr);
-  }
-  document.getElementById('bom-totals').innerHTML = `
-    <div class="tc"><div class="tl">Line Items</div><div class="tv">${lines}</div></div>
-    <div class="tc hi"><div class="tl">Total Units</div><div class="tv">${totalQty}</div></div>
-  `;
-  document.getElementById('bom-section').style.display='block';
-  document.getElementById('bom-section').scrollIntoView({behavior:'smooth',block:'start'});
-  document.getElementById('smsg').textContent='✓ BOM generated.';
-  document.getElementById('smsg').style.color='#2E7D32';
+function addToProjectBOM() {
+  if (!generateBOM()) { focusFirstError(); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:_lastLabel, rows:cartRowsFrom(_lastRows), meta:_lastMeta });
+  flashAdded($('add-btn'));
+  announce(`Added ${_lastLabel} to your BOM.`);
+  return true;
 }
 
 function resetForm() {
-  selectedModel = null;
-  document.querySelectorAll('.mc').forEach(c => c.classList.remove('selected'));
-  document.getElementById('f-qty').value = '1';
-  document.getElementById('f-poe').value = 'none';
-  document.getElementById('f-cloud').checked = false;
-  document.getElementById('f-adv').checked = false;
-  document.getElementById('f-psu').checked = false;
-  document.getElementById('tran-grid').innerHTML = '';
-  document.getElementById('tran-empty').style.display = '';
-  document.getElementById('poe-avail-note').textContent = '';
-  document.getElementById('cloud-sku-hint').textContent = 'FC-10-FSW{tier}-628-02-DD — FortiEdge Cloud management';
-  document.getElementById('adv-sku-hint').textContent = 'Enables dynamic routing protocols in standalone mode';
-  document.getElementById('psu-hint').textContent = 'Model-specific PSU — see below';
-  document.getElementById('bom-section').style.display = 'none';
-  document.getElementById('smsg').textContent = '';
-  document.querySelectorAll('.invalid').forEach(e => e.classList.remove('invalid'));
-  document.querySelectorAll('.err').forEach(e => e.style.display = 'none');
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if (f.t === 'radio') selectRadio(el, null); else if (f.t === 'chk') el.checked = false; else el.value = f.val;
+  }
+  _tried = false; showErrors({});
+  refresh();
 }
 
-function copyTSV() {
-  const rows = document.querySelectorAll('#bom-table tbody tr');
-  const lines = ['Part Number\tDescription\tQty\tType\tNotes'];
-  rows.forEach(r => {
-    if (r.classList.contains('rs')) { lines.push(`\t${r.querySelector('td').textContent.trim()}\t\t\t`); }
-    else {
-      const c = r.querySelectorAll('td');
-      if (c.length >= 5) lines.push([c[0].textContent.trim(),c[1].textContent.trim(),c[2].textContent.trim(),c[3].textContent.trim(),c[4].textContent.trim()].join('\t'));
-    }
-  });
-  navigator.clipboard.writeText(lines.join('\n')).then(() => { document.getElementById('smsg').textContent='✓ Copied.'; document.getElementById('smsg').style.color='#2E7D32'; });
+function toggleCmp(btn) {
+  const rows = document.querySelectorAll('#cmp .cmp-extra'), show = rows[0].hidden;
+  rows.forEach(r => { r.hidden = !show; });
+  btn.textContent = show ? 'Show fewer rows' : btn.dataset.more;
+  btn.setAttribute('aria-expanded', String(show));
 }
 
-// ── INIT ──────────────────────────────────────────────────────────────────────
-buildModelGrid();
+const _examples = {
+};
+const _exQty = {};
+function renderExamples() {
+  const el = $('ex-list'); if (!el) return;
+  el.innerHTML = Object.entries(_examples).map(([id, ex]) => {
+    const c = lineCounts(ex.rows);
+    return `<section class="card example-card" data-fb-role="example-card" data-example-id="${id}" aria-labelledby="h-ex-${id}">
+      <div class="card-h"><h2 id="h-ex-${id}">${esc(ex.title)}</h2><span class="card-m">${plural(c.lines, 'line item', 'line items')}</span></div>
+      <p>${esc(ex.scenario)}</p>
+      <ul class="lines edit" id="ex-${id}" aria-label="Part numbers in ${esc(ex.title)}"></ul>
+      <div class="acts">
+        <button type="button" class="tb-btn" data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')">${IC.plus}Add to BOM</button>
+        <button type="button" class="lnk" data-fb-role="reset-example" data-example-id="${id}" onclick="resetExample('${id}')">Reset quantities</button>
+      </div>
+    </section>`;
+  }).join('');
+  Object.entries(_examples).forEach(([id, ex]) => renderLines($('ex-' + id), ex.rows, { edit:id }));
+}
+function onExampleQty(inp) { (_exQty[inp.dataset.ex] ||= {})[inp.dataset.i] = Math.max(0, parseInt(inp.value, 10) || 0); }
+function readExampleRows(id) { const ex = _examples[id]; return ex ? ex.rows.map((r, i) => r.sku ? { ...r, qty: _exQty[id]?.[i] ?? r.qty } : r) : []; }
+function addExampleToProjectBOM(id) {
+  const ex = _examples[id]; if (!ex) return false;
+  const rows = cartRowsFrom(readExampleRows(id)).filter(r => r.qty > 0);
+  if (!rows.length) { announce('Set at least one quantity above zero.'); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:`${PRODUCT} · ${ex.title}`, rows, meta:{ buildId:BUILD_ID, source:'example', exampleId:id } });
+  flashAdded(document.querySelector(`[data-fb-role=add-example][data-example-id="${id}"]`));
+  announce(`Added ${ex.title} to your BOM.`);
+  return true;
+}
+function resetExample(id) { delete _exQty[id]; if (_examples[id]) renderLines($('ex-' + id), _examples[id].rows, { edit:id }); }
+
+// Build report (?qa=1): one entry per part number, from the same table the page orders from.
+const BUILD_REPORT = Object.entries(PN).map(([base, p]) => ({ sku: base + p[0], r: p[2] ? '⚠ ' + p[2] : '✓ exact', note: p[1] }));
+if (new URLSearchParams(location.search).get('qa') === '1') {
+  $('tab-buildreport').hidden = false;
+  $('br-list').innerHTML = BUILD_REPORT.map(x =>
+    `<li class="ln"><div class="ln-main"><span class="sk">${esc(x.sku)}</span><span class="ln-note">${esc(x.note)}</span><span class="ln-m"><span class="tag ${x.r[0] === '✓' ? 'k-ok' : 'k-warn'}">${esc(x.r)}</span></span></div></li>`).join('');
+}
+
+// For agents and tests: read the page and drive it without clicking.
+window.fabricbomPage = Object.freeze({
+  schemaVersion: '2.0.2',
+  product: PRODUCT,
+  buildId: BUILD_ID,
+  getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
+  getState() {
+    const r = buildRows();
+    return {
+      activeTab: document.querySelector('[role="tab"][aria-selected="true"]')?.dataset.panel || null,
+      fields: Object.fromEntries(Object.keys(this.getMeta().form).map(id => {
+        const el = $(id);
+        return [id, el.matches('[role=radiogroup]') ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null : el.type === 'checkbox' ? el.checked : el.value];
+      })),
+      label: r.label, rows: r.rows.map(x => ({ ...x })), problems: { ...r.errors },
+    };
+  },
+  setTab(id) { switchTab(id); },
+  setField(id, value) {
+    const el = $(id); if (!el || el.getAttribute('aria-disabled') === 'true' || el.disabled) return false;
+    if (el.matches('[role=radiogroup]')) { const b = el.querySelector(`[role=radio][data-value="${value}"]:not([aria-disabled="true"])`); if (!b) return false; b.click(); return true; }
+    if (el.type === 'checkbox') el.checked = !!value; else el.value = String(value);
+    el.dispatchEvent(new Event(el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'input', { bubbles:true }));
+    return true;
+  },
+  setModel(id) { return this.setField(MODEL_FIELD, id); },
+  setQuantity(n) { return this.setField(QTY_FIELD, n); },
+  setAddon(id, on) { return this.setField('addon-' + id, on); },
+  preview() { return generateBOM(); },
+  addToProject() { return addToProjectBOM(); },
+  reset() { resetForm(); },
+  listExamples() { return Object.keys(_examples); },
+  addExample(id) { return addExampleToProjectBOM(id); },
+});
+
+renderExamples();
+refresh();
 </script>
 </body>
 </html>
