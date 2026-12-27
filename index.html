@@ -943,7 +943,7 @@
   #toast{position:fixed;bottom:24px;right:24px;z-index:999;background:#2A2F3A;color:#E8EAF0;font-size:12px;padding:10px 16px;border-radius:4px;border-left:3px solid var(--forti-red);opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s;pointer-events:none;max-width:340px;}
   #toast.on{opacity:1;transform:translateY(0);}
   #toast.on.has-act{pointer-events:auto;display:flex;align-items:center;gap:12px;}
-  .toast-act{background:none;border:none;color:#FF8A80;font:inherit;font-weight:700;padding:4px 6px;margin:-4px -6px -4px auto;cursor:pointer;border-radius:4px;}
+  .toast-act{background:none;border:none;color:#FF8A80;font:inherit;font-weight:700;padding:4px 6px;margin:-4px -6px -4px auto;cursor:pointer;border-radius:4px;white-space:nowrap;}
   .toast-act:hover{background:rgba(255,255,255,.08);}
   @media (max-width:600px){ #toast{left:16px;right:16px;max-width:none;} }
 
@@ -2839,6 +2839,7 @@ function loadProduct(path, label, navEl) {
   const f = document.getElementById('pf');
   f.style.display = 'block';
   f.title = `${label} configurator`;
+  _frameFootH = 0;
   f.src = path;
 }
 function showPBV() {
@@ -2928,13 +2929,19 @@ function showAbout() {
 // ── postMessage RECEIVER ─────────────────────────────────────────────────────
 let _skuEditId = null;
 let _skuInsertGroupId = null;
+let _frameFootH = 0;   // height of the open product page's Add to BOM bar (FABRICBOM_FOOT)
 
 window.addEventListener('message', e => {
   if (!e.data) return;
   if (e.data.type === 'FORTIBOM_CLOSE') { closeSkuModal(); return; }
   if (e.data.type === 'FABRICBOM_SKU_HEIGHT') { sizeSkuBox(e.data.height); return; }
   if (e.data.type === 'FABRICBOM_QUICK_ADD') { quickAddSku(e.data.sku, e.data.qty || 1); return; }
-  if (e.data.type === 'FABRICBOM_SKU_CARD') { openSkuCard(e.data.sku, { exact: true }); return; }
+  if (e.data.type === 'FABRICBOM_FOOT') { _frameFootH = Math.max(0, Math.min(240, +e.data.height || 0)); return; }
+  if (e.data.type === 'FABRICBOM_SKU_CARD') {
+    if (!_plBySku) toast('Add a price list to see part number details', { action: { label: 'Upload', fn: pickPriceList } });
+    else openSkuCard(e.data.sku, { exact: true });
+    return;
+  }
   if (e.data.type !== 'FORTIBOM_ADD' && e.data.type !== 'FABRICBOM_ADD') return;
   const { product, label, rows, meta } = e.data;
   if (_skuEditId !== null) {
@@ -2965,7 +2972,8 @@ window.addEventListener('message', e => {
     renderGroups();
     saveCart();
     markDirty();
-    toast(`✓ Added to BOM: ${label || 'part numbers'}`);
+    const fromPage = e.source === document.getElementById('pf').contentWindow && cart.length > 1;
+    toast(`✓ Added to BOM: ${label || 'part numbers'}`, fromPage ? { action: { label: 'View BOM', fn: showPBV } } : undefined);
     if (cart.length === 1) showPBV();
   }
 });
@@ -8567,8 +8575,10 @@ function toast(msg, opts){
     b.onclick = () => { t.classList.remove('on'); undoCart(); };
     t.appendChild(b);
   }
-  const foot = document.getElementById('bom-foot');
-  t.style.bottom = (foot && !foot.hidden && foot.offsetParent) ? (foot.offsetHeight + 16) + 'px' : '';
+  const foot = document.getElementById('bom-foot'), pfw = document.getElementById('pfw');
+  const lift = (foot && !foot.hidden && foot.offsetParent) ? foot.offsetHeight
+    : (pfw && pfw.style.display !== 'none' && _frameFootH) ? _frameFootH : 0;
+  t.style.bottom = lift ? (lift + 16) + 'px' : '';
   t.classList.add('on');
   if (tt) clearTimeout(tt);
   tt = setTimeout(() => t.classList.remove('on'), (undo || act) ? 6000 : 3000);
