@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<!--
+  FabricBOM Build Report
+  Product: FortiCamera and FortiRecorder
+  Spec: fabricbom-bomgen-spec-v2.0.2
+  Source ordering guide: FCM-OG-R14-20260720
+  Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
+  Generated: 2026-12-27
+
+  SKU Reconciliation:
+  ✓  exact                           FC-10-CF51A-210-02-DD
+  ✓  exact                           FC-10-CF51A-211-02-DD
+  ✓  exact                           FC-10-CF51A-212-02-DD
+  ✓  exact                           FC-10-CF51A-247-02-DD
+  ✓  exact                           FC-10-CM51A-210-02-DD
+  ✓  exact                           FC-10-CM51A-211-02-DD
+  ✓  exact                           FC-10-CM51A-212-02-DD
+  ✓  exact                           FC-10-CM51A-247-02-DD
+  ✓  exact                           FC-10-FCD55-210-02-DD
+  ✓  exact                           FC-10-FCD55-211-02-DD
+  ✓  exact                           FC-10-FCD55-212-02-DD
+  ✓  exact                           FC-10-FCD55-247-02-DD
+  ✓  exact                           FC-10-FCFD5-210-02-DD
+  ✓  exact                           FC-10-FCFD5-211-02-DD
+  ✓  exact                           FC-10-FCFD5-212-02-DD
+  ✓  exact                           FC-10-FCFD5-247-02-DD
+  ✓  exact                           FC-10-FE20B-210-02-DD
+  ✓  exact                           FC-10-FE20B-211-02-DD
+  ✓  exact                           FC-10-FE20B-212-02-DD
+  ✓  exact                           FC-10-FE20B-247-02-DD
+  ✓  exact                           FC-10-FK10G-210-02-DD
+  ✓  exact                           FC-10-FK10G-211-02-DD
+  ✓  exact                           FC-10-FK10G-212-02-DD
+  ✓  exact                           FC-10-FK10G-247-02-DD
+  ✓  exact                           FC-10-FK4HF-210-02-DD
+  ✓  exact                           FC-10-FK4HF-211-02-DD
+  ✓  exact                           FC-10-FK4HF-212-02-DD
+  ✓  exact                           FC-10-FK4HF-247-02-DD
+  ✓  exact                           FC-10-K400H-210-02-DD
+  ✓  exact                           FC-10-K400H-211-02-DD
+  ✓  exact                           FC-10-K400H-212-02-DD
+  ✓  exact                           FC-10-K400H-247-02-DD
+  ✓  exact                           FC-10-MB55H-210-02-DD
+  ✓  exact                           FC-10-MB55H-211-02-DD
+  ✓  exact                           FC-10-MB55H-212-02-DD
+  ✓  exact                           FC-10-MB55H-247-02-DD
+  ✓  exact                           FC1-10-FCCLD-518-01-DD
+  ✓  exact                           FC1-10-K00VM-248-02-DD
+  ✓  exact                           FC2-10-K00VM-248-02-DD
+  ✓  exact                           FC3-10-K00VM-248-02-DD
+  ✓  exact                           FC4-10-K00VM-248-02-DD
+  ✓  exact                           FC5-10-K00VM-248-02-DD
+  ✓  exact                           FC6-10-K00VM-248-02-DD
+  ✓  exact                           FCM-CD5-PCP-4
+  ✓  exact                           FCM-CD5-WMT-8
+  ✓  exact                           FCM-CD51-C
+  ✓  exact                           FCM-CD55
+  ✓  exact                           FCM-CD55-C
+  ✓  exact                           FCM-FB5-JBX-4
+  ✓  exact                           FCM-FB50H
+  ✓  exact                           FCM-FB85-CA
+  ✓  exact                           FCM-FD5-CD5-WMT-8
+  ✓  exact                           FCM-FD5-PCP-8
+  ✓  exact                           FCM-FD5-PDT-8
+  ✓  exact                           FCM-FD50
+  ✓  exact                           FCM-FD51
+  ✓  exact                           FCM-FD55-CA
+  ✓  exact                           FCM-FE120B
+  ✓  exact                           FCM-FE120B-CA
+  ✓  exact                           FCM-FE120B-PCP-4
+  ✓  exact                           FCM-MC51
+  ✓  exact                           FCM-MC51-C
+  ✓  exact                           FCM-MOUNT-POL-2
+  ✓  exact                           FCM-MOUNT-ST20-4
+  ✓  exact                           FCM-MOUNT-STH-2
+  ✓  exact                           FRC-100G
+  ✓  exact                           FRC-400F
+  ✓  exact                           FRC-400H
+  ✓  exact                           FRC-EXC-1
+  ✓  exact                           FRC-EXC-10
+  ✓  exact                           FRC-EXC-20
+  ✓  exact                           FRC-EXC-5
+  ✓  exact                           FRC-VM-10
+  ✓  exact                           FRC-VM-100
+  ✓  exact                           FRC-VM-50
+  ✓  exact                           FRC-VM-BASE
+  ✓  exact                           SP-FRC400F-HDD1
+  ✓  exact                           SP-FRC400F-HDD2
+
+  Open questions:
+  - The CD51 camera (FCM-CD51) is in guide R14 but not on the price list, which has only 12-month support for it. Left off; the cloud version, CD51-C, is offered.
+  - FRC-400H is on the price list but not in guide R14, so its camera limit is not shown. FCM-FD52-CA is on the price list with no guide entry. Left off.
+  - The guide gives limits of 1,024 and 1,000 cameras for the virtual recorder. The highest support license covers 1,010, so the page stops there.
+  - The guide's feature table shows an L-type wall mount for the FD55-CA only in its cloud table, with part number FCM-FD5-CD5-WMT-8. Used.
+
+  Notes:
+  - Set sizes come from the FortiCamera data sheet.
+  - The guide prints FCM-CD5-PCP–4 for cloud cameras; the price list has FCM-CD5-PCP-4.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FortiCamera and FortiRecorder BOM builder — FabricBOM</title>
+<meta name="description" content="Build a FortiCamera and FortiRecorder bill of materials: cameras or a recorder, then add the part numbers to your FabricBOM BOM.">
+<meta name="robots" content="noindex">
+<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
+<meta name="build-id" content="forticamera-bomgen-20261227-180000">
+<style>
+  /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
+     Paste verbatim. Product-specific CSS goes in the block marked
+     "Product-specific" below it, and must use these tokens. */
+  :root{
+    --text:#2A2F3A; --label:#4A5168; --muted:#6B7589; --faint:#8C94A6; --icon:#AEB5C3;
+    --line:#E6E9EF; --line2:#EEF0F4; --input:#C8CDD9; --bg:#F2F4F7;
+    --red:#EE3124; --red-h:#D42A1E; --red-bg:#FDECEA; --link:#C0392B; --link-h:#962D22;
+    --blue:#1A4E82; --green:#1E7A45; --err:#B3261E;
+    --warn-bg:#FFF4E0; --warn-b:#F0D9A8; --warn-t:#8A5300; --warn-ink:#5C3A00;
+    --info-bg:#EEF3FB; --info-b:#CFDCEF; --info-ink:#1E3A5F;
+    --ring:0 0 0 3px rgba(238,49,36,.14);
+    --pad:32px; --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;}
+  [hidden]{display:none!important;}
+  button,input,select,textarea{font:inherit;color:inherit;}
+  fieldset{border:none;min-width:0;}
+  :focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  i[data-ic]{display:inline-block;width:14px;height:14px;flex-shrink:0;}   /* holds the space until drawIcons() runs */
+
+  /* Page frame */
+  .pg{width:100%;max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:28px var(--pad) 32px;display:flex;flex-direction:column;gap:20px;flex:1 0 auto;}
+  .tab-panel{display:flex;flex-direction:column;gap:20px;min-width:0;}
+
+  /* Header (the app's breadcrumb sits above it) */
+  .pg-head{display:flex;flex-direction:column;gap:6px;}
+  .pg-title{display:flex;align-items:center;gap:12px;min-width:0;}
+  /* product icon: the library's white file on Fortinet red, the same file the app's sidebar shows */
+  .pg-ic{width:40px;height:40px;border-radius:10px;flex-shrink:0;background:var(--red) var(--ic,none) center/62% no-repeat;}
+  .pg-head h1{font-size:26px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;}
+  .pg-sub{font-size:14px;color:var(--label);max-width:720px;}
+  .pg-src{display:flex;align-items:flex-start;gap:6px;font-size:13px;color:var(--muted);}
+  .pg-src svg{flex-shrink:0;margin-top:2px;color:var(--faint);}
+
+  /* Buttons and links */
+  .tb-btn{height:40px;padding:0 14px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;font-weight:600;color:var(--text);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s;}
+  .tb-btn:hover{background:#F7F8FA;border-color:var(--icon);}
+  .tb-btn:disabled{opacity:.45;cursor:default;}
+  .tb-btn svg{flex-shrink:0;}
+  .tb-primary{background:var(--red);border-color:var(--red);color:#fff;}
+  .tb-primary:hover{background:var(--red-h);border-color:var(--red-h);}
+  .tb-btn.is-done{background:var(--green);border-color:var(--green);color:#fff;}
+  .tb-sm{height:34px;padding:0 12px;font-size:13px;border-radius:6px;}
+  .lnk{background:none;border:none;padding:6px 2px;font-weight:600;color:var(--link);cursor:pointer;border-radius:4px;}
+  .lnk:hover{color:var(--link-h);text-decoration:underline;}
+
+  /* Tabs */
+  /* the bottom rule is an inset shadow so the row can scroll sideways on narrow phones without clipping the red underline */
+  .tabs{display:flex;align-items:flex-end;gap:4px;box-shadow:inset 0 -1px 0 var(--line);overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{flex-shrink:0;height:44px;padding:0 14px;border:none;border-bottom:2px solid transparent;background:none;font-size:15px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;}
+  .tab:hover{color:var(--text);}
+  .tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--red);}
+  .tab:focus-visible{outline-offset:-2px;}
+  .tab-n{min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#E6E9EF;color:var(--label);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;}
+  .tabs-end{flex-shrink:0;margin:0 4px 0 auto;align-self:center;white-space:nowrap;}
+
+  /* Cards */
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;min-width:0;}
+  .card-h{display:flex;align-items:center;gap:10px;min-width:0;}
+  .card-h h2{flex:1;min-width:0;font-size:17px;line-height:1.3;font-weight:700;overflow-wrap:anywhere;}
+  .card-m{font-size:13px;color:var(--muted);font-weight:400;}
+  .sn{width:26px;height:26px;border-radius:50%;background:var(--red-bg);color:var(--link);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .card > p:not([class]),.prose{font-size:14px;line-height:1.5;color:var(--label);}
+  .card > p:not([class]) strong{color:var(--text);}
+  .card-h + .hint{margin-top:-6px;}
+  .acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;}
+  .stack{display:flex;flex-direction:column;gap:inherit;}
+
+  /* Fields */
+  .fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px 20px;}
+  .fld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .fld > label,.fld > legend,.fld-l{padding:0;font-size:13px;font-weight:600;color:var(--label);}
+  .fld > legend{margin-bottom:6px;}
+  .req{color:var(--red);}
+  .hint{font-size:13px;color:var(--muted);line-height:1.4;}
+  .in{width:100%;min-width:0;height:40px;padding:0 12px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;color:var(--text);}
+  .in:hover{border-color:var(--icon);}
+  .in:focus{outline:none;border-color:var(--red);box-shadow:var(--ring);}
+  .in[aria-invalid="true"],.step:has(input[aria-invalid="true"]){border-color:var(--err);background:#FFF8F7;}
+  .sel{position:relative;display:flex;min-width:0;}
+  .sel select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;text-overflow:ellipsis;}
+  .sel > svg{position:absolute;right:11px;top:50%;margin-top:-7px;width:14px;height:14px;pointer-events:none;color:var(--label);}
+  .field-err{display:flex;align-items:flex-start;gap:6px;font-size:13px;font-weight:600;color:var(--err);line-height:1.4;}
+  .field-err svg{flex-shrink:0;margin-top:2px;}
+
+  /* Quantity stepper */
+  .step{display:inline-flex;width:148px;max-width:100%;height:40px;border:1px solid var(--input);border-radius:8px;background:#fff;overflow:hidden;}
+  .step button{width:40px;flex-shrink:0;border:none;background:#F4F6F9;font-size:20px;line-height:1;color:var(--label);cursor:pointer;}
+  .step button:hover{background:#E9ECF1;color:var(--text);}
+  .step button:disabled{background:#F8F9FB;color:var(--icon);cursor:default;}
+  .step button:focus-visible{outline-offset:-2px;}
+  .step input{flex:1;min-width:0;width:100%;border:none;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;background:transparent;-moz-appearance:textfield;}
+  .step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+  .step input:focus{outline:none;}
+  .step:focus-within{border-color:var(--red);box-shadow:var(--ring);}
+  .step.sm{width:112px;height:34px;border-radius:6px;}
+  .step.sm button{width:32px;font-size:17px;}
+  .step.sm input{font-size:14px;}
+
+  /* Choice cards (radio group) */
+  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;}
+  .opt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:12px 42px 12px 14px;border:1px solid var(--input);border-radius:10px;background:#fff;text-align:left;cursor:pointer;transition:border-color .12s,background .12s,box-shadow .12s;}
+  .opt:hover{border-color:var(--icon);background:#FAFBFC;}
+  .opt::after{content:'';position:absolute;top:13px;right:14px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--icon);background:#fff;box-sizing:border-box;}
+  .opt[aria-checked="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);background:#FFF8F7;}
+  .opt[aria-checked="true"]::after{border:5.5px solid var(--red);}
+  .opt[aria-disabled="true"]{opacity:.45;cursor:default;}
+  .opt-t{font-size:15px;font-weight:700;color:var(--text);}
+  .opt-s{font-size:13px;color:var(--muted);line-height:1.35;}
+  /* form-factor art from the Fortinet icon library (color version), only on form-factor choices */
+  .opt:has(.opt-ic){display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:2px;align-content:center;}
+  .opt:has(.opt-ic) > :not(.opt-ic){grid-column:2;}
+  .opt-ic{grid-row:1 / span 2;align-self:center;width:40px;height:40px;}
+
+  /* Checkbox rows */
+  .chk{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:10px 0;cursor:pointer;}
+  .chk input,.addon input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;flex-shrink:0;accent-color:var(--red);cursor:pointer;}
+  .chk-t{font-size:15px;font-weight:600;}
+  .chk-s{display:block;font-size:13px;font-weight:400;color:var(--muted);}
+
+  /* Callouts */
+  .callout{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border:1px solid;border-radius:10px;font-size:14px;line-height:1.45;}
+  .callout > svg{flex-shrink:0;width:16px;height:16px;margin-top:2px;}
+  .callout > div{flex:1;min-width:0;overflow-wrap:anywhere;}
+  .callout.info{background:var(--info-bg);border-color:var(--info-b);color:var(--info-ink);}
+  .callout.info > svg{color:var(--blue);}
+  .callout.warn{background:var(--warn-bg);border-color:var(--warn-b);color:var(--warn-ink);}
+  .callout.warn > svg{color:var(--warn-t);}
+
+  /* Comparison table */
+  .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  /* wide tables: a soft shadow on the right edge while there is more to scroll */
+  .cmp-wrap.wide{background:linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) 100% 0 / 40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(30,36,48,.16),transparent) 100% 0 / 14px 100% no-repeat scroll;}
+  .cmp-hint{display:none;}
+  .cmp-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 130px + 140px);}
+  .cmp-table th,.cmp-table td{padding:10px 12px;text-align:left;vertical-align:top;border-top:1px solid var(--line2);}
+  .cmp-table thead th{border-top:none;padding-top:0;font-size:13px;font-weight:600;color:var(--muted);}
+  .cmp-table th:first-child{padding-left:0;}
+  .cmp-table tbody th{width:30%;font-weight:600;color:var(--text);}
+  .cmp-table td{color:var(--label);}
+  .cmp-yes{color:var(--green);font-weight:600;}
+  .cmp-no{color:var(--faint);}
+  .cmp-wrap.wide th:first-child{position:sticky;left:0;z-index:1;background:#fff;}
+
+  /* Add-ons */
+  .addons{display:flex;flex-direction:column;}
+  .addon-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:6px;padding:16px 0;border-top:1px solid var(--line2);}
+  .addon-item:first-child{border-top:none;padding-top:0;}
+  .addon-item:last-child{padding-bottom:0;}
+  .addon-item > *{grid-column:1;}
+  .addon{display:flex;align-items:flex-start;gap:10px;cursor:pointer;}
+  .addon-label{font-size:15px;font-weight:600;color:var(--text);}
+  .addon-ctl{grid-column:2;grid-row:1 / span 4;align-self:start;}
+  .addon-ctl .sel{width:220px;max-width:100%;}
+  .addon-item:has(.addon input[type=checkbox]) > :is(.addon-desc,.addon-constraint,.addon-sku){margin-left:30px;}
+  .addon-desc{font-size:14px;line-height:1.45;color:var(--label);}
+  .addon-constraint{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.4;color:var(--warn-t);}
+  .addon-constraint svg{flex-shrink:0;margin-top:2px;}
+  .addon-sku{font-size:13px;color:var(--muted);}
+  .addon-item[aria-disabled="true"]{opacity:.45;}
+
+  /* Part numbers (click to open the app's part number card) */
+  .sk{font-family:'Courier New',monospace;font-size:14px;font-weight:700;line-height:20px;color:var(--blue);overflow-wrap:anywhere;}
+  button.sk{max-width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .12s;}
+  button.sk:hover{text-decoration-color:currentColor;}
+  .sk .dd{color:var(--faint);}
+  .addon-sku .sk{font-size:13px;}
+
+  /* Line items: what gets added, example BOMs */
+  .lines{list-style:none;display:flex;flex-direction:column;container:lines / inline-size;}
+  .ln-h,.ln{display:grid;grid-template-columns:minmax(0,1fr) 64px 116px;}
+  .lines.edit .ln-h,.lines.edit .ln{grid-template-columns:minmax(0,1fr) 128px 116px;}
+  .ln-h{padding-bottom:6px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);}
+  .ln-h > :nth-child(2){text-align:center;}
+  .ln{align-items:start;padding:12px 0;border-top:1px solid var(--line2);}
+  .ln-h + .ln,.ln-h + .ln-sec{border-top:none;}
+  .ln-main{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:16px;}
+  .ln-desc{font-size:14px;line-height:1.4;color:var(--label);overflow-wrap:anywhere;}
+  .ln-note{font-size:13px;line-height:1.4;color:var(--muted);}
+  .ln-qty{display:flex;justify-content:center;line-height:20px;font-weight:600;font-variant-numeric:tabular-nums;}
+  .ln-m{display:none;}
+  .ln-sec{padding:14px 0 2px;font-size:13px;font-weight:700;color:var(--label);border-top:1px solid var(--line2);}
+  .ln-call{padding:10px 0;border-top:1px solid var(--line2);}
+  .ln-empty{padding:18px 16px;border:1px dashed var(--input);border-radius:8px;text-align:center;color:var(--muted);}
+  .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;white-space:nowrap;}
+  .k-req{background:#fff;box-shadow:inset 0 0 0 1px #DDE1E9;color:var(--label);}
+  .k-opt,.k-inc{background:#EAF1FB;color:var(--blue);}
+  .k-mand{background:#FCEDEC;color:#A3271D;}
+  .k-excl{background:#F0F1F4;color:var(--muted);}
+  /* build report results (?qa=1 only) */
+  .k-ok{background:#E8F3EC;color:var(--green);}
+  .k-warn{background:var(--warn-bg);color:var(--warn-t);}
+  .k-bad{background:#FCEDEC;color:#A3271D;}
+  .lines > li:first-child{border-top:none;}
+  .lines.flat .ln{grid-template-columns:minmax(0,1fr);}
+  .lines.flat .ln-main{padding-right:0;}
+  .lines.flat .ln-m{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+  @container lines (max-width:560px){
+    .ln-h{display:none;}
+    .ln,.lines.edit .ln{grid-template-columns:minmax(0,1fr);}
+    .ln-main{padding-right:0;}
+    .ln > .ln-qty,.ln > .ln-type{display:none;}
+    .ln-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:4px;font-size:13px;color:var(--muted);}
+    .ln-m .k-req{display:none;}
+    .ln-m:empty{display:none;}
+    .lines.edit .ln > .ln-qty{display:flex;justify-content:flex-start;margin-top:8px;}
+    .ln-sec{padding-top:16px;}
+  }
+
+  /* Ordering notes */
+  .og-faq{background:#fff;border:1px solid var(--line);border-radius:10px;}
+  .og-faq summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;font-size:15px;font-weight:600;cursor:pointer;border-radius:10px;}
+  .og-faq summary::-webkit-details-marker{display:none;}
+  .og-faq summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--label);border-bottom:2px solid var(--label);transform:translateY(-2px) rotate(45deg);transition:transform .15s;}
+  .og-faq[open] summary::after{transform:translateY(2px) rotate(-135deg);}
+  .og-faq summary:focus-visible{outline-offset:-2px;}
+  .og-faq dl{display:flex;flex-direction:column;gap:12px;padding:14px 20px 18px;border-top:1px solid var(--line2);}
+  .og-faq dt{font-weight:600;}
+  .og-faq dd{margin-top:2px;color:var(--label);line-height:1.5;}
+
+  /* Build stamp */
+  .build-stamp{font-size:12px;line-height:1.5;color:var(--faint);overflow-wrap:anywhere;}
+  .build-stamp code{font-family:'Courier New',monospace;}
+
+  /* Add to BOM bar */
+  #foot{position:sticky;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E9;box-shadow:0 -4px 16px rgba(30,36,48,.06);}
+  .f-in{max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:12px var(--pad);display:flex;align-items:center;gap:12px 24px;min-height:64px;}
+  .f-sum{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;}
+  .f-t{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s.warn{color:var(--warn-t);font-weight:600;}
+  #add-btn{min-width:150px;}
+
+  /* Phones */
+  @media (max-width:600px){
+    :root{--pad:16px;}
+    .pg{padding-top:16px;padding-bottom:24px;gap:16px;}
+    .tab-panel{gap:16px;}
+    .pg-head h1{font-size:22px;line-height:1.25;}
+    .pg-ic{width:32px;height:32px;border-radius:8px;}
+    .card{padding:16px;gap:12px;}
+    .card-h h2{font-size:16px;}
+    .tab{padding:0 10px;}
+    .in,.step,.tb-btn{height:44px;}
+    .in,.step input{font-size:16px;}
+    .step button{width:44px;}
+    .step.sm{width:148px;height:44px;border-radius:8px;}
+    .step.sm button{width:44px;}
+    .step.sm input{font-size:16px;}
+    .cmp-wrap.wide + .cmp-hint{display:block;}
+    .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 120px + 112px);}
+    .cmp-wrap.wide th:first-child{width:112px;}
+    .addon-item{grid-template-columns:minmax(0,1fr);}
+    .addon-ctl{grid-column:1;grid-row:auto;margin-top:4px;}
+    .addon-ctl .sel{width:100%;}
+    .addon-item:has(.addon input[type=checkbox]) > .addon-ctl{margin-left:30px;}
+    .og-faq summary{padding:0 16px;}
+    .og-faq dl{padding:12px 16px 16px;}
+    .f-in{padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:12px;}
+    #add-btn{height:48px;min-width:0;padding:0 18px;font-size:15px;}
+  }
+  /* Smallest phones (320–360px): keep "Nothing to add yet" and the first problem whole.
+     The bar's button drops its glyph and keeps its width; the second line may wrap to two. */
+  @media (max-width:360px){
+    .f-in{gap:10px;}
+    #add-btn{flex-shrink:0;padding:0 14px;}
+    #add-btn svg{display:none;}
+    .f-s{white-space:normal;text-wrap:balance;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important;} }
+  @media print{ #foot,.tabs{display:none!important;} body{background:#fff;} }
+  /* ── end of kit ── */
+/* ── Product-specific ── */
+.fields:not(:has(> :not([hidden]))){display:none;}
+</style>
+</head>
+<body>
+<script type="application/json" id="fabricbom-page-meta">
+{
+  "schemaVersion": "2.0.2",
+  "spec": "fabricbom-bomgen-spec-v2.0.2",
+  "product": "FortiCamera and FortiRecorder",
+  "buildId": "forticamera-bomgen-20261227-180000",
+  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "orderingGuide": "FCM-OG-R14-20260720",
+  "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
+  "tabs": [
+    {
+      "id": "builder",
+      "label": "Builder",
+      "default": true
+    },
+    {
+      "id": "buildreport",
+      "label": "Build report",
+      "default": false,
+      "qaOnly": true
+    }
+  ],
+  "actions": {
+    "addToProject": {
+      "selector": "[data-fb-role=add-to-project]",
+      "jsFn": "addToProjectBOM"
+    },
+    "resetForm": {
+      "selector": "[data-fb-role=reset-form]",
+      "jsFn": "resetForm"
+    },
+    "copyTsv": {
+      "selector": "[data-fb-role=copy-tsv]",
+      "jsFn": "copyTSV"
+    }
+  },
+  "form": {
+    "f-dep": {
+      "label": "What are you adding",
+      "kind": "radio-cards",
+      "values": [
+        "cam",
+        "cld",
+        "rec",
+        "vm"
+      ],
+      "required": true
+    },
+    "f-cam": {
+      "label": "Camera",
+      "kind": "select",
+      "required": true,
+      "values": [
+        "CD55",
+        "FD50",
+        "FD51",
+        "FB50H",
+        "MC51",
+        "FE120B"
+      ],
+      "when": "v.dep==='cam'"
+    },
+    "f-cld": {
+      "label": "Cloud camera",
+      "kind": "select",
+      "required": true,
+      "values": [
+        "CD51-C",
+        "CD55-C",
+        "MC51-C",
+        "FD55-CA",
+        "FB85-CA",
+        "FE120B-CA"
+      ],
+      "when": "v.dep==='cld'"
+    },
+    "f-rec": {
+      "label": "Recorder",
+      "kind": "select",
+      "required": true,
+      "values": [
+        "100G",
+        "400F",
+        "400H"
+      ],
+      "when": "v.dep==='rec'"
+    },
+    "f-u": {
+      "label": "Quantity",
+      "kind": "number",
+      "min": 1,
+      "max": 9999,
+      "when": "v.cam || v.cld || v.rec"
+    },
+    "f-n": {
+      "label": "Fortinet cameras",
+      "kind": "number",
+      "min": 10,
+      "max": 1010,
+      "when": "v.dep==='vm'"
+    },
+    "f-sup": {
+      "label": "Support",
+      "kind": "radio-cards",
+      "values": [
+        "yes",
+        "no"
+      ],
+      "required": true,
+      "when": "v.dep && v.dep!=='cld'"
+    },
+    "f-rma": {
+      "label": "Priority RMA",
+      "kind": "select",
+      "required": false
+    },
+    "f-oth": {
+      "label": "Other brands of camera",
+      "kind": "number",
+      "min": 0,
+      "max": 999
+    },
+    "f-d4": {
+      "label": "4 TB disk",
+      "kind": "number",
+      "min": 0,
+      "max": 99
+    },
+    "f-d8": {
+      "label": "8 TB disk",
+      "kind": "number",
+      "min": 0,
+      "max": 99
+    },
+    "f-cap": {
+      "label": "Pendant cap",
+      "kind": "number",
+      "min": 0,
+      "max": 9999
+    },
+    "f-arm": {
+      "label": "Pendant arm",
+      "kind": "number",
+      "min": 0,
+      "max": 9999
+    },
+    "f-jbx": {
+      "label": "Junction box",
+      "kind": "number",
+      "min": 0,
+      "max": 9999
+    },
+    "f-wall": {
+      "label": "L-shaped wall mount",
+      "kind": "number",
+      "min": 0,
+      "max": 9999
+    },
+    "f-ceil": {
+      "label": "Ceiling mount",
+      "kind": "number",
+      "min": 0,
+      "max": 9999
+    },
+    "f-tube": {
+      "label": "Straight tube",
+      "kind": "number",
+      "min": 0,
+      "max": 9999
+    },
+    "f-pole": {
+      "label": "Pole mount",
+      "kind": "number",
+      "min": 0,
+      "max": 9999
+    }
+  },
+  "postMessage": {
+    "addType": "FABRICBOM_ADD",
+    "skuCardType": "FABRICBOM_SKU_CARD",
+    "footType": "FABRICBOM_FOOT"
+  }
+}
+</script>
+<div class="pg">
+<header class="pg-head" role="banner">
+<div class="pg-title">
+<span class="pg-ic" role="img" aria-label="FortiCamera and FortiRecorder" style="--ic:url('../forti-icons/FortiCamera-white.svg')"></span>
+<h1>FortiCamera and FortiRecorder</h1>
+</div>
+<p class="pg-sub">Pick cameras or a recorder. The part numbers go to your BOM.</p>
+<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide FCM-OG-R14-20260720 · Checked against the 2026Q4 price list</span></p>
+</header>
+<nav class="tabs" role="tablist" aria-label="FortiCamera and FortiRecorder BOM builder sections" data-fb-role="tablist">
+<button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
+<button type="button" role="tab" id="tab-buildreport" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" data-fb-role="tab" tabindex="-1" hidden onclick="switchTab('buildreport')">Build report</button>
+<button type="button" class="lnk tabs-end" data-fb-role="reset-form" data-builder-only onclick="resetForm()">Start over</button>
+</nav>
+<main id="main-content">
+<section id="panel-builder" class="tab-panel active" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel">
+<section class="card" data-fb-role="product-intro" aria-labelledby="h-intro">
+<div class="card-h"><h2 id="h-intro">What is FortiCamera and FortiRecorder?</h2></div>
+<p>FortiCamera is Fortinet's range of security cameras. Cameras that work with a FortiRecorder save video on site, on an appliance or a virtual machine. Cloud cameras store video inside the camera and are managed from a web page, so they need no recorder.</p>
+<div class="callout info" role="note"><i data-ic="info"></i><div><strong>Where to start:</strong> choose what to add. Add cameras and a recorder one after the other.</div></div>
+</section>
+<section class="card" data-fb-role="comparison" aria-labelledby="h-cmp">
+<div class="card-h"><h2 id="h-cmp">Compare recorders</h2></div>
+<div class="cmp-wrap wide" style="--cols:3">
+<table class="cmp-table" id="cmp">
+<caption class="visually-hidden">Compare recorders</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">100G</th><th scope="col">400F</th><th scope="col">Virtual</th></tr></thead>
+<tbody>
+<tr><th scope="row">Fortinet cameras</th><td>Up to 16</td><td>Up to 64</td><td>Up to 1,010</td></tr>
+<tr><th scope="row">Size</th><td>Desktop box</td><td>One rack unit</td><td>Your server</td></tr>
+<tr><th scope="row">Storage</th><td>2 TB</td><td>4 TB, up to 32 TB</td><td>Your server</td></tr>
+<tr><th scope="row">Survives a disk failure (RAID)</th><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td>Your server</td></tr>
+</tbody>
+</table>
+</div>
+<p class="hint cmp-hint">Swipe sideways to compare all 3.</p>
+</section>
+<section class="card" aria-labelledby="h-s1" id="card-s1" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">1</span><h2 id="h-s1">Deployment</h2></div>
+<fieldset class="fld" id="w-dep" data-w>
+<legend class="visually-hidden">What are you adding</legend>
+<div class="opts" role="radiogroup" aria-label="What are you adding" id="f-dep">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="cam" data-fb-role="model-card" onclick="pick('dep','cam')"><span class="opt-t">Camera for a recorder</span><span class="opt-s">Video saved on FortiRecorder</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="cld" data-fb-role="model-card" onclick="pick('dep','cld')"><span class="opt-t">Cloud camera</span><span class="opt-s">No recorder needed</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="rec" data-fb-role="model-card" onclick="pick('dep','rec')"><span class="opt-t">Recorder appliance</span><span class="opt-s">For 16 or 64 cameras</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="vm" data-fb-role="model-card" onclick="pick('dep','vm')"><span class="opt-t">Virtual recorder</span><span class="opt-s">For 10 to 1,010 cameras</span></button>
+</div>
+<p class="field-err" data-err-for="f-dep" role="alert" hidden></p>
+</fieldset>
+</section>
+<section class="card" aria-labelledby="h-s2" id="card-s2" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">2</span><h2 id="h-s2">Model</h2></div>
+<p class="hint" data-wait>Choose what to add first.</p>
+<div class="fields">
+<div class="fld" id="w-cam" data-w hidden>
+<label for="f-cam">Camera<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-cam" required aria-required="true" onchange="refresh()"><option value="">Choose a camera</option><option value="CD55">CD55 dome · 5 MP · zoom lens · Wi-Fi</option><option value="FD50">FD50 dome · 5 MP · zoom lens</option><option value="FD51">FD51 dome · 5 MP · fixed lens</option><option value="FB50H">FB50H bullet · 5 MP · zoom lens</option><option value="MC51">MC51 mini cube · 5 MP · indoor, Wi-Fi</option><option value="FE120B">FE120B fisheye · 12 MP · 360° view</option></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-cam" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-cld" data-w hidden>
+<label for="f-cld">Cloud camera<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-cld" required aria-required="true" onchange="refresh()"><option value="">Choose a cloud camera</option><option value="CD51-C">CD51-C dome · 5 MP · fixed lens · Wi-Fi</option><option value="CD55-C">CD55-C dome · 5 MP · zoom lens · Wi-Fi</option><option value="MC51-C">MC51-C mini cube · 5 MP · indoor, Wi-Fi</option><option value="FD55-CA">FD55-CA dome · 5 MP · AI search</option><option value="FB85-CA">FB85-CA bullet · 8 MP · AI search, plates</option><option value="FE120B-CA">FE120B-CA fisheye · 12 MP · AI search</option></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-cld" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-rec" data-w hidden>
+<label for="f-rec">Recorder<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-rec" required aria-required="true" onchange="refresh()"><option value="">Choose a recorder</option><option value="100G">100G · up to 16 cameras</option><option value="400F">400F · up to 64 cameras</option><option value="400H">400H · not in the ordering guide yet</option></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-rec" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-u" data-w hidden>
+<label for="f-u">Quantity</label>
+<div class="step"><button type="button" aria-label="Fewer quantity" onclick="stepQty('f-u',-1)">−</button><input id="f-u" type="number" inputmode="numeric" min="1" max="9999" value="1" data-fb-role="quantity-input" oninput="refresh()"><button type="button" aria-label="More quantity" onclick="stepQty('f-u',1)">+</button></div>
+<p class="field-err" data-err-for="f-u" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-n" data-w hidden>
+<label for="f-n">Fortinet cameras</label>
+<div class="step"><button type="button" aria-label="Fewer fortinet cameras" onclick="stepQty('f-n',-1)">−</button><input id="f-n" type="number" inputmode="numeric" min="10" max="1010" value="10" oninput="refresh()"><button type="button" aria-label="More fortinet cameras" onclick="stepQty('f-n',1)">+</button></div>
+<p class="hint" id="h-n" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-n" role="alert" hidden></p>
+</div>
+</div>
+</section>
+<section class="card" aria-labelledby="h-s3" id="card-s3" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">3</span><h2 id="h-s3">Support</h2></div>
+<p class="hint" data-wait>Choose what to add first.</p>
+<fieldset class="fld" id="w-sup" data-w hidden>
+<legend class="visually-hidden">Support</legend>
+<div class="opts" role="radiogroup" aria-label="Support" id="f-sup">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="yes" data-fb-role="model-card" onclick="pick('sup','yes')"><span class="opt-t">FortiCare Premium</span><span class="opt-s">Help and hardware replacement</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="no" data-fb-role="model-card" onclick="pick('sup','no')"><span class="opt-t">No support</span><span class="opt-s">Hardware only</span></button>
+</div>
+<p class="field-err" data-err-for="f-sup" role="alert" hidden></p>
+</fieldset>
+<div class="callout info" role="note" aria-live="polite" id="c1" hidden><i data-ic="info"></i><div><strong>Cloud cameras need a yearly subscription.</strong> One is added for each camera.</div></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="rma" id="w-rma" data-w>
+<label class="addon" for="f-rma"><span class="addon-label">Priority RMA</span></label>
+<p class="addon-desc">Faster hardware replacement than standard support.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Needs FortiCare Premium. Not for cloud cameras or the virtual recorder.</span></p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-rma" data-fb-role="addon" data-addon-id="rma" onchange="refresh()"><option value="">None</option><option value="210">Next calendar day delivery</option><option value="211">4-hour hardware delivery</option><option value="212">4-hour hardware and onsite engineer</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-rma">—</span></p>
+</div>
+</div>
+</section>
+<section class="card" aria-labelledby="h-s4" id="card-s4" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">4</span><h2 id="h-s4">Accessories<span class="card-m"> · optional</span></h2></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="oth" id="w-oth" data-w>
+<label class="addon" for="f-oth"><span class="addon-label">Other brands of camera</span></label>
+<p class="addon-desc">Lets a recorder use ONVIF cameras from other makers. One-time license.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Recorders only.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Other brands of camera" onclick="stepQty('f-oth',-1)">−</button><input id="f-oth" type="number" inputmode="numeric" min="0" max="999" value="0" data-fb-role="addon" data-addon-id="oth" oninput="refresh()"><button type="button" aria-label="More Other brands of camera" onclick="stepQty('f-oth',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-oth">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="d4" id="w-d4" data-w>
+<label class="addon" for="f-d4"><span class="addon-label">4 TB disk</span></label>
+<p class="addon-desc">Extra or replacement drive with tray.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>400F only. It holds four disks.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer 4 TB disk" onclick="stepQty('f-d4',-1)">−</button><input id="f-d4" type="number" inputmode="numeric" min="0" max="99" value="0" data-fb-role="addon" data-addon-id="d4" oninput="refresh()"><button type="button" aria-label="More 4 TB disk" onclick="stepQty('f-d4',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-d4">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="d8" id="w-d8" data-w>
+<label class="addon" for="f-d8"><span class="addon-label">8 TB disk</span></label>
+<p class="addon-desc">Extra or replacement drive with tray.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>400F only. It holds four disks.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer 8 TB disk" onclick="stepQty('f-d8',-1)">−</button><input id="f-d8" type="number" inputmode="numeric" min="0" max="99" value="0" data-fb-role="addon" data-addon-id="d8" oninput="refresh()"><button type="button" aria-label="More 8 TB disk" onclick="stepQty('f-d8',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-d8">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="cap" id="w-cap" data-w>
+<label class="addon" for="f-cap"><span class="addon-label">Pendant cap</span></label>
+<p class="addon-desc">Top piece for hanging a camera from an arm or tube.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Not for bullet or mini cube cameras.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Pendant cap" onclick="stepQty('f-cap',-1)">−</button><input id="f-cap" type="number" inputmode="numeric" min="0" max="9999" value="0" data-fb-role="addon" data-addon-id="cap" oninput="refresh()"><button type="button" aria-label="More Pendant cap" onclick="stepQty('f-cap',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-cap">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="arm" id="w-arm" data-w>
+<label class="addon" for="f-arm"><span class="addon-label">Pendant arm</span></label>
+<p class="addon-desc">Wall arm that a camera hangs from.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Needs a pendant cap. Not for bullet or mini cube cameras.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Pendant arm" onclick="stepQty('f-arm',-1)">−</button><input id="f-arm" type="number" inputmode="numeric" min="0" max="9999" value="0" data-fb-role="addon" data-addon-id="arm" oninput="refresh()"><button type="button" aria-label="More Pendant arm" onclick="stepQty('f-arm',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-arm">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="jbx" id="w-jbx" data-w>
+<label class="addon" for="f-jbx"><span class="addon-label">Junction box</span></label>
+<p class="addon-desc">Weatherproof box for the cables behind the camera.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Not for mini cube cameras.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Junction box" onclick="stepQty('f-jbx',-1)">−</button><input id="f-jbx" type="number" inputmode="numeric" min="0" max="9999" value="0" data-fb-role="addon" data-addon-id="jbx" oninput="refresh()"><button type="button" aria-label="More Junction box" onclick="stepQty('f-jbx',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-jbx">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="wall" id="w-wall" data-w>
+<label class="addon" for="f-wall"><span class="addon-label">L-shaped wall mount</span></label>
+<p class="addon-desc">Holds a dome camera level on a wall.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>CD51-C, CD55, CD55-C, FD51 and FD55-CA.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer L-shaped wall mount" onclick="stepQty('f-wall',-1)">−</button><input id="f-wall" type="number" inputmode="numeric" min="0" max="9999" value="0" data-fb-role="addon" data-addon-id="wall" oninput="refresh()"><button type="button" aria-label="More L-shaped wall mount" onclick="stepQty('f-wall',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-wall">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="ceil" id="w-ceil" data-w>
+<label class="addon" for="f-ceil"><span class="addon-label">Ceiling mount</span></label>
+<p class="addon-desc">Fixes a hanging camera to the ceiling.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Not for bullet or mini cube cameras.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Ceiling mount" onclick="stepQty('f-ceil',-1)">−</button><input id="f-ceil" type="number" inputmode="numeric" min="0" max="9999" value="0" data-fb-role="addon" data-addon-id="ceil" oninput="refresh()"><button type="button" aria-label="More Ceiling mount" onclick="stepQty('f-ceil',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-ceil">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="tube" id="w-tube" data-w>
+<label class="addon" for="f-tube"><span class="addon-label">Straight tube</span></label>
+<p class="addon-desc">A 20 cm tube that lowers a hanging camera.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Not for bullet or mini cube cameras.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Straight tube" onclick="stepQty('f-tube',-1)">−</button><input id="f-tube" type="number" inputmode="numeric" min="0" max="9999" value="0" data-fb-role="addon" data-addon-id="tube" oninput="refresh()"><button type="button" aria-label="More Straight tube" onclick="stepQty('f-tube',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-tube">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="pole" id="w-pole" data-w>
+<label class="addon" for="f-pole"><span class="addon-label">Pole mount</span></label>
+<p class="addon-desc">Fixes a camera to a pole.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Not for bullet or mini cube cameras.</span></p>
+<div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Pole mount" onclick="stepQty('f-pole',-1)">−</button><input id="f-pole" type="number" inputmode="numeric" min="0" max="9999" value="0" data-fb-role="addon" data-addon-id="pole" oninput="refresh()"><button type="button" aria-label="More Pole mount" onclick="stepQty('f-pole',1)">+</button></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-pole">—</span></p>
+</div>
+</div>
+</section>
+<details class="og-faq" data-fb-role="og-faq">
+<summary>Ordering notes</summary>
+<dl>
+<dt>How are mounts sold?</dt>
+<dd>In sets of 2, 4 or 8. Enter how many you need and the page rounds up to full sets.</dd>
+<dt>Can one system use both kinds of camera?</dt>
+<dd>Yes. From version 7.6.0, cameras on a FortiRecorder can also be managed in the FortiCamera Cloud web page.</dd>
+<dt>How do I watch the video?</dt>
+<dd>In the recorder, the free FortiCentral program, the phone app or the FortiCamera Cloud web page.</dd>
+<dt>What does AI search do?</dt>
+<dd>The CA models find people, faces and vehicles in the video. The FB85-CA also reads license plates.</dd>
+</dl>
+</details>
+<section class="card" aria-labelledby="h-out" id="card-out">
+<div class="card-h"><h2 id="h-out">What gets added</h2><button type="button" class="tb-btn tb-sm" data-fb-role="copy-tsv" onclick="copyTSV()">Copy</button></div>
+<p class="hint">Support and license terms follow your BOM's term. Prices show in your BOM.</p>
+<ul class="lines" id="out" data-fb-role="preview-lines" aria-label="Part numbers this adds to your BOM"></ul>
+</section>
+</section>
+<section id="panel-buildreport" class="tab-panel" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" hidden>
+<section class="card" aria-labelledby="h-br">
+<div class="card-h"><h2 id="h-br">Build report</h2></div>
+<p class="hint">Ordering guide FCM-OG-R14-20260720 · Price list 2026Q4 Mid Price list AMER (effective 2026-12-07) · Generated 2026-12-27</p>
+<ul class="lines flat" id="br-list" aria-label="How each part number on this page was checked against the price list"></ul>
+</section>
+</section>
+</main>
+<footer class="build-stamp" role="contentinfo">Build <code>forticamera-bomgen-20261227-180000</code> · Ordering guide FCM-OG-R14-20260720 · 2026Q4 price list</footer>
+</div>
+<div id="foot" role="region" aria-label="Add to BOM">
+<div class="f-in">
+<div class="f-sum"><span class="f-t" id="f-t">Nothing to add yet</span><span class="f-s" id="f-s"></span></div>
+<button type="button" class="tb-btn tb-primary" id="add-btn" data-fb-role="add-to-project" onclick="addToProjectBOM()"><i data-ic="plus"></i>Add to BOM</button>
+</div>
+</div>
+<p id="smsg" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-fb-role="status"></p>
+<script>
+// ── FabricBOM product page kit v2.0.1 (JS) ── paste verbatim ────────────────
+// Interface glyphs: the app's own set (same paths as index.html), so pages and app match.
+// Fortinet's icon library has no interface glyphs; product and form-factor art comes from it (§5.8).
+// In markup write <i data-ic="warn"></i>; drawIcons() swaps in the glyph. Never hand-write an <svg>.
+const IC = {
+  info: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.4v3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="5" r=".85" fill="currentColor"/></svg>',
+  warn: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5l6 10.5H2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 7v2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".8" fill="currentColor"/></svg>',
+  err:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.9v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10.9" r=".85" fill="currentColor"/></svg>',
+  plus: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  check:'<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  chev: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  doc:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.8h5.2l3 3v9.4H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 1.8v3h3.2M6 8.2h4.2M6 10.8h4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
+};
+function drawIcons(root = document) { root.querySelectorAll('i[data-ic]').forEach(i => { if (IC[i.dataset.ic]) i.outerHTML = IC[i.dataset.ic]; }); }
+const KIND_LABEL = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included', excl:'Excluded' };
+
+function toHub(msg) { if (window.parent && window.parent !== window) window.parent.postMessage(msg, '*'); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c])); }
+
+// Only rows with a real part number go to the BOM (see Cart filtering rule).
+function cartRowsFrom(rows) {
+  return rows.filter(r => {
+    if (r.section) return false;
+    if (!r.sku || typeof r.sku !== 'string') return false;
+    const s = r.sku.trim();
+    if (!s) return false;
+    if (/^[⚠!—\-?]+$/.test(s)) return false;
+    return true;
+  });
+}
+function lineCounts(rows) {
+  const items = cartRowsFrom(rows).filter(r => r.kind !== 'excl' && r.qty > 0);
+  return { lines: items.length, units: items.reduce((n, r) => n + r.qty, 0) };
+}
+function plural(n, one, many) { return `${n.toLocaleString()} ${n === 1 ? one : many}`; }
+
+function setDisabled(el, off) {
+  el.setAttribute('aria-disabled', String(off));
+  if ('disabled' in el) el.disabled = off;
+  if (off) el.setAttribute('tabindex', '-1'); else if (!el.matches('[role=radio]')) el.removeAttribute('tabindex');
+}
+
+// A part number as a button: the app opens its part number card (price, history, goes-with).
+function skuHtml(sku) {
+  const m = /^(.*?)(-DD)$/.exec(sku);
+  const txt = m ? `${esc(m[1])}<span class="dd" title="Term follows your BOM">${m[2]}</span>` : esc(sku);
+  return `<button type="button" class="sk" data-sku="${esc(sku)}" title="Show ${esc(sku)} details">${txt}</button>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-sku]');
+  if (b) toHub({ type: 'FABRICBOM_SKU_CARD', sku: b.dataset.sku });
+});
+
+// rows → line items. opts.edit = example id: quantities become steppers.
+function renderLines(el, rows, opts = {}) {
+  const ed = opts.edit;
+  const head = `<li class="ln-h" aria-hidden="true"><span>Part number</span><span>Qty</span><span>Type</span></li>`;
+  let html = '', n = 0;
+  rows.forEach((r, i) => {
+    if (r.section) { html += `<li class="ln-sec">${esc(r.section)}</li>`; return; }
+    if (!cartRowsFrom([r]).length) {   // warning / note pseudo-row: shown, never added
+      html += `<li class="ln-call"><div class="callout warn" role="note">${IC.warn}<div>${esc(r.desc)}</div></div></li>`; return;
+    }
+    n++;
+    const tag = KIND_LABEL[r.kind] ? `<span class="tag k-${r.kind}">${KIND_LABEL[r.kind]}</span>` : '';
+    const qty = ed
+      ? `<div class="step sm"><button type="button" aria-label="Fewer ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',-1)">−</button><input id="q-${ed}-${i}" type="number" inputmode="numeric" min="0" value="${r.qty}" aria-label="Quantity of ${esc(r.sku)}" data-ex="${esc(ed)}" data-i="${i}" oninput="onExampleQty(this)"><button type="button" aria-label="More ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',1)">+</button></div>`
+      : `<span>${r.qty.toLocaleString()}</span>`;
+    html += `<li class="ln"><div class="ln-main">${skuHtml(r.sku)}` +
+      (r.desc ? `<span class="ln-desc">${esc(r.desc)}</span>` : '') +
+      (r.note ? `<span class="ln-note">${esc(r.note)}</span>` : '') +
+      `<span class="ln-m">${ed ? '' : `<span>Qty ${r.qty.toLocaleString()}</span>`}${tag}</span></div>` +
+      `<div class="ln-qty">${qty}</div><div class="ln-type">${tag}</div></li>`;
+  });
+  el.innerHTML = n ? head + html : `<li class="ln-empty">${esc(opts.empty || 'Nothing to add yet.')}</li>`;
+}
+
+function stepQty(id, d) {
+  const el = document.getElementById(id); if (!el) return;
+  const min = el.min === '' ? 0 : +el.min, max = el.max === '' ? Infinity : +el.max;
+  el.value = String(Math.min(max, Math.max(min, (parseInt(el.value, 10) || 0) + d)));
+  el.dispatchEvent(new Event('input', { bubbles: true }));
+}
+
+function switchTab(id) {
+  document.querySelectorAll('[role="tab"]').forEach(t => {
+    const on = t.dataset.panel === id;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+  });
+  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
+    const on = p.id === 'panel-' + id;
+    p.classList.toggle('active', on);
+    p.hidden = !on;
+  });
+  const foot = document.getElementById('foot');
+  if (foot) foot.hidden = id !== 'builder';
+  document.querySelectorAll('[data-builder-only]').forEach(el => { el.hidden = id !== 'builder'; });
+  postFootHeight();
+}
+// Left/Right/Home/End move between tabs (WAI-ARIA tabs pattern).
+document.addEventListener('keydown', e => {
+  const t = e.target.closest('[role="tab"]'); if (!t) return;
+  const tabs = [...document.querySelectorAll('[role="tab"]:not([hidden])')];
+  let i = tabs.indexOf(t);
+  if (e.key === 'ArrowRight') i = (i + 1) % tabs.length; else if (e.key === 'ArrowLeft') i = (i - 1 + tabs.length) % tabs.length;
+  else if (e.key === 'Home') i = 0; else if (e.key === 'End') i = tabs.length - 1; else return;
+  e.preventDefault(); tabs[i].focus(); switchTab(tabs[i].dataset.panel);
+});
+
+// Radio cards: one role="radiogroup" of <button role="radio">; arrows move the choice.
+function selectRadio(groupEl, value) {
+  groupEl.querySelectorAll('[role="radio"]').forEach(b => {
+    const on = b.dataset.value === value;
+    b.setAttribute('aria-checked', String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  if (!groupEl.querySelector('[aria-checked="true"]')) {
+    const first = groupEl.querySelector('[role="radio"]:not([aria-disabled="true"])'); if (first) first.tabIndex = 0;
+  }
+}
+document.addEventListener('keydown', e => {
+  const r = e.target.closest('[role="radio"]'); if (!r || !['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)) return;
+  const all = [...r.closest('[role="radiogroup"]').querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+  const i = all.indexOf(r) + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1);
+  const next = all[(i + all.length) % all.length];
+  e.preventDefault(); next.focus(); next.click();
+});
+
+// Inline errors: errors = { fieldId: 'message' }. Fields without one are cleared.
+function showErrors(errors) {
+  document.querySelectorAll('[data-err-for]').forEach(p => {
+    const id = p.dataset.errFor, msg = errors[id];
+    const field = document.getElementById(id);
+    p.hidden = !msg;
+    if (msg) p.innerHTML = IC.err + `<span>${esc(msg)}</span>`;
+    if (field) { if (msg) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid'); }
+  });
+}
+function focusFirstError() {
+  const f = document.querySelector('.tab-panel:not([hidden]) [aria-invalid="true"]'); if (!f) return;
+  const target = f.matches('[role="radiogroup"]') ? f.querySelector('[role="radio"]:not([aria-disabled="true"])') : f;
+  target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  target.focus({ preventScroll: true });
+}
+
+// The sticky bar: summary on the left, Add to BOM on the right.
+// The label names the product (it travels alone into exports); the bar drops that, the header already says it.
+function renderFoot(label, rows, problem) {
+  const c = lineCounts(rows);
+  const short = label.startsWith(PRODUCT + ' ') ? label.slice(PRODUCT.length + 1).replace(/^·\s*/, '') : label;
+  document.getElementById('f-t').textContent = problem && !c.lines ? 'Nothing to add yet' : short;
+  const s = document.getElementById('f-s');
+  s.textContent = problem || `${plural(c.lines, 'line item', 'line items')} · ${plural(c.units, 'unit', 'units')}`;
+  s.classList.toggle('warn', !!problem);
+}
+function flashAdded(btn) {
+  if (!btn.dataset.html) btn.dataset.html = btn.innerHTML;
+  btn.classList.add('is-done');
+  btn.innerHTML = IC.check + 'Added';
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.classList.remove('is-done'); btn.innerHTML = btn.dataset.html; }, 1600);
+}
+function announce(msg) { const s = document.getElementById('smsg'); s.textContent = ''; setTimeout(() => { s.textContent = msg; }, 30); }
+
+// Tell the app how tall the bar is, so its "Added to BOM" toast sits above it.
+function postFootHeight() {
+  const f = document.getElementById('foot');
+  toHub({ type: 'FABRICBOM_FOOT', height: f && !f.hidden ? Math.round(f.getBoundingClientRect().height) : 0 });
+}
+addEventListener('load', () => {
+  postFootHeight();
+  const f = document.getElementById('foot');
+  if (f && 'ResizeObserver' in window) new ResizeObserver(postFootHeight).observe(f);
+});
+
+function copyTSV() {
+  const rows = cartRowsFrom(_lastRows.length ? _lastRows : buildRows().rows);
+  if (!rows.length) return;
+  const tsv = ['Part number\tDescription\tQty\tType', ...rows.map(r => [r.sku, r.desc, r.qty, KIND_LABEL[r.kind] || ''].join('\t'))].join('\n');
+  navigator.clipboard?.writeText(tsv).then(() => announce('Copied ' + plural(rows.length, 'line item', 'line items') + '.'), () => {});
+}
+drawIcons();
+// ── end of kit JS ──
+
+// ── Product-specific ────────────────────────────────────────────────────────
+const PRODUCT = "FortiCamera";
+const BUILD_ID = 'forticamera-bomgen-20261227-180000';
+const MODEL_FIELD = 'f-dep', QTY_FIELD = 'f-u';
+
+// Every part number this page can order: base → [term suffix, price list description, flag].
+// -DD follows the BOM's term; a literal suffix means the price list has only that term.
+const PN = {
+  "FC-10-CF51A-210-02": ["-DD", "FortiCam-FD51 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-CF51A-211-02": ["-DD", "FortiCam-FD51 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-CF51A-212-02": ["-DD", "FortiCam-FD51 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-CF51A-247-02": ["-DD", "FortiCam-FD51 1 Year FortiCare Premium Support"],
+  "FC-10-CM51A-210-02": ["-DD", "FortiCam-MC51 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-CM51A-211-02": ["-DD", "FortiCam-MC51 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-CM51A-212-02": ["-DD", "FortiCam-MC51 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-CM51A-247-02": ["-DD", "FortiCam-MC51 1 Year FortiCare Premium Support"],
+  "FC-10-FCD55-210-02": ["-DD", "FortiCam-CD55 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FCD55-211-02": ["-DD", "FortiCam-CD55 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FCD55-212-02": ["-DD", "FortiCam-CD55 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FCD55-247-02": ["-DD", "FortiCam-CD55 1 Year FortiCare Premium Support"],
+  "FC-10-FCFD5-210-02": ["-DD", "FortiCam-FD50 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FCFD5-211-02": ["-DD", "FortiCam-FD50 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FCFD5-212-02": ["-DD", "FortiCam-FD50 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FCFD5-247-02": ["-DD", "FortiCam-FD50 1 Year FortiCare Premium Support"],
+  "FC-10-FE20B-210-02": ["-DD", "FortiCam-FE120B 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FE20B-211-02": ["-DD", "FortiCam-FE120B 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FE20B-212-02": ["-DD", "FortiCam-FE120B 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FE20B-247-02": ["-DD", "FortiCam-FE120B 1 Year FortiCare Premium Support"],
+  "FC-10-FK10G-210-02": ["-DD", "FortiRecorder-100G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FK10G-211-02": ["-DD", "FortiRecorder-100G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FK10G-212-02": ["-DD", "FortiRecorder-100G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FK10G-247-02": ["-DD", "FortiRecorder-100G 1 Year FortiCare Premium Support"],
+  "FC-10-FK4HF-210-02": ["-DD", "FortiRecorder-400F 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FK4HF-211-02": ["-DD", "FortiRecorder-400F 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FK4HF-212-02": ["-DD", "FortiRecorder-400F 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FK4HF-247-02": ["-DD", "FortiRecorder-400F 1 Year FortiCare Premium Support"],
+  "FC-10-K400H-210-02": ["-DD", "FortiRecorder-400H 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-K400H-211-02": ["-DD", "FortiRecorder-400H 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-K400H-212-02": ["-DD", "FortiRecorder-400H 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-K400H-247-02": ["-DD", "FortiRecorder-400H 1 Year FortiCare Premium Support"],
+  "FC-10-MB55H-210-02": ["-DD", "FortiCam-FB50H 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-MB55H-211-02": ["-DD", "FortiCam-FB50H 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-MB55H-212-02": ["-DD", "FortiCam-FB50H 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-MB55H-247-02": ["-DD", "FortiCam-FB50H 1 Year FortiCare Premium Support"],
+  "FC1-10-FCCLD-518-01": ["-DD", "FortiCamera Cloud 1 Year FortiCamera Cloud subscription contract - 1 camera."],
+  "FC1-10-K00VM-248-02": ["-DD", "FortiRecorder - VM 1 Year FortiCare Premium Support (1 - 10 License)"],
+  "FC2-10-K00VM-248-02": ["-DD", "FortiRecorder - VM 1 Year FortiCare Premium Support (1-60 License)"],
+  "FC3-10-K00VM-248-02": ["-DD", "FortiRecorder - VM 1 Year FortiCare Premium Support (1-110 License)"],
+  "FC4-10-K00VM-248-02": ["-DD", "FortiRecorder - VM 1 Year FortiCare Premium Support (1-310 License)"],
+  "FC5-10-K00VM-248-02": ["-DD", "FortiRecorder - VM 1 Year FortiCare Premium Support (1-610 License)"],
+  "FC6-10-K00VM-248-02": ["-DD", "FortiRecorder - VM 1 Year FortiCare Premium Support (1-1010 License)"],
+  "FCM-CD5-PCP-4": ["", "FortiCam-CD5-PCP-4"],
+  "FCM-CD5-WMT-8": ["", "FortiCam-CD5-Mount-WMT"],
+  "FCM-CD51-C": ["", "FortiCam-CD51-C"],
+  "FCM-CD55": ["", "FortiCam-CD55"],
+  "FCM-CD55-C": ["", "FortiCam-CD55-C"],
+  "FCM-FB5-JBX-4": ["", "FortiCam-FB50-Mount-JBX"],
+  "FCM-FB50H": ["", "FortiCam-FB50H"],
+  "FCM-FB85-CA": ["", "FortiCam-FB85-CA"],
+  "FCM-FD5-CD5-WMT-8": ["", "FortiCam-FD5-CD5-WMT"],
+  "FCM-FD5-PCP-8": ["", "FortiCam-FD50-Mount-PCP(for use with FCM-FD5-PDT)"],
+  "FCM-FD5-PDT-8": ["", "FortiCam-FD50-Mount-PDT"],
+  "FCM-FD50": ["", "FortiCam-FD50"],
+  "FCM-FD51": ["", "FortiCam-FD51"],
+  "FCM-FD55-CA": ["", "FortiCam-FD55-CA"],
+  "FCM-FE120B": ["", "FortiCam-FE120B"],
+  "FCM-FE120B-CA": ["", "FortiCam-FE120B-CA"],
+  "FCM-FE120B-PCP-4": ["", "FortiCam-FE120B-PCP-4"],
+  "FCM-MC51": ["", "FortiCam-MC51"],
+  "FCM-MC51-C": ["", "FortiCam-MC51-C"],
+  "FCM-MOUNT-POL-2": ["", "FortiCam-Mount-POL-2"],
+  "FCM-MOUNT-ST20-4": ["", "FortiCam-Mount-ST20-4"],
+  "FCM-MOUNT-STH-2": ["", "FortiCam-MOUNT-STH-2"],
+  "FRC-100G": ["", "FortiRecorder-100G"],
+  "FRC-400F": ["", "FortiRecorder-400F"],
+  "FRC-400H": ["", "FortiRecorder-400H"],
+  "FRC-EXC-1": ["", "FortiRecorder 3rd Party Camera License FortiRecorder 3rd party external camera license. Perpetual license for 1 camera. Electronic license certificate."],
+  "FRC-EXC-10": ["", "FortiRecorder 3rd Party Camera License FortiRecorder 3rd party external camera license. Perpetual license for 10 cameras. Electronic license certificate."],
+  "FRC-EXC-20": ["", "FortiRecorder 3rd Party Camera License FortiRecorder 3rd party external camera license. Perpetual license for 20 cameras. Electronic license certificate."],
+  "FRC-EXC-5": ["", "FortiRecorder 3rd Party Camera License FortiRecorder 3rd party external camera license. Perpetual license for 5 cameras. Electronic license certificate."],
+  "FRC-VM-10": ["", "FortiRecorder - VM License to add 10 cameras to FortiRecorder-VM"],
+  "FRC-VM-100": ["", "FortiRecorder - VM License to add 100 cameras to FortiRecorder-VM"],
+  "FRC-VM-50": ["", "FortiRecorder - VM License to add 50 cameras to FortiRecorder-VM"],
+  "FRC-VM-BASE": ["", "FortiRecorder - VM"],
+  "SP-FRC400F-HDD1": ["", "4TB 3.5 \" SATA hard drive with hard drive tray"],
+  "SP-FRC400F-HDD2": ["", "8TB 3.5 \" SATA hard drive with hard drive tray"],
+};
+// Fill the largest pack first; round the remainder up with the smallest.
+function pack(total, tiers) {
+  let left = total; const out = [];
+  for (const [size, base] of tiers) { const n = Math.floor(left / size); if (n) { out.push([base, n]); left -= n * size; } }
+  if (left > 0) { const s = tiers[tiers.length - 1][1], hit = out.find(o => o[0] === s); if (hit) hit[1]++; else out.push([s, 1]); }
+  return out;
+}
+// Band for a count: bands = [[lowest count, band], ...], lowest first.
+function band(n, bands) { let b = bands[0][1]; for (const [min, x] of bands) if (n >= min) b = x; return b; }
+const CARE = { CD55: 'FCD55', FD50: 'FCFD5', FD51: 'CF51A', FB50H: 'MB55H', MC51: 'CM51A', FE120B: 'FE20B', '100G': 'FK10G', '400F': 'FK4HF', '400H': 'K400H' };
+// Which mounts fit which camera, from the guide's order tables.
+const CD = 'FCM-CD5-PCP-4', FE = 'FCM-FE120B-PCP-4';
+const CAP = { CD55: [CD, 4], FD51: [CD, 4], 'CD51-C': [CD, 4], 'CD55-C': [CD, 4], FD50: ['FCM-FD5-PCP-8', 8], FE120B: [FE, 4], 'FE120B-CA': [FE, 4], 'FD55-CA': [FE, 4] };
+const WALL = { CD55: 'FCM-CD5-WMT-8', FD51: 'FCM-CD5-WMT-8', 'CD51-C': 'FCM-CD5-WMT-8', 'CD55-C': 'FCM-CD5-WMT-8', 'FD55-CA': 'FCM-FD5-CD5-WMT-8' };
+const model = v => v.cam || v.cld || '';
+const cameras = v => Math.ceil(v.n / 10) * 10;
+const sets = (add, base, n, size) => add('Accessories', base, Math.ceil((n || 1) / size), 'opt', `Set of ${size}`);
+const care = v => (v.dep === 'vm' ? `FC${band(cameras(v), [[1, 1], [11, 2], [61, 3], [111, 4], [311, 5], [611, 6]])}-10-K00VM-248-02` : `FC-10-${CARE[v.cam || v.rec]}-247-02`);
+function rules() { return {}; }
+function mainRows(v, add) {
+  if (v.dep === 'vm') {
+    add('Licenses', 'FRC-VM-BASE', 1, 'req', 'First 10 cameras');
+    if (cameras(v) > 10) pack(cameras(v) - 10, [[100, 'FRC-VM-100'], [50, 'FRC-VM-50'], [10, 'FRC-VM-10']]).forEach(([b, n]) => add('Licenses', b, n, 'req', `${b.split('-')[2]} cameras each`));
+  } else add('Hardware', v.rec ? `FRC-${v.rec}` : `FCM-${model(v)}`, v.u, 'req');
+  if (v.dep === 'cld') add('Subscriptions', 'FC1-10-FCCLD-518-01', v.u, 'mand', 'One per camera');
+  else if (v.sup === 'yes') add('Support', care(v), v.dep === 'vm' ? 1 : v.u, 'opt', v.dep === 'vm' ? 'Covers all cameras' : 'One per unit');
+}
+const ADDONS = {
+  rma: (v, add) => v.rma && add('Support', `FC-10-${CARE[v.cam || v.rec]}-${v.rma}-02`, v.u, 'opt', 'One per unit'),
+  oth: (v, add) => pack(v.oth || 1, [[20, 'FRC-EXC-20'], [10, 'FRC-EXC-10'], [5, 'FRC-EXC-5'], [1, 'FRC-EXC-1']]).forEach(([b, n]) => add('Licenses', b, n, 'opt', b === 'FRC-EXC-1' ? '1 camera each' : `${b.split('-')[2]} cameras each`)),
+  d4: (v, add) => add('Accessories', 'SP-FRC400F-HDD1', v.d4 || 1, 'opt'),
+  d8: (v, add) => add('Accessories', 'SP-FRC400F-HDD2', v.d8 || 1, 'opt'),
+  cap: (v, add) => sets(add, CAP[model(v)][0], v.cap, CAP[model(v)][1]),
+  arm: (v, add) => sets(add, 'FCM-FD5-PDT-8', v.arm, 8),
+  jbx: (v, add) => sets(add, 'FCM-FB5-JBX-4', v.jbx, 4),
+  wall: (v, add) => sets(add, WALL[model(v)], v.wall, 8),
+  ceil: (v, add) => sets(add, 'FCM-MOUNT-STH-2', v.ceil, 2),
+  tube: (v, add) => sets(add, 'FCM-MOUNT-ST20-4', v.tube, 4),
+  pole: (v, add) => sets(add, 'FCM-MOUNT-POL-2', v.pole, 2),
+};
+const labelOf = v => v.dep === 'vm' ? `Recorder VM ×${cameras(v).toLocaleString()} cameras` : `${v.rec ? 'Recorder ' + v.rec : model(v)} ×${v.u}`;
+
+// Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
+const FIELDS = [
+  { id:'dep', t:'radio', err:"Choose what to add" },
+  { id:'cam', t:'sel', err:"Choose a camera", val:"", req:true, ph:"Choose a camera", when: v => v.dep==='cam' },
+  { id:'cld', t:'sel', err:"Choose a cloud camera", val:"", req:true, ph:"Choose a cloud camera", when: v => v.dep==='cld' },
+  { id:'rec', t:'sel', err:"Choose a recorder", val:"", req:true, ph:"Choose a recorder", when: v => v.dep==='rec' },
+  { id:'u', t:'num', unit:"units", min:1, max:9999, val:1, when: v => v.cam || v.cld || v.rec },
+  { id:'n', t:'num', unit:"cameras", min:10, max:1010, val:10, when: v => v.dep==='vm', hint: v => `Sold in tens. Covers ${Math.ceil(v.n / 10) * 10}. Split very large sites into groups under 250.` },
+  { id:'sup', t:'radio', err:"Choose support or none", when: v => v.dep && v.dep!=='cld' },
+  { id:'rma', t:'sel', val:"", req:false, ph:"None", avail: v => v.sup==='yes' && v.dep!=='vm' },
+  { id:'oth', t:'num', unit:"cameras", min:0, max:999, val:0, avail: v => v.rec || v.dep==='vm' },
+  { id:'d4', t:'num', unit:"disks", min:0, max:99, val:0, avail: v => v.rec==='400F' },
+  { id:'d8', t:'num', unit:"disks", min:0, max:99, val:0, avail: v => v.rec==='400F' },
+  { id:'cap', t:'num', unit:"caps", min:0, max:9999, val:0, avail: v => CAP[model(v)] },
+  { id:'arm', t:'num', unit:"arms", min:0, max:9999, val:0, avail: v => CAP[model(v)] },
+  { id:'jbx', t:'num', unit:"boxes", min:0, max:9999, val:0, avail: v => model(v) && !/^MC/.test(model(v)) },
+  { id:'wall', t:'num', unit:"mounts", min:0, max:9999, val:0, avail: v => WALL[model(v)] },
+  { id:'ceil', t:'num', unit:"mounts", min:0, max:9999, val:0, avail: v => CAP[model(v)] },
+  { id:'tube', t:'num', unit:"tubes", min:0, max:9999, val:0, avail: v => CAP[model(v)] },
+  { id:'pole', t:'num', unit:"mounts", min:0, max:9999, val:0, avail: v => CAP[model(v)] },
+];
+const CALLOUTS = [['c1', v => v.dep==='cld']];
+
+// ── Shared page behavior ────────────────────────────────────────────────────
+let _lastRows = [], _lastLabel = '', _lastMeta = {}, _tried = false;
+const $ = id => document.getElementById(id);
+const fid = f => (f.t === 'chk' && f.addon ? 'addon-' : 'f-') + f.id;
+const EMPTY = { radio: null, sel: '', num: 0, chk: false };
+
+// A part number by its base (no term). PN holds only part numbers found in the price list.
+function part(base, qty, kind, note) {
+  const p = PN[base];
+  if (!p) throw new Error('Not in the price list: ' + base);
+  const row = { sku: base + p[0], desc: p[1], qty, kind };
+  if (note) row.note = note;
+  if (/^-\d\d$/.test(p[0])) row.keepTerm = true;   // sold in one term only
+  return row;
+}
+
+// Values → rows, label and problems. Everything the page shows or sends comes from here.
+const SECTIONS = ['Hardware', 'Support', 'Subscriptions', 'Licenses', 'Add-ons', 'Accessories'];
+function calc(v) {
+  const errors = {};
+  for (const f of FIELDS) {
+    if (f.when && !f.when(v)) continue;
+    if ((f.t === 'radio' || (f.t === 'sel' && f.req)) && !v[f.id]) errors[fid(f)] = f.err;
+    if (f.t === 'num' && !(v[f.id] >= f.min)) errors[fid(f)] = `Enter at least ${f.min.toLocaleString()} ${f.unit}`;
+    if (f.t === 'num' && v[f.id] > f.max) errors[fid(f)] = `Enter ${f.max.toLocaleString()} or fewer`;
+  }
+  Object.entries(rules(v)).forEach(([id, msg]) => { errors[id] ||= msg; });
+  const addonParts = {}, by = {};
+  let rows = [], label = PRODUCT;
+  if (!Object.keys(errors).length) {
+    const add = (section, base, qty, kind, note) => { if (qty > 0) (by[section] ||= []).push(part(base, qty, kind, note)); };
+    const warnings = [];
+    mainRows(v, add, text => warnings.push({ sku: '⚠', desc: text, qty: null, kind: 'note' }));
+    for (const [id, fn] of Object.entries(ADDONS)) {
+      const f = FIELDS.find(x => x.id === id);
+      if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) continue;
+      const out = [];
+      fn(v, (section, base, qty, kind, note) => { if (qty > 0) out.push([section, base, qty, kind, note]); });
+      addonParts[id] = out.map(o => part(o[1], o[2], o[3], o[4]));
+      if (v[id]) out.forEach(o => add(...o));
+    }
+    rows = [...SECTIONS.filter(s => by[s]).flatMap(s => [{ section: s }, ...by[s]]), ...warnings];
+    label = `${PRODUCT} ${labelOf(v)}`;
+  }
+  const meta = { buildId: BUILD_ID, ...Object.fromEntries(Object.entries(v).filter(([, x]) => x)) };
+  return { rows, label, meta, errors, addonParts };
+}
+
+function readValues() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) { v[f.id] = EMPTY[f.t]; continue; }
+    v[f.id] = f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+  }
+  return v;
+}
+function buildRows() { return calc(readValues()); }
+
+// Show, hide and refill controls to match the choices so far.
+function syncForm() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f)), on = !f.when || f.when(v), usable = on && (!f.avail || f.avail(v));
+    $('w-' + f.id).hidden = !on;
+    if (f.avail) { setDisabled(el, !usable); $('w-' + f.id).setAttribute('aria-disabled', String(!usable)); if (!usable && f.t === 'chk') el.checked = false; }
+    if (on && f.opts) {
+      const list = f.opts(v), key = JSON.stringify(list);
+      if (el.dataset.key !== key) {
+        const was = el.value;
+        el.innerHTML = (f.ph ? `<option value="">${esc(f.ph)}</option>` : '') + list.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');
+        el.dataset.key = key;
+        el.value = list.some(o => o[0] === was) ? was : f.ph ? '' : list[0]?.[0] ?? '';
+      }
+    }
+    if (on && f.off) el.querySelectorAll('[role=radio]').forEach(b => {
+      const off = f.off(v, b.dataset.value); setDisabled(b, off);
+      if (off && b.getAttribute('aria-checked') === 'true') selectRadio(el, null);
+    });
+    v[f.id] = !usable ? EMPTY[f.t] : f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+    if (f.hint) $('h-' + f.id).textContent = usable ? f.hint(v) || '' : '';
+  }
+  CALLOUTS.forEach(([id, when]) => { $(id).hidden = !when(v); });
+  document.querySelectorAll('[data-step]').forEach(card => {
+    const wait = card.querySelector('[data-wait]');
+    if (wait) wait.hidden = [...card.querySelectorAll('[data-w]')].some(w => !w.hidden);
+  });
+}
+
+function pick(group, v) { selectRadio($('f-' + group), v); refresh(); }
+
+function generateBOM() {
+  _tried = true;
+  const r = buildRows();
+  showErrors(r.errors);
+  if (Object.keys(r.errors).length) return false;
+  _lastRows = r.rows; _lastLabel = r.label; _lastMeta = r.meta;
+  return true;
+}
+
+function refresh() {
+  syncForm();
+  const r = buildRows();
+  _lastRows = r.rows;
+  if (_tried) showErrors(r.errors);
+  const first = Object.values(r.errors)[0];
+  renderLines($('out'), r.rows, { empty: first ? first + ' to see the part numbers.' : 'Nothing to add yet.' });
+  renderFoot(r.label, r.rows, first);
+  Object.keys(ADDONS).forEach(id => {
+    const parts = r.addonParts[id] || [];
+    $('sku-' + id).innerHTML = parts.length ? parts.map(p => skuHtml(p.sku) + (p.qty > 1 ? ` ×${p.qty.toLocaleString()}` : '')).join(', ') : '—';
+  });
+}
+
+function addToProjectBOM() {
+  if (!generateBOM()) { focusFirstError(); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:_lastLabel, rows:cartRowsFrom(_lastRows), meta:_lastMeta });
+  flashAdded($('add-btn'));
+  announce(`Added ${_lastLabel} to your BOM.`);
+  return true;
+}
+
+function resetForm() {
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if (f.t === 'radio') selectRadio(el, null); else if (f.t === 'chk') el.checked = false; else el.value = f.val;
+  }
+  _tried = false; showErrors({});
+  refresh();
+}
+
+function toggleCmp(btn) {
+  const rows = document.querySelectorAll('#cmp .cmp-extra'), show = rows[0].hidden;
+  rows.forEach(r => { r.hidden = !show; });
+  btn.textContent = show ? 'Show fewer rows' : btn.dataset.more;
+  btn.setAttribute('aria-expanded', String(show));
+}
+
+const _examples = {
+};
+const _exQty = {};
+function renderExamples() {
+  const el = $('ex-list'); if (!el) return;
+  el.innerHTML = Object.entries(_examples).map(([id, ex]) => {
+    const c = lineCounts(ex.rows);
+    return `<section class="card example-card" data-fb-role="example-card" data-example-id="${id}" aria-labelledby="h-ex-${id}">
+      <div class="card-h"><h2 id="h-ex-${id}">${esc(ex.title)}</h2><span class="card-m">${plural(c.lines, 'line item', 'line items')}</span></div>
+      <p>${esc(ex.scenario)}</p>
+      <ul class="lines edit" id="ex-${id}" aria-label="Part numbers in ${esc(ex.title)}"></ul>
+      <div class="acts">
+        <button type="button" class="tb-btn" data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')">${IC.plus}Add to BOM</button>
+        <button type="button" class="lnk" data-fb-role="reset-example" data-example-id="${id}" onclick="resetExample('${id}')">Reset quantities</button>
+      </div>
+    </section>`;
+  }).join('');
+  Object.entries(_examples).forEach(([id, ex]) => renderLines($('ex-' + id), ex.rows, { edit:id }));
+}
+function onExampleQty(inp) { (_exQty[inp.dataset.ex] ||= {})[inp.dataset.i] = Math.max(0, parseInt(inp.value, 10) || 0); }
+function readExampleRows(id) { const ex = _examples[id]; return ex ? ex.rows.map((r, i) => r.sku ? { ...r, qty: _exQty[id]?.[i] ?? r.qty } : r) : []; }
+function addExampleToProjectBOM(id) {
+  const ex = _examples[id]; if (!ex) return false;
+  const rows = cartRowsFrom(readExampleRows(id)).filter(r => r.qty > 0);
+  if (!rows.length) { announce('Set at least one quantity above zero.'); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:`${PRODUCT} · ${ex.title}`, rows, meta:{ buildId:BUILD_ID, source:'example', exampleId:id } });
+  flashAdded(document.querySelector(`[data-fb-role=add-example][data-example-id="${id}"]`));
+  announce(`Added ${ex.title} to your BOM.`);
+  return true;
+}
+function resetExample(id) { delete _exQty[id]; if (_examples[id]) renderLines($('ex-' + id), _examples[id].rows, { edit:id }); }
+
+// Build report (?qa=1): one entry per part number, from the same table the page orders from.
+const BUILD_REPORT = Object.entries(PN).map(([base, p]) => ({ sku: base + p[0], r: p[2] ? '⚠ ' + p[2] : '✓ exact', note: p[1] }));
+if (new URLSearchParams(location.search).get('qa') === '1') {
+  $('tab-buildreport').hidden = false;
+  $('br-list').innerHTML = BUILD_REPORT.map(x =>
+    `<li class="ln"><div class="ln-main"><span class="sk">${esc(x.sku)}</span><span class="ln-note">${esc(x.note)}</span><span class="ln-m"><span class="tag ${x.r[0] === '✓' ? 'k-ok' : 'k-warn'}">${esc(x.r)}</span></span></div></li>`).join('');
+}
+
+// For agents and tests: read the page and drive it without clicking.
+window.fabricbomPage = Object.freeze({
+  schemaVersion: '2.0.2',
+  product: PRODUCT,
+  buildId: BUILD_ID,
+  getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
+  getState() {
+    const r = buildRows();
+    return {
+      activeTab: document.querySelector('[role="tab"][aria-selected="true"]')?.dataset.panel || null,
+      fields: Object.fromEntries(Object.keys(this.getMeta().form).map(id => {
+        const el = $(id);
+        return [id, el.matches('[role=radiogroup]') ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null : el.type === 'checkbox' ? el.checked : el.value];
+      })),
+      label: r.label, rows: r.rows.map(x => ({ ...x })), problems: { ...r.errors },
+    };
+  },
+  setTab(id) { switchTab(id); },
+  setField(id, value) {
+    const el = $(id); if (!el || el.getAttribute('aria-disabled') === 'true' || el.disabled) return false;
+    if (el.matches('[role=radiogroup]')) { const b = el.querySelector(`[role=radio][data-value="${value}"]:not([aria-disabled="true"])`); if (!b) return false; b.click(); return true; }
+    if (el.type === 'checkbox') el.checked = !!value; else el.value = String(value);
+    el.dispatchEvent(new Event(el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'input', { bubbles:true }));
+    return true;
+  },
+  setModel(id) { return this.setField(MODEL_FIELD, id); },
+  setQuantity(n) { return this.setField(QTY_FIELD, n); },
+  setAddon(id, on) { return this.setField('addon-' + id, on); },
+  preview() { return generateBOM(); },
+  addToProject() { return addToProjectBOM(); },
+  reset() { resetForm(); },
+  listExamples() { return Object.keys(_examples); },
+  addExample(id) { return addExampleToProjectBOM(id); },
+});
+
+renderExamples();
+refresh();
+</script>
+</body>
+</html>
