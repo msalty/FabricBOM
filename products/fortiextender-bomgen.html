@@ -1,950 +1,1220 @@
 <!DOCTYPE html>
+<!--
+  FabricBOM Build Report
+  Product: FortiExtender
+  Spec: fabricbom-bomgen-spec-v2.0.2
+  Source ordering guide: FEX-OG-R19-20261005
+  Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
+  Generated: 2026-12-27
+
+  SKU Reconciliation:
+  ✓  exact                           FC-10-FA50G-210-02-DD
+  ✓  exact                           FC-10-FA50G-211-02-DD
+  ✓  exact                           FC-10-FA50G-212-02-DD
+  ✓  exact                           FC-10-FA50G-247-02-DD
+  ✓  exact                           FC-10-FA50G-301-02-DD
+  ✓  exact                           FC-10-FE50G-210-02-DD
+  ✓  exact                           FC-10-FE50G-211-02-DD
+  ✓  exact                           FC-10-FE50G-212-02-DD
+  ✓  exact                           FC-10-FE50G-247-02-DD
+  ✓  exact                           FC-10-FE50G-301-02-DD
+  ✓  exact                           FC-10-FG21F-210-02-DD
+  ✓  exact                           FC-10-FG21F-211-02-DD
+  ✓  exact                           FC-10-FG21F-212-02-DD
+  ✓  exact                           FC-10-FG21F-247-02-DD
+  ✓  exact                           FC-10-FG21F-301-02-DD
+  ✓  exact                           FC-10-FG22F-210-02-DD
+  ✓  exact                           FC-10-FG22F-211-02-DD
+  ✓  exact                           FC-10-FG22F-212-02-DD
+  ✓  exact                           FC-10-FG22F-247-02-DD
+  ✓  exact                           FC-10-FG22F-301-02-DD
+  ✓  exact                           FC-10-FV21F-210-02-DD
+  ✓  exact                           FC-10-FV21F-211-02-DD
+  ✓  exact                           FC-10-FV21F-212-02-DD
+  ✓  exact                           FC-10-FV21F-247-02-DD
+  ✓  exact                           FC-10-FV21F-301-02-DD
+  ✓  exact                           FC-10-FV22F-210-02-DD
+  ✓  exact                           FC-10-FV22F-211-02-DD
+  ✓  exact                           FC-10-FV22F-212-02-DD
+  ✓  exact                           FC-10-FV22F-247-02-DD
+  ✓  exact                           FC-10-FV22F-301-02-DD
+  ✓  exact                           FC-10-FV51G-210-02-DD
+  ✓  exact                           FC-10-FV51G-211-02-DD
+  ✓  exact                           FC-10-FV51G-212-02-DD
+  ✓  exact                           FC-10-FV51G-247-02-DD
+  ✓  exact                           FC-10-FV51G-301-02-DD
+  ✓  exact                           FC-10-FX51G-210-02-DD
+  ✓  exact                           FC-10-FX51G-211-02-DD
+  ✓  exact                           FC-10-FX51G-212-02-DD
+  ✓  exact                           FC-10-FX51G-247-02-DD
+  ✓  exact                           FC-10-FX51G-301-02-DD
+  ✓  exact                           FC-10-MGT1E-583-02-DD
+  ✓  exact                           FC-10-MGT2E-583-02-DD
+  ✓  exact                           FC-10-MGT4E-583-02-DD
+  ✓  exact                           FC-10-X101G-210-02-DD
+  ✓  exact                           FC-10-X101G-211-02-DD
+  ✓  exact                           FC-10-X101G-212-02-DD
+  ✓  exact                           FC-10-X101G-247-02-DD
+  ✓  exact                           FC-10-X101G-301-02-DD
+  ✓  exact                           FC-10-X211G-210-02-DD
+  ✓  exact                           FC-10-X211G-211-02-DD
+  ✓  exact                           FC-10-X211G-212-02-DD
+  ✓  exact                           FC-10-X211G-247-02-DD
+  ✓  exact                           FC-10-X211G-301-02-DD
+  ✓  exact                           FC-10-XR51G-210-02-DD
+  ✓  exact                           FC-10-XR51G-211-02-DD
+  ✓  exact                           FC-10-XR51G-212-02-DD
+  ✓  exact                           FC-10-XR51G-247-02-DD
+  ✓  exact                           FC-10-XR51G-301-02-DD
+  ✓  exact                           FC-10-XW51G-210-02-DD
+  ✓  exact                           FC-10-XW51G-211-02-DD
+  ✓  exact                           FC-10-XW51G-212-02-DD
+  ✓  exact                           FC-10-XW51G-247-02-DD
+  ✓  exact                           FC-10-XW51G-301-02-DD
+  ✓  exact                           FER-511G-A
+  ✓  exact                           FER-511G-B
+  ✓  exact                           FER-511G-D
+  ✓  exact                           FER-511G-E
+  ✓  exact                           FER-511G-I
+  ✓  exact                           FER-511G-N
+  ✓  exact                           FER-511G-P
+  ✓  exact                           FER-511G-S
+  ✓  exact                           FER-511G-V
+  ✓  exact                           FER-511G-Y
+  ✓  exact                           FEV-211F-AM
+  ✓  exact                           FEV-211F-B
+  ✓  exact                           FEV-211F-D
+  ✓  exact                           FEV-211F-E
+  ✓  exact                           FEV-211F-I
+  ✓  exact                           FEV-211F-N
+  ✓  exact                           FEV-211F-P
+  ✓  exact                           FEV-211F-S
+  ✓  exact                           FEV-211F-V
+  ✓  exact                           FEV-211F-Y
+  ✓  exact                           FEV-212F-AM
+  ✓  exact                           FEV-212F-B
+  ✓  exact                           FEV-212F-D
+  ✓  exact                           FEV-212F-E
+  ✓  exact                           FEV-212F-I
+  ✓  exact                           FEV-212F-N
+  ✓  exact                           FEV-212F-P
+  ✓  exact                           FEV-212F-S
+  ✓  exact                           FEV-212F-V
+  ✓  exact                           FEV-212F-Y
+  ✓  exact                           FEV-511G-A
+  ✓  exact                           FEV-511G-B
+  ✓  exact                           FEV-511G-D
+  ✓  exact                           FEV-511G-E
+  ✓  exact                           FEV-511G-I
+  ✓  exact                           FEV-511G-N
+  ✓  exact                           FEV-511G-P
+  ✓  exact                           FEV-511G-S
+  ✓  exact                           FEV-511G-V
+  ✓  exact                           FEV-511G-Y
+  ✓  exact                           FEW-50G-AM
+  ✓  exact                           FEW-50G-EA
+  ✓  exact                           FEX-101G
+  ✓  exact                           FEX-211G
+  ✓  exact                           FEX-511G
+  ✓  exact                           FEX-511G-WIFI-A
+  ✓  exact                           FEX-511G-WIFI-B
+  ✓  exact                           FEX-511G-WIFI-E
+  ✓  exact                           FEX-511G-WIFI-I
+  ✓  exact                           FEX-511G-WIFI-J
+  ✓  exact                           FEX-511G-WIFI-N
+  ✓  exact                           FEX-511G-WIFI-P
+  ✓  exact                           FEX-511G-WIFI-S
+  ✓  exact                           FEX-511G-WIFI-T
+  ✓  exact                           FEX-511G-WIFI-V
+  ✓  exact                           FEX-511G-WIFI-Y
+
+  Open questions:
+  - Region codes: the price list and datasheets give only letters (A, B, E and so on), not the countries they cover, so the page shows the letters.
+  - FortiManagement Cloud tier 3 for outdoor units (FC-10-MGT3E-583) is on the price list as "call for availability" and isn't in guide R19. The page uses tier 4, as the guide does.
+
+  Notes:
+  - The guide shows no FortiCare Premium row beside FortiManagement Cloud, whose row reads "FC Support + Management", so the page treats them as alternatives.
+-->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FortiExtender BOM Generator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FortiExtender BOM builder — FabricBOM</title>
+<meta name="description" content="Build a FortiExtender bill of materials: a model, management and add-ons, then add the part numbers to your FabricBOM BOM.">
+<meta name="robots" content="noindex">
+<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
+<meta name="build-id" content="fortiextender-bomgen-20261227-180000">
 <style>
-:root {
-  --forti-red:    #EE3124;
-  --forti-border: #DDE1E9;
-  --forti-bg:     #F2F4F7;
-  --forti-white:  #FFFFFF;
-  --forti-text:   #2A2F3A;
-  --forti-text-secondary: #6B7589;
-  --forti-text-muted:     #9BA5BA;
-  --forti-section-header: #F7F9FC;
-  --forti-input-border:   #C8CDD9;
-  --forti-table-head:     #EEF1F6;
-  --forti-table-stripe:   #F7F9FC;
-  --forti-info-bg:    #EEF3FF;
-  --forti-info-border:#B8CBF5;
-  --forti-info-text:  #3557A5;
-  --forti-warn-bg:    #FFF8EE;
-  --forti-warn-border:#F5D9A0;
-  --forti-warn-text:  #8A5800;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body {
-  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--forti-text);
-  background: var(--forti-bg);
-  padding: 20px;
-}
-a { color: var(--forti-red); }
+  /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
+     Paste verbatim. Product-specific CSS goes in the block marked
+     "Product-specific" below it, and must use these tokens. */
+  :root{
+    --text:#2A2F3A; --label:#4A5168; --muted:#6B7589; --faint:#8C94A6; --icon:#AEB5C3;
+    --line:#E6E9EF; --line2:#EEF0F4; --input:#C8CDD9; --bg:#F2F4F7;
+    --red:#EE3124; --red-h:#D42A1E; --red-bg:#FDECEA; --link:#C0392B; --link-h:#962D22;
+    --blue:#1A4E82; --green:#1E7A45; --err:#B3261E;
+    --warn-bg:#FFF4E0; --warn-b:#F0D9A8; --warn-t:#8A5300; --warn-ink:#5C3A00;
+    --info-bg:#EEF3FB; --info-b:#CFDCEF; --info-ink:#1E3A5F;
+    --ring:0 0 0 3px rgba(238,49,36,.14);
+    --pad:32px; --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;}
+  [hidden]{display:none!important;}
+  button,input,select,textarea{font:inherit;color:inherit;}
+  fieldset{border:none;min-width:0;}
+  :focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  i[data-ic]{display:inline-block;width:14px;height:14px;flex-shrink:0;}   /* holds the space until drawIcons() runs */
 
-/* ── Page Header ── */
-.page-header {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 18px;
-}
-.page-icon {
-  width: 44px; height: 44px;
-  background: var(--forti-red);
-  border-radius: 6px;
-  display: flex; align-items: center; justify-content: center;
-  flex-shrink: 0;
-}
-.page-icon svg { fill: white; width: 26px; height: 26px; }
-.page-title { font-size: 20px; font-weight: 700; color: var(--forti-text); line-height: 1.2; }
-.page-subtitle { font-size: 11px; color: var(--forti-text-muted); margin-top: 2px; }
+  /* Page frame */
+  .pg{width:100%;max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:28px var(--pad) 32px;display:flex;flex-direction:column;gap:20px;flex:1 0 auto;}
+  .tab-panel{display:flex;flex-direction:column;gap:20px;min-width:0;}
 
-/* ── Cards ── */
-.card {
-  background: var(--forti-white);
-  border: 1px solid var(--forti-border);
-  border-radius: 4px;
-  margin-bottom: 14px;
-  overflow: hidden;
-}
-.card-header {
-  background: var(--forti-section-header);
-  border-bottom: 1px solid var(--forti-border);
-  padding: 9px 18px;
-  font-weight: 600;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: .05em;
-  color: var(--forti-text-secondary);
-}
-.card-body { padding: 16px 18px; }
+  /* Header (the app's breadcrumb sits above it) */
+  .pg-head{display:flex;flex-direction:column;gap:6px;}
+  .pg-title{display:flex;align-items:center;gap:12px;min-width:0;}
+  /* product icon: the library's white file on Fortinet red, the same file the app's sidebar shows */
+  .pg-ic{width:40px;height:40px;border-radius:10px;flex-shrink:0;background:var(--red) var(--ic,none) center/62% no-repeat;}
+  .pg-head h1{font-size:26px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;}
+  .pg-sub{font-size:14px;color:var(--label);max-width:720px;}
+  .pg-src{display:flex;align-items:flex-start;gap:6px;font-size:13px;color:var(--muted);}
+  .pg-src svg{flex-shrink:0;margin-top:2px;color:var(--faint);}
 
-/* ── Form grid ── */
-.form-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr));
-  gap: 14px;
-}
-.form-group { display: flex; flex-direction: column; gap: 4px; }
-label { font-size: 12px; font-weight: 600; color: var(--forti-text-secondary); }
-label .req { color: var(--forti-red); margin-left: 2px; }
-select, input[type=number], input[type=text] {
-  background: white;
-  border: 1px solid var(--forti-input-border);
-  border-radius: 3px;
-  padding: 6px 9px;
-  font-size: 13px;
-  width: 100%;
-  color: var(--forti-text);
-  outline: none;
-  transition: border-color .15s, box-shadow .15s;
-}
-select:focus, input[type=number]:focus, input[type=text]:focus {
-  border-color: var(--forti-red);
-  box-shadow: 0 0 0 2px rgba(238,49,36,.1);
-}
-.invalid {
-  border-color: var(--forti-red) !important;
-  box-shadow: 0 0 0 2px rgba(238,49,36,.12) !important;
-}
-.err-msg { font-size: 11px; color: var(--forti-red); display: none; margin-top: 1px; }
+  /* Buttons and links */
+  .tb-btn{height:40px;padding:0 14px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;font-weight:600;color:var(--text);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s;}
+  .tb-btn:hover{background:#F7F8FA;border-color:var(--icon);}
+  .tb-btn:disabled{opacity:.45;cursor:default;}
+  .tb-btn svg{flex-shrink:0;}
+  .tb-primary{background:var(--red);border-color:var(--red);color:#fff;}
+  .tb-primary:hover{background:var(--red-h);border-color:var(--red-h);}
+  .tb-btn.is-done{background:var(--green);border-color:var(--green);color:#fff;}
+  .tb-sm{height:34px;padding:0 12px;font-size:13px;border-radius:6px;}
+  .lnk{background:none;border:none;padding:6px 2px;font-weight:600;color:var(--link);cursor:pointer;border-radius:4px;}
+  .lnk:hover{color:var(--link-h);text-decoration:underline;}
 
-/* ── Model cards ── */
-.model-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
-  gap: 8px;
-  margin-bottom: 14px;
-}
-.model-card {
-  border: 1px solid var(--forti-border);
-  border-radius: 4px;
-  padding: 10px 12px;
-  cursor: pointer;
-  background: white;
-  transition: border-color .15s, background .15s;
-  user-select: none;
-}
-.model-card:hover { border-color: #ADBAD4; background: #FAFBFD; }
-.model-card.selected {
-  border: 2px solid var(--forti-red);
-  background: #FEF8F8;
-}
-.model-card .mc-name { font-weight: 600; font-size: 13px; color: var(--forti-text); }
-.model-card .mc-sub { font-size: 11px; color: var(--forti-text-secondary); margin-top: 2px; }
-.model-card .mc-badge {
-  display: inline-block;
-  font-size: 9px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: .04em;
-  border-radius: 2px;
-  padding: 1px 5px;
-  margin-top: 5px;
-}
-.mc-badge.entry  { background:#EEF3FF; color:#3557A5; border:1px solid #B8CBF5; }
-.mc-badge.mid    { background:#F0FAF0; color:#1A6B2E; border:1px solid #A8D8B0; }
-.mc-badge.high   { background:#FEF0EE; color:#C0392B; border:1px solid #F5C6C2; }
-.mc-badge.vehicle{ background:#FFF8EE; color:#8A5800; border:1px solid #F5D9A0; }
-.mc-badge.rugged { background:#F4F0FE; color:#5B3EA5; border:1px solid #C8B8F5; }
+  /* Tabs */
+  /* the bottom rule is an inset shadow so the row can scroll sideways on narrow phones without clipping the red underline */
+  .tabs{display:flex;align-items:flex-end;gap:4px;box-shadow:inset 0 -1px 0 var(--line);overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{flex-shrink:0;height:44px;padding:0 14px;border:none;border-bottom:2px solid transparent;background:none;font-size:15px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;}
+  .tab:hover{color:var(--text);}
+  .tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--red);}
+  .tab:focus-visible{outline-offset:-2px;}
+  .tab-n{min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#E6E9EF;color:var(--label);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;}
+  .tabs-end{flex-shrink:0;margin:0 4px 0 auto;align-self:center;white-space:nowrap;}
 
-/* ── Section label ── */
-.section-label {
-  font-size: 10px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: .06em;
-  color: var(--forti-text-secondary);
-  margin: 12px 0 8px;
-  padding-bottom: 4px;
-  border-bottom: 1px solid var(--forti-border);
-}
-.section-label:first-child { margin-top: 0; }
+  /* Cards */
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;min-width:0;}
+  .card-h{display:flex;align-items:center;gap:10px;min-width:0;}
+  .card-h h2{flex:1;min-width:0;font-size:17px;line-height:1.3;font-weight:700;overflow-wrap:anywhere;}
+  .card-m{font-size:13px;color:var(--muted);font-weight:400;}
+  .sn{width:26px;height:26px;border-radius:50%;background:var(--red-bg);color:var(--link);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .card > p:not([class]),.prose{font-size:14px;line-height:1.5;color:var(--label);}
+  .card > p:not([class]) strong{color:var(--text);}
+  .card-h + .hint{margin-top:-6px;}
+  .acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;}
+  .stack{display:flex;flex-direction:column;gap:inherit;}
 
-/* ── Callouts ── */
-.callout {
-  border-radius: 3px;
-  padding: 9px 12px;
-  font-size: 12px;
-  line-height: 1.6;
-  display: flex;
-  gap: 8px;
-  margin-bottom: 12px;
-}
-.callout-icon { flex-shrink: 0; font-size: 14px; margin-top: 1px; }
-.info { background: var(--forti-info-bg); border: 1px solid var(--forti-info-border); color: var(--forti-info-text); }
-.warn { background: var(--forti-warn-bg); border: 1px solid var(--forti-warn-border); color: var(--forti-warn-text); }
+  /* Fields */
+  .fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px 20px;}
+  .fld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .fld > label,.fld > legend,.fld-l{padding:0;font-size:13px;font-weight:600;color:var(--label);}
+  .fld > legend{margin-bottom:6px;}
+  .req{color:var(--red);}
+  .hint{font-size:13px;color:var(--muted);line-height:1.4;}
+  .in{width:100%;min-width:0;height:40px;padding:0 12px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;color:var(--text);}
+  .in:hover{border-color:var(--icon);}
+  .in:focus{outline:none;border-color:var(--red);box-shadow:var(--ring);}
+  .in[aria-invalid="true"],.step:has(input[aria-invalid="true"]){border-color:var(--err);background:#FFF8F7;}
+  .sel{position:relative;display:flex;min-width:0;}
+  .sel select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;text-overflow:ellipsis;}
+  .sel > svg{position:absolute;right:11px;top:50%;margin-top:-7px;width:14px;height:14px;pointer-events:none;color:var(--label);}
+  .field-err{display:flex;align-items:flex-start;gap:6px;font-size:13px;font-weight:600;color:var(--err);line-height:1.4;}
+  .field-err svg{flex-shrink:0;margin-top:2px;}
 
-/* ── Radio-style toggle ── */
-.toggle-group { display: flex; gap: 0; border: 1px solid var(--forti-input-border); border-radius: 3px; overflow: hidden; }
-.toggle-btn {
-  flex: 1;
-  padding: 6px 10px;
-  font-size: 12px;
-  font-weight: 600;
-  border: none;
-  background: white;
-  color: var(--forti-text-secondary);
-  cursor: pointer;
-  transition: background .12s, color .12s;
-  border-right: 1px solid var(--forti-input-border);
-}
-.toggle-btn:last-child { border-right: none; }
-.toggle-btn.active { background: var(--forti-red); color: white; }
+  /* Quantity stepper */
+  .step{display:inline-flex;width:148px;max-width:100%;height:40px;border:1px solid var(--input);border-radius:8px;background:#fff;overflow:hidden;}
+  .step button{width:40px;flex-shrink:0;border:none;background:#F4F6F9;font-size:20px;line-height:1;color:var(--label);cursor:pointer;}
+  .step button:hover{background:#E9ECF1;color:var(--text);}
+  .step button:disabled{background:#F8F9FB;color:var(--icon);cursor:default;}
+  .step button:focus-visible{outline-offset:-2px;}
+  .step input{flex:1;min-width:0;width:100%;border:none;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;background:transparent;-moz-appearance:textfield;}
+  .step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+  .step input:focus{outline:none;}
+  .step:focus-within{border-color:var(--red);box-shadow:var(--ring);}
+  .step.sm{width:112px;height:34px;border-radius:6px;}
+  .step.sm button{width:32px;font-size:17px;}
+  .step.sm input{font-size:14px;}
 
-/* ── Checkbox add-ons ── */
-.addon-row {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  padding: 8px 0;
-  border-bottom: 1px solid var(--forti-table-stripe);
-}
-.addon-row:last-child { border-bottom: none; }
-.addon-row input[type=checkbox] { margin-top: 2px; flex-shrink: 0; accent-color: var(--forti-red); width: 14px; height: 14px; }
-.addon-label { font-size: 12px; font-weight: 600; color: var(--forti-text); }
-.addon-sku { font-family: 'Courier New', monospace; font-size: 11px; color: #1A4E82; display: block; margin-top: 2px; }
-.addon-note { font-size: 11px; color: var(--forti-text-muted); display: block; margin-top: 1px; }
-.addon-row.disabled { opacity: 0.4; pointer-events: none; }
+  /* Choice cards (radio group) */
+  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;}
+  .opt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:12px 42px 12px 14px;border:1px solid var(--input);border-radius:10px;background:#fff;text-align:left;cursor:pointer;transition:border-color .12s,background .12s,box-shadow .12s;}
+  .opt:hover{border-color:var(--icon);background:#FAFBFC;}
+  .opt::after{content:'';position:absolute;top:13px;right:14px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--icon);background:#fff;box-sizing:border-box;}
+  .opt[aria-checked="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);background:#FFF8F7;}
+  .opt[aria-checked="true"]::after{border:5.5px solid var(--red);}
+  .opt[aria-disabled="true"]{opacity:.45;cursor:default;}
+  .opt-t{font-size:15px;font-weight:700;color:var(--text);}
+  .opt-s{font-size:13px;color:var(--muted);line-height:1.35;}
+  /* form-factor art from the Fortinet icon library (color version), only on form-factor choices */
+  .opt:has(.opt-ic){display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:2px;align-content:center;}
+  .opt:has(.opt-ic) > :not(.opt-ic){grid-column:2;}
+  .opt-ic{grid-row:1 / span 2;align-self:center;width:40px;height:40px;}
 
-/* ── Action buttons ── */
-.action-row {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-bottom: 14px;
-}
-button {
-  padding: 8px 18px;
-  border: none;
-  border-radius: 3px;
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: opacity .15s, filter .15s;
-}
-button:hover { filter: brightness(.93); }
-.btn-primary { background: var(--forti-red); color: white; }
-.btn-success { background: #2E7D32; color: white; }
-.btn-neutral { background: #E4E7ED; color: var(--forti-text); }
-.btn-sm {
-  padding: 5px 12px;
-  font-size: 12px;
-}
-#smsg { font-size: 12px; font-weight: 600; }
+  /* Checkbox rows */
+  .chk{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:10px 0;cursor:pointer;}
+  .chk input,.addon input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;flex-shrink:0;accent-color:var(--red);cursor:pointer;}
+  .chk-t{font-size:15px;font-weight:600;}
+  .chk-s{display:block;font-size:13px;font-weight:400;color:var(--muted);}
 
-/* ── BOM Preview Table ── */
-#bom-section { display: none; }
-#bom-section .bom-actions {
-  display: flex; gap: 8px; margin-bottom: 10px; align-items: center;
-}
-table { width: 100%; border-collapse: collapse; font-size: 12px; }
-thead th {
-  background: var(--forti-table-head);
-  border: 1px solid var(--forti-border);
-  padding: 7px 11px;
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: .05em;
-  color: var(--forti-text-secondary);
-  text-align: left;
-  white-space: nowrap;
-}
-tbody td {
-  border: 1px solid var(--forti-border);
-  padding: 7px 11px;
-  vertical-align: top;
-}
-tbody tr:nth-child(even) td { background: var(--forti-table-stripe); }
-.section-row td {
-  background: #EAECF3 !important;
-  font-weight: 700;
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: .06em;
-  color: var(--forti-text-secondary);
-  padding: 5px 11px;
-  border-top: 2px solid #C5CAD9;
-}
-.sku-cell { font-family: 'Courier New', monospace; font-size: 11px; color: #1A4E82; white-space: nowrap; }
-.nc { color: var(--forti-text-muted); }
-.badge { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; border-radius: 2px; padding: 1px 4px; display: inline-block; white-space: nowrap; }
-.badge-req  { background:#FEF0EE; color:#C0392B; border:1px solid #F5C6C2; }
-.badge-opt  { background:#EEF3FF; color:#3557A5; border:1px solid #B8CBF5; }
-.badge-mand { background:#FFF8EE; color:#8A5800; border:1px solid #F5D9A0; }
-.badge-inc  { background:#EEF3FF; color:#3557A5; border:1px solid #B8CBF5; }
+  /* Callouts */
+  .callout{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border:1px solid;border-radius:10px;font-size:14px;line-height:1.45;}
+  .callout > svg{flex-shrink:0;width:16px;height:16px;margin-top:2px;}
+  .callout > div{flex:1;min-width:0;overflow-wrap:anywhere;}
+  .callout.info{background:var(--info-bg);border-color:var(--info-b);color:var(--info-ink);}
+  .callout.info > svg{color:var(--blue);}
+  .callout.warn{background:var(--warn-bg);border-color:var(--warn-b);color:var(--warn-ink);}
+  .callout.warn > svg{color:var(--warn-t);}
 
-/* ── Overview table ── */
-.overview-table-wrap { overflow-x: auto; }
-.overview-table { font-size: 11px; }
-.overview-table th { font-size: 9px; padding: 5px 8px; }
-.overview-table td { padding: 5px 8px; font-size: 11px; }
-.check-yes { color: #1A6B2E; font-weight: 700; }
-.check-no  { color: var(--forti-text-muted); }
+  /* Comparison table */
+  .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  /* wide tables: a soft shadow on the right edge while there is more to scroll */
+  .cmp-wrap.wide{background:linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) 100% 0 / 40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(30,36,48,.16),transparent) 100% 0 / 14px 100% no-repeat scroll;}
+  .cmp-hint{display:none;}
+  .cmp-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 130px + 140px);}
+  .cmp-table th,.cmp-table td{padding:10px 12px;text-align:left;vertical-align:top;border-top:1px solid var(--line2);}
+  .cmp-table thead th{border-top:none;padding-top:0;font-size:13px;font-weight:600;color:var(--muted);}
+  .cmp-table th:first-child{padding-left:0;}
+  .cmp-table tbody th{width:30%;font-weight:600;color:var(--text);}
+  .cmp-table td{color:var(--label);}
+  .cmp-yes{color:var(--green);font-weight:600;}
+  .cmp-no{color:var(--faint);}
+  .cmp-wrap.wide th:first-child{position:sticky;left:0;z-index:1;background:#fff;}
+
+  /* Add-ons */
+  .addons{display:flex;flex-direction:column;}
+  .addon-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:6px;padding:16px 0;border-top:1px solid var(--line2);}
+  .addon-item:first-child{border-top:none;padding-top:0;}
+  .addon-item:last-child{padding-bottom:0;}
+  .addon-item > *{grid-column:1;}
+  .addon{display:flex;align-items:flex-start;gap:10px;cursor:pointer;}
+  .addon-label{font-size:15px;font-weight:600;color:var(--text);}
+  .addon-ctl{grid-column:2;grid-row:1 / span 4;align-self:start;}
+  .addon-ctl .sel{width:220px;max-width:100%;}
+  .addon-item:has(.addon input[type=checkbox]) > :is(.addon-desc,.addon-constraint,.addon-sku){margin-left:30px;}
+  .addon-desc{font-size:14px;line-height:1.45;color:var(--label);}
+  .addon-constraint{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.4;color:var(--warn-t);}
+  .addon-constraint svg{flex-shrink:0;margin-top:2px;}
+  .addon-sku{font-size:13px;color:var(--muted);}
+  .addon-item[aria-disabled="true"]{opacity:.45;}
+
+  /* Part numbers (click to open the app's part number card) */
+  .sk{font-family:'Courier New',monospace;font-size:14px;font-weight:700;line-height:20px;color:var(--blue);overflow-wrap:anywhere;}
+  button.sk{max-width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .12s;}
+  button.sk:hover{text-decoration-color:currentColor;}
+  .sk .dd{color:var(--faint);}
+  .addon-sku .sk{font-size:13px;}
+
+  /* Line items: what gets added, example BOMs */
+  .lines{list-style:none;display:flex;flex-direction:column;container:lines / inline-size;}
+  .ln-h,.ln{display:grid;grid-template-columns:minmax(0,1fr) 64px 116px;}
+  .lines.edit .ln-h,.lines.edit .ln{grid-template-columns:minmax(0,1fr) 128px 116px;}
+  .ln-h{padding-bottom:6px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);}
+  .ln-h > :nth-child(2){text-align:center;}
+  .ln{align-items:start;padding:12px 0;border-top:1px solid var(--line2);}
+  .ln-h + .ln,.ln-h + .ln-sec{border-top:none;}
+  .ln-main{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:16px;}
+  .ln-desc{font-size:14px;line-height:1.4;color:var(--label);overflow-wrap:anywhere;}
+  .ln-note{font-size:13px;line-height:1.4;color:var(--muted);}
+  .ln-qty{display:flex;justify-content:center;line-height:20px;font-weight:600;font-variant-numeric:tabular-nums;}
+  .ln-m{display:none;}
+  .ln-sec{padding:14px 0 2px;font-size:13px;font-weight:700;color:var(--label);border-top:1px solid var(--line2);}
+  .ln-call{padding:10px 0;border-top:1px solid var(--line2);}
+  .ln-empty{padding:18px 16px;border:1px dashed var(--input);border-radius:8px;text-align:center;color:var(--muted);}
+  .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;white-space:nowrap;}
+  .k-req{background:#fff;box-shadow:inset 0 0 0 1px #DDE1E9;color:var(--label);}
+  .k-opt,.k-inc{background:#EAF1FB;color:var(--blue);}
+  .k-mand{background:#FCEDEC;color:#A3271D;}
+  .k-excl{background:#F0F1F4;color:var(--muted);}
+  /* build report results (?qa=1 only) */
+  .k-ok{background:#E8F3EC;color:var(--green);}
+  .k-warn{background:var(--warn-bg);color:var(--warn-t);}
+  .k-bad{background:#FCEDEC;color:#A3271D;}
+  .lines > li:first-child{border-top:none;}
+  .lines.flat .ln{grid-template-columns:minmax(0,1fr);}
+  .lines.flat .ln-main{padding-right:0;}
+  .lines.flat .ln-m{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+  @container lines (max-width:560px){
+    .ln-h{display:none;}
+    .ln,.lines.edit .ln{grid-template-columns:minmax(0,1fr);}
+    .ln-main{padding-right:0;}
+    .ln > .ln-qty,.ln > .ln-type{display:none;}
+    .ln-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:4px;font-size:13px;color:var(--muted);}
+    .ln-m .k-req{display:none;}
+    .ln-m:empty{display:none;}
+    .lines.edit .ln > .ln-qty{display:flex;justify-content:flex-start;margin-top:8px;}
+    .ln-sec{padding-top:16px;}
+  }
+
+  /* Ordering notes */
+  .og-faq{background:#fff;border:1px solid var(--line);border-radius:10px;}
+  .og-faq summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;font-size:15px;font-weight:600;cursor:pointer;border-radius:10px;}
+  .og-faq summary::-webkit-details-marker{display:none;}
+  .og-faq summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--label);border-bottom:2px solid var(--label);transform:translateY(-2px) rotate(45deg);transition:transform .15s;}
+  .og-faq[open] summary::after{transform:translateY(2px) rotate(-135deg);}
+  .og-faq summary:focus-visible{outline-offset:-2px;}
+  .og-faq dl{display:flex;flex-direction:column;gap:12px;padding:14px 20px 18px;border-top:1px solid var(--line2);}
+  .og-faq dt{font-weight:600;}
+  .og-faq dd{margin-top:2px;color:var(--label);line-height:1.5;}
+
+  /* Build stamp */
+  .build-stamp{font-size:12px;line-height:1.5;color:var(--faint);overflow-wrap:anywhere;}
+  .build-stamp code{font-family:'Courier New',monospace;}
+
+  /* Add to BOM bar */
+  #foot{position:sticky;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E9;box-shadow:0 -4px 16px rgba(30,36,48,.06);}
+  .f-in{max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:12px var(--pad);display:flex;align-items:center;gap:12px 24px;min-height:64px;}
+  .f-sum{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;}
+  .f-t{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s.warn{color:var(--warn-t);font-weight:600;}
+  #add-btn{min-width:150px;}
+
+  /* Phones */
+  @media (max-width:600px){
+    :root{--pad:16px;}
+    .pg{padding-top:16px;padding-bottom:24px;gap:16px;}
+    .tab-panel{gap:16px;}
+    .pg-head h1{font-size:22px;line-height:1.25;}
+    .pg-ic{width:32px;height:32px;border-radius:8px;}
+    .card{padding:16px;gap:12px;}
+    .card-h h2{font-size:16px;}
+    .tab{padding:0 10px;}
+    .in,.step,.tb-btn{height:44px;}
+    .in,.step input{font-size:16px;}
+    .step button{width:44px;}
+    .step.sm{width:148px;height:44px;border-radius:8px;}
+    .step.sm button{width:44px;}
+    .step.sm input{font-size:16px;}
+    .cmp-wrap.wide + .cmp-hint{display:block;}
+    .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 120px + 112px);}
+    .cmp-wrap.wide th:first-child{width:112px;}
+    .addon-item{grid-template-columns:minmax(0,1fr);}
+    .addon-ctl{grid-column:1;grid-row:auto;margin-top:4px;}
+    .addon-ctl .sel{width:100%;}
+    .addon-item:has(.addon input[type=checkbox]) > .addon-ctl{margin-left:30px;}
+    .og-faq summary{padding:0 16px;}
+    .og-faq dl{padding:12px 16px 16px;}
+    .f-in{padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:12px;}
+    #add-btn{height:48px;min-width:0;padding:0 18px;font-size:15px;}
+  }
+  /* Smallest phones (320–360px): keep "Nothing to add yet" and the first problem whole.
+     The bar's button drops its glyph and keeps its width; the second line may wrap to two. */
+  @media (max-width:360px){
+    .f-in{gap:10px;}
+    #add-btn{flex-shrink:0;padding:0 14px;}
+    #add-btn svg{display:none;}
+    .f-s{white-space:normal;text-wrap:balance;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important;} }
+  @media print{ #foot,.tabs{display:none!important;} body{background:#fff;} }
+  /* ── end of kit ── */
+/* ── Product-specific ── */
+.fields:not(:has(> :not([hidden]))){display:none;}
 </style>
 </head>
 <body>
-
-<!-- ══════════════════════════════════════════════
-     PAGE HEADER
-══════════════════════════════════════════════ -->
-<div class="page-header">
-  <div class="page-icon">
-    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-      <path d="M1 6h2v12H1zM5 3h2v18H5zM9 8h2v8H9zM13 5h2v14h-2zM17 9h2v6h-2zM21 7h2v10h-2z"/>
-    </svg>
-  </div>
-  <div>
-    <div class="page-title">FortiExtender</div>
-    <div class="page-subtitle">Secure 5G/LTE Gateway BOM Generator · FEX-OG-R17-20250318</div>
-  </div>
+<script type="application/json" id="fabricbom-page-meta">
+{
+  "schemaVersion": "2.0.2",
+  "spec": "fabricbom-bomgen-spec-v2.0.2",
+  "product": "FortiExtender",
+  "buildId": "fortiextender-bomgen-20261227-180000",
+  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "orderingGuide": "FEX-OG-R19-20261005",
+  "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
+  "tabs": [
+    {
+      "id": "builder",
+      "label": "Builder",
+      "default": true
+    },
+    {
+      "id": "buildreport",
+      "label": "Build report",
+      "default": false,
+      "qaOnly": true
+    }
+  ],
+  "actions": {
+    "addToProject": {
+      "selector": "[data-fb-role=add-to-project]",
+      "jsFn": "addToProjectBOM"
+    },
+    "resetForm": {
+      "selector": "[data-fb-role=reset-form]",
+      "jsFn": "resetForm"
+    },
+    "copyTsv": {
+      "selector": "[data-fb-role=copy-tsv]",
+      "jsFn": "copyTSV"
+    }
+  },
+  "form": {
+    "f-site": {
+      "label": "Where it goes",
+      "kind": "radio-cards",
+      "values": [
+        "indoor",
+        "vehicle",
+        "rugged"
+      ],
+      "required": true
+    },
+    "f-model": {
+      "label": "Model",
+      "kind": "select",
+      "required": true,
+      "when": "v.site"
+    },
+    "f-region": {
+      "label": "Region",
+      "kind": "select",
+      "required": true,
+      "when": "REGIONS[v.model]"
+    },
+    "f-qty": {
+      "label": "Units",
+      "kind": "number",
+      "min": 1,
+      "max": 999
+    },
+    "f-mgmt": {
+      "label": "Management",
+      "kind": "radio-cards",
+      "values": [
+        "fgt",
+        "cloud"
+      ],
+      "required": true
+    },
+    "f-rma": {
+      "label": "Priority RMA",
+      "kind": "select",
+      "required": false
+    }
+  },
+  "postMessage": {
+    "addType": "FABRICBOM_ADD",
+    "skuCardType": "FABRICBOM_SKU_CARD",
+    "footType": "FABRICBOM_FOOT"
+  }
+}
+</script>
+<div class="pg">
+<header class="pg-head" role="banner">
+<div class="pg-title">
+<span class="pg-ic" role="img" aria-label="FortiExtender" style="--ic:url('../forti-icons/FortiExtender-white.svg')"></span>
+<h1>FortiExtender</h1>
 </div>
-
-<!-- ══════════════════════════════════════════════
-     OVERVIEW TABLE
-══════════════════════════════════════════════ -->
-<div class="card">
-  <div class="card-header">Product Comparison</div>
-  <div class="card-body" style="padding:12px 18px;">
-    <div class="overview-table-wrap">
-      <table class="overview-table">
-        <thead>
-          <tr>
-            <th></th>
-            <th colspan="4" style="text-align:center;border-bottom:2px solid var(--forti-red);color:var(--forti-red);">Standard</th>
-            <th colspan="3" style="text-align:center;border-bottom:2px solid #8A5800;color:#8A5800;">Vehicle</th>
-            <th style="text-align:center;border-bottom:2px solid #5B3EA5;color:#5B3EA5;">Rugged</th>
-          </tr>
-          <tr>
-            <th>Spec</th>
-            <th>101G</th>
-            <th>211G</th>
-            <th>511G</th>
-            <th>511G-WiFi</th>
-            <th>211F</th>
-            <th>212F</th>
-            <th>511G</th>
-            <th>511G</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Modem</strong></td>
-            <td>Single</td><td>Single</td><td>Single</td><td>Single</td>
-            <td>Single</td><td>Dual</td><td>Single</td><td>Single</td>
-          </tr>
-          <tr>
-            <td><strong>Category</strong></td>
-            <td>CAT-6/LTE</td><td>CAT-12/LTE</td><td>5G</td><td>5G</td>
-            <td>CAT-12/LTE</td><td>CAT-12/LTE</td><td>5G</td><td>5G</td>
-          </tr>
-          <tr>
-            <td><strong>SIM</strong></td>
-            <td>2+eSIM</td><td>2+eSIM</td><td>2+eSIM</td><td>2+eSIM</td>
-            <td>Dual SIM</td><td>2×Dual SIM</td><td>2+eSIM</td><td>2+eSIM</td>
-          </tr>
-          <tr>
-            <td><strong>WAN</strong></td>
-            <td>1 GE</td><td>1 GE</td><td>1×2.5G</td><td>1×2.5G</td>
-            <td>1 GE</td><td>1 GE</td><td>1×2.5G</td><td>1×2.5G/PoE</td>
-          </tr>
-          <tr>
-            <td><strong>LAN Ports</strong></td>
-            <td>4</td><td>4</td><td>SFP+RJ45+3</td><td>SFP+RJ45+3</td>
-            <td>4</td><td>4</td><td>4</td><td>1</td>
-          </tr>
-          <tr>
-            <td><strong>Wi-Fi</strong></td>
-            <td class="check-no">—</td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">Wi-Fi 6</td>
-            <td class="check-yes">Yes</td><td class="check-yes">Yes</td><td class="check-yes">Wi-Fi 6</td><td class="check-yes">Wi-Fi 6</td>
-          </tr>
-          <tr>
-            <td><strong>Region</strong></td>
-            <td>Global</td><td>Global</td><td>Global</td><td>Global</td>
-            <td>NA / EMEA</td><td>NA / EMEA</td><td>Global</td><td>Global</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
+<p class="pg-sub">Pick a model, management and add-ons. The part numbers go to your BOM.</p>
+<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide FEX-OG-R19-20261005 · Checked against the 2026Q4 price list</span></p>
+</header>
+<nav class="tabs" role="tablist" aria-label="FortiExtender BOM builder sections" data-fb-role="tablist">
+<button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
+<button type="button" role="tab" id="tab-buildreport" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" data-fb-role="tab" tabindex="-1" hidden onclick="switchTab('buildreport')">Build report</button>
+<button type="button" class="lnk tabs-end" data-fb-role="reset-form" data-builder-only onclick="resetForm()">Start over</button>
+</nav>
+<main id="main-content">
+<section id="panel-builder" class="tab-panel active" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel">
+<section class="card" data-fb-role="product-intro" aria-labelledby="h-intro">
+<div class="card-h"><h2 id="h-intro">What is FortiExtender?</h2></div>
+<p>FortiExtender is a secure 5G and LTE gateway. It gives a site a primary or backup wireless internet link, or an out-of-band path for managing a FortiGate. Models cover indoor sites, vehicles and rugged locations. All support two SIM cards for switching carriers.</p>
+<div class="callout info" role="note"><i data-ic="info"></i><div><strong>Where to start:</strong> pick where it will be installed, then the model with the modem speed you need.</div></div>
+</section>
+<section class="card" data-fb-role="comparison" aria-labelledby="h-cmp">
+<div class="card-h"><h2 id="h-cmp">Compare models</h2></div>
+<div class="cmp-wrap wide" style="--cols:5">
+<table class="cmp-table" id="cmp">
+<caption class="visually-hidden">Compare models</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">101G</th><th scope="col">211G</th><th scope="col">50G</th><th scope="col">511G</th><th scope="col">Vehicle 211F / 212F</th></tr></thead>
+<tbody>
+<tr><th scope="row">Modem</th><td>CAT-6 LTE</td><td>CAT-12 LTE</td><td>5G</td><td>5G</td><td>CAT-12 LTE</td></tr>
+<tr><th scope="row">Modems</th><td>1</td><td>1</td><td>1</td><td>1</td><td>1 / 2</td></tr>
+<tr><th scope="row">Wired WAN ports</th><td>1</td><td>1</td><td>1 (5 Gig)</td><td>1 (2.5 Gig)</td><td>1</td></tr>
+<tr><th scope="row">LAN ports</th><td>4</td><td>4</td><td>1</td><td>4</td><td>4</td></tr>
+<tr><th scope="row">Built-in Wi-Fi</th><td class="cmp-no">No</td><td class="cmp-no">No</td><td class="cmp-no">No</td><td>Wi-Fi 6 version</td><td class="cmp-yes">Yes</td></tr>
+<tr><th scope="row">FortiGate LAN extension</th><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td class="cmp-yes">Yes</td></tr>
+<tr class="cmp-extra" hidden><th scope="row">FortiGate WAN extension</th><td>2 per FortiGate</td><td>2 per FortiGate</td><td>2 per FortiGate</td><td>2 per FortiGate</td><td>2 per FortiGate</td></tr>
+</tbody>
+</table>
 </div>
-
-<!-- ══════════════════════════════════════════════
-     STEP 1 — SELECT LINE & MODEL
-══════════════════════════════════════════════ -->
-<div class="card">
-  <div class="card-header">Step 1 — Select Product Line &amp; Model</div>
-  <div class="card-body">
-
-    <div class="section-label">Product Line</div>
-    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
-      <div class="toggle-group" style="max-width:460px;width:100%;">
-        <button class="toggle-btn active" id="line-std" onclick="selectLine('standard')">Standard (FEX)</button>
-        <button class="toggle-btn" id="line-veh" onclick="selectLine('vehicle')">Vehicle (FEV)</button>
-        <button class="toggle-btn" id="line-rug" onclick="selectLine('rugged')">Rugged (FER)</button>
-      </div>
-    </div>
-
-    <!-- Standard models -->
-    <div id="models-standard">
-      <div class="section-label">Standard Models — Global SKUs</div>
-      <div class="model-grid">
-        <div class="model-card" id="mc-101G" onclick="selectModel('101G')">
-          <div class="mc-name">FEX-101G</div>
-          <div class="mc-sub">CAT-6/LTE · 4 LAN · No WiFi</div>
-          <span class="mc-badge entry">Entry</span>
-        </div>
-        <div class="model-card" id="mc-211G" onclick="selectModel('211G')">
-          <div class="mc-name">FEX-211G</div>
-          <div class="mc-sub">CAT-12/LTE · 4 LAN · No WiFi</div>
-          <span class="mc-badge mid">Mid-Range</span>
-        </div>
-        <div class="model-card" id="mc-511G" onclick="selectModel('511G')">
-          <div class="mc-name">FEX-511G</div>
-          <div class="mc-sub">5G · SFP+RJ45+3-LAN · No WiFi</div>
-          <span class="mc-badge high">High-End</span>
-        </div>
-        <div class="model-card" id="mc-511GW" onclick="selectModel('511GW')">
-          <div class="mc-name">FEX-511G-WiFi</div>
-          <div class="mc-sub">5G · SFP+RJ45+3-LAN · Wi-Fi 6</div>
-          <span class="mc-badge high">High-End</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Vehicle models -->
-    <div id="models-vehicle" style="display:none;">
-      <div class="callout info" style="margin-bottom:12px;">
-        <span class="callout-icon">ℹ</span>
-        <span>FortiExtender Vehicle is IP64-rated for harsh environments. The <strong>212F</strong> has dual modems for active/active wireless connections. NA variants (-AM-) and EMEA variants have separate support SKUs.</span>
-      </div>
-      <div class="section-label">Vehicle Models</div>
-      <div class="model-grid">
-        <div class="model-card" id="mc-V211F" onclick="selectModel('V211F')">
-          <div class="mc-name">FEV-211F</div>
-          <div class="mc-sub">CAT-12/LTE · Single Modem · 4 LAN · WiFi</div>
-          <span class="mc-badge vehicle">Vehicle</span>
-        </div>
-        <div class="model-card" id="mc-V212F" onclick="selectModel('V212F')">
-          <div class="mc-name">FEV-212F</div>
-          <div class="mc-sub">CAT-12/LTE · Dual Modem · 4 LAN · WiFi</div>
-          <span class="mc-badge vehicle">Vehicle · Dual Modem</span>
-        </div>
-        <div class="model-card" id="mc-V511G" onclick="selectModel('V511G')">
-          <div class="mc-name">FEV-511G</div>
-          <div class="mc-sub">5G · Single Modem · 4 LAN · Wi-Fi 6</div>
-          <span class="mc-badge vehicle">Vehicle · 5G</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Rugged models -->
-    <div id="models-rugged" style="display:none;">
-      <div class="callout info" style="margin-bottom:12px;">
-        <span class="callout-icon">ℹ</span>
-        <span>FortiExtender Rugged is designed for extreme-environment deployments. The <strong>FER-511G</strong> includes a 2.5G/PoE WAN port and Wi-Fi 6, with a single LAN port.</span>
-      </div>
-      <div class="section-label">Rugged Models — Global SKUs</div>
-      <div class="model-grid">
-        <div class="model-card" id="mc-R511G" onclick="selectModel('R511G')">
-          <div class="mc-name">FER-511G</div>
-          <div class="mc-sub">5G · 1×2.5G/PoE WAN · 1 LAN · Wi-Fi 6</div>
-          <span class="mc-badge rugged">Rugged · 5G</span>
-        </div>
-      </div>
-    </div>
-
-    <div id="model-err" class="err-msg" style="display:none;margin-top:4px;">Please select a model.</div>
-  </div>
+<p class="hint cmp-hint">Swipe sideways to compare all 5.</p>
+<button type="button" class="lnk" data-more="Show all 7 rows" aria-expanded="false" onclick="toggleCmp(this)">Show all 7 rows</button>
+</section>
+<section class="card" aria-labelledby="h-s1" id="card-s1" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">1</span><h2 id="h-s1">Deployment</h2></div>
+<fieldset class="fld" id="w-site" data-w>
+<legend class="visually-hidden">Where it goes</legend>
+<div class="opts" role="radiogroup" aria-label="Where it goes" id="f-site">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="indoor" data-fb-role="model-card" onclick="pick('site','indoor')"><span class="opt-t">Indoor</span><span class="opt-s">Branch, store or office</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="vehicle" data-fb-role="model-card" onclick="pick('site','vehicle')"><span class="opt-t">Vehicle</span><span class="opt-s">Vehicles and harsh fixed sites</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="rugged" data-fb-role="model-card" onclick="pick('site','rugged')"><span class="opt-t">Rugged</span><span class="opt-s">Industrial sites</span></button>
 </div>
-
-<!-- ══════════════════════════════════════════════
-     STEP 2 — CONFIGURATION
-══════════════════════════════════════════════ -->
-<div class="card">
-  <div class="card-header">Step 2 — Configuration</div>
-  <div class="card-body">
-
-    <div class="form-grid">
-      <!-- Quantity -->
-      <div class="form-group">
-        <label>Quantity<span class="req">*</span></label>
-        <input type="number" id="f-qty" value="1" min="1" max="9999" oninput="clearMsg()">
-        <div id="qty-err" class="err-msg">Enter a quantity ≥ 1.</div>
-      </div>
-
-      <!-- Region (shown for Vehicle 211F/212F only) -->
-      <div class="form-group" id="region-group" style="display:none;">
-        <label>Region<span class="req">*</span></label>
-        <select id="f-region" onchange="clearMsg()">
-          <option value="NA">North America (-AM-)</option>
-          <option value="EMEA">EMEA / APAC / LATAM</option>
-        </select>
-        <div id="region-err" class="err-msg">Please select a region.</div>
-      </div>
-    </div>
-
-    <!-- Management mode -->
-    <div style="margin-top:14px;">
-      <div class="section-label">Management Mode</div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <div class="toggle-group" style="max-width:460px;width:100%;">
-          <button class="toggle-btn active" id="mgmt-fgt" onclick="selectMgmt('fortigate')">FortiGate-Managed</button>
-          <button class="toggle-btn" id="mgmt-cloud" onclick="selectMgmt('cloud')">FortiEdge Cloud Managed</button>
-        </div>
-      </div>
-      <div style="margin-top:10px;" id="mgmt-info-fgt">
-        <div class="callout info">
-          <span class="callout-icon">ℹ</span>
-          <span>FortiGate-Managed includes <strong>FC Premium Support (247)</strong> per unit. The FortiExtender is managed via a connected FortiGate.</span>
-        </div>
-      </div>
-      <div style="margin-top:10px;display:none;" id="mgmt-info-cloud">
-        <div class="callout info">
-          <span class="callout-icon">ℹ</span>
-          <span>FortiEdge Cloud Managed includes <strong>FC Support + Cloud Management (583)</strong> per unit. All models use <code style="font-family:'Courier New',monospace;font-size:11px;">FC-10-FEXC2-583-02-DD</code> except FEX-101G and FEX-211G which use <code style="font-family:'Courier New',monospace;font-size:11px;">FC-10-FEXC0-583-02-DD</code>.</span>
-        </div>
-      </div>
-    </div>
-  </div>
+<p class="field-err" data-err-for="f-site" role="alert" hidden></p>
+</fieldset>
+</section>
+<section class="card" aria-labelledby="h-s2" id="card-s2" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">2</span><h2 id="h-s2">Model</h2></div>
+<p class="hint" data-wait>Choose where it goes first.</p>
+<div class="fields">
+<div class="fld" id="w-model" data-w hidden>
+<label for="f-model">Model<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-model" required aria-required="true" onchange="refresh()"></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-model" role="alert" hidden></p>
 </div>
-
-<!-- ══════════════════════════════════════════════
-     ACTION BUTTONS
-══════════════════════════════════════════════ -->
-<div class="action-row">
-  <button class="btn-primary" onclick="generateBOM()">▶ Preview BOM</button>
-  <button class="btn-success" onclick="addToProjectBOM()">＋ Add to BOM</button>
-  <button class="btn-neutral" onclick="resetForm()">↺ Reset</button>
-  <span id="smsg"></span>
+<div class="fld" id="w-region" data-w hidden>
+<label for="f-region">Region<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-region" required aria-required="true" onchange="refresh()"></select><i data-ic="chev"></i></div>
+<p class="hint" id="h-region" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-region" role="alert" hidden></p>
 </div>
-
-<!-- ══════════════════════════════════════════════
-     BOM PREVIEW
-══════════════════════════════════════════════ -->
-<div id="bom-section" class="card">
-  <div class="card-header">BOM Preview</div>
-  <div class="card-body">
-    <div class="bom-actions">
-      <button class="btn-neutral btn-sm" onclick="copyTSV()">📋 Copy TSV</button>
-      <button class="btn-neutral btn-sm" onclick="window.print()">🖨 Print</button>
-    </div>
-    <div id="bom-meta" style="margin-bottom:10px;font-size:12px;color:var(--forti-text-secondary);"></div>
-    <div style="overflow-x:auto;">
-      <table>
-        <thead>
-          <tr>
-            <th>Part Number</th>
-            <th>Description</th>
-            <th>Qty</th>
-            <th>Type</th>
-            <th>Notes</th>
-          </tr>
-        </thead>
-        <tbody id="bom-tbody"></tbody>
-      </table>
-    </div>
-  </div>
+<div class="fld" id="w-qty" data-w>
+<label for="f-qty">Units</label>
+<div class="step"><button type="button" aria-label="Fewer units" onclick="stepQty('f-qty',-1)">−</button><input id="f-qty" type="number" inputmode="numeric" min="1" max="999" value="1" data-fb-role="quantity-input" oninput="refresh()"><button type="button" aria-label="More units" onclick="stepQty('f-qty',1)">+</button></div>
+<p class="field-err" data-err-for="f-qty" role="alert" hidden></p>
 </div>
-
-<!-- ══════════════════════════════════════════════
-     JAVASCRIPT
-══════════════════════════════════════════════ -->
+</div>
+<div class="callout info" role="note" aria-live="polite" id="c1" hidden><i data-ic="info"></i><div><strong>Vehicle models suit fixed sites too.</strong> They handle extreme temperatures, shock, vibration, humidity and dust.</div></div>
+<div class="callout warn" role="note" aria-live="polite" id="c2" hidden><i data-ic="warn"></i><div><strong>No LAN extension.</strong> The 50G works as a FortiGate WAN extension only.</div></div>
+</section>
+<section class="card" aria-labelledby="h-s3" id="card-s3" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">3</span><h2 id="h-s3">Support</h2></div>
+<fieldset class="fld" id="w-mgmt" data-w>
+<legend class="visually-hidden">Management</legend>
+<div class="opts" role="radiogroup" aria-label="Management" id="f-mgmt">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="fgt" data-fb-role="model-card" onclick="pick('mgmt','fgt')"><span class="opt-t">FortiGate or local</span><span class="opt-s">FortiCare Premium only</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="cloud" data-fb-role="model-card" onclick="pick('mgmt','cloud')"><span class="opt-t">FortiManagement Cloud</span><span class="opt-s">Cloud management and support</span></button>
+</div>
+<p class="field-err" data-err-for="f-mgmt" role="alert" hidden></p>
+</fieldset>
+</section>
+<section class="card" aria-labelledby="h-s4" id="card-s4" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">4</span><h2 id="h-s4">Add-ons<span class="card-m"> · optional</span></h2></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="rma" id="w-rma" data-w>
+<label class="addon" for="f-rma"><span class="addon-label">Priority RMA</span></label>
+<p class="addon-desc">Faster hardware replacement than standard support, or keep failed drives and units on site with Secure RMA.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Needs FortiCare Premium or Elite, so it applies to FortiGate or local management.</span></p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-rma" data-fb-role="addon" data-addon-id="rma" onchange="refresh()"><option value="">None</option><option value="210">Next calendar day delivery</option><option value="211">4-hour hardware delivery</option><option value="212">4-hour hardware and onsite engineer</option><option value="301">Secure RMA (keep the failed unit)</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-rma">—</span></p>
+</div>
+</div>
+</section>
+<details class="og-faq" data-fb-role="og-faq">
+<summary>Ordering notes</summary>
+<dl>
+<dt>What is the difference between dual SIM and dual modem?</dt>
+<dd>Dual SIM lets a unit switch between two carriers, one connection at a time. A dual-modem unit, such as the 212F, keeps two connections up at once for faster failover.</dd>
+<dt>What is LAN extension?</dt>
+<dd>The FortiExtender connects back to a FortiGate or to FortiSASE over an encrypted tunnel, so the central firewall controls and protects the devices behind it. One FortiGate can manage up to 1,024 this way.</dd>
+</dl>
+</details>
+<section class="card" aria-labelledby="h-out" id="card-out">
+<div class="card-h"><h2 id="h-out">What gets added</h2><button type="button" class="tb-btn tb-sm" data-fb-role="copy-tsv" onclick="copyTSV()">Copy</button></div>
+<p class="hint">Support and license terms follow your BOM's term. Prices show in your BOM.</p>
+<ul class="lines" id="out" data-fb-role="preview-lines" aria-label="Part numbers this adds to your BOM"></ul>
+</section>
+</section>
+<section id="panel-buildreport" class="tab-panel" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" hidden>
+<section class="card" aria-labelledby="h-br">
+<div class="card-h"><h2 id="h-br">Build report</h2></div>
+<p class="hint">Ordering guide FEX-OG-R19-20261005 · Price list 2026Q4 Mid Price list AMER (effective 2026-12-07) · Generated 2026-12-27</p>
+<ul class="lines flat" id="br-list" aria-label="How each part number on this page was checked against the price list"></ul>
+</section>
+</section>
+</main>
+<footer class="build-stamp" role="contentinfo">Build <code>fortiextender-bomgen-20261227-180000</code> · Ordering guide FEX-OG-R19-20261005 · 2026Q4 price list</footer>
+</div>
+<div id="foot" role="region" aria-label="Add to BOM">
+<div class="f-in">
+<div class="f-sum"><span class="f-t" id="f-t">Nothing to add yet</span><span class="f-s" id="f-s"></span></div>
+<button type="button" class="tb-btn tb-primary" id="add-btn" data-fb-role="add-to-project" onclick="addToProjectBOM()"><i data-ic="plus"></i>Add to BOM</button>
+</div>
+</div>
+<p id="smsg" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-fb-role="status"></p>
 <script>
-// ── State ──────────────────────────────────────
-let _selectedLine  = 'standard';
-let _selectedModel = null;
-let _selectedMgmt  = 'fortigate';
-let _lastRows = [];
-let _lastLabel = '';
-let _lastMeta  = {};
-
-// ── Model data ─────────────────────────────────
-const MODELS = {
-  // Standard
-  '101G': {
-    hwSku: 'FEX-101G',
-    desc: 'FortiExtender 101G – CAT-6/LTE, Single Modem, Dual SIM+eSIM, 4 LAN, No WiFi',
-    line: 'standard',
-    careCode: 'X101G',    // FortiGate-managed Premium Support model code
-    cloudTier: 'C0',      // FEXC0 = entry/mid
-    region: false,
-  },
-  '211G': {
-    hwSku: 'FEX-211G',
-    desc: 'FortiExtender 211G – CAT-12/LTE, Single Modem, Dual SIM+eSIM, 4 LAN, No WiFi',
-    line: 'standard',
-    careCode: 'X211G',
-    cloudTier: 'C0',
-    region: false,
-  },
-  '511G': {
-    hwSku: 'FEX-511G',
-    desc: 'FortiExtender 511G – 5G, Single Modem, Dual SIM+eSIM, 1-SFP+RJ45+3-LAN, No WiFi',
-    line: 'standard',
-    careCode: 'FX51G',
-    cloudTier: 'C2',
-    region: false,
-  },
-  '511GW': {
-    hwSku: 'FEX-511G-WiFi',
-    desc: 'FortiExtender 511G-WiFi – 5G, Single Modem, Dual SIM+eSIM, 1-SFP+RJ45+3-LAN, Wi-Fi 6',
-    line: 'standard',
-    careCode: 'XW51G',
-    cloudTier: 'C2',
-    region: false,
-    hwSkuNote: 'The "-x" suffix represents the regional WiFi channel variant; confirm with Fortinet/distributor for your locale.',
-  },
-  // Vehicle
-  'V211F': {
-    hwSkuNA:   'FEV-211F-AM',
-    hwSkuEMEA: 'FEV-211F',
-    descNA:   'FortiExtender Vehicle 211F (North America) – CAT-12/LTE, Single Modem, Dual SIM, 4 LAN, WiFi',
-    descEMEA: 'FortiExtender Vehicle 211F (EMEA/APAC/LATAM) – CAT-12/LTE, Single Modem, Dual SIM, 4 LAN, WiFi',
-    line: 'vehicle',
-    careCodeNA:   'FV21F',
-    careCodeEMEA: 'FG21F',
-    cloudTier: 'C2',
-    region: true,
-    hwSkuNote: 'The "-x" suffix represents variant; confirm exact SKU with distributor.',
-  },
-  'V212F': {
-    hwSkuNA:   'FEV-212F-AM',
-    hwSkuEMEA: 'FEV-212F',
-    descNA:   'FortiExtender Vehicle 212F (North America) – CAT-12/LTE, Dual Modem, Two-Dual SIM, 4 LAN, WiFi',
-    descEMEA: 'FortiExtender Vehicle 212F (EMEA/APAC/LATAM) – CAT-12/LTE, Dual Modem, Two-Dual SIM, 4 LAN, WiFi',
-    line: 'vehicle',
-    careCodeNA:   'FV22F',
-    careCodeEMEA: 'FG22F',
-    cloudTier: 'C2',
-    region: true,
-    hwSkuNote: 'The "-x" suffix represents variant; confirm exact SKU with distributor.',
-  },
-  'V511G': {
-    hwSku: 'FEV-511G',
-    desc: 'FortiExtender Vehicle 511G – 5G, Single Modem, Dual SIM+eSIM, 4 LAN, Wi-Fi 6',
-    line: 'vehicle',
-    careCode: 'FV51G',
-    cloudTier: 'C2',
-    region: false,
-    hwSkuNote: 'The "-x" suffix represents variant; confirm exact SKU with distributor.',
-  },
-  // Rugged
-  'R511G': {
-    hwSku: 'FER-511G',
-    desc: 'FortiExtender Rugged 511G – 5G, Single Modem, Dual SIM+eSIM, 1×2.5G/PoE WAN, 1 LAN, Wi-Fi 6',
-    line: 'rugged',
-    careCode: 'XR51G',
-    cloudTier: 'C2',
-    region: false,
-    hwSkuNote: 'The "-x" suffix represents variant; confirm exact SKU with distributor.',
-  },
+// ── FabricBOM product page kit v2.0.1 (JS) ── paste verbatim ────────────────
+// Interface glyphs: the app's own set (same paths as index.html), so pages and app match.
+// Fortinet's icon library has no interface glyphs; product and form-factor art comes from it (§5.8).
+// In markup write <i data-ic="warn"></i>; drawIcons() swaps in the glyph. Never hand-write an <svg>.
+const IC = {
+  info: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.4v3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="5" r=".85" fill="currentColor"/></svg>',
+  warn: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5l6 10.5H2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 7v2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".8" fill="currentColor"/></svg>',
+  err:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.9v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10.9" r=".85" fill="currentColor"/></svg>',
+  plus: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  check:'<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  chev: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  doc:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.8h5.2l3 3v9.4H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 1.8v3h3.2M6 8.2h4.2M6 10.8h4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
 };
+function drawIcons(root = document) { root.querySelectorAll('i[data-ic]').forEach(i => { if (IC[i.dataset.ic]) i.outerHTML = IC[i.dataset.ic]; }); }
+const KIND_LABEL = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included', excl:'Excluded' };
 
-// ── Line selection ─────────────────────────────
-function selectLine(line) {
-  _selectedLine  = line;
-  _selectedModel = null;
+function toHub(msg) { if (window.parent && window.parent !== window) window.parent.postMessage(msg, '*'); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c])); }
 
-  // toggle buttons
-  document.getElementById('line-std').classList.toggle('active', line === 'standard');
-  document.getElementById('line-veh').classList.toggle('active', line === 'vehicle');
-  document.getElementById('line-rug').classList.toggle('active', line === 'rugged');
+// Only rows with a real part number go to the BOM (see Cart filtering rule).
+function cartRowsFrom(rows) {
+  return rows.filter(r => {
+    if (r.section) return false;
+    if (!r.sku || typeof r.sku !== 'string') return false;
+    const s = r.sku.trim();
+    if (!s) return false;
+    if (/^[⚠!—\-?]+$/.test(s)) return false;
+    return true;
+  });
+}
+function lineCounts(rows) {
+  const items = cartRowsFrom(rows).filter(r => r.kind !== 'excl' && r.qty > 0);
+  return { lines: items.length, units: items.reduce((n, r) => n + r.qty, 0) };
+}
+function plural(n, one, many) { return `${n.toLocaleString()} ${n === 1 ? one : many}`; }
 
-  // show/hide model blocks
-  document.getElementById('models-standard').style.display = (line === 'standard') ? '' : 'none';
-  document.getElementById('models-vehicle').style.display  = (line === 'vehicle')  ? '' : 'none';
-  document.getElementById('models-rugged').style.display   = (line === 'rugged')   ? '' : 'none';
-
-  // clear all selected states
-  document.querySelectorAll('.model-card').forEach(c => c.classList.remove('selected'));
-  document.getElementById('region-group').style.display = 'none';
-  clearMsg();
+function setDisabled(el, off) {
+  el.setAttribute('aria-disabled', String(off));
+  if ('disabled' in el) el.disabled = off;
+  if (off) el.setAttribute('tabindex', '-1'); else if (!el.matches('[role=radio]')) el.removeAttribute('tabindex');
 }
 
-// ── Model selection ────────────────────────────
-function selectModel(id) {
-  _selectedModel = id;
-  document.querySelectorAll('.model-card').forEach(c => c.classList.remove('selected'));
-  document.getElementById('mc-' + id).classList.add('selected');
-  document.getElementById('model-err').style.display = 'none';
+// A part number as a button: the app opens its part number card (price, history, goes-with).
+function skuHtml(sku) {
+  const m = /^(.*?)(-DD)$/.exec(sku);
+  const txt = m ? `${esc(m[1])}<span class="dd" title="Term follows your BOM">${m[2]}</span>` : esc(sku);
+  return `<button type="button" class="sk" data-sku="${esc(sku)}" title="Show ${esc(sku)} details">${txt}</button>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-sku]');
+  if (b) toHub({ type: 'FABRICBOM_SKU_CARD', sku: b.dataset.sku });
+});
 
-  // show region picker for vehicle 211F / 212F
-  const m = MODELS[id];
-  const needsRegion = m && m.region;
-  document.getElementById('region-group').style.display = needsRegion ? '' : 'none';
-
-  clearMsg();
+// rows → line items. opts.edit = example id: quantities become steppers.
+function renderLines(el, rows, opts = {}) {
+  const ed = opts.edit;
+  const head = `<li class="ln-h" aria-hidden="true"><span>Part number</span><span>Qty</span><span>Type</span></li>`;
+  let html = '', n = 0;
+  rows.forEach((r, i) => {
+    if (r.section) { html += `<li class="ln-sec">${esc(r.section)}</li>`; return; }
+    if (!cartRowsFrom([r]).length) {   // warning / note pseudo-row: shown, never added
+      html += `<li class="ln-call"><div class="callout warn" role="note">${IC.warn}<div>${esc(r.desc)}</div></div></li>`; return;
+    }
+    n++;
+    const tag = KIND_LABEL[r.kind] ? `<span class="tag k-${r.kind}">${KIND_LABEL[r.kind]}</span>` : '';
+    const qty = ed
+      ? `<div class="step sm"><button type="button" aria-label="Fewer ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',-1)">−</button><input id="q-${ed}-${i}" type="number" inputmode="numeric" min="0" value="${r.qty}" aria-label="Quantity of ${esc(r.sku)}" data-ex="${esc(ed)}" data-i="${i}" oninput="onExampleQty(this)"><button type="button" aria-label="More ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',1)">+</button></div>`
+      : `<span>${r.qty.toLocaleString()}</span>`;
+    html += `<li class="ln"><div class="ln-main">${skuHtml(r.sku)}` +
+      (r.desc ? `<span class="ln-desc">${esc(r.desc)}</span>` : '') +
+      (r.note ? `<span class="ln-note">${esc(r.note)}</span>` : '') +
+      `<span class="ln-m">${ed ? '' : `<span>Qty ${r.qty.toLocaleString()}</span>`}${tag}</span></div>` +
+      `<div class="ln-qty">${qty}</div><div class="ln-type">${tag}</div></li>`;
+  });
+  el.innerHTML = n ? head + html : `<li class="ln-empty">${esc(opts.empty || 'Nothing to add yet.')}</li>`;
 }
 
-// ── Mgmt mode selection ────────────────────────
-function selectMgmt(mode) {
-  _selectedMgmt = mode;
-  document.getElementById('mgmt-fgt').classList.toggle('active', mode === 'fortigate');
-  document.getElementById('mgmt-cloud').classList.toggle('active', mode === 'cloud');
-  document.getElementById('mgmt-info-fgt').style.display   = (mode === 'fortigate') ? '' : 'none';
-  document.getElementById('mgmt-info-cloud').style.display = (mode === 'cloud')     ? '' : 'none';
-  clearMsg();
+function stepQty(id, d) {
+  const el = document.getElementById(id); if (!el) return;
+  const min = el.min === '' ? 0 : +el.min, max = el.max === '' ? Infinity : +el.max;
+  el.value = String(Math.min(max, Math.max(min, (parseInt(el.value, 10) || 0) + d)));
+  el.dispatchEvent(new Event('input', { bubbles: true }));
 }
 
-// ── Clear status message ───────────────────────
-function clearMsg() {
-  const el = document.getElementById('smsg');
-  el.textContent = '';
+function switchTab(id) {
+  document.querySelectorAll('[role="tab"]').forEach(t => {
+    const on = t.dataset.panel === id;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+  });
+  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
+    const on = p.id === 'panel-' + id;
+    p.classList.toggle('active', on);
+    p.hidden = !on;
+  });
+  const foot = document.getElementById('foot');
+  if (foot) foot.hidden = id !== 'builder';
+  document.querySelectorAll('[data-builder-only]').forEach(el => { el.hidden = id !== 'builder'; });
+  postFootHeight();
+}
+// Left/Right/Home/End move between tabs (WAI-ARIA tabs pattern).
+document.addEventListener('keydown', e => {
+  const t = e.target.closest('[role="tab"]'); if (!t) return;
+  const tabs = [...document.querySelectorAll('[role="tab"]:not([hidden])')];
+  let i = tabs.indexOf(t);
+  if (e.key === 'ArrowRight') i = (i + 1) % tabs.length; else if (e.key === 'ArrowLeft') i = (i - 1 + tabs.length) % tabs.length;
+  else if (e.key === 'Home') i = 0; else if (e.key === 'End') i = tabs.length - 1; else return;
+  e.preventDefault(); tabs[i].focus(); switchTab(tabs[i].dataset.panel);
+});
+
+// Radio cards: one role="radiogroup" of <button role="radio">; arrows move the choice.
+function selectRadio(groupEl, value) {
+  groupEl.querySelectorAll('[role="radio"]').forEach(b => {
+    const on = b.dataset.value === value;
+    b.setAttribute('aria-checked', String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  if (!groupEl.querySelector('[aria-checked="true"]')) {
+    const first = groupEl.querySelector('[role="radio"]:not([aria-disabled="true"])'); if (first) first.tabIndex = 0;
+  }
+}
+document.addEventListener('keydown', e => {
+  const r = e.target.closest('[role="radio"]'); if (!r || !['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)) return;
+  const all = [...r.closest('[role="radiogroup"]').querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+  const i = all.indexOf(r) + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1);
+  const next = all[(i + all.length) % all.length];
+  e.preventDefault(); next.focus(); next.click();
+});
+
+// Inline errors: errors = { fieldId: 'message' }. Fields without one are cleared.
+function showErrors(errors) {
+  document.querySelectorAll('[data-err-for]').forEach(p => {
+    const id = p.dataset.errFor, msg = errors[id];
+    const field = document.getElementById(id);
+    p.hidden = !msg;
+    if (msg) p.innerHTML = IC.err + `<span>${esc(msg)}</span>`;
+    if (field) { if (msg) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid'); }
+  });
+}
+function focusFirstError() {
+  const f = document.querySelector('.tab-panel:not([hidden]) [aria-invalid="true"]'); if (!f) return;
+  const target = f.matches('[role="radiogroup"]') ? f.querySelector('[role="radio"]:not([aria-disabled="true"])') : f;
+  target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  target.focus({ preventScroll: true });
 }
 
-// ── generateBOM ────────────────────────────────
+// The sticky bar: summary on the left, Add to BOM on the right.
+// The label names the product (it travels alone into exports); the bar drops that, the header already says it.
+function renderFoot(label, rows, problem) {
+  const c = lineCounts(rows);
+  const short = label.startsWith(PRODUCT + ' ') ? label.slice(PRODUCT.length + 1).replace(/^·\s*/, '') : label;
+  document.getElementById('f-t').textContent = problem && !c.lines ? 'Nothing to add yet' : short;
+  const s = document.getElementById('f-s');
+  s.textContent = problem || `${plural(c.lines, 'line item', 'line items')} · ${plural(c.units, 'unit', 'units')}`;
+  s.classList.toggle('warn', !!problem);
+}
+function flashAdded(btn) {
+  if (!btn.dataset.html) btn.dataset.html = btn.innerHTML;
+  btn.classList.add('is-done');
+  btn.innerHTML = IC.check + 'Added';
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.classList.remove('is-done'); btn.innerHTML = btn.dataset.html; }, 1600);
+}
+function announce(msg) { const s = document.getElementById('smsg'); s.textContent = ''; setTimeout(() => { s.textContent = msg; }, 30); }
+
+// Tell the app how tall the bar is, so its "Added to BOM" toast sits above it.
+function postFootHeight() {
+  const f = document.getElementById('foot');
+  toHub({ type: 'FABRICBOM_FOOT', height: f && !f.hidden ? Math.round(f.getBoundingClientRect().height) : 0 });
+}
+addEventListener('load', () => {
+  postFootHeight();
+  const f = document.getElementById('foot');
+  if (f && 'ResizeObserver' in window) new ResizeObserver(postFootHeight).observe(f);
+});
+
+function copyTSV() {
+  const rows = cartRowsFrom(_lastRows.length ? _lastRows : buildRows().rows);
+  if (!rows.length) return;
+  const tsv = ['Part number\tDescription\tQty\tType', ...rows.map(r => [r.sku, r.desc, r.qty, KIND_LABEL[r.kind] || ''].join('\t'))].join('\n');
+  navigator.clipboard?.writeText(tsv).then(() => announce('Copied ' + plural(rows.length, 'line item', 'line items') + '.'), () => {});
+}
+drawIcons();
+// ── end of kit JS ──
+
+// ── Product-specific ────────────────────────────────────────────────────────
+const PRODUCT = "FortiExtender";
+const BUILD_ID = 'fortiextender-bomgen-20261227-180000';
+const MODEL_FIELD = 'f-model', QTY_FIELD = 'f-qty';
+
+// Every part number this page can order: base → [term suffix, price list description, flag].
+// -DD follows the BOM's term; a literal suffix means the price list has only that term.
+const PN = {
+  "FC-10-FA50G-210-02": ["-DD", "FortiExtenderWAN-50G-AM 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FA50G-211-02": ["-DD", "FortiExtenderWAN-50G-AM 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FA50G-212-02": ["-DD", "FortiExtenderWAN-50G-AM 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FA50G-247-02": ["-DD", "FortiExtenderWAN-50G-AM 1 Year FortiCare Premium Support"],
+  "FC-10-FA50G-301-02": ["-DD", "FortiExtenderWAN-50G-AM 1 Year Secure RMA Service"],
+  "FC-10-FE50G-210-02": ["-DD", "FortiExtenderWAN-50G-EA 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FE50G-211-02": ["-DD", "FortiExtenderWAN-50G-EA 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FE50G-212-02": ["-DD", "FortiExtenderWAN-50G-EA 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FE50G-247-02": ["-DD", "FortiExtenderWAN-50G-EA 1 Year FortiCare Premium Support"],
+  "FC-10-FE50G-301-02": ["-DD", "FortiExtenderWAN-50G-EA 1 Year Secure RMA Service"],
+  "FC-10-FG21F-210-02": ["-DD", "FortiExtenderVehicle-211F 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FG21F-211-02": ["-DD", "FortiExtenderVehicle-211F 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FG21F-212-02": ["-DD", "FortiExtenderVehicle-211F 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FG21F-247-02": ["-DD", "FortiExtenderVehicle-211F 1 Year FortiCare Premium Support"],
+  "FC-10-FG21F-301-02": ["-DD", "FortiExtenderVehicle-211F 1 Year Secure RMA Service"],
+  "FC-10-FG22F-210-02": ["-DD", "FortiExtenderVehicle-212F 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FG22F-211-02": ["-DD", "FortiExtenderVehicle-212F 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FG22F-212-02": ["-DD", "FortiExtenderVehicle-212F 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FG22F-247-02": ["-DD", "FortiExtenderVehicle-212F 1 Year FortiCare Premium Support"],
+  "FC-10-FG22F-301-02": ["-DD", "FortiExtenderVehicle-212F 1 Year Secure RMA Service"],
+  "FC-10-FV21F-210-02": ["-DD", "FortiExtenderVehicle-211F-AM 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FV21F-211-02": ["-DD", "FortiExtenderVehicle-211F-AM 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FV21F-212-02": ["-DD", "FortiExtenderVehicle-211F-AM 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FV21F-247-02": ["-DD", "FortiExtenderVehicle-211F-AM 1 Year FortiCare Premium Support"],
+  "FC-10-FV21F-301-02": ["-DD", "FortiExtenderVehicle-211F-AM 1 Year Secure RMA Service"],
+  "FC-10-FV22F-210-02": ["-DD", "FortiExtenderVehicle-212F-AM 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FV22F-211-02": ["-DD", "FortiExtenderVehicle-212F-AM 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FV22F-212-02": ["-DD", "FortiExtenderVehicle-212F-AM 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FV22F-247-02": ["-DD", "FortiExtenderVehicle-212F-AM 1 Year FortiCare Premium Support"],
+  "FC-10-FV22F-301-02": ["-DD", "FortiExtenderVehicle-212F-AM 1 Year Secure RMA Service"],
+  "FC-10-FV51G-210-02": ["-DD", "FortiExtenderVehicle-511G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FV51G-211-02": ["-DD", "FortiExtenderVehicle-511G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FV51G-212-02": ["-DD", "FortiExtenderVehicle-511G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FV51G-247-02": ["-DD", "FortiExtenderVehicle-511G 1 Year FortiCare Premium Support"],
+  "FC-10-FV51G-301-02": ["-DD", "FortiExtenderVehicle-511G 1 Year Secure RMA Service"],
+  "FC-10-FX51G-210-02": ["-DD", "FortiExtender-511G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FX51G-211-02": ["-DD", "FortiExtender-511G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FX51G-212-02": ["-DD", "FortiExtender-511G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-FX51G-247-02": ["-DD", "FortiExtender-511G 1 Year FortiCare Premium Support"],
+  "FC-10-FX51G-301-02": ["-DD", "FortiExtender-511G 1 Year Secure RMA Service"],
+  "FC-10-MGT1E-583-02": ["-DD", "FortiManagement Cloud For FortiExtender 1 Year FortiManagement Cloud Standard Subscription for FortiExtender - Indoor 50-100 Series. Includes cloud management, 1-year log retention and FortiCare Premium."],
+  "FC-10-MGT2E-583-02": ["-DD", "FortiManagement Cloud For FortiExtender 1 Year FortiManagement Cloud Standard Subscription for FortiExtender - Indoor 200-500 series.Includes cloud management, 1-year log retention and FortiCare Premium"],
+  "FC-10-MGT4E-583-02": ["-DD", "FortiManagement Cloud For FortiExtender 1 Year FortiManagement Cloud Standard Subscription for FortiExtender - Outdoor Rugged/Vehicle 200-500 series. Includes cloud management, 1-year log retention and FortiCare Premium"],
+  "FC-10-X101G-210-02": ["-DD", "FortiExtender-101G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-X101G-211-02": ["-DD", "FortiExtender-101G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-X101G-212-02": ["-DD", "FortiExtender-101G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-X101G-247-02": ["-DD", "FortiExtender-101G 1 Year FortiCare Premium Support"],
+  "FC-10-X101G-301-02": ["-DD", "FortiExtender-101G 1 Year Secure RMA Service"],
+  "FC-10-X211G-210-02": ["-DD", "FortiExtender-211G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-X211G-211-02": ["-DD", "FortiExtender-211G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-X211G-212-02": ["-DD", "FortiExtender-211G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-X211G-247-02": ["-DD", "FortiExtender-211G 1 Year FortiCare Premium Support"],
+  "FC-10-X211G-301-02": ["-DD", "FortiExtender-211G 1 Year Secure RMA Service"],
+  "FC-10-XR51G-210-02": ["-DD", "FortiExtenderRugged-511G 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-XR51G-211-02": ["-DD", "FortiExtenderRugged-511G 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-XR51G-212-02": ["-DD", "FortiExtenderRugged-511G 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-XR51G-247-02": ["-DD", "FortiExtenderRugged-511G 1 Year FortiCare Premium Support"],
+  "FC-10-XR51G-301-02": ["-DD", "FortiExtenderRugged-511G 1 Year Secure RMA Service"],
+  "FC-10-XW51G-210-02": ["-DD", "FortiExtender-511G-WIFI 1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-XW51G-211-02": ["-DD", "FortiExtender-511G-WIFI 1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-XW51G-212-02": ["-DD", "FortiExtender-511G-WIFI 1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"],
+  "FC-10-XW51G-247-02": ["-DD", "FortiExtender-511G-WIFI 1 Year FortiCare Premium Support"],
+  "FC-10-XW51G-301-02": ["-DD", "FortiExtender-511G-WIFI 1 Year Secure RMA Service"],
+  "FER-511G-A": ["", "FortiExtenderRugged-511G"],
+  "FER-511G-B": ["", "FortiExtenderRugged-511G"],
+  "FER-511G-D": ["", "FortiExtenderRugged-511G"],
+  "FER-511G-E": ["", "FortiExtenderRugged-511G"],
+  "FER-511G-I": ["", "FortiExtenderRugged-511G"],
+  "FER-511G-N": ["", "FortiExtenderRugged-511G"],
+  "FER-511G-P": ["", "FortiExtenderRugged-511G"],
+  "FER-511G-S": ["", "FortiExtenderRugged-511G"],
+  "FER-511G-V": ["", "FortiExtenderRugged-511G"],
+  "FER-511G-Y": ["", "FortiExtenderRugged-511G"],
+  "FEV-211F-AM": ["", "FortiExtenderVehicle-211F-AM"],
+  "FEV-211F-B": ["", "FortiExtenderVehicle-211F"],
+  "FEV-211F-D": ["", "FortiExtenderVehicle-211F"],
+  "FEV-211F-E": ["", "FortiExtenderVehicle-211F"],
+  "FEV-211F-I": ["", "FortiExtenderVehicle-211F"],
+  "FEV-211F-N": ["", "FortiExtenderVehicle-211F"],
+  "FEV-211F-P": ["", "FortiExtenderVehicle-211F"],
+  "FEV-211F-S": ["", "FortiExtenderVehicle-211F"],
+  "FEV-211F-V": ["", "FortiExtenderVehicle-211F"],
+  "FEV-211F-Y": ["", "FortiExtenderVehicle-211F"],
+  "FEV-212F-AM": ["", "FortiExtenderVehicle-212F-AM"],
+  "FEV-212F-B": ["", "FortiExtenderVehicle-212F"],
+  "FEV-212F-D": ["", "FortiExtenderVehicle-212F"],
+  "FEV-212F-E": ["", "FortiExtenderVehicle-212F"],
+  "FEV-212F-I": ["", "FortiExtenderVehicle-212F"],
+  "FEV-212F-N": ["", "FortiExtenderVehicle-212F"],
+  "FEV-212F-P": ["", "FortiExtenderVehicle-212F"],
+  "FEV-212F-S": ["", "FortiExtenderVehicle-212F"],
+  "FEV-212F-V": ["", "FortiExtenderVehicle-212F"],
+  "FEV-212F-Y": ["", "FortiExtenderVehicle-212F"],
+  "FEV-511G-A": ["", "FortiExtenderVehicle-511G"],
+  "FEV-511G-B": ["", "FortiExtenderVehicle-511G"],
+  "FEV-511G-D": ["", "FortiExtenderVehicle-511G"],
+  "FEV-511G-E": ["", "FortiExtenderVehicle-511G"],
+  "FEV-511G-I": ["", "FortiExtenderVehicle-511G"],
+  "FEV-511G-N": ["", "FortiExtenderVehicle-511G"],
+  "FEV-511G-P": ["", "FortiExtenderVehicle-511G"],
+  "FEV-511G-S": ["", "FortiExtenderVehicle-511G"],
+  "FEV-511G-V": ["", "FortiExtenderVehicle-511G"],
+  "FEV-511G-Y": ["", "FortiExtenderVehicle-511G"],
+  "FEW-50G-AM": ["", "FortiExtenderWAN-50G-AM"],
+  "FEW-50G-EA": ["", "FortiExtenderWAN-50G-EA"],
+  "FEX-101G": ["", "FortiExtender-101G"],
+  "FEX-211G": ["", "FortiExtender-211G"],
+  "FEX-511G": ["", "FortiExtender-511G"],
+  "FEX-511G-WIFI-A": ["", "FortiExtender-511G-WIFI"],
+  "FEX-511G-WIFI-B": ["", "FortiExtender-511G-WIFI"],
+  "FEX-511G-WIFI-E": ["", "FortiExtender-511G-WIFI"],
+  "FEX-511G-WIFI-I": ["", "FortiExtender-511G-WIFI"],
+  "FEX-511G-WIFI-J": ["", "FortiExtender-511G-WIFI"],
+  "FEX-511G-WIFI-N": ["", "FortiExtender-511G-WIFI"],
+  "FEX-511G-WIFI-P": ["", "FortiExtender-511G-WIFI"],
+  "FEX-511G-WIFI-S": ["", "FortiExtender-511G-WIFI"],
+  "FEX-511G-WIFI-T": ["", "FortiExtender-511G-WIFI"],
+  "FEX-511G-WIFI-V": ["", "FortiExtender-511G-WIFI"],
+  "FEX-511G-WIFI-Y": ["", "FortiExtender-511G-WIFI"],
+};
+const MODELS = {
+  indoor: [['101G', '101G · CAT-6 LTE'], ['211G', '211G · CAT-12 LTE'], ['50G-AM', '50G · 5G · North America'], ['50G-EA', '50G · 5G · EMEA, APAC, LATAM'], ['511G', '511G · 5G'], ['511G-WIFI', '511G with Wi-Fi 6 · 5G']],
+  vehicle: [['V211F', '211F · CAT-12 LTE'], ['V212F', '212F · CAT-12 LTE, two modems'], ['V511G', '511G · 5G']],
+  rugged: [['R511G', '511G · 5G']],
+};
+// model → [part number stem, service code, FortiManagement Cloud tier]
+const HW = {
+  '101G': ['FEX-101G', 'X101G', 'MGT1E'], '211G': ['FEX-211G', 'X211G', 'MGT2E'], '50G-AM': ['FEW-50G-AM', 'FA50G', 'MGT1E'], '50G-EA': ['FEW-50G-EA', 'FE50G', 'MGT1E'],
+  '511G': ['FEX-511G', 'FX51G', 'MGT2E'], '511G-WIFI': ['FEX-511G-WIFI', 'XW51G', 'MGT2E'],
+  V211F: ['FEV-211F', 'FG21F', 'MGT4E'], V212F: ['FEV-212F', 'FG22F', 'MGT4E'], V511G: ['FEV-511G', 'FV51G', 'MGT4E'], R511G: ['FER-511G', 'XR51G', 'MGT4E'],
+};
+const REGIONS = {
+  '511G-WIFI': [...'AEBIJNPSTVY'], V211F: ['AM', ...'EBDINPSVY'], V212F: ['AM', ...'EBDINPSVY'], V511G: [...'AEBDINPSVY'], R511G: [...'AEBDINPSVY'],
+};
+const AM_CODE = { V211F: 'FV21F', V212F: 'FV22F' };   // North America units have their own support code
+const code = v => v.region === 'AM' ? AM_CODE[v.model] : HW[v.model][1];
+function rules() { return {}; }
+function mainRows(v, add) {
+  const m = HW[v.model];
+  add('Hardware', m[0] + (v.region ? '-' + v.region : ''), v.qty, 'req');
+  if (v.mgmt === 'fgt') add('Support', `FC-10-${code(v)}-247-02`, v.qty, 'mand', 'One per unit');
+  else add('Subscriptions', `FC-10-${m[2]}-583-02`, v.qty, 'mand', 'One per unit');
+}
+const ADDONS = { rma: (v, add) => v.rma && add('Support', `FC-10-${code(v)}-${v.rma}-02`, v.qty, 'opt', 'One per unit') };
+const labelOf = v => `${{ indoor: '', vehicle: 'Vehicle ', rugged: 'Rugged ' }[v.site]}${v.model.replace(/^[VR]/, '')} ×${v.qty}`;
+
+// Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
+const FIELDS = [
+  { id:'site', t:'radio', err:"Choose where it goes" },
+  { id:'model', t:'sel', err:"Choose a model", val:"", req:true, ph:"Choose a model", when: v => v.site, opts: v => MODELS[v.site] || [] },
+  { id:'region', t:'sel', err:"Choose a region", val:"", req:true, ph:"Choose a region", when: v => REGIONS[v.model], hint: v => 'The code must match the country of use.', opts: v => REGIONS[v.model] ? REGIONS[v.model].map(x => [x, x === 'AM' ? 'North America (AM)' : 'Region ' + x]) : [] },
+  { id:'qty', t:'num', unit:"unit", min:1, max:999, val:1 },
+  { id:'mgmt', t:'radio', err:"Choose how to manage it" },
+  { id:'rma', t:'sel', val:"", req:false, ph:"None", avail: v => v.model && v.mgmt==='fgt' },
+];
+const CALLOUTS = [['c1', v => v.site==='vehicle'], ['c2', v => /^50G/.test(v.model)]];
+
+// ── Shared page behavior ────────────────────────────────────────────────────
+let _lastRows = [], _lastLabel = '', _lastMeta = {}, _tried = false;
+const $ = id => document.getElementById(id);
+const fid = f => (f.t === 'chk' && f.addon ? 'addon-' : 'f-') + f.id;
+const EMPTY = { radio: null, sel: '', num: 0, chk: false };
+
+// A part number by its base (no term). PN holds only part numbers found in the price list.
+function part(base, qty, kind, note) {
+  const p = PN[base];
+  if (!p) throw new Error('Not in the price list: ' + base);
+  const row = { sku: base + p[0], desc: p[1], qty, kind };
+  if (note) row.note = note;
+  if (/^-\d\d$/.test(p[0])) row.keepTerm = true;   // sold in one term only
+  return row;
+}
+
+// Values → rows, label and problems. Everything the page shows or sends comes from here.
+const SECTIONS = ['Hardware', 'Support', 'Subscriptions', 'Licenses', 'Add-ons', 'Accessories'];
+function calc(v) {
+  const errors = {};
+  for (const f of FIELDS) {
+    if (f.when && !f.when(v)) continue;
+    if ((f.t === 'radio' || (f.t === 'sel' && f.req)) && !v[f.id]) errors[fid(f)] = f.err;
+    if (f.t === 'num' && !(v[f.id] >= f.min)) errors[fid(f)] = `Enter at least ${f.min.toLocaleString()} ${f.unit}`;
+    if (f.t === 'num' && v[f.id] > f.max) errors[fid(f)] = `Enter ${f.max.toLocaleString()} or fewer`;
+  }
+  Object.entries(rules(v)).forEach(([id, msg]) => { errors[id] ||= msg; });
+  const addonParts = {}, by = {};
+  let rows = [], label = PRODUCT;
+  if (!Object.keys(errors).length) {
+    const add = (section, base, qty, kind, note) => { if (qty > 0) (by[section] ||= []).push(part(base, qty, kind, note)); };
+    const warnings = [];
+    mainRows(v, add, text => warnings.push({ sku: '⚠', desc: text, qty: null, kind: 'note' }));
+    for (const [id, fn] of Object.entries(ADDONS)) {
+      const f = FIELDS.find(x => x.id === id);
+      if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) continue;
+      const out = [];
+      fn(v, (section, base, qty, kind, note) => { if (qty > 0) out.push([section, base, qty, kind, note]); });
+      addonParts[id] = out.map(o => part(o[1], o[2], o[3], o[4]));
+      if (v[id]) out.forEach(o => add(...o));
+    }
+    rows = [...SECTIONS.filter(s => by[s]).flatMap(s => [{ section: s }, ...by[s]]), ...warnings];
+    label = `${PRODUCT} ${labelOf(v)}`;
+  }
+  const meta = { buildId: BUILD_ID, ...Object.fromEntries(Object.entries(v).filter(([, x]) => x)) };
+  return { rows, label, meta, errors, addonParts };
+}
+
+function readValues() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) { v[f.id] = EMPTY[f.t]; continue; }
+    v[f.id] = f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+  }
+  return v;
+}
+function buildRows() { return calc(readValues()); }
+
+// Show, hide and refill controls to match the choices so far.
+function syncForm() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f)), on = !f.when || f.when(v), usable = on && (!f.avail || f.avail(v));
+    $('w-' + f.id).hidden = !on;
+    if (f.avail) { setDisabled(el, !usable); $('w-' + f.id).setAttribute('aria-disabled', String(!usable)); if (!usable && f.t === 'chk') el.checked = false; }
+    if (on && f.opts) {
+      const list = f.opts(v), key = JSON.stringify(list);
+      if (el.dataset.key !== key) {
+        const was = el.value;
+        el.innerHTML = (f.ph ? `<option value="">${esc(f.ph)}</option>` : '') + list.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');
+        el.dataset.key = key;
+        el.value = list.some(o => o[0] === was) ? was : f.ph ? '' : list[0]?.[0] ?? '';
+      }
+    }
+    if (on && f.off) el.querySelectorAll('[role=radio]').forEach(b => {
+      const off = f.off(v, b.dataset.value); setDisabled(b, off);
+      if (off && b.getAttribute('aria-checked') === 'true') selectRadio(el, null);
+    });
+    v[f.id] = !usable ? EMPTY[f.t] : f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+    if (f.hint) $('h-' + f.id).textContent = usable ? f.hint(v) || '' : '';
+  }
+  CALLOUTS.forEach(([id, when]) => { $(id).hidden = !when(v); });
+  document.querySelectorAll('[data-step]').forEach(card => {
+    const wait = card.querySelector('[data-wait]');
+    if (wait) wait.hidden = [...card.querySelectorAll('[data-w]')].some(w => !w.hidden);
+  });
+}
+
+function pick(group, v) { selectRadio($('f-' + group), v); refresh(); }
+
 function generateBOM() {
-  // --- Validate ---
-  let ok = true;
-
-  if (!_selectedModel) {
-    document.getElementById('model-err').style.display = 'block';
-    ok = false;
-  } else {
-    document.getElementById('model-err').style.display = 'none';
-  }
-
-  const qtyEl = document.getElementById('f-qty');
-  const qty = parseInt(qtyEl.value, 10);
-  if (isNaN(qty) || qty < 1) {
-    qtyEl.classList.add('invalid');
-    document.getElementById('qty-err').style.display = 'block';
-    ok = false;
-  } else {
-    qtyEl.classList.remove('invalid');
-    document.getElementById('qty-err').style.display = 'none';
-  }
-
-  const m = _selectedModel ? MODELS[_selectedModel] : null;
-  let region = 'NA';
-  if (m && m.region) {
-    region = document.getElementById('f-region').value;
-  }
-
-  if (!ok) return false;
-
-  // --- Build rows ---
-  const rows = [];
-
-  // Determine hardware SKU and care code
-  let hwSku, hwDesc, careCode;
-  if (m.region) {
-    if (region === 'NA') {
-      hwSku    = m.hwSkuNA + '-x';
-      hwDesc   = m.descNA;
-      careCode = m.careCodeNA;
-    } else {
-      hwSku    = m.hwSkuEMEA + '-x';
-      hwDesc   = m.descEMEA;
-      careCode = m.careCodeEMEA;
-    }
-  } else {
-    hwSku    = m.hwSkuNote ? m.hwSku + '-x' : m.hwSku;
-    hwDesc   = m.desc;
-    careCode = m.careCode;
-  }
-
-  // For models without -x in their SKU (101G, 211G, 511G (std), rugged)
-  // Only the WiFi and vehicle variants have -x regional suffixes
-  const needsXSuffix = !!(m.hwSkuNote);
-  const finalHwSku = needsXSuffix ? hwSku : (m.hwSku || hwSku.replace('-x',''));
-
-  // ── Hardware section ──
-  rows.push({ section: 'Hardware Appliance' });
-  const hwNote = m.hwSkuNote ? m.hwSkuNote : 'Confirm SKU with distributor for region/variant';
-  rows.push({
-    sku:  finalHwSku,
-    desc: hwDesc,
-    qty:  qty,
-    kind: 'req',
-    note: needsXSuffix ? 'Confirm regional variant suffix with distributor' : 'Global SKU',
-  });
-
-  // ── Support / Management section ──
-  rows.push({ section: _selectedMgmt === 'fortigate' ? 'FortiGate-Managed — FC Premium Support (Per Unit)' : 'FortiEdge Cloud — FC Support + Management (Per Unit)' });
-
-  if (_selectedMgmt === 'fortigate') {
-    // FortiGate-managed: FC Premium Support 247
-    // For vehicle 211F/212F, there are TWO SKUs based on region (different variant codes)
-    if (m.region && region === 'NA') {
-      rows.push({
-        sku:  `FC-10-${careCode}-247-02-DD`,
-        desc: `FortiCare Premium Support for ${finalHwSku.split('-x')[0]}`,
-        qty:  qty,
-        kind: 'req',
-        note: 'Co-term -DD · per unit · NA variant',
-      });
-    } else if (m.region && region === 'EMEA') {
-      // Vehicle 211F / 212F EMEA has a different care code
-      rows.push({
-        sku:  `FC-10-${careCode}-247-02-DD`,
-        desc: `FortiCare Premium Support for ${finalHwSku.split('-x')[0]}`,
-        qty:  qty,
-        kind: 'req',
-        note: 'Co-term -DD · per unit · EMEA/APAC/LATAM variant',
-      });
-    } else {
-      rows.push({
-        sku:  `FC-10-${careCode}-247-02-DD`,
-        desc: `FortiCare Premium Support for ${m.hwSku || m.hwSkuNA}`,
-        qty:  qty,
-        kind: 'req',
-        note: 'Co-term -DD · per unit',
-      });
-    }
-  } else {
-    // FortiEdge Cloud managed: 583 SKU
-    const cloudSku = `FC-10-FEXC${m.cloudTier}-583-02-DD`;
-    const cloudDesc = m.cloudTier === 'C0'
-      ? 'FortiEdge Cloud Support + Management (Entry/Mid) for FortiExtender'
-      : 'FortiEdge Cloud Support + Management (Advanced) for FortiExtender';
-    rows.push({
-      sku:  cloudSku,
-      desc: cloudDesc,
-      qty:  qty,
-      kind: 'req',
-      note: 'Co-term -DD · per unit · Includes cloud management',
-    });
-  }
-
-  // ── Informational notes ──
-  rows.push({ section: 'Notes' });
-  rows.push({
-    sku:  '⚠',
-    desc: 'FortiExtender supports up to 2 WAN extensions per connected FortiGate. Plan FortiGate LAN extension capacity accordingly.',
-    qty:  null,
-    kind: 'note',
-    note: '',
-  });
-  if (_selectedModel === '511GW' || _selectedModel === 'V211F' || _selectedModel === 'V212F' || _selectedModel === 'V511G' || _selectedModel === 'R511G') {
-    rows.push({
-      sku:  '⚠',
-      desc: 'Models with regional or variant suffixes (-x, -AM-x): confirm exact SKU with your Fortinet distributor or account team before ordering.',
-      qty:  null,
-      kind: 'note',
-      note: '',
-    });
-  }
-  if (_selectedMgmt === 'fortigate') {
-    rows.push({
-      sku:  '⚠',
-      desc: 'FortiEdge Cloud management (FC-10-FEXC0/C2-583-02-DD) may be added as an optional upgrade if cloud visibility is required alongside FortiGate management.',
-      qty:  null,
-      kind: 'note',
-      note: '',
-    });
-  }
-
-  // --- Build meta ---
-  _lastRows  = rows;
-  _lastLabel = `${finalHwSku} ×${qty} · ${_selectedMgmt === 'fortigate' ? 'FortiGate-Managed' : 'FortiEdge Cloud'}`;
-  _lastMeta  = {
-    Model:      finalHwSku,
-    Quantity:   qty,
-    Management: _selectedMgmt === 'fortigate' ? 'FortiGate-Managed (FC Premium)' : 'FortiEdge Cloud (FC+Mgmt)',
-    Region:     (m.region) ? region : 'Global',
-    Line:       _selectedLine.charAt(0).toUpperCase() + _selectedLine.slice(1),
-  };
-
-  renderBOM(rows);
+  _tried = true;
+  const r = buildRows();
+  showErrors(r.errors);
+  if (Object.keys(r.errors).length) return false;
+  _lastRows = r.rows; _lastLabel = r.label; _lastMeta = r.meta;
   return true;
 }
 
-// ── renderBOM ──────────────────────────────────
-function renderBOM(rows) {
-  const tbody = document.getElementById('bom-tbody');
-  tbody.innerHTML = '';
-
-  const badgeMap = {
-    req:  '<span class="badge badge-req">Required</span>',
-    mand: '<span class="badge badge-mand">Mandatory</span>',
-    opt:  '<span class="badge badge-opt">Optional</span>',
-    inc:  '<span class="badge badge-inc">Included</span>',
-    note: '',
-  };
-
-  rows.forEach(r => {
-    const tr = document.createElement('tr');
-    if (r.section !== undefined) {
-      tr.className = 'section-row';
-      tr.innerHTML = `<td colspan="5">${r.section}</td>`;
-    } else {
-      tr.innerHTML = `
-        <td class="sku-cell">${esc(r.sku)}</td>
-        <td class="nc">${esc(r.desc)}</td>
-        <td style="text-align:center;">${r.qty !== null ? r.qty : ''}</td>
-        <td>${badgeMap[r.kind] || ''}</td>
-        <td class="nc">${esc(r.note || '')}</td>
-      `;
-    }
-    tbody.appendChild(tr);
+function refresh() {
+  syncForm();
+  const r = buildRows();
+  _lastRows = r.rows;
+  if (_tried) showErrors(r.errors);
+  const first = Object.values(r.errors)[0];
+  renderLines($('out'), r.rows, { empty: first ? first + ' to see the part numbers.' : 'Nothing to add yet.' });
+  renderFoot(r.label, r.rows, first);
+  Object.keys(ADDONS).forEach(id => {
+    const parts = r.addonParts[id] || [];
+    $('sku-' + id).innerHTML = parts.length ? parts.map(p => skuHtml(p.sku) + (p.qty > 1 ? ` ×${p.qty.toLocaleString()}` : '')).join(', ') : '—';
   });
-
-  // Meta bar
-  const meta = _lastMeta;
-  document.getElementById('bom-meta').textContent =
-    `Model: ${meta.Model} · Qty: ${meta.Quantity} · Mgmt: ${meta.Management} · Region: ${meta.Region}`;
-
-  const sec = document.getElementById('bom-section');
-  sec.style.display = '';
-  sec.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 
-// ── addToProjectBOM ────────────────────────────
 function addToProjectBOM() {
-  if (!generateBOM()) return;
-  if (window.parent && window.parent !== window) {
-    window.parent.postMessage({
-      type:    'FORTIBOM_ADD',
-      product: 'FortiExtender',
-      label:   _lastLabel,
-      rows:    _lastRows,
-      meta:    _lastMeta,
-    }, '*');
-  }
-  const smsg = document.getElementById('smsg');
-  smsg.textContent = '✓ Added to BOM.';
-  smsg.style.color = '#2E7D32';
+  if (!generateBOM()) { focusFirstError(); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:_lastLabel, rows:cartRowsFrom(_lastRows), meta:_lastMeta });
+  flashAdded($('add-btn'));
+  announce(`Added ${_lastLabel} to your BOM.`);
+  return true;
 }
 
-// ── resetForm ─────────────────────────────────
 function resetForm() {
-  selectLine('standard');
-  _selectedModel = null;
-  _selectedMgmt  = 'fortigate';
-  document.getElementById('f-qty').value = '1';
-  document.getElementById('f-qty').classList.remove('invalid');
-  document.getElementById('qty-err').style.display = 'none';
-  document.getElementById('model-err').style.display = 'none';
-  document.getElementById('region-group').style.display = 'none';
-  selectMgmt('fortigate');
-  document.getElementById('bom-section').style.display = 'none';
-  clearMsg();
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if (f.t === 'radio') selectRadio(el, null); else if (f.t === 'chk') el.checked = false; else el.value = f.val;
+  }
+  _tried = false; showErrors({});
+  refresh();
 }
 
-// ── copyTSV ────────────────────────────────────
-function copyTSV() {
-  const lines = ['Part Number\tDescription\tQty\tType\tNotes'];
-  _lastRows.forEach(r => {
-    if (r.section !== undefined) {
-      lines.push(`### ${r.section}\t\t\t\t`);
-    } else {
-      const kindLabel = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included', note:'Note' };
-      lines.push([r.sku, r.desc, r.qty !== null ? r.qty : '', kindLabel[r.kind] || '', r.note || ''].join('\t'));
-    }
-  });
-  navigator.clipboard.writeText(lines.join('\n')).then(() => {
-    const smsg = document.getElementById('smsg');
-    smsg.textContent = '✓ TSV copied to clipboard.';
-    smsg.style.color = '#2E7D32';
-    setTimeout(() => { if (smsg.textContent.includes('TSV')) smsg.textContent = ''; }, 3000);
-  });
+function toggleCmp(btn) {
+  const rows = document.querySelectorAll('#cmp .cmp-extra'), show = rows[0].hidden;
+  rows.forEach(r => { r.hidden = !show; });
+  btn.textContent = show ? 'Show fewer rows' : btn.dataset.more;
+  btn.setAttribute('aria-expanded', String(show));
 }
 
-// ── esc helper ────────────────────────────────
-function esc(s) {
-  return String(s)
-    .replace(/&/g,'&amp;')
-    .replace(/</g,'&lt;')
-    .replace(/>/g,'&gt;')
-    .replace(/"/g,'&quot;');
+const _examples = {
+};
+const _exQty = {};
+function renderExamples() {
+  const el = $('ex-list'); if (!el) return;
+  el.innerHTML = Object.entries(_examples).map(([id, ex]) => {
+    const c = lineCounts(ex.rows);
+    return `<section class="card example-card" data-fb-role="example-card" data-example-id="${id}" aria-labelledby="h-ex-${id}">
+      <div class="card-h"><h2 id="h-ex-${id}">${esc(ex.title)}</h2><span class="card-m">${plural(c.lines, 'line item', 'line items')}</span></div>
+      <p>${esc(ex.scenario)}</p>
+      <ul class="lines edit" id="ex-${id}" aria-label="Part numbers in ${esc(ex.title)}"></ul>
+      <div class="acts">
+        <button type="button" class="tb-btn" data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')">${IC.plus}Add to BOM</button>
+        <button type="button" class="lnk" data-fb-role="reset-example" data-example-id="${id}" onclick="resetExample('${id}')">Reset quantities</button>
+      </div>
+    </section>`;
+  }).join('');
+  Object.entries(_examples).forEach(([id, ex]) => renderLines($('ex-' + id), ex.rows, { edit:id }));
 }
+function onExampleQty(inp) { (_exQty[inp.dataset.ex] ||= {})[inp.dataset.i] = Math.max(0, parseInt(inp.value, 10) || 0); }
+function readExampleRows(id) { const ex = _examples[id]; return ex ? ex.rows.map((r, i) => r.sku ? { ...r, qty: _exQty[id]?.[i] ?? r.qty } : r) : []; }
+function addExampleToProjectBOM(id) {
+  const ex = _examples[id]; if (!ex) return false;
+  const rows = cartRowsFrom(readExampleRows(id)).filter(r => r.qty > 0);
+  if (!rows.length) { announce('Set at least one quantity above zero.'); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:`${PRODUCT} · ${ex.title}`, rows, meta:{ buildId:BUILD_ID, source:'example', exampleId:id } });
+  flashAdded(document.querySelector(`[data-fb-role=add-example][data-example-id="${id}"]`));
+  announce(`Added ${ex.title} to your BOM.`);
+  return true;
+}
+function resetExample(id) { delete _exQty[id]; if (_examples[id]) renderLines($('ex-' + id), _examples[id].rows, { edit:id }); }
+
+// Build report (?qa=1): one entry per part number, from the same table the page orders from.
+const BUILD_REPORT = Object.entries(PN).map(([base, p]) => ({ sku: base + p[0], r: p[2] ? '⚠ ' + p[2] : '✓ exact', note: p[1] }));
+if (new URLSearchParams(location.search).get('qa') === '1') {
+  $('tab-buildreport').hidden = false;
+  $('br-list').innerHTML = BUILD_REPORT.map(x =>
+    `<li class="ln"><div class="ln-main"><span class="sk">${esc(x.sku)}</span><span class="ln-note">${esc(x.note)}</span><span class="ln-m"><span class="tag ${x.r[0] === '✓' ? 'k-ok' : 'k-warn'}">${esc(x.r)}</span></span></div></li>`).join('');
+}
+
+// For agents and tests: read the page and drive it without clicking.
+window.fabricbomPage = Object.freeze({
+  schemaVersion: '2.0.2',
+  product: PRODUCT,
+  buildId: BUILD_ID,
+  getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
+  getState() {
+    const r = buildRows();
+    return {
+      activeTab: document.querySelector('[role="tab"][aria-selected="true"]')?.dataset.panel || null,
+      fields: Object.fromEntries(Object.keys(this.getMeta().form).map(id => {
+        const el = $(id);
+        return [id, el.matches('[role=radiogroup]') ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null : el.type === 'checkbox' ? el.checked : el.value];
+      })),
+      label: r.label, rows: r.rows.map(x => ({ ...x })), problems: { ...r.errors },
+    };
+  },
+  setTab(id) { switchTab(id); },
+  setField(id, value) {
+    const el = $(id); if (!el || el.getAttribute('aria-disabled') === 'true' || el.disabled) return false;
+    if (el.matches('[role=radiogroup]')) { const b = el.querySelector(`[role=radio][data-value="${value}"]:not([aria-disabled="true"])`); if (!b) return false; b.click(); return true; }
+    if (el.type === 'checkbox') el.checked = !!value; else el.value = String(value);
+    el.dispatchEvent(new Event(el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'input', { bubbles:true }));
+    return true;
+  },
+  setModel(id) { return this.setField(MODEL_FIELD, id); },
+  setQuantity(n) { return this.setField(QTY_FIELD, n); },
+  setAddon(id, on) { return this.setField('addon-' + id, on); },
+  preview() { return generateBOM(); },
+  addToProject() { return addToProjectBOM(); },
+  reset() { resetForm(); },
+  listExamples() { return Object.keys(_examples); },
+  addExample(id) { return addExampleToProjectBOM(id); },
+});
+
+renderExamples();
+refresh();
 </script>
 </body>
 </html>
