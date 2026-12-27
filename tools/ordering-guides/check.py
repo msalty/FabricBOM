@@ -23,8 +23,9 @@ BASELINES = HERE / "baselines"
 # The source of truth: Fortinet's own list of its current ordering guides
 INDEX = "https://docs.fortinet.com/ordering-guides"
 
-# FDD-OG-R13-20261020. FortiAP's guide uses "OS"; FortiPresence only has a datasheet.
-REVISION = r"[A-Z]{2,8}-%s-R\d+-\d{7,8}"
+# FDD-OG-R13-20261020, FortiSOC-OG-R25-20261208. FortiAP's guide uses "OS"; FortiPresence
+# only has a datasheet.
+REVISION = r"[A-Z][A-Za-z]{1,9}-%s-R\d+-\d{7,8}"
 # FC-10-F120G-1329-02-DD: only the model code (F120G) and service code (1329) are
 # compared. Guides wrap the rest of the part number across lines, and pages often
 # build it from the two codes.
@@ -35,9 +36,10 @@ OTHER = re.compile(r"(?<![A-Z0-9-])F(?!C[0-9A-Z]?-)[A-Z]{1,4}-[A-Z0-9]*\d[A-Z0-9
 
 
 def find_revision(text):
-    """The document id. Falls back to the datasheet id only if there is no guide id."""
-    for kind in ("(?:OG|OS)", "DAT"):
-        found = sorted(set(re.findall(r"(?<![A-Z])" + REVISION % kind, text)))
+    """The document id. Falls back to the datasheet id only if there is no guide id, then to
+    a date: FortiNDR's guide has no id, so its page cites "dated 2026-11-03"."""
+    for pattern in (REVISION % "(?:OG|OS)", REVISION % "DAT", r"dated \d{4}-\d{2}-\d{2}"):
+        found = sorted(set(re.findall(r"(?<![A-Za-z])" + pattern, text)))
         if found:
             if len(found) > 1:
                 raise ValueError("cites more than one revision: " + ", ".join(found))
@@ -98,7 +100,9 @@ def read_guide(url):
             for table in page.extract_tables():
                 cells += [cell for row in table for cell in row if cell]
             lines += (page.extract_text() or "").splitlines()
-    revision = find_revision("\n".join(lines))
+        modified = re.match(r"D:(\d{4})(\d\d)(\d\d)", pdf.metadata.get("ModDate") or "")
+    text = "\n".join(lines)
+    revision = find_revision(text + "\ndated %s-%s-%s" % modified.groups() if modified else text)
     services, other = part_numbers(cells + lines)
     return {
         "revision": revision,

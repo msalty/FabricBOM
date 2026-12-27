@@ -411,7 +411,7 @@
       "max": 200,
       "when": "v.dep==='daas'"
     },
-    "f-br": {
+    "f-brs": {
       "label": "Branch sites",
       "kind": "number",
       "min": 0,
@@ -423,7 +423,7 @@
       "kind": "number",
       "min": 2,
       "max": 128,
-      "when": "v.sites || v.br > 0"
+      "when": "v.sites || v.brs > 0"
     },
     "f-edge": {
       "label": "Edge device at each branch",
@@ -434,7 +434,7 @@
         "100H"
       ],
       "required": true,
-      "when": "v.sites || v.br > 0"
+      "when": "v.sites || v.brs > 0"
     },
     "f-rma": {
       "label": "Priority RMA",
@@ -524,11 +524,11 @@
 <p class="hint" id="h-sites" role="status" aria-live="polite"></p>
 <p class="field-err" data-err-for="f-sites" role="alert" hidden></p>
 </div>
-<div class="fld" id="w-br" data-w hidden>
-<label for="f-br">Branch sites</label>
-<div class="step"><button type="button" aria-label="Fewer branch sites" onclick="stepQty('f-br',-1)">−</button><input id="f-br" type="number" inputmode="numeric" min="0" max="200" value="0" oninput="refresh()"><button type="button" aria-label="More branch sites" onclick="stepQty('f-br',1)">+</button></div>
-<p class="hint" id="h-br" role="status" aria-live="polite"></p>
-<p class="field-err" data-err-for="f-br" role="alert" hidden></p>
+<div class="fld" id="w-brs" data-w hidden>
+<label for="f-brs">Branch sites</label>
+<div class="step"><button type="button" aria-label="Fewer branch sites" onclick="stepQty('f-brs',-1)">−</button><input id="f-brs" type="number" inputmode="numeric" min="0" max="200" value="0" oninput="refresh()"><button type="button" aria-label="More branch sites" onclick="stepQty('f-brs',1)">+</button></div>
+<p class="hint" id="h-brs" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-brs" role="alert" hidden></p>
 </div>
 <div class="fld" id="w-per" data-w hidden>
 <label for="f-per">VLANs per branch</label>
@@ -838,7 +838,7 @@ const PN = {
   "FDR-100G": ["", "FortiDeceptorRugged-100G"],
   "LIC-FDC-WIN": ["", "FortiDeceptor Windows License"],
 };
-const branches = v => v.dep === 'daas' ? v.sites : v.br || 0;
+const branches = v => v.dep === 'daas' ? v.sites : v.brs || 0;
 // VLANs the main subscription covers. The Edge 100H subscription brings 2 per site.
 const branchVlans = v => branches(v) * (v.edge === '100H' ? Math.max(0, v.per - 2) : v.per || 0);
 const total = v => (v.dep === 'daas' ? 0 : v.vlan) + branchVlans(v);
@@ -871,16 +871,16 @@ const ADDONS = {
   },
   win: (v, add) => add('Licenses', 'LIC-FDC-WIN', v.win, 'opt', 'Two decoys each'),
 };
-const labelOf = v => v.dep === 'daas' ? `DaaS · ${v.sites} site${v.sites === 1 ? "" : "s"}` : `${{ vm: 'VM', hw: '1000G', rug: 'Rugged' }[v.dep]} · ${total(v)} VLAN${v.br && v.dep !== 'hw' ? ` +${v.br} site${v.br === 1 ? "" : "s"}` : ''}`;
+const labelOf = v => v.dep === 'daas' ? `DaaS · ${v.sites} site${v.sites === 1 ? "" : "s"}` : `${{ vm: 'VM', hw: '1000G', rug: 'Rugged' }[v.dep]} · ${total(v)} VLAN${v.brs && v.dep !== 'hw' ? ` +${v.brs} site${v.brs === 1 ? "" : "s"}` : ''}`;
 
 // Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
 const FIELDS = [
   { id:'dep', t:'radio', err:"Choose a deployment type" },
   { id:'vlan', t:'num', unit:"VLANs", min:2, max:256, val:2, when: v => v.dep && v.dep!=='daas', hint: v => 'Minimum 2. Count a network larger than /24 as two.' },
   { id:'sites', t:'num', unit:"sites", min:1, max:200, val:1, when: v => v.dep==='daas', hint: v => 'Each site needs one Edge device' },
-  { id:'br', t:'num', unit:"sites", min:0, max:200, val:0, when: v => v.dep==='vm' || v.dep==='hw', hint: v => v.br ? 'Each site needs one Edge device' : 'None' },
-  { id:'per', t:'num', unit:"VLANs", min:2, max:128, val:2, when: v => v.sites || v.br > 0 },
-  { id:'edge', t:'radio', err:"Choose an Edge device", when: v => v.sites || v.br > 0 },
+  { id:'brs', t:'num', unit:"sites", min:0, max:200, val:0, when: v => v.dep==='vm' || v.dep==='hw', hint: v => v.brs ? 'Each site needs one Edge device' : 'None' },
+  { id:'per', t:'num', unit:"VLANs", min:2, max:128, val:2, when: v => v.sites || v.brs > 0 },
+  { id:'edge', t:'radio', err:"Choose an Edge device", when: v => v.sites || v.brs > 0 },
   { id:'rma', t:'sel', val:"", req:false, ph:"None", avail: v => v.dep==='hw' || v.dep==='rug' || v.edge==='100G' || v.edge==='100H' },
   { id:'win', t:'num', unit:"license", min:0, max:15, val:0, avail: v => v.dep && v.dep!=='daas' },
 ];
