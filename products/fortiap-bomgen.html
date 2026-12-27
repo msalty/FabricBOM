@@ -1,670 +1,1548 @@
 <!DOCTYPE html>
+<!--
+  FabricBOM Build Report
+  Product: FortiAP
+  Spec: fabricbom-bomgen-spec-v2.0.2
+  Source ordering guide: FAP-OS-R18-20260702
+  Price list verified against: 2026Q4 Mid Price list AMER (effective 2026-12-07)
+  Generated: 2026-12-27
+
+  SKU Reconciliation:
+  ✓  exact                           FAP-221K-A
+  ✓  exact                           FAP-221K-B
+  ✓  exact                           FAP-221K-D
+  ✓  exact                           FAP-221K-E
+  ✓  exact                           FAP-221K-F
+  ✓  exact                           FAP-221K-H
+  ✓  exact                           FAP-221K-I
+  ✓  exact                           FAP-221K-N
+  ✓  exact                           FAP-221K-P
+  ✓  exact                           FAP-221K-S
+  ✓  exact                           FAP-221K-T
+  ✓  exact                           FAP-221K-V
+  ✓  exact                           FAP-221K-Y
+  ✓  exact                           FAP-222KL-A
+  ✓  exact                           FAP-222KL-B
+  ✓  exact                           FAP-222KL-D
+  ✓  exact                           FAP-222KL-E
+  ✓  exact                           FAP-222KL-H
+  ✓  exact                           FAP-222KL-I
+  ✓  exact                           FAP-222KL-N
+  ✓  exact                           FAP-222KL-P
+  ✓  exact                           FAP-222KL-S
+  ✓  exact                           FAP-222KL-T
+  ✓  exact                           FAP-222KL-V
+  ✓  exact                           FAP-222KL-Y
+  ✓  exact                           FAP-231K-A
+  ✓  exact                           FAP-231K-B
+  ✓  exact                           FAP-231K-C
+  ✓  exact                           FAP-231K-D
+  ✓  exact                           FAP-231K-E
+  ✓  exact                           FAP-231K-F
+  ✓  exact                           FAP-231K-H
+  ✓  exact                           FAP-231K-I
+  ✓  exact                           FAP-231K-J
+  ✓  exact                           FAP-231K-K
+  ✓  exact                           FAP-231K-N
+  ✓  exact                           FAP-231K-P
+  ✓  exact                           FAP-231K-S
+  ✓  exact                           FAP-231K-T
+  ✓  exact                           FAP-231K-U
+  ✓  exact                           FAP-231K-V
+  ✓  exact                           FAP-231K-Y
+  ✓  exact                           FAP-234G-A
+  ✓  exact                           FAP-234G-B
+  ✓  exact                           FAP-234G-D
+  ✓  exact                           FAP-234G-E
+  ✓  exact                           FAP-234G-EO
+  ✓  exact                           FAP-234G-I
+  ✓  exact                           FAP-234G-J
+  ✓  exact                           FAP-234G-N
+  ✓  exact                           FAP-234G-P
+  ✓  exact                           FAP-234G-S
+  ✓  exact                           FAP-234G-T
+  ✓  exact                           FAP-234G-U
+  ✓  exact                           FAP-234G-V
+  ✓  exact                           FAP-234G-Y
+  ✓  exact                           FAP-23JF-A
+  ✓  exact                           FAP-23JF-B
+  ✓  exact                           FAP-23JF-D
+  ✓  exact                           FAP-23JF-E
+  ✓  exact                           FAP-23JF-I
+  ✓  exact                           FAP-23JF-J
+  ✓  exact                           FAP-23JF-K
+  ✓  exact                           FAP-23JF-N
+  ✓  exact                           FAP-23JF-P
+  ✓  exact                           FAP-23JF-S
+  ✓  exact                           FAP-23JF-T
+  ✓  exact                           FAP-23JF-U
+  ✓  exact                           FAP-23JF-V
+  ✓  exact                           FAP-23JF-Y
+  ✓  exact                           FAP-23JK-A
+  ✓  exact                           FAP-23JK-B
+  ✓  exact                           FAP-23JK-D
+  ✓  exact                           FAP-23JK-E
+  ✓  exact                           FAP-23JK-H
+  ✓  exact                           FAP-23JK-I
+  ✓  exact                           FAP-23JK-N
+  ✓  exact                           FAP-23JK-P
+  ✓  exact                           FAP-23JK-S
+  ✓  exact                           FAP-23JK-V
+  ✓  exact                           FAP-23JK-Y
+  ✓  exact                           FAP-241K-A
+  ✓  exact                           FAP-241K-B
+  ✓  exact                           FAP-241K-D
+  ✓  exact                           FAP-241K-E
+  ✓  exact                           FAP-241K-F
+  ✓  exact                           FAP-241K-H
+  ✓  exact                           FAP-241K-I
+  ✓  exact                           FAP-241K-N
+  ✓  exact                           FAP-241K-P
+  ✓  exact                           FAP-241K-S
+  ✓  exact                           FAP-241K-T
+  ✓  exact                           FAP-241K-U
+  ✓  exact                           FAP-241K-V
+  ✓  exact                           FAP-241K-Y
+  ✓  exact                           FAP-243K-A
+  ✓  exact                           FAP-243K-B
+  ✓  exact                           FAP-243K-D
+  ✓  exact                           FAP-243K-E
+  ✓  exact                           FAP-243K-F
+  ✓  exact                           FAP-243K-H
+  ✓  exact                           FAP-243K-I
+  ✓  exact                           FAP-243K-N
+  ✓  exact                           FAP-243K-P
+  ✓  exact                           FAP-243K-S
+  ✓  exact                           FAP-243K-T
+  ✓  exact                           FAP-243K-V
+  ✓  exact                           FAP-243K-Y
+  ✓  exact                           FAP-244K-A
+  ✓  exact                           FAP-244K-B
+  ✓  exact                           FAP-244K-D
+  ✓  exact                           FAP-244K-E
+  ✓  exact                           FAP-244K-EO
+  ✓  exact                           FAP-244K-F
+  ✓  exact                           FAP-244K-H
+  ✓  exact                           FAP-244K-I
+  ✓  exact                           FAP-244K-N
+  ✓  exact                           FAP-244K-P
+  ✓  exact                           FAP-244K-S
+  ✓  exact                           FAP-244K-T
+  ✓  exact                           FAP-244K-V
+  ✓  exact                           FAP-244K-Y
+  ✓  exact                           FAP-400-RMNT-20
+  ✓  exact                           FAP-400-SMNT-20
+  ✓  exact                           FAP-432G-A
+  ✓  exact                           FAP-432G-B
+  ✓  exact                           FAP-432G-D
+  ✓  exact                           FAP-432G-E
+  ✓  exact                           FAP-432G-EO
+  ✓  exact                           FAP-432G-I
+  ✓  exact                           FAP-432G-K
+  ✓  exact                           FAP-432G-N
+  ✓  exact                           FAP-432G-P
+  ✓  exact                           FAP-432G-S
+  ✓  exact                           FAP-432G-T
+  ✓  exact                           FAP-432G-V
+  ✓  exact                           FAP-432G-Y
+  ✓  exact                           FAP-441K-A
+  ✓  exact                           FAP-441K-B
+  ✓  exact                           FAP-441K-C
+  ✓  exact                           FAP-441K-D
+  ✓  exact                           FAP-441K-E
+  ✓  exact                           FAP-441K-F
+  ✓  exact                           FAP-441K-H
+  ✓  exact                           FAP-441K-I
+  ✓  exact                           FAP-441K-J
+  ✓  exact                           FAP-441K-K
+  ✓  exact                           FAP-441K-N
+  ✓  exact                           FAP-441K-P
+  ✓  exact                           FAP-441K-S
+  ✓  exact                           FAP-441K-T
+  ✓  exact                           FAP-441K-V
+  ✓  exact                           FAP-441K-Y
+  ✓  exact                           FAP-443K-A
+  ✓  exact                           FAP-443K-B
+  ✓  exact                           FAP-443K-D
+  ✓  exact                           FAP-443K-E
+  ✓  exact                           FAP-443K-H
+  ✓  exact                           FAP-443K-I
+  ✓  exact                           FAP-443K-K
+  ✓  exact                           FAP-443K-N
+  ✓  exact                           FAP-443K-P
+  ✓  exact                           FAP-443K-S
+  ✓  exact                           FAP-443K-T
+  ✓  exact                           FAP-443K-V
+  ✓  exact                           FAP-443K-Y
+  ✓  exact                           FAP-ALL-MTL-5
+  ✓  exact                           FAP-BRKT-MNT-5
+  ✓  exact                           FAP-DESK-JK-10PK
+  ✓  exact                           FAP-ENC-12X10
+  ✓  exact                           FAP-LGHT-ARST-1PACK
+  ✓  exact                           FAP-MNT-GBOX-10PK
+  ✓  exact                           FAP-MNT-ODR-5PK
+  ✓  exact                           FC-10-APGIS-768-02-DD
+  ✓  exact                           FC-10-F22KL-210-02-DD
+  ✓  exact                           FC-10-F22KL-211-02-DD
+  ✓  exact                           FC-10-F22KL-212-02-DD
+  ✓  exact                           FC-10-F22KL-247-02-DD
+  ✓  exact                           FC-10-F22KL-284-02-DD
+  ✓  exact                           FC-10-F22KL-301-02-DD
+  ✓  exact                           FC-10-F22KL-595-02-DD
+  ✓  exact                           FC-10-F244K-210-02-DD
+  ✓  exact                           FC-10-F244K-211-02-DD
+  ✓  exact                           FC-10-F244K-212-02-DD
+  ✓  exact                           FC-10-F244K-247-02-DD
+  ✓  exact                           FC-10-F244K-284-02-DD
+  ✓  exact                           FC-10-F244K-301-02-DD
+  ✓  exact                           FC-10-F244K-595-02-DD
+  ✓  exact                           FC-10-FP41K-210-02-DD
+  ✓  exact                           FC-10-FP41K-211-02-DD
+  ✓  exact                           FC-10-FP41K-212-02-DD
+  ✓  exact                           FC-10-FP41K-247-02-DD
+  ✓  exact                           FC-10-FP41K-284-02-DD
+  ✓  exact                           FC-10-FP41K-301-02-DD
+  ✓  exact                           FC-10-FP41K-595-02-DD
+  ✓  exact                           FC-10-FP43K-210-02-DD
+  ✓  exact                           FC-10-FP43K-211-02-DD
+  ✓  exact                           FC-10-FP43K-212-02-DD
+  ✓  exact                           FC-10-FP43K-247-02-DD
+  ✓  exact                           FC-10-FP43K-284-02-DD
+  ✓  exact                           FC-10-FP43K-301-02-DD
+  ✓  exact                           FC-10-FP43K-595-02-DD
+  ✓  exact                           FC-10-FPCLD-169-02-DD
+  ✓  exact                           FC-10-MGT0A-639-02-DD
+  ✓  exact                           FC-10-P221K-210-02-DD
+  ✓  exact                           FC-10-P221K-211-02-DD
+  ✓  exact                           FC-10-P221K-212-02-DD
+  ✓  exact                           FC-10-P221K-247-02-DD
+  ✓  exact                           FC-10-P221K-284-02-DD
+  ✓  exact                           FC-10-P221K-301-02-DD
+  ✓  exact                           FC-10-P221K-595-02-DD
+  ✓  exact                           FC-10-P231K-210-02-DD
+  ✓  exact                           FC-10-P231K-211-02-DD
+  ✓  exact                           FC-10-P231K-212-02-DD
+  ✓  exact                           FC-10-P231K-247-02-DD
+  ✓  exact                           FC-10-P231K-284-02-DD
+  ✓  exact                           FC-10-P231K-301-02-DD
+  ✓  exact                           FC-10-P231K-595-02-DD
+  ✓  exact                           FC-10-P234G-210-02-DD
+  ✓  exact                           FC-10-P234G-211-02-DD
+  ✓  exact                           FC-10-P234G-212-02-DD
+  ✓  exact                           FC-10-P234G-247-02-DD
+  ✓  exact                           FC-10-P234G-284-02-DD
+  ✓  exact                           FC-10-P234G-301-02-DD
+  ✓  exact                           FC-10-P234G-595-02-DD
+  ✓  exact                           FC-10-P23JF-210-02-DD
+  ✓  exact                           FC-10-P23JF-211-02-DD
+  ✓  exact                           FC-10-P23JF-212-02-DD
+  ✓  exact                           FC-10-P23JF-247-02-DD
+  ✓  exact                           FC-10-P23JF-284-02-DD
+  ✓  exact                           FC-10-P23JF-301-02-DD
+  ✓  exact                           FC-10-P23JF-595-02-DD
+  ✓  exact                           FC-10-P23JK-210-02-DD
+  ✓  exact                           FC-10-P23JK-211-02-DD
+  ✓  exact                           FC-10-P23JK-212-02-DD
+  ✓  exact                           FC-10-P23JK-247-02-DD
+  ✓  exact                           FC-10-P23JK-284-02-DD
+  ✓  exact                           FC-10-P23JK-301-02-DD
+  ✓  exact                           FC-10-P23JK-595-02-DD
+  ✓  exact                           FC-10-P241K-210-02-DD
+  ✓  exact                           FC-10-P241K-211-02-DD
+  ✓  exact                           FC-10-P241K-212-02-DD
+  ✓  exact                           FC-10-P241K-247-02-DD
+  ✓  exact                           FC-10-P241K-284-02-DD
+  ✓  exact                           FC-10-P241K-301-02-DD
+  ✓  exact                           FC-10-P241K-595-02-DD
+  ✓  exact                           FC-10-P243K-210-02-DD
+  ✓  exact                           FC-10-P243K-211-02-DD
+  ✓  exact                           FC-10-P243K-212-02-DD
+  ✓  exact                           FC-10-P243K-247-02-DD
+  ✓  exact                           FC-10-P243K-284-02-DD
+  ✓  exact                           FC-10-P243K-301-02-DD
+  ✓  exact                           FC-10-P243K-595-02-DD
+  ✓  exact                           FC-10-P432G-210-02-DD
+  ✓  exact                           FC-10-P432G-211-02-DD
+  ✓  exact                           FC-10-P432G-212-02-DD
+  ✓  exact                           FC-10-P432G-247-02-DD
+  ✓  exact                           FC-10-P432G-284-02-DD
+  ✓  exact                           FC-10-P432G-301-02-DD
+  ✓  exact                           FC-10-P432G-595-02-DD
+  ✓  exact                           GPI-130
+  ✓  exact                           GPI-145
+  ✓  exact                           SP-FAP200-PA-US
+  ✓  exact                           SP-FAP23J-PA-10
+  ✓  exact                           SP-FAP250-PA-10
+  ✓  exact                           SP-FAP400-PA-US
+
+  Open questions:
+  - FAP-432FR is in guide R18, but the price list has only 12-month support for it, no hardware. Left off.
+  - FortiAP HD models (FAP-HD-224KL, 224KR, 441K, 444KN, 444KW) are on the price list but not in guide R18. Left off.
+  - Neither source lists which countries each region code covers, so the page shows the letters alone.
+  - The FortiAP agentic operations service (1428) is on the price list but not in the guide. Left off.
+  - External antennas (FANT part numbers) are on the price list without a list of matching FortiAP models. Left off.
+
+  Notes:
+  - The guide prints FC-10-90AP1-639 for cloud management and FC-10-APGIS-763 in one cell. The price list sells FC-10-MGT0A-639 and FC-10-APGIS-768, so the page uses those.
+  - FortiCare Essential (314) is left off: the price list says it is for renewal only, not with new hardware.
+  - Accessories follow the "compatible with" text in the price list descriptions.
+-->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FortiAP – BOM Generator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FortiAP BOM builder — FabricBOM</title>
+<meta name="description" content="Build a FortiAP bill of materials: a location, access point and support, then add the part numbers to your FabricBOM BOM.">
+<meta name="robots" content="noindex">
+<meta name="build-timestamp" content="2026-12-27T18:00:00Z">
+<meta name="build-id" content="fortiap-bomgen-20261227-180000">
 <style>
-  :root {
-    --red:#EE3124; --border:#DDE1E9; --bg:#F2F4F7; --white:#FFFFFF;
-    --text:#2A2F3A; --text2:#6B7589; --textm:#9BA5BA;
-    --sh:#F7F9FC; --ib:#C8CDD9; --th:#EEF1F6; --ts:#F7F9FC;
-    --info-bg:#EEF3FF; --info-b:#B8CBF5; --info-t:#3557A5;
-    --warn-bg:#FFF8EE; --warn-b:#F5D9A0; --warn-t:#8A5800;
-    --ok-bg:#F0FAF0; --ok-b:#9FD8A0; --ok-t:#1E6B20;
-    --w7-bg:#F5F0FF; --w7-b:#C8B8F5; --w7-t:#4A2A8A;
-    --w6e-bg:#EEF3FF; --w6e-b:#B8CBF5; --w6e-t:#2A4A8A;
-    --w6-bg:#F0F7FF; --w6-b:#9EC8F5; --w6-t:#1A4E82;
+  /* ── FabricBOM product page kit v2.0.1 ─────────────────────────────────────
+     Paste verbatim. Product-specific CSS goes in the block marked
+     "Product-specific" below it, and must use these tokens. */
+  :root{
+    --text:#2A2F3A; --label:#4A5168; --muted:#6B7589; --faint:#8C94A6; --icon:#AEB5C3;
+    --line:#E6E9EF; --line2:#EEF0F4; --input:#C8CDD9; --bg:#F2F4F7;
+    --red:#EE3124; --red-h:#D42A1E; --red-bg:#FDECEA; --link:#C0392B; --link-h:#962D22;
+    --blue:#1A4E82; --green:#1E7A45; --err:#B3261E;
+    --warn-bg:#FFF4E0; --warn-b:#F0D9A8; --warn-t:#8A5300; --warn-ink:#5C3A00;
+    --info-bg:#EEF3FB; --info-b:#CFDCEF; --info-ink:#1E3A5F;
+    --ring:0 0 0 3px rgba(238,49,36,.14);
+    --pad:32px; --max:1180px;
   }
   *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:13px;line-height:1.5;padding:20px;min-height:100vh;}
+  html{-webkit-text-size-adjust:100%;}
+  body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;}
+  [hidden]{display:none!important;}
+  button,input,select,textarea{font:inherit;color:inherit;}
+  fieldset{border:none;min-width:0;}
+  :focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  i[data-ic]{display:inline-block;width:14px;height:14px;flex-shrink:0;}   /* holds the space until drawIcons() runs */
 
-  .ph{background:var(--white);border:1px solid var(--border);border-radius:4px;padding:14px 20px;margin-bottom:14px;display:flex;align-items:center;gap:14px;}
-  .ph-icon{width:36px;height:36px;background:var(--red);border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-  .ph-icon svg{width:20px;height:20px;}
-  .ph h1{font-size:16px;font-weight:600;}
-  .ph .sub{font-size:11px;color:var(--text2);margin-top:2px;}
+  /* Page frame */
+  .pg{width:100%;max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:28px var(--pad) 32px;display:flex;flex-direction:column;gap:20px;flex:1 0 auto;}
+  .tab-panel{display:flex;flex-direction:column;gap:20px;min-width:0;}
 
-  .card{background:var(--white);border:1px solid var(--border);border-radius:4px;margin-bottom:14px;overflow:hidden;}
-  .ch{background:var(--sh);border-bottom:1px solid var(--border);padding:9px 18px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
-  .ch h2{font-size:11px;font-weight:700;color:var(--text);letter-spacing:.04em;text-transform:uppercase;}
-  .ch .badge{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;background:var(--red);color:#fff;border-radius:2px;padding:1px 6px;margin-left:auto;}
-  .cb{padding:18px;}
+  /* Header (the app's breadcrumb sits above it) */
+  .pg-head{display:flex;flex-direction:column;gap:6px;}
+  .pg-title{display:flex;align-items:center;gap:12px;min-width:0;}
+  /* product icon: the library's white file on Fortinet red, the same file the app's sidebar shows */
+  .pg-ic{width:40px;height:40px;border-radius:10px;flex-shrink:0;background:var(--red) var(--ic,none) center/62% no-repeat;}
+  .pg-head h1{font-size:26px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;}
+  .pg-sub{font-size:14px;color:var(--label);max-width:720px;}
+  .pg-src{display:flex;align-items:flex-start;gap:6px;font-size:13px;color:var(--muted);}
+  .pg-src svg{flex-shrink:0;margin-top:2px;color:var(--faint);}
 
-  /* FILTER BAR */
-  .seg-bar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;}
-  .seg-btn{padding:5px 12px;border-radius:3px;border:1px solid var(--ib);background:var(--white);color:var(--text2);font-size:12px;cursor:pointer;font-family:inherit;transition:all .12s;}
-  .seg-btn:hover{background:var(--sh);border-color:#9BA5BA;}
-  .seg-btn.active{background:var(--red);border-color:var(--red);color:#fff;font-weight:500;}
+  /* Buttons and links */
+  .tb-btn{height:40px;padding:0 14px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;font-weight:600;color:var(--text);display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s;}
+  .tb-btn:hover{background:#F7F8FA;border-color:var(--icon);}
+  .tb-btn:disabled{opacity:.45;cursor:default;}
+  .tb-btn svg{flex-shrink:0;}
+  .tb-primary{background:var(--red);border-color:var(--red);color:#fff;}
+  .tb-primary:hover{background:var(--red-h);border-color:var(--red-h);}
+  .tb-btn.is-done{background:var(--green);border-color:var(--green);color:#fff;}
+  .tb-sm{height:34px;padding:0 12px;font-size:13px;border-radius:6px;}
+  .lnk{background:none;border:none;padding:6px 2px;font-weight:600;color:var(--link);cursor:pointer;border-radius:4px;}
+  .lnk:hover{color:var(--link-h);text-decoration:underline;}
 
-  /* MODEL CARDS */
-  .model-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;}
-  .mc{border:1px solid var(--border);border-radius:3px;padding:10px 12px;cursor:pointer;background:var(--white);transition:all .12s;}
-  .mc:hover{border-color:#9BA5BA;background:#FAFBFC;}
-  .mc.selected{border-color:var(--red);border-width:2px;background:#FEF8F8;}
-  .mc .mn{font-size:13px;font-weight:600;color:var(--text);}
-  .mc .ms{font-size:11px;color:var(--text2);margin-top:2px;line-height:1.4;}
-  .mc .mt{display:flex;flex-wrap:wrap;gap:3px;margin-top:5px;}
-  .mc .tag{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;border-radius:2px;padding:1px 5px;}
-  .tag-w7{background:var(--w7-bg);color:var(--w7-t);border:1px solid var(--w7-b);}
-  .tag-w6e{background:var(--w6e-bg);color:var(--w6e-t);border:1px solid var(--w6e-b);}
-  .tag-w6{background:var(--w6-bg);color:var(--w6-t);border:1px solid var(--w6-b);}
-  .tag-out{background:var(--ok-bg);color:var(--ok-t);border:1px solid var(--ok-b);}
-  .tag-rug{background:var(--warn-bg);color:var(--warn-t);border:1px solid var(--warn-b);}
-  .tag-wall{background:var(--th);color:var(--text2);border:1px solid var(--border);}
-  .mc.hidden{display:none;}
+  /* Tabs */
+  /* the bottom rule is an inset shadow so the row can scroll sideways on narrow phones without clipping the red underline */
+  .tabs{display:flex;align-items:flex-end;gap:4px;box-shadow:inset 0 -1px 0 var(--line);overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab{flex-shrink:0;height:44px;padding:0 14px;border:none;border-bottom:2px solid transparent;background:none;font-size:15px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;}
+  .tab:hover{color:var(--text);}
+  .tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--red);}
+  .tab:focus-visible{outline-offset:-2px;}
+  .tab-n{min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#E6E9EF;color:var(--label);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;}
+  .tabs-end{flex-shrink:0;margin:0 4px 0 auto;align-self:center;white-space:nowrap;}
 
-  /* FORM */
-  .fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;}
-  .grp{display:flex;flex-direction:column;gap:4px;}
-  label.lbl{font-size:10px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;}
-  label.lbl .r{color:var(--red);margin-left:2px;}
-  input[type=number],select{background:var(--white);border:1px solid var(--ib);border-radius:3px;padding:6px 9px;font-size:13px;color:var(--text);font-family:inherit;outline:none;transition:border-color .15s;width:100%;}
-  input:focus,select:focus{border-color:var(--red);box-shadow:0 0 0 2px rgba(238,49,36,.1);}
-  .invalid{border-color:var(--red)!important;}
-  .err{display:none;font-size:11px;color:#C0392B;margin-top:2px;}
+  /* Cards */
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;min-width:0;}
+  .card-h{display:flex;align-items:center;gap:10px;min-width:0;}
+  .card-h h2{flex:1;min-width:0;font-size:17px;line-height:1.3;font-weight:700;overflow-wrap:anywhere;}
+  .card-m{font-size:13px;color:var(--muted);font-weight:400;}
+  .sn{width:26px;height:26px;border-radius:50%;background:var(--red-bg);color:var(--link);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .card > p:not([class]),.prose{font-size:14px;line-height:1.5;color:var(--label);}
+  .card > p:not([class]) strong{color:var(--text);}
+  .card-h + .hint{margin-top:-6px;}
+  .acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;}
+  .stack{display:flex;flex-direction:column;gap:inherit;}
 
-  .trow{display:flex;align-items:flex-start;gap:8px;cursor:pointer;padding:5px 8px;border-radius:3px;margin-bottom:2px;transition:background .1s;}
-  .trow:hover{background:var(--sh);}
-  .trow input[type=checkbox]{accent-color:var(--red);width:14px;height:14px;margin-top:1px;flex-shrink:0;}
-  .tl{font-size:13px;color:var(--text);}
-  .tn{font-size:11px;color:var(--textm);}
+  /* Fields */
+  .fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px 20px;}
+  .fld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .fld > label,.fld > legend,.fld-l{padding:0;font-size:13px;font-weight:600;color:var(--label);}
+  .fld > legend{margin-bottom:6px;}
+  .req{color:var(--red);}
+  .hint{font-size:13px;color:var(--muted);line-height:1.4;}
+  .in{width:100%;min-width:0;height:40px;padding:0 12px;border:1px solid var(--input);border-radius:8px;background:#fff;font-size:14px;color:var(--text);}
+  .in:hover{border-color:var(--icon);}
+  .in:focus{outline:none;border-color:var(--red);box-shadow:var(--ring);}
+  .in[aria-invalid="true"],.step:has(input[aria-invalid="true"]){border-color:var(--err);background:#FFF8F7;}
+  .sel{position:relative;display:flex;min-width:0;}
+  .sel select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;text-overflow:ellipsis;}
+  .sel > svg{position:absolute;right:11px;top:50%;margin-top:-7px;width:14px;height:14px;pointer-events:none;color:var(--label);}
+  .field-err{display:flex;align-items:flex-start;gap:6px;font-size:13px;font-weight:600;color:var(--err);line-height:1.4;}
+  .field-err svg{flex-shrink:0;margin-top:2px;}
 
-  .callout{border-radius:3px;padding:9px 12px;font-size:12px;line-height:1.6;display:flex;gap:8px;align-items:flex-start;margin-bottom:14px;}
-  .callout svg{flex-shrink:0;margin-top:1px;}
-  .callout.info{background:var(--info-bg);border:1px solid var(--info-b);color:var(--info-t);}
-  .callout.warn{background:var(--warn-bg);border:1px solid var(--warn-b);color:var(--warn-t);}
+  /* Quantity stepper */
+  .step{display:inline-flex;width:148px;max-width:100%;height:40px;border:1px solid var(--input);border-radius:8px;background:#fff;overflow:hidden;}
+  .step button{width:40px;flex-shrink:0;border:none;background:#F4F6F9;font-size:20px;line-height:1;color:var(--label);cursor:pointer;}
+  .step button:hover{background:#E9ECF1;color:var(--text);}
+  .step button:disabled{background:#F8F9FB;color:var(--icon);cursor:default;}
+  .step button:focus-visible{outline-offset:-2px;}
+  .step input{flex:1;min-width:0;width:100%;border:none;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;background:transparent;-moz-appearance:textfield;}
+  .step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0;}
+  .step input:focus{outline:none;}
+  .step:focus-within{border-color:var(--red);box-shadow:var(--ring);}
+  .step.sm{width:112px;height:34px;border-radius:6px;}
+  .step.sm button{width:32px;font-size:17px;}
+  .step.sm input{font-size:14px;}
 
-  .divider{height:1px;background:var(--border);margin:14px 0;}
-  .sec-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--textm);margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid var(--border);}
+  /* Choice cards (radio group) */
+  .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;}
+  .opt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:12px 42px 12px 14px;border:1px solid var(--input);border-radius:10px;background:#fff;text-align:left;cursor:pointer;transition:border-color .12s,background .12s,box-shadow .12s;}
+  .opt:hover{border-color:var(--icon);background:#FAFBFC;}
+  .opt::after{content:'';position:absolute;top:13px;right:14px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--icon);background:#fff;box-sizing:border-box;}
+  .opt[aria-checked="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);background:#FFF8F7;}
+  .opt[aria-checked="true"]::after{border:5.5px solid var(--red);}
+  .opt[aria-disabled="true"]{opacity:.45;cursor:default;}
+  .opt-t{font-size:15px;font-weight:700;color:var(--text);}
+  .opt-s{font-size:13px;color:var(--muted);line-height:1.35;}
+  /* form-factor art from the Fortinet icon library (color version), only on form-factor choices */
+  .opt:has(.opt-ic){display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:2px;align-content:center;}
+  .opt:has(.opt-ic) > :not(.opt-ic){grid-column:2;}
+  .opt-ic{grid-row:1 / span 2;align-self:center;width:40px;height:40px;}
 
-  .actions{display:flex;gap:10px;align-items:center;padding:12px 18px;background:var(--sh);border-top:1px solid var(--border);}
-  .btn{display:inline-flex;align-items:center;gap:6px;padding:7px 16px;border-radius:3px;font-size:13px;font-weight:500;cursor:pointer;border:1px solid transparent;font-family:inherit;transition:background .12s;}
-  .btn svg{width:13px;height:13px;flex-shrink:0;}
-  .btn-p{background:var(--red);color:#fff;border-color:var(--red);}
-  .btn-p:hover{background:#d42a1e;}
-  .btn-s{background:var(--white);color:var(--text);border-color:var(--ib);}
-  .btn-s:hover{background:var(--sh);}
-  #smsg{font-size:11px;margin-left:6px;}
+  /* Checkbox rows */
+  .chk{display:flex;align-items:flex-start;gap:10px;min-height:44px;padding:10px 0;cursor:pointer;}
+  .chk input,.addon input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;flex-shrink:0;accent-color:var(--red);cursor:pointer;}
+  .chk-t{font-size:15px;font-weight:600;}
+  .chk-s{display:block;font-size:13px;font-weight:400;color:var(--muted);}
 
-  /* BOM */
-  #bom-section{display:none;}
-  .bom-meta{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:14px;}
-  .bom-meta-item .ml{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--textm);}
-  .bom-meta-item .mv{font-size:13px;font-weight:500;color:var(--text);}
-  .bt-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
-  table.bt{width:100%;border-collapse:collapse;font-size:12px;min-width:580px;}
-  table.bt thead th{background:var(--th);border:1px solid var(--border);padding:7px 11px;text-align:left;font-weight:700;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--text2);white-space:nowrap;}
-  table.bt tbody td{border:1px solid var(--border);padding:7px 11px;vertical-align:top;}
-  table.bt tbody tr:nth-child(even) td{background:var(--ts);}
-  table.bt tbody tr:hover td{background:#EEF1F6;}
-  .rs td{background:#EAECF3!important;font-weight:700;font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--text2);padding:5px 11px;border-top:2px solid #C5CAD9;}
-  .sk{font-family:'Courier New',monospace;font-size:11.5px;color:#1A4E82;font-weight:700;white-space:nowrap;}
-  .qc{text-align:center;font-weight:700;}
-  .nc{color:var(--textm);font-size:11px;}
-  .br{display:inline-block;font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:2px;padding:1px 5px;}
-  .br-r{background:#FEF0EE;color:#C0392B;border:1px solid #F5C6C2;}
-  .br-o{background:var(--info-bg);color:var(--info-t);border:1px solid var(--info-b);}
-  .bom-totals{margin-top:12px;display:flex;gap:12px;flex-wrap:wrap;}
-  .tc{background:var(--sh);border:1px solid var(--border);border-radius:3px;padding:9px 14px;min-width:120px;}
-  .tc .tl{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--textm);margin-bottom:3px;}
-  .tc .tv{font-size:18px;font-weight:600;color:var(--text);}
-  .tc.hi .tv{color:var(--red);}
+  /* Callouts */
+  .callout{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border:1px solid;border-radius:10px;font-size:14px;line-height:1.45;}
+  .callout > svg{flex-shrink:0;width:16px;height:16px;margin-top:2px;}
+  .callout > div{flex:1;min-width:0;overflow-wrap:anywhere;}
+  .callout.info{background:var(--info-bg);border-color:var(--info-b);color:var(--info-ink);}
+  .callout.info > svg{color:var(--blue);}
+  .callout.warn{background:var(--warn-bg);border-color:var(--warn-b);color:var(--warn-ink);}
+  .callout.warn > svg{color:var(--warn-t);}
 
-  @media print{body{background:#fff;padding:0;}#config-section,.actions{display:none!important;}#bom-section{display:block!important;}}
+  /* Comparison table */
+  .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  /* wide tables: a soft shadow on the right edge while there is more to scroll */
+  .cmp-wrap.wide{background:linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) 100% 0 / 40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(30,36,48,.16),transparent) 100% 0 / 14px 100% no-repeat scroll;}
+  .cmp-hint{display:none;}
+  .cmp-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 130px + 140px);}
+  .cmp-table th,.cmp-table td{padding:10px 12px;text-align:left;vertical-align:top;border-top:1px solid var(--line2);}
+  .cmp-table thead th{border-top:none;padding-top:0;font-size:13px;font-weight:600;color:var(--muted);}
+  .cmp-table th:first-child{padding-left:0;}
+  .cmp-table tbody th{width:30%;font-weight:600;color:var(--text);}
+  .cmp-table td{color:var(--label);}
+  .cmp-yes{color:var(--green);font-weight:600;}
+  .cmp-no{color:var(--faint);}
+  .cmp-wrap.wide th:first-child{position:sticky;left:0;z-index:1;background:#fff;}
+
+  /* Add-ons */
+  .addons{display:flex;flex-direction:column;}
+  .addon-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:6px;padding:16px 0;border-top:1px solid var(--line2);}
+  .addon-item:first-child{border-top:none;padding-top:0;}
+  .addon-item:last-child{padding-bottom:0;}
+  .addon-item > *{grid-column:1;}
+  .addon{display:flex;align-items:flex-start;gap:10px;cursor:pointer;}
+  .addon-label{font-size:15px;font-weight:600;color:var(--text);}
+  .addon-ctl{grid-column:2;grid-row:1 / span 4;align-self:start;}
+  .addon-ctl .sel{width:220px;max-width:100%;}
+  .addon-item:has(.addon input[type=checkbox]) > :is(.addon-desc,.addon-constraint,.addon-sku){margin-left:30px;}
+  .addon-desc{font-size:14px;line-height:1.45;color:var(--label);}
+  .addon-constraint{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.4;color:var(--warn-t);}
+  .addon-constraint svg{flex-shrink:0;margin-top:2px;}
+  .addon-sku{font-size:13px;color:var(--muted);}
+  .addon-item[aria-disabled="true"]{opacity:.45;}
+
+  /* Part numbers (click to open the app's part number card) */
+  .sk{font-family:'Courier New',monospace;font-size:14px;font-weight:700;line-height:20px;color:var(--blue);overflow-wrap:anywhere;}
+  button.sk{max-width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .12s;}
+  button.sk:hover{text-decoration-color:currentColor;}
+  .sk .dd{color:var(--faint);}
+  .addon-sku .sk{font-size:13px;}
+
+  /* Line items: what gets added, example BOMs */
+  .lines{list-style:none;display:flex;flex-direction:column;container:lines / inline-size;}
+  .ln-h,.ln{display:grid;grid-template-columns:minmax(0,1fr) 64px 116px;}
+  .lines.edit .ln-h,.lines.edit .ln{grid-template-columns:minmax(0,1fr) 128px 116px;}
+  .ln-h{padding-bottom:6px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line);}
+  .ln-h > :nth-child(2){text-align:center;}
+  .ln{align-items:start;padding:12px 0;border-top:1px solid var(--line2);}
+  .ln-h + .ln,.ln-h + .ln-sec{border-top:none;}
+  .ln-main{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:16px;}
+  .ln-desc{font-size:14px;line-height:1.4;color:var(--label);overflow-wrap:anywhere;}
+  .ln-note{font-size:13px;line-height:1.4;color:var(--muted);}
+  .ln-qty{display:flex;justify-content:center;line-height:20px;font-weight:600;font-variant-numeric:tabular-nums;}
+  .ln-m{display:none;}
+  .ln-sec{padding:14px 0 2px;font-size:13px;font-weight:700;color:var(--label);border-top:1px solid var(--line2);}
+  .ln-call{padding:10px 0;border-top:1px solid var(--line2);}
+  .ln-empty{padding:18px 16px;border:1px dashed var(--input);border-radius:8px;text-align:center;color:var(--muted);}
+  .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:11px;font-size:12px;font-weight:600;white-space:nowrap;}
+  .k-req{background:#fff;box-shadow:inset 0 0 0 1px #DDE1E9;color:var(--label);}
+  .k-opt,.k-inc{background:#EAF1FB;color:var(--blue);}
+  .k-mand{background:#FCEDEC;color:#A3271D;}
+  .k-excl{background:#F0F1F4;color:var(--muted);}
+  /* build report results (?qa=1 only) */
+  .k-ok{background:#E8F3EC;color:var(--green);}
+  .k-warn{background:var(--warn-bg);color:var(--warn-t);}
+  .k-bad{background:#FCEDEC;color:#A3271D;}
+  .lines > li:first-child{border-top:none;}
+  .lines.flat .ln{grid-template-columns:minmax(0,1fr);}
+  .lines.flat .ln-main{padding-right:0;}
+  .lines.flat .ln-m{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+  @container lines (max-width:560px){
+    .ln-h{display:none;}
+    .ln,.lines.edit .ln{grid-template-columns:minmax(0,1fr);}
+    .ln-main{padding-right:0;}
+    .ln > .ln-qty,.ln > .ln-type{display:none;}
+    .ln-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:4px;font-size:13px;color:var(--muted);}
+    .ln-m .k-req{display:none;}
+    .ln-m:empty{display:none;}
+    .lines.edit .ln > .ln-qty{display:flex;justify-content:flex-start;margin-top:8px;}
+    .ln-sec{padding-top:16px;}
+  }
+
+  /* Ordering notes */
+  .og-faq{background:#fff;border:1px solid var(--line);border-radius:10px;}
+  .og-faq summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;font-size:15px;font-weight:600;cursor:pointer;border-radius:10px;}
+  .og-faq summary::-webkit-details-marker{display:none;}
+  .og-faq summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--label);border-bottom:2px solid var(--label);transform:translateY(-2px) rotate(45deg);transition:transform .15s;}
+  .og-faq[open] summary::after{transform:translateY(2px) rotate(-135deg);}
+  .og-faq summary:focus-visible{outline-offset:-2px;}
+  .og-faq dl{display:flex;flex-direction:column;gap:12px;padding:14px 20px 18px;border-top:1px solid var(--line2);}
+  .og-faq dt{font-weight:600;}
+  .og-faq dd{margin-top:2px;color:var(--label);line-height:1.5;}
+
+  /* Build stamp */
+  .build-stamp{font-size:12px;line-height:1.5;color:var(--faint);overflow-wrap:anywhere;}
+  .build-stamp code{font-family:'Courier New',monospace;}
+
+  /* Add to BOM bar */
+  #foot{position:sticky;bottom:0;z-index:15;background:#fff;border-top:1px solid #DDE1E9;box-shadow:0 -4px 16px rgba(30,36,48,.06);}
+  .f-in{max-width:calc(var(--max) + 2 * var(--pad));margin:0 auto;padding:12px var(--pad);display:flex;align-items:center;gap:12px 24px;min-height:64px;}
+  .f-sum{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;}
+  .f-t{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .f-s.warn{color:var(--warn-t);font-weight:600;}
+  #add-btn{min-width:150px;}
+
+  /* Phones */
+  @media (max-width:600px){
+    :root{--pad:16px;}
+    .pg{padding-top:16px;padding-bottom:24px;gap:16px;}
+    .tab-panel{gap:16px;}
+    .pg-head h1{font-size:22px;line-height:1.25;}
+    .pg-ic{width:32px;height:32px;border-radius:8px;}
+    .card{padding:16px;gap:12px;}
+    .card-h h2{font-size:16px;}
+    .tab{padding:0 10px;}
+    .in,.step,.tb-btn{height:44px;}
+    .in,.step input{font-size:16px;}
+    .step button{width:44px;}
+    .step.sm{width:148px;height:44px;border-radius:8px;}
+    .step.sm button{width:44px;}
+    .step.sm input{font-size:16px;}
+    .cmp-wrap.wide + .cmp-hint{display:block;}
+    .cmp-wrap.wide .cmp-table{min-width:calc(var(--cols,3) * 120px + 112px);}
+    .cmp-wrap.wide th:first-child{width:112px;}
+    .addon-item{grid-template-columns:minmax(0,1fr);}
+    .addon-ctl{grid-column:1;grid-row:auto;margin-top:4px;}
+    .addon-ctl .sel{width:100%;}
+    .addon-item:has(.addon input[type=checkbox]) > .addon-ctl{margin-left:30px;}
+    .og-faq summary{padding:0 16px;}
+    .og-faq dl{padding:12px 16px 16px;}
+    .f-in{padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:12px;}
+    #add-btn{height:48px;min-width:0;padding:0 18px;font-size:15px;}
+  }
+  /* Smallest phones (320–360px): keep "Nothing to add yet" and the first problem whole.
+     The bar's button drops its glyph and keeps its width; the second line may wrap to two. */
+  @media (max-width:360px){
+    .f-in{gap:10px;}
+    #add-btn{flex-shrink:0;padding:0 14px;}
+    #add-btn svg{display:none;}
+    .f-s{white-space:normal;text-wrap:balance;}
+  }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important;} }
+  @media print{ #foot,.tabs{display:none!important;} body{background:#fff;} }
+  /* ── end of kit ── */
+/* ── Product-specific ── */
+.fields:not(:has(> :not([hidden]))){display:none;}
 </style>
 </head>
 <body>
-
-<div class="ph">
-  <div class="ph-icon">
-    <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="3" stroke="white" stroke-width="1.4"/><path d="M10 3.5C6.4 3.5 3.5 6.4 3.5 10" stroke="white" stroke-width="1.3" stroke-linecap="round"/><path d="M10 16.5c3.6 0 6.5-2.9 6.5-6.5" stroke="white" stroke-width="1.3" stroke-linecap="round"/><path d="M3.5 10c0 1.8.7 3.4 1.9 4.6" stroke="white" stroke-width="1.3" stroke-linecap="round"/><path d="M16.5 10c0-1.8-.7-3.4-1.9-4.6" stroke="white" stroke-width="1.3" stroke-linecap="round"/></svg>
-  </div>
-  <div>
-    <h1>FortiAP – BOM Generator</h1>
-    <div class="sub">Wi-Fi 6 / 6E / 7 · Indoor / Outdoor / Rugged / OT · FortiGate, FortiEdge Cloud, or SASE-managed · Based on FAP-DAT-R79-20260402 &amp; FAP-OS-R16-20260204</div>
-  </div>
+<script type="application/json" id="fabricbom-page-meta">
+{
+  "schemaVersion": "2.0.2",
+  "spec": "fabricbom-bomgen-spec-v2.0.2",
+  "product": "FortiAP",
+  "buildId": "fortiap-bomgen-20261227-180000",
+  "buildTimestamp": "2026-12-27T18:00:00Z",
+  "orderingGuide": "FAP-OS-R18-20260702",
+  "priceList": "2026Q4 Mid Price list AMER (effective 2026-12-07)",
+  "tabs": [
+    {
+      "id": "builder",
+      "label": "Builder",
+      "default": true
+    },
+    {
+      "id": "buildreport",
+      "label": "Build report",
+      "default": false,
+      "qaOnly": true
+    }
+  ],
+  "actions": {
+    "addToProject": {
+      "selector": "[data-fb-role=add-to-project]",
+      "jsFn": "addToProjectBOM"
+    },
+    "resetForm": {
+      "selector": "[data-fb-role=reset-form]",
+      "jsFn": "resetForm"
+    },
+    "copyTsv": {
+      "selector": "[data-fb-role=copy-tsv]",
+      "jsFn": "copyTSV"
+    }
+  },
+  "form": {
+    "f-site": {
+      "label": "Location",
+      "kind": "radio-cards",
+      "values": [
+        "w",
+        "i",
+        "o"
+      ],
+      "required": true
+    },
+    "f-model": {
+      "label": "Model",
+      "kind": "select",
+      "required": true,
+      "when": "v.site"
+    },
+    "f-region": {
+      "label": "Region code",
+      "kind": "select",
+      "required": true,
+      "when": "v.site"
+    },
+    "f-qty": {
+      "label": "Access points",
+      "kind": "number",
+      "min": 1,
+      "max": 9999,
+      "when": "v.site"
+    },
+    "f-sup": {
+      "label": "Support and management",
+      "kind": "radio-cards",
+      "values": [
+        "247",
+        "284",
+        "639"
+      ],
+      "required": true
+    },
+    "addon-utp": {
+      "label": "FortiGuard Universal Threat Protection",
+      "kind": "checkbox"
+    },
+    "addon-pres": {
+      "label": "FortiPresence",
+      "kind": "checkbox"
+    },
+    "addon-sase": {
+      "label": "FortiSASE for access points",
+      "kind": "checkbox"
+    },
+    "f-rma": {
+      "label": "Priority RMA",
+      "kind": "select",
+      "required": false
+    },
+    "f-acc": {
+      "label": "Power or mounting",
+      "kind": "select",
+      "required": false,
+      "when": "v.model"
+    },
+    "f-accq": {
+      "label": "Quantity",
+      "kind": "number",
+      "min": 1,
+      "max": 999,
+      "when": "v.acc"
+    },
+    "f-acc2": {
+      "label": "Second item",
+      "kind": "select",
+      "required": false,
+      "when": "v.acc"
+    },
+    "f-acc2q": {
+      "label": "Second quantity",
+      "kind": "number",
+      "min": 1,
+      "max": 999,
+      "when": "v.acc2"
+    }
+  },
+  "postMessage": {
+    "addType": "FABRICBOM_ADD",
+    "skuCardType": "FABRICBOM_SKU_CARD",
+    "footType": "FABRICBOM_FOOT"
+  }
+}
+</script>
+<div class="pg">
+<header class="pg-head" role="banner">
+<div class="pg-title">
+<span class="pg-ic" role="img" aria-label="FortiAP" style="--ic:url('../forti-icons/FortiAP-white.svg')"></span>
+<h1>FortiAP</h1>
 </div>
-
-<div id="config-section">
-
-<!-- ══ MODEL SELECTION ═══════════════════════════════════════════════════ -->
-<div class="card">
-  <div class="ch">
-    <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><circle cx="6.5" cy="6.5" r="5.5" stroke="#6B7589" stroke-width="1.2"/><path d="M4 6.5h5M6.5 4v5" stroke="#6B7589" stroke-width="1.2" stroke-linecap="round"/></svg>
-    <h2>AP Model Selection</h2><span class="badge">Step 1 — Select one model</span>
-  </div>
-  <div class="cb">
-
-    <div class="callout info">
-      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="#3557A5" stroke-width="1.2"/><path d="M7 6.5v3.5M7 4.5v.5" stroke="#3557A5" stroke-width="1.4" stroke-linecap="round"/></svg>
-      <div>All FortiAPs are managed by <strong>FortiGate, FortiEdge Cloud, or FortiSASE</strong>. FortiCare 24×7 support (SKU code <code>-247-</code>) is recommended for all deployments. The <strong>FortiEdge Cloud</strong> add-on (<code>FC-10-90AP1-639-02-DD</code>) enables full cloud management — FortiCare is only included when FortiEdge Cloud manages the unit. All SKUs use co-term <code>-DD</code> suffix.</div>
-    </div>
-
-    <div class="seg-bar">
-      <button class="seg-btn active" onclick="filterSeg(this,'all')">All Models</button>
-      <button class="seg-btn" onclick="filterSeg(this,'indoor')">Indoor</button>
-      <button class="seg-btn" onclick="filterSeg(this,'outdoor')">Outdoor</button>
-      <button class="seg-btn" onclick="filterSeg(this,'rugged')">Rugged / OT</button>
-      <button class="seg-btn" onclick="filterSeg(this,'wallplate')">Wall Plate</button>
-      <button class="seg-btn" onclick="filterSeg(this,'wifi7')">Wi-Fi 7</button>
-      <button class="seg-btn" onclick="filterSeg(this,'4x4')">4×4 MIMO</button>
-    </div>
-
-    <div class="model-grid" id="model-grid"></div>
-    <span class="err" id="err-model" style="margin-top:6px;">Please select a model</span>
-  </div>
+<p class="pg-sub">Pick a location, access point and support. The part numbers go to your BOM.</p>
+<p class="pg-src"><i data-ic="doc"></i><span>Ordering guide FAP-OS-R18-20260702 · Checked against the 2026Q4 price list</span></p>
+</header>
+<nav class="tabs" role="tablist" aria-label="FortiAP BOM builder sections" data-fb-role="tablist">
+<button type="button" role="tab" id="tab-builder" data-panel="builder" aria-selected="true" aria-controls="panel-builder" class="tab active" data-fb-role="tab" onclick="switchTab('builder')">Builder</button>
+<button type="button" role="tab" id="tab-buildreport" data-panel="buildreport" aria-selected="false" aria-controls="panel-buildreport" class="tab" data-fb-role="tab" tabindex="-1" hidden onclick="switchTab('buildreport')">Build report</button>
+<button type="button" class="lnk tabs-end" data-fb-role="reset-form" data-builder-only onclick="resetForm()">Start over</button>
+</nav>
+<main id="main-content">
+<section id="panel-builder" class="tab-panel active" role="tabpanel" aria-labelledby="tab-builder" data-fb-role="panel">
+<section class="card" data-fb-role="product-intro" aria-labelledby="h-intro">
+<div class="card-h"><h2 id="h-intro">What is FortiAP?</h2></div>
+<p>FortiAP access points provide secure Wi-Fi for homes, branches, campuses and outdoor sites. A FortiGate, FortiManagement Cloud or FortiSASE manages them, so wireless users get the same security policies as everyone else. Current models use Wi-Fi 6, 6E and 7.</p>
+<div class="callout info" role="note"><i data-ic="info"></i><div><strong>Where to start:</strong> pick where the access point goes, then the model for how many people it serves.</div></div>
+</section>
+<section class="card" data-fb-role="comparison" aria-labelledby="h-cmp">
+<div class="card-h"><h2 id="h-cmp">Compare access points by site</h2></div>
+<div class="cmp-wrap wide" style="--cols:4">
+<table class="cmp-table" id="cmp">
+<caption class="visually-hidden">Compare access points by site</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">Home or small office</th><th scope="col">Branch or retail</th><th scope="col">Campus</th><th scope="col">Outdoor</th></tr></thead>
+<tbody>
+<tr><th scope="row">Typical models</th><td>23JF, 23JK</td><td>221K, 231K</td><td>241K to 443K</td><td>222KL, 234G, 244K, 432G</td></tr>
+<tr><th scope="row">Access points per site</th><td>1</td><td>1 to 10</td><td>10 or more</td><td>5 to 10</td></tr>
+<tr><th scope="row">User density</th><td>Low</td><td>Low to medium</td><td>High</td><td>Medium</td></tr>
+<tr><th scope="row">Wi-Fi</th><td>6 or 7</td><td>7</td><td>7</td><td>6E or 7</td></tr>
+<tr><th scope="row">Mounting</th><td>Wall plate or desk</td><td>Wall or ceiling</td><td>Wall or ceiling</td><td>Wall or pole</td></tr>
+<tr><th scope="row">FortiGuard threat protection</th><td>23JK only</td><td class="cmp-no">No</td><td class="cmp-yes">Yes</td><td>All but 222KL</td></tr>
+</tbody>
+</table>
 </div>
-
-<!-- ══ CONFIGURATION ═════════════════════════════════════════════════════ -->
-<div class="card">
-  <div class="ch">
-    <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><circle cx="6.5" cy="6.5" r="2" stroke="#6B7589" stroke-width="1.2"/><path d="M6.5 1v1.5M6.5 10.5V12M1 6.5h1.5M10.5 6.5H12" stroke="#6B7589" stroke-width="1.2" stroke-linecap="round"/><path d="M3 3l1 1M9 9l1 1M3 10l1-1M9 4l1-1" stroke="#6B7589" stroke-width="1.2" stroke-linecap="round"/></svg>
-    <h2>Configuration</h2><span class="badge">Step 2</span>
-  </div>
-  <div class="cb">
-    <div class="fg" style="margin-bottom:14px;">
-      <div class="grp">
-        <label class="lbl">Quantity <span class="r">*</span></label>
-        <input type="number" id="f-qty" min="1" max="9999" value="1">
-        <span class="err" id="err-qty">Enter at least 1</span>
-      </div>
-      <div class="grp">
-        <label class="lbl">FortiCare Support Level</label>
-        <select id="f-care">
-          <option value="premium">FortiCare Premium (-247-) — recommended</option>
-          <option value="elite">FortiCare Elite (-284-)</option>
-          <option value="essential">FortiCare Essential (-314-) — renewal only, not with initial HW purchase</option>
-        </select>
-      </div>
-    </div>
-
-    <div class="divider"></div>
-    <div class="sec-label">Optional Add-on Licenses</div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:4px;">
-      <label class="trow"><input type="checkbox" id="f-sase"><div>
-        <div class="tl">FortiSASE Subscription</div>
-        <div class="tn" id="sase-hint">FC-10-{model}-595-02-DD — cloud managed FortiAP with bandwidth included (select models only)</div>
-      </div></label>
-      <label class="trow" id="row-utp"><input type="checkbox" id="f-utp"><div>
-        <div class="tl">UTP Edge Services (G/K-Series)</div>
-        <div class="tn">FC-10-APGIS-768-02-DD — Application Control + Web Filtering for G-Series and K-Series APs</div>
-      </div></label>
-      <label class="trow"><input type="checkbox" id="f-cloud"><div>
-        <div class="tl">FortiEdge Cloud Management License</div>
-        <div class="tn">FC-10-90AP1-639-02-DD — Full FortiAP management suite, 1-yr log retention, FortiCare Premium (FortiCare only when cloud-managed)</div>
-      </div></label>
-      <label class="trow"><input type="checkbox" id="f-presence"><div>
-        <div class="tl">Presence Analytics License</div>
-        <div class="tn">FC-10-FPCLD-169-02-DD — Location/presence analytics via FortiCloud</div>
-      </div></label>
-    </div>
-
-    <div class="divider"></div>
-    <div class="sec-label">PoE Injector / Power Accessories (Optional)</div>
-    <div class="fg">
-      <div class="grp">
-        <label class="lbl">PoE Injector</label>
-        <select id="f-poe">
-          <option value="none">None — customer-supplied PoE switch</option>
-          <option value="GPI-115">GPI-115 — 802.3af 15.4W Gigabit injector</option>
-          <option value="GPI-130">GPI-130 — 802.3at 30W Gigabit injector</option>
-          <option value="GPI-145">GPI-145 — 802.3bt 60W Multi-Gigabit injector</option>
-        </select>
-      </div>
-      <div class="grp" id="grp-poe-qty">
-        <label class="lbl">Injector Qty</label>
-        <input type="number" id="f-poe-qty" min="1" value="1">
-        <div style="font-size:10px;color:var(--textm);margin-top:3px;">Defaults to AP quantity — adjust if PoE switch covers some APs</div>
-      </div>
-    </div>
-  </div>
+<p class="hint cmp-hint">Swipe sideways to compare all 4.</p>
+</section>
+<section class="card" aria-labelledby="h-s1" id="card-s1" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">1</span><h2 id="h-s1">Deployment</h2></div>
+<fieldset class="fld" id="w-site" data-w>
+<legend class="visually-hidden">Location</legend>
+<div class="opts" role="radiogroup" aria-label="Location" id="f-site">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="w" data-fb-role="model-card" onclick="pick('site','w')"><span class="opt-t">Wall plate or desk</span><span class="opt-s">Home office, small rooms</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="i" data-fb-role="model-card" onclick="pick('site','i')"><span class="opt-t">Indoor ceiling or wall</span><span class="opt-s">Branch, retail, campus</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="o" data-fb-role="model-card" onclick="pick('site','o')"><span class="opt-t">Outdoor</span><span class="opt-s">Campus grounds, industrial</span></button>
 </div>
-
-<!-- ══ ACTIONS ═══════════════════════════════════════════════════════════ -->
-<div class="card">
-  <div class="actions">
-    <button class="btn btn-p" onclick="generateBOM()">
-      <svg viewBox="0 0 13 13" fill="none"><path d="M1.5 6.5h10M7 2l4.5 4.5L7 11" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Preview BOM
-    </button>
-    <button class="btn btn-p" onclick="addToProjectBOM()" style="background:#2E7D32;border-color:#2E7D32;">
-      <svg viewBox="0 0 13 13" fill="none"><path d="M6.5 1v8M3.5 6l3 3 3-3" stroke="white" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M1 10v1a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-1" stroke="white" stroke-width="1.3" stroke-linecap="round"/></svg>
-      Add to BOM
-    </button>
-    <button class="btn btn-s" onclick="resetForm()">
-      <svg viewBox="0 0 13 13" fill="none"><path d="M1.5 6.5a5 5 0 1 0 1.2-3.2L1.5 2v3h3" stroke="#6B7589" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Reset
-    </button>
-    <span id="smsg" style="color:#C0392B;"></span>
-  </div>
+<p class="field-err" data-err-for="f-site" role="alert" hidden></p>
+</fieldset>
+</section>
+<section class="card" aria-labelledby="h-s2" id="card-s2" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">2</span><h2 id="h-s2">Model</h2></div>
+<p class="hint" data-wait>Choose a location first.</p>
+<div class="fields">
+<div class="fld" id="w-model" data-w hidden>
+<label for="f-model">Model<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-model" required aria-required="true" onchange="refresh()"></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-model" role="alert" hidden></p>
 </div>
-
-</div><!-- end config-section -->
-
-<!-- ══ BOM OUTPUT ════════════════════════════════════════════════════════ -->
-<div class="card" id="bom-section">
-  <div class="ch">
-    <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><rect x="1" y="1.5" width="11" height="10" rx="1.5" stroke="#6B7589" stroke-width="1.2"/><path d="M3.5 5h6M3.5 7h6M3.5 9h3.5" stroke="#6B7589" stroke-width="1.2" stroke-linecap="round"/></svg>
-    <h2>Bill of Materials — FortiAP</h2>
-    <div style="margin-left:auto;display:flex;gap:8px;">
-      <button class="btn btn-s" onclick="copyTSV()" style="padding:4px 10px;font-size:11px;">
-        <svg viewBox="0 0 13 13" fill="none"><rect x="3.5" y="1" width="8" height="9" rx="1" stroke="#6B7589" stroke-width="1.1"/><rect x="1" y="3" width="8" height="9" rx="1" stroke="#6B7589" stroke-width="1.1"/></svg>Copy TSV
-      </button>
-      <button class="btn btn-s" onclick="window.print()" style="padding:4px 10px;font-size:11px;">
-        <svg viewBox="0 0 13 13" fill="none"><rect x="1.5" y="4" width="10" height="6" rx="1" stroke="#6B7589" stroke-width="1.1"/><path d="M3.5 4V2h6v2M3.5 10h6" stroke="#6B7589" stroke-width="1.1" stroke-linecap="round"/></svg>Print
-      </button>
-    </div>
-  </div>
-  <div class="cb">
-    <div class="bom-meta" id="bom-meta"></div>
-    <div class="bt-wrap"><table class="bt" id="bom-table">
-      <thead><tr>
-        <th style="width:230px;">Part Number</th>
-        <th>Description</th>
-        <th style="width:55px;text-align:center;">Qty</th>
-        <th style="width:75px;">Type</th>
-        <th>Notes</th>
-      </tr></thead>
-      <tbody id="bom-tbody"></tbody>
-    </table></div>
-    <div class="bom-totals" id="bom-totals"></div>
-  </div>
+<div class="fld" id="w-region" data-w hidden>
+<label for="f-region">Region code<span class="req" aria-hidden="true">*</span></label>
+<div class="sel"><select class="in" id="f-region" required aria-required="true" onchange="refresh()"></select><i data-ic="chev"></i></div>
+<p class="hint" id="h-region" role="status" aria-live="polite"></p>
+<p class="field-err" data-err-for="f-region" role="alert" hidden></p>
 </div>
-
+<div class="fld" id="w-qty" data-w hidden>
+<label for="f-qty">Access points</label>
+<div class="step"><button type="button" aria-label="Fewer access points" onclick="stepQty('f-qty',-1)">−</button><input id="f-qty" type="number" inputmode="numeric" min="1" max="9999" value="1" data-fb-role="quantity-input" oninput="refresh()"><button type="button" aria-label="More access points" onclick="stepQty('f-qty',1)">+</button></div>
+<p class="field-err" data-err-for="f-qty" role="alert" hidden></p>
+</div>
+</div>
+</section>
+<section class="card" aria-labelledby="h-s3" id="card-s3" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">3</span><h2 id="h-s3">Support</h2></div>
+<fieldset class="fld" id="w-sup" data-w>
+<legend class="visually-hidden">Support and management</legend>
+<div class="opts" role="radiogroup" aria-label="Support and management" id="f-sup">
+<button type="button" role="radio" aria-checked="false" tabindex="0" class="opt" data-value="247" data-fb-role="model-card" onclick="pick('sup','247')"><span class="opt-t">FortiCare Premium</span><span class="opt-s">Managed by a FortiGate</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="284" data-fb-role="model-card" onclick="pick('sup','284')"><span class="opt-t">FortiCare Elite</span><span class="opt-s">Highest support level</span></button>
+<button type="button" role="radio" aria-checked="false" tabindex="-1" class="opt" data-value="639" data-fb-role="model-card" onclick="pick('sup','639')"><span class="opt-t">FortiManagement Cloud</span><span class="opt-s">Cloud management with FortiCare</span></button>
+</div>
+<p class="field-err" data-err-for="f-sup" role="alert" hidden></p>
+</fieldset>
+</section>
+<section class="card" aria-labelledby="h-s4" id="card-s4" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">4</span><h2 id="h-s4">Subscriptions<span class="card-m"> · optional</span></h2></div>
+<div class="addons">
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="utp" id="w-utp" data-w>
+<label class="addon"><input type="checkbox" id="addon-utp" data-fb-role="addon" data-addon-id="utp" onchange="refresh()"><span class="addon-label">FortiGuard Universal Threat Protection</span></label>
+<p class="addon-desc">Application control and web filtering on the access point.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Not for the 23JF, 221K, 231K and 222KL.</span></p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-utp">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="pres" id="w-pres" data-w>
+<label class="addon"><input type="checkbox" id="addon-pres" data-fb-role="addon" data-addon-id="pres" onchange="refresh()"><span class="addon-label">FortiPresence</span></label>
+<p class="addon-desc">Visitor analytics from Wi-Fi, with a year of data.</p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-pres">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="sase" id="w-sase" data-w>
+<label class="addon"><input type="checkbox" id="addon-sase" data-fb-role="addon" data-addon-id="sase" onchange="refresh()"><span class="addon-label">FortiSASE for access points</span></label>
+<p class="addon-desc">Sends Wi-Fi traffic through FortiSASE, bandwidth included.</p>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-sase">—</span></p>
+</div>
+<div class="addon-item" data-fb-role="addon-row" data-addon-id="rma" id="w-rma" data-w>
+<label class="addon" for="f-rma"><span class="addon-label">Priority RMA</span></label>
+<p class="addon-desc">Faster hardware replacement than standard support, or keep failed drives and units on site with Secure RMA.</p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Needs FortiCare Premium or Elite.</span></p>
+<div class="addon-ctl"><div class="sel"><select class="in" id="f-rma" data-fb-role="addon" data-addon-id="rma" onchange="refresh()"><option value="">None</option><option value="210">Next calendar day delivery</option><option value="211">4-hour hardware delivery</option><option value="212">4-hour hardware and onsite engineer</option><option value="301">Secure RMA (keep the failed unit)</option></select><i data-ic="chev"></i></div></div>
+<p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-rma">—</span></p>
+</div>
+</div>
+</section>
+<section class="card" aria-labelledby="h-s5" id="card-s5" data-step>
+<div class="card-h"><span class="sn" aria-hidden="true">5</span><h2 id="h-s5">Accessories</h2></div>
+<p class="hint" data-wait>Choose a model first.</p>
+<div class="fields">
+<div class="fld" id="w-acc" data-w hidden>
+<label for="f-acc">Power or mounting</label>
+<div class="sel"><select class="in" id="f-acc" onchange="refresh()"></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-acc" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-accq" data-w hidden>
+<label for="f-accq">Quantity</label>
+<div class="step"><button type="button" aria-label="Fewer quantity" onclick="stepQty('f-accq',-1)">−</button><input id="f-accq" type="number" inputmode="numeric" min="1" max="999" value="1" oninput="refresh()"><button type="button" aria-label="More quantity" onclick="stepQty('f-accq',1)">+</button></div>
+<p class="field-err" data-err-for="f-accq" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-acc2" data-w hidden>
+<label for="f-acc2">Second item</label>
+<div class="sel"><select class="in" id="f-acc2" onchange="refresh()"></select><i data-ic="chev"></i></div>
+<p class="field-err" data-err-for="f-acc2" role="alert" hidden></p>
+</div>
+<div class="fld" id="w-acc2q" data-w hidden>
+<label for="f-acc2q">Second quantity</label>
+<div class="step"><button type="button" aria-label="Fewer second quantity" onclick="stepQty('f-acc2q',-1)">−</button><input id="f-acc2q" type="number" inputmode="numeric" min="1" max="999" value="1" oninput="refresh()"><button type="button" aria-label="More second quantity" onclick="stepQty('f-acc2q',1)">+</button></div>
+<p class="field-err" data-err-for="f-acc2q" role="alert" hidden></p>
+</div>
+</div>
+<div class="callout info" role="note" aria-live="polite" id="c1" hidden><i data-ic="info"></i><div><strong>Mounting kits come in the box,</strong> and outdoor models include a PoE injector, except the 234G. Indoor models need a PoE switch, injector or power adapter.</div></div>
+</section>
+<details class="og-faq" data-fb-role="og-faq">
+<summary>Ordering notes</summary>
+<dl>
+<dt>Which region code do I need?</dt>
+<dd>The one for the country where the access point will operate. The code sets the legal Wi-Fi channels, so check with Fortinet if you are unsure.</dd>
+<dt>Do I need FortiAIOps?</dt>
+<dd>It is optional. FortiAIOps monitors access points and helps find Wi-Fi problems. Order it from its own page.</dd>
+<dt>Does the 6 GHz band work everywhere?</dt>
+<dd>No. Some countries have not approved it, and the price list notes this for each Wi-Fi 6E and 7 model.</dd>
+</dl>
+</details>
+<section class="card" aria-labelledby="h-out" id="card-out">
+<div class="card-h"><h2 id="h-out">What gets added</h2><button type="button" class="tb-btn tb-sm" data-fb-role="copy-tsv" onclick="copyTSV()">Copy</button></div>
+<p class="hint">Support and license terms follow your BOM's term. Prices show in your BOM.</p>
+<ul class="lines" id="out" data-fb-role="preview-lines" aria-label="Part numbers this adds to your BOM"></ul>
+</section>
+</section>
+<section id="panel-buildreport" class="tab-panel" role="tabpanel" aria-labelledby="tab-buildreport" data-fb-role="panel" hidden>
+<section class="card" aria-labelledby="h-br">
+<div class="card-h"><h2 id="h-br">Build report</h2></div>
+<p class="hint">Ordering guide FAP-OS-R18-20260702 · Price list 2026Q4 Mid Price list AMER (effective 2026-12-07) · Generated 2026-12-27</p>
+<ul class="lines flat" id="br-list" aria-label="How each part number on this page was checked against the price list"></ul>
+</section>
+</section>
+</main>
+<footer class="build-stamp" role="contentinfo">Build <code>fortiap-bomgen-20261227-180000</code> · Ordering guide FAP-OS-R18-20260702 · 2026Q4 price list</footer>
+</div>
+<div id="foot" role="region" aria-label="Add to BOM">
+<div class="f-in">
+<div class="f-sum"><span class="f-t" id="f-t">Nothing to add yet</span><span class="f-s" id="f-s"></span></div>
+<button type="button" class="tb-btn tb-primary" id="add-btn" data-fb-role="add-to-project" onclick="addToProjectBOM()"><i data-ic="plus"></i>Add to BOM</button>
+</div>
+</div>
+<p id="smsg" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-fb-role="status"></p>
 <script>
-// ── MODEL DATABASE ────────────────────────────────────────────────────────────
-// Sources: FAP-DAT-R79-20260402 (pages 45-46) and FAP-OS-R16-20260204 (page 3)
-// hwSku: hardware base SKU (suffix [RC] = region code, shown as -A in BOM)
-// careSku: FortiCare Premium 247 base (we swap -247- for -284-/-314- on elite/essential)
-// saseSku: FortiSASE subscription (595), or null if not available
-// utpEligible: can add APGIS UTP license
-// wifi: wifi generation string for display
-// seg: filter category (indoor/outdoor/rugged/wallplate)
-// mimo: '2x2' or '4x4'
-// poeNeeded: recommended PoE injector type (for notes)
-
-const MODELS = [
-  // ── INDOOR Wi-Fi 7 ────────────────────────────────────────────────────────
-  {
-    id:'FAP-443K', wifi:'Wi-Fi 7', mimo:'4×4', seg:['indoor','wifi7','4x4'],
-    desc:'4-radio indoor quad-radio 11be 6GHz capable (2.4/5/6GHz + Scan), external antennas, 2×10G RJ45, BT/BLE, USB',
-    hwBase:'FAP-443K', carePfx:'FC-10-FP43K',
-    saseSku:null, utpEligible:true,
-    poeRec:'GPI-145 (802.3bt 60W)',
-  },
-  {
-    id:'FAP-441K', wifi:'Wi-Fi 7', mimo:'4×4', seg:['indoor','wifi7','4x4'],
-    desc:'4-radio indoor quad-radio 11be 6GHz capable (2.4/5/6GHz + Scan), internal antennas, 2×10G RJ45, BT/BLE, USB',
-    hwBase:'FAP-441K', carePfx:'FC-10-FP41K',
-    saseSku:null, utpEligible:true,
-    poeRec:'GPI-145 (802.3bt 60W)',
-  },
-  {
-    id:'FAP-243K', wifi:'Wi-Fi 7', mimo:'2×2', seg:['indoor','wifi7'],
-    desc:'4-radio indoor quad-radio 11be 6GHz capable (2.4/5/6GHz + Scan), external antennas, 1×10G + 1×1G RJ45, BT/BLE, USB',
-    hwBase:'FAP-243K', carePfx:'FC-10-P243K',
-    saseSku:null, utpEligible:true,
-    poeRec:'GPI-130 (802.3at 30W) or AC adapter SP-FAP400-PA',
-  },
-  {
-    id:'FAP-241K', wifi:'Wi-Fi 7', mimo:'2×2', seg:['indoor','wifi7'],
-    desc:'4-radio indoor quad-radio 11be 6GHz capable (2.4/5/6GHz + Scan), internal antennas, 1×10G + 1×1G RJ45, BT/BLE, USB',
-    hwBase:'FAP-241K', carePfx:'FC-10-P241K',
-    saseSku:null, utpEligible:true,
-    poeRec:'GPI-130 (802.3at 30W) or AC adapter SP-FAP400-PA',
-  },
-  {
-    id:'FAP-231K', wifi:'Wi-Fi 7', mimo:'2×2', seg:['indoor','wifi7'],
-    desc:'3-radio indoor tri-radio 11be 6GHz capable (2.4/5/6GHz), internal antennas, 1×5G RJ45, BT/BLE, GPS. No dedicated scanning radio.',
-    hwBase:'FAP-231K', carePfx:'FC-10-P231K',
-    saseSku:null, utpEligible:false,
-    poeRec:'GPI-130 (802.3at 30W) or AC adapter SP-FAP200-PA-XX',
-  },
-  {
-    id:'FAP-23JK', wifi:'Wi-Fi 7', mimo:'2×2', seg:['indoor','wifi7','wallplate'],
-    desc:'3-radio indoor Wi-Fi 7 wall plate (2.4/5/6GHz + Scan), 1×10G WAN + 3×1G LAN ports, LAN3 802.3af PSE out, BT/BLE. Desktop/wall mount.',
-    hwBase:'FAP-23JK', carePfx:'FC-10-P23JK',
-    saseSku:null, utpEligible:true,
-    poeRec:'GPI-145 (802.3bt 60W)',
-  },
-  // ── INDOOR Wi-Fi 6 ────────────────────────────────────────────────────────
-  {
-    id:'FAP-831F', wifi:'Wi-Fi 6', mimo:'8×8', seg:['indoor','4x4'],
-    desc:'3-radio indoor 802.11ax tri-radio (2.4GHz 4×4 + 5GHz 8×8 + Scan), internal antennas, 1×5G + 1×1G RJ45, BT/BLE, USB. High-density campus.',
-    hwBase:'FAP-831F', carePfx:'FC-10-P831F',
-    saseSku:'FC-10-P831F-595-02-DD', utpEligible:false,
-    poeRec:'GPI-130 (802.3at) or AC adapter SP-FAP400-PA',
-  },
-  {
-    id:'FAP-23JF', wifi:'Wi-Fi 6', mimo:'2×2', seg:['indoor','wallplate'],
-    desc:'3-radio indoor 802.11ax wall plate (2.4/5GHz + Scan), 3 internal antennas, 4×GE RJ45 (1×PD, 1×PSE, 2×non-PoE), RJ45 passthrough. Remote worker / wall plate.',
-    hwBase:'FAP-23JF', carePfx:'FC-10-P23JF',
-    saseSku:'FC-10-P23JF-595-02-DD', utpEligible:false,
-    poeRec:'GPI-130 (802.3at) or DC adapter SP-FAP23J-PA-10',
-  },
-  // ── OUTDOOR Wi-Fi 7 ───────────────────────────────────────────────────────
-  {
-    id:'FAP-244K', wifi:'Wi-Fi 7', mimo:'2×2', seg:['outdoor','wifi7'],
-    desc:'4-radio outdoor ruggedized 11be 6GHz quad-radio (2.4/5/6GHz + Scan), internal antennas, IP67, 10G SFP+ + 5G RJ45 PoE-IN, BT/BLE. Ships with 802.3bt PoE injector.',
-    hwBase:'FAP-244K', carePfx:'FC-10-F244K',
-    saseSku:'FC-10-F244K-595-02-DD', utpEligible:true,
-    poeRec:'PoE injector included in box (802.3bt)',
-  },
-  {
-    id:'FAP-222KL', wifi:'Wi-Fi 7', mimo:'2×2', seg:['outdoor','wifi7'],
-    desc:'2-radio outdoor dual-radio 11be (2.4/5GHz), external antennas, IP67, 1×2.5G PoE-IN + 1×1G PSE-OUT, LoRaWAN module, LTE Cat4 (eSIM), GNSS. Ships with 802.3bt PoE injector.',
-    hwBase:'FAP-222KL', carePfx:'FC-10-F22KL',
-    saseSku:'FC-10-F22KL-595-02-DD', utpEligible:false,
-    poeRec:'PoE injector included in box (802.3bt)',
-  },
-  // ── OUTDOOR Wi-Fi 6E ──────────────────────────────────────────────────────
-  {
-    id:'FAP-432G', wifi:'Wi-Fi 6E', mimo:'4×4', seg:['outdoor','4x4'],
-    desc:'3-radio outdoor 802.11ax Wi-Fi 6E (2.4GHz 4×4 + 5GHz 4×4 + 6GHz/Scan), N-type external antennas, IP67, 1×10G + 1×1G RJ45, BT/BLE, GNSS, PSE out. Ships with PoE injector.',
-    hwBase:'FAP-432G', carePfx:'FC-10-P432G',
-    saseSku:'FC-10-P432G-595-02-DD', utpEligible:true,
-    poeRec:'PoE injector included in box (802.3bt)',
-  },
-  {
-    id:'FAP-234G', wifi:'Wi-Fi 6E', mimo:'2×2', seg:['outdoor'],
-    desc:'3-radio outdoor ruggedized 802.11ax Wi-Fi 6E (2.4/5/6GHz), internal antennas, IP67, C1D2/ATEX certified, 1×2.5G + 1×1G RJ45, BT/BLE, GNSS. Ships with PoE injector.',
-    hwBase:'FAP-234G', carePfx:'FC-10-PG234',
-    saseSku:'FC-10-PG234-595-02-DD', utpEligible:true,
-    poeRec:'PoE injector included in box (802.3at)',
-  },
-  // ── OUTDOOR / RUGGED Wi-Fi 6 ──────────────────────────────────────────────
-  {
-    id:'FAP-432FR', wifi:'Wi-Fi 6', mimo:'4×4', seg:['outdoor','rugged','4x4'],
-    desc:'3-radio outdoor/industrial/OT 802.11ax Wi-Fi 6 (2.4GHz 4×4 + 5GHz 4×4 + Scan), N-type external antennas, IP67, C1D2 certified, 1×2.5G + 1×1G RJ45 (PSE), BT/BLE. Ships with passive PoE injector.',
-    hwBase:'FAP-432FR', carePfx:'FC-10-FR432',
-    saseSku:'FC-10-FR432-595-02-DD', utpEligible:false,
-    poeRec:'Passive PoE injector included in box (802.3bt)',
-  },
-];
-
-// FortiCare code mapping: -247- Premium, -284- Elite, -314- Essential
-const CARE_CODE = { premium:'247', elite:'284', essential:'314' };
-const CARE_LABEL = { premium:'Premium', elite:'Elite', essential:'Essential (renewal only)' };
-
-// PoE injector SKUs and descriptions
-const POE_INJECTORS = {
-  'GPI-115': { desc:'1-port Gigabit PoE injector, 802.3af 15.4W' },
-  'GPI-130': { desc:'1-port Gigabit PoE injector, 802.3at up to 30W' },
-  'GPI-145': { desc:'1-port Multi-Gigabit PoE injector, 802.3bt up to 60W' },
+// ── FabricBOM product page kit v2.0.1 (JS) ── paste verbatim ────────────────
+// Interface glyphs: the app's own set (same paths as index.html), so pages and app match.
+// Fortinet's icon library has no interface glyphs; product and form-factor art comes from it (§5.8).
+// In markup write <i data-ic="warn"></i>; drawIcons() swaps in the glyph. Never hand-write an <svg>.
+const IC = {
+  info: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.4v3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="5" r=".85" fill="currentColor"/></svg>',
+  warn: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5l6 10.5H2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 7v2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".8" fill="currentColor"/></svg>',
+  err:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.9v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10.9" r=".85" fill="currentColor"/></svg>',
+  plus: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  check:'<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  chev: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  doc:  '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.8h5.2l3 3v9.4H4z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 1.8v3h3.2M6 8.2h4.2M6 10.8h4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
 };
+function drawIcons(root = document) { root.querySelectorAll('i[data-ic]').forEach(i => { if (IC[i.dataset.ic]) i.outerHTML = IC[i.dataset.ic]; }); }
+const KIND_LABEL = { req:'Required', mand:'Mandatory', opt:'Optional', inc:'Included', excl:'Excluded' };
 
-// ── STATE ─────────────────────────────────────────────────────────────────────
-let selectedModel = null;
-let _lastRows = [], _lastLabel = '', _lastMeta = {};
+function toHub(msg) { if (window.parent && window.parent !== window) window.parent.postMessage(msg, '*'); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c])); }
 
-// ── BUILD MODEL GRID ─────────────────────────────────────────────────────────
-function buildModelGrid() {
-  const grid = document.getElementById('model-grid');
-  grid.innerHTML = MODELS.map(m => {
-    const wifiTagClass = m.wifi === 'Wi-Fi 7' ? 'tag-w7' : m.wifi === 'Wi-Fi 6E' ? 'tag-w6e' : 'tag-w6';
-    const isOut = m.seg.includes('outdoor');
-    const isRug = m.seg.includes('rugged');
-    const isWall = m.seg.includes('wallplate');
-    const tags = [
-      `<span class="tag ${wifiTagClass}">${m.wifi}</span>`,
-      `<span class="tag" style="background:var(--th);color:var(--text2);border:1px solid var(--border);">${m.mimo}</span>`,
-    ];
-    if (isOut) tags.push(`<span class="tag tag-out">Outdoor</span>`);
-    if (isRug) tags.push(`<span class="tag tag-rug">C1D2/Rugged</span>`);
-    if (isWall) tags.push(`<span class="tag tag-wall">Wall Plate</span>`);
-    if (m.utpEligible) tags.push(`<span class="tag" style="background:#F0FAF0;color:#1E6B20;border:1px solid #9FD8A0;">UTP</span>`);
-    const segData = m.seg.join(' ');
-    return `<div class="mc" id="mc-${m.id.replace(/-/g,'')}" data-seg="${segData}" onclick="selectModel('${m.id}')">
-      <div class="mn">${m.id}</div>
-      <div class="ms">${m.desc.split(',')[0]}</div>
-      <div class="mt">${tags.join('')}</div>
-    </div>`;
-  }).join('');
+// Only rows with a real part number go to the BOM (see Cart filtering rule).
+function cartRowsFrom(rows) {
+  return rows.filter(r => {
+    if (r.section) return false;
+    if (!r.sku || typeof r.sku !== 'string') return false;
+    const s = r.sku.trim();
+    if (!s) return false;
+    if (/^[⚠!—\-?]+$/.test(s)) return false;
+    return true;
+  });
+}
+function lineCounts(rows) {
+  const items = cartRowsFrom(rows).filter(r => r.kind !== 'excl' && r.qty > 0);
+  return { lines: items.length, units: items.reduce((n, r) => n + r.qty, 0) };
+}
+function plural(n, one, many) { return `${n.toLocaleString()} ${n === 1 ? one : many}`; }
+
+function setDisabled(el, off) {
+  el.setAttribute('aria-disabled', String(off));
+  if ('disabled' in el) el.disabled = off;
+  if (off) el.setAttribute('tabindex', '-1'); else if (!el.matches('[role=radio]')) el.removeAttribute('tabindex');
 }
 
-function filterSeg(btn, seg) {
-  document.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelectorAll('.mc').forEach(c => {
-    const segs = c.dataset.seg.split(' ');
-    const show = seg === 'all' || segs.includes(seg);
-    c.classList.toggle('hidden', !show);
+// A part number as a button: the app opens its part number card (price, history, goes-with).
+function skuHtml(sku) {
+  const m = /^(.*?)(-DD)$/.exec(sku);
+  const txt = m ? `${esc(m[1])}<span class="dd" title="Term follows your BOM">${m[2]}</span>` : esc(sku);
+  return `<button type="button" class="sk" data-sku="${esc(sku)}" title="Show ${esc(sku)} details">${txt}</button>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-sku]');
+  if (b) toHub({ type: 'FABRICBOM_SKU_CARD', sku: b.dataset.sku });
+});
+
+// rows → line items. opts.edit = example id: quantities become steppers.
+function renderLines(el, rows, opts = {}) {
+  const ed = opts.edit;
+  const head = `<li class="ln-h" aria-hidden="true"><span>Part number</span><span>Qty</span><span>Type</span></li>`;
+  let html = '', n = 0;
+  rows.forEach((r, i) => {
+    if (r.section) { html += `<li class="ln-sec">${esc(r.section)}</li>`; return; }
+    if (!cartRowsFrom([r]).length) {   // warning / note pseudo-row: shown, never added
+      html += `<li class="ln-call"><div class="callout warn" role="note">${IC.warn}<div>${esc(r.desc)}</div></div></li>`; return;
+    }
+    n++;
+    const tag = KIND_LABEL[r.kind] ? `<span class="tag k-${r.kind}">${KIND_LABEL[r.kind]}</span>` : '';
+    const qty = ed
+      ? `<div class="step sm"><button type="button" aria-label="Fewer ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',-1)">−</button><input id="q-${ed}-${i}" type="number" inputmode="numeric" min="0" value="${r.qty}" aria-label="Quantity of ${esc(r.sku)}" data-ex="${esc(ed)}" data-i="${i}" oninput="onExampleQty(this)"><button type="button" aria-label="More ${esc(r.sku)}" onclick="stepQty('q-${ed}-${i}',1)">+</button></div>`
+      : `<span>${r.qty.toLocaleString()}</span>`;
+    html += `<li class="ln"><div class="ln-main">${skuHtml(r.sku)}` +
+      (r.desc ? `<span class="ln-desc">${esc(r.desc)}</span>` : '') +
+      (r.note ? `<span class="ln-note">${esc(r.note)}</span>` : '') +
+      `<span class="ln-m">${ed ? '' : `<span>Qty ${r.qty.toLocaleString()}</span>`}${tag}</span></div>` +
+      `<div class="ln-qty">${qty}</div><div class="ln-type">${tag}</div></li>`;
+  });
+  el.innerHTML = n ? head + html : `<li class="ln-empty">${esc(opts.empty || 'Nothing to add yet.')}</li>`;
+}
+
+function stepQty(id, d) {
+  const el = document.getElementById(id); if (!el) return;
+  const min = el.min === '' ? 0 : +el.min, max = el.max === '' ? Infinity : +el.max;
+  el.value = String(Math.min(max, Math.max(min, (parseInt(el.value, 10) || 0) + d)));
+  el.dispatchEvent(new Event('input', { bubbles: true }));
+}
+
+function switchTab(id) {
+  document.querySelectorAll('[role="tab"]').forEach(t => {
+    const on = t.dataset.panel === id;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+  });
+  document.querySelectorAll('[role="tabpanel"]').forEach(p => {
+    const on = p.id === 'panel-' + id;
+    p.classList.toggle('active', on);
+    p.hidden = !on;
+  });
+  const foot = document.getElementById('foot');
+  if (foot) foot.hidden = id !== 'builder';
+  document.querySelectorAll('[data-builder-only]').forEach(el => { el.hidden = id !== 'builder'; });
+  postFootHeight();
+}
+// Left/Right/Home/End move between tabs (WAI-ARIA tabs pattern).
+document.addEventListener('keydown', e => {
+  const t = e.target.closest('[role="tab"]'); if (!t) return;
+  const tabs = [...document.querySelectorAll('[role="tab"]:not([hidden])')];
+  let i = tabs.indexOf(t);
+  if (e.key === 'ArrowRight') i = (i + 1) % tabs.length; else if (e.key === 'ArrowLeft') i = (i - 1 + tabs.length) % tabs.length;
+  else if (e.key === 'Home') i = 0; else if (e.key === 'End') i = tabs.length - 1; else return;
+  e.preventDefault(); tabs[i].focus(); switchTab(tabs[i].dataset.panel);
+});
+
+// Radio cards: one role="radiogroup" of <button role="radio">; arrows move the choice.
+function selectRadio(groupEl, value) {
+  groupEl.querySelectorAll('[role="radio"]').forEach(b => {
+    const on = b.dataset.value === value;
+    b.setAttribute('aria-checked', String(on));
+    b.tabIndex = on ? 0 : -1;
+  });
+  if (!groupEl.querySelector('[aria-checked="true"]')) {
+    const first = groupEl.querySelector('[role="radio"]:not([aria-disabled="true"])'); if (first) first.tabIndex = 0;
+  }
+}
+document.addEventListener('keydown', e => {
+  const r = e.target.closest('[role="radio"]'); if (!r || !['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)) return;
+  const all = [...r.closest('[role="radiogroup"]').querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+  const i = all.indexOf(r) + (e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1);
+  const next = all[(i + all.length) % all.length];
+  e.preventDefault(); next.focus(); next.click();
+});
+
+// Inline errors: errors = { fieldId: 'message' }. Fields without one are cleared.
+function showErrors(errors) {
+  document.querySelectorAll('[data-err-for]').forEach(p => {
+    const id = p.dataset.errFor, msg = errors[id];
+    const field = document.getElementById(id);
+    p.hidden = !msg;
+    if (msg) p.innerHTML = IC.err + `<span>${esc(msg)}</span>`;
+    if (field) { if (msg) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid'); }
+  });
+}
+function focusFirstError() {
+  const f = document.querySelector('.tab-panel:not([hidden]) [aria-invalid="true"]'); if (!f) return;
+  const target = f.matches('[role="radiogroup"]') ? f.querySelector('[role="radio"]:not([aria-disabled="true"])') : f;
+  target.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  target.focus({ preventScroll: true });
+}
+
+// The sticky bar: summary on the left, Add to BOM on the right.
+// The label names the product (it travels alone into exports); the bar drops that, the header already says it.
+function renderFoot(label, rows, problem) {
+  const c = lineCounts(rows);
+  const short = label.startsWith(PRODUCT + ' ') ? label.slice(PRODUCT.length + 1).replace(/^·\s*/, '') : label;
+  document.getElementById('f-t').textContent = problem && !c.lines ? 'Nothing to add yet' : short;
+  const s = document.getElementById('f-s');
+  s.textContent = problem || `${plural(c.lines, 'line item', 'line items')} · ${plural(c.units, 'unit', 'units')}`;
+  s.classList.toggle('warn', !!problem);
+}
+function flashAdded(btn) {
+  if (!btn.dataset.html) btn.dataset.html = btn.innerHTML;
+  btn.classList.add('is-done');
+  btn.innerHTML = IC.check + 'Added';
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.classList.remove('is-done'); btn.innerHTML = btn.dataset.html; }, 1600);
+}
+function announce(msg) { const s = document.getElementById('smsg'); s.textContent = ''; setTimeout(() => { s.textContent = msg; }, 30); }
+
+// Tell the app how tall the bar is, so its "Added to BOM" toast sits above it.
+function postFootHeight() {
+  const f = document.getElementById('foot');
+  toHub({ type: 'FABRICBOM_FOOT', height: f && !f.hidden ? Math.round(f.getBoundingClientRect().height) : 0 });
+}
+addEventListener('load', () => {
+  postFootHeight();
+  const f = document.getElementById('foot');
+  if (f && 'ResizeObserver' in window) new ResizeObserver(postFootHeight).observe(f);
+});
+
+function copyTSV() {
+  const rows = cartRowsFrom(_lastRows.length ? _lastRows : buildRows().rows);
+  if (!rows.length) return;
+  const tsv = ['Part number\tDescription\tQty\tType', ...rows.map(r => [r.sku, r.desc, r.qty, KIND_LABEL[r.kind] || ''].join('\t'))].join('\n');
+  navigator.clipboard?.writeText(tsv).then(() => announce('Copied ' + plural(rows.length, 'line item', 'line items') + '.'), () => {});
+}
+drawIcons();
+// ── end of kit JS ──
+
+// ── Product-specific ────────────────────────────────────────────────────────
+const PRODUCT = "FortiAP";
+const BUILD_ID = 'fortiap-bomgen-20261227-180000';
+const MODEL_FIELD = 'f-model', QTY_FIELD = 'f-qty';
+
+// Every part number this page can order: base → [term suffix, price list description, flag].
+// -DD follows the BOM's term; a literal suffix means the price list has only that term.
+const PN = {
+  "FAP-221K-A": ["", "FortiAP-221K"],
+  "FAP-221K-B": ["", "FortiAP-221K"],
+  "FAP-221K-D": ["", "FortiAP-221K"],
+  "FAP-221K-E": ["", "FortiAP-221K"],
+  "FAP-221K-F": ["", "FortiAP-221K"],
+  "FAP-221K-H": ["", "FortiAP-221K"],
+  "FAP-221K-I": ["", "FortiAP-221K"],
+  "FAP-221K-N": ["", "FortiAP-221K"],
+  "FAP-221K-P": ["", "FortiAP-221K"],
+  "FAP-221K-S": ["", "FortiAP-221K"],
+  "FAP-221K-T": ["", "FortiAP-221K"],
+  "FAP-221K-V": ["", "FortiAP-221K"],
+  "FAP-221K-Y": ["", "FortiAP-221K"],
+  "FAP-222KL-A": ["", "FortiAP-222KL"],
+  "FAP-222KL-B": ["", "FortiAP-222KL"],
+  "FAP-222KL-D": ["", "FortiAP-222KL"],
+  "FAP-222KL-E": ["", "FortiAP-222KL"],
+  "FAP-222KL-H": ["", "FortiAP-222KL"],
+  "FAP-222KL-I": ["", "FortiAP-222KL"],
+  "FAP-222KL-N": ["", "FortiAP-222KL"],
+  "FAP-222KL-P": ["", "FortiAP-222KL"],
+  "FAP-222KL-S": ["", "FortiAP-222KL"],
+  "FAP-222KL-T": ["", "FortiAP-222KL"],
+  "FAP-222KL-V": ["", "FortiAP-222KL"],
+  "FAP-222KL-Y": ["", "FortiAP-222KL"],
+  "FAP-231K-A": ["", "FortiAP-231K"],
+  "FAP-231K-B": ["", "FortiAP-231K"],
+  "FAP-231K-C": ["", "FortiAP-231K"],
+  "FAP-231K-D": ["", "FortiAP-231K"],
+  "FAP-231K-E": ["", "FortiAP-231K"],
+  "FAP-231K-F": ["", "FortiAP-231K"],
+  "FAP-231K-H": ["", "FortiAP-231K"],
+  "FAP-231K-I": ["", "FortiAP-231K"],
+  "FAP-231K-J": ["", "FortiAP-231K"],
+  "FAP-231K-K": ["", "FortiAP-231K"],
+  "FAP-231K-N": ["", "FortiAP-231K"],
+  "FAP-231K-P": ["", "FortiAP-231K"],
+  "FAP-231K-S": ["", "FortiAP-231K"],
+  "FAP-231K-T": ["", "FortiAP-231K"],
+  "FAP-231K-U": ["", "FortiAP-231K"],
+  "FAP-231K-V": ["", "FortiAP-231K"],
+  "FAP-231K-Y": ["", "FortiAP-231K"],
+  "FAP-234G-A": ["", "FortiAP-234G"],
+  "FAP-234G-B": ["", "FortiAP-234G"],
+  "FAP-234G-D": ["", "FortiAP-234G"],
+  "FAP-234G-E": ["", "FortiAP-234G"],
+  "FAP-234G-EO": ["", "FortiAP-234G"],
+  "FAP-234G-I": ["", "FortiAP-234G"],
+  "FAP-234G-J": ["", "FortiAP-234G"],
+  "FAP-234G-N": ["", "FortiAP-234G"],
+  "FAP-234G-P": ["", "FortiAP-234G"],
+  "FAP-234G-S": ["", "FortiAP-234G"],
+  "FAP-234G-T": ["", "FortiAP-234G"],
+  "FAP-234G-U": ["", "FortiAP-234G"],
+  "FAP-234G-V": ["", "FortiAP-234G"],
+  "FAP-234G-Y": ["", "FortiAP-234G"],
+  "FAP-23JF-A": ["", "FortiAP-23JF"],
+  "FAP-23JF-B": ["", "FortiAP-23JF"],
+  "FAP-23JF-D": ["", "FortiAP-23JF"],
+  "FAP-23JF-E": ["", "FortiAP-23JF"],
+  "FAP-23JF-I": ["", "FortiAP-23JF"],
+  "FAP-23JF-J": ["", "FortiAP-23JF"],
+  "FAP-23JF-K": ["", "FortiAP-23JF"],
+  "FAP-23JF-N": ["", "FortiAP-23JF"],
+  "FAP-23JF-P": ["", "FortiAP-23JF"],
+  "FAP-23JF-S": ["", "FortiAP-23JF"],
+  "FAP-23JF-T": ["", "FortiAP-23JF"],
+  "FAP-23JF-U": ["", "FortiAP-23JF"],
+  "FAP-23JF-V": ["", "FortiAP-23JF"],
+  "FAP-23JF-Y": ["", "FortiAP-23JF"],
+  "FAP-23JK-A": ["", "FortiAP-23JK"],
+  "FAP-23JK-B": ["", "FortiAP-23JK"],
+  "FAP-23JK-D": ["", "FortiAP-23JK"],
+  "FAP-23JK-E": ["", "FortiAP-23JK"],
+  "FAP-23JK-H": ["", "FortiAP-23JK"],
+  "FAP-23JK-I": ["", "FortiAP-23JK"],
+  "FAP-23JK-N": ["", "FortiAP-23JK"],
+  "FAP-23JK-P": ["", "FortiAP-23JK"],
+  "FAP-23JK-S": ["", "FortiAP-23JK"],
+  "FAP-23JK-V": ["", "FortiAP-23JK"],
+  "FAP-23JK-Y": ["", "FortiAP-23JK"],
+  "FAP-241K-A": ["", "FortiAP-241K"],
+  "FAP-241K-B": ["", "FortiAP-241K"],
+  "FAP-241K-D": ["", "FortiAP-241K"],
+  "FAP-241K-E": ["", "FortiAP-241K"],
+  "FAP-241K-F": ["", "FortiAP-241K"],
+  "FAP-241K-H": ["", "FortiAP-241K"],
+  "FAP-241K-I": ["", "FortiAP-241K"],
+  "FAP-241K-N": ["", "FortiAP-241K"],
+  "FAP-241K-P": ["", "FortiAP-241K"],
+  "FAP-241K-S": ["", "FortiAP-241K"],
+  "FAP-241K-T": ["", "FortiAP-241K"],
+  "FAP-241K-U": ["", "FortiAP-241K"],
+  "FAP-241K-V": ["", "FortiAP-241K"],
+  "FAP-241K-Y": ["", "FortiAP-241K"],
+  "FAP-243K-A": ["", "FortiAP-243K"],
+  "FAP-243K-B": ["", "FortiAP-243K"],
+  "FAP-243K-D": ["", "FortiAP-243K"],
+  "FAP-243K-E": ["", "FortiAP-243K"],
+  "FAP-243K-F": ["", "FortiAP-243K"],
+  "FAP-243K-H": ["", "FortiAP-243K"],
+  "FAP-243K-I": ["", "FortiAP-243K"],
+  "FAP-243K-N": ["", "FortiAP-243K"],
+  "FAP-243K-P": ["", "FortiAP-243K"],
+  "FAP-243K-S": ["", "FortiAP-243K"],
+  "FAP-243K-T": ["", "FortiAP-243K"],
+  "FAP-243K-V": ["", "FortiAP-243K"],
+  "FAP-243K-Y": ["", "FortiAP-243K"],
+  "FAP-244K-A": ["", "FortiAP-244K"],
+  "FAP-244K-B": ["", "FortiAP-244K"],
+  "FAP-244K-D": ["", "FortiAP-244K"],
+  "FAP-244K-E": ["", "FortiAP-244K"],
+  "FAP-244K-EO": ["", "FortiAP-244K"],
+  "FAP-244K-F": ["", "FortiAP-244K"],
+  "FAP-244K-H": ["", "FortiAP-244K"],
+  "FAP-244K-I": ["", "FortiAP-244K"],
+  "FAP-244K-N": ["", "FortiAP-244K"],
+  "FAP-244K-P": ["", "FortiAP-244K"],
+  "FAP-244K-S": ["", "FortiAP-244K"],
+  "FAP-244K-T": ["", "FortiAP-244K"],
+  "FAP-244K-V": ["", "FortiAP-244K"],
+  "FAP-244K-Y": ["", "FortiAP-244K"],
+  "FAP-400-RMNT-20": ["", "Mounting brackets for recessed T-rail mount brackets."],
+  "FAP-400-SMNT-20": ["", "Mounting brackets for standard/ wall or ceiling mount."],
+  "FAP-432G-A": ["", "FortiAP-432G"],
+  "FAP-432G-B": ["", "FortiAP-432G"],
+  "FAP-432G-D": ["", "FortiAP-432G"],
+  "FAP-432G-E": ["", "FortiAP-432G"],
+  "FAP-432G-EO": ["", "FortiAP-432G"],
+  "FAP-432G-I": ["", "FortiAP-432G"],
+  "FAP-432G-K": ["", "FortiAP-432G"],
+  "FAP-432G-N": ["", "FortiAP-432G"],
+  "FAP-432G-P": ["", "FortiAP-432G"],
+  "FAP-432G-S": ["", "FortiAP-432G"],
+  "FAP-432G-T": ["", "FortiAP-432G"],
+  "FAP-432G-V": ["", "FortiAP-432G"],
+  "FAP-432G-Y": ["", "FortiAP-432G"],
+  "FAP-441K-A": ["", "FortiAP-441K"],
+  "FAP-441K-B": ["", "FortiAP-441K"],
+  "FAP-441K-C": ["", "FortiAP-441K"],
+  "FAP-441K-D": ["", "FortiAP-441K"],
+  "FAP-441K-E": ["", "FortiAP-441K"],
+  "FAP-441K-F": ["", "FortiAP-441K"],
+  "FAP-441K-H": ["", "FortiAP-441K"],
+  "FAP-441K-I": ["", "FortiAP-441K"],
+  "FAP-441K-J": ["", "FortiAP-441K"],
+  "FAP-441K-K": ["", "FortiAP-441K"],
+  "FAP-441K-N": ["", "FortiAP-441K"],
+  "FAP-441K-P": ["", "FortiAP-441K"],
+  "FAP-441K-S": ["", "FortiAP-441K"],
+  "FAP-441K-T": ["", "FortiAP-441K"],
+  "FAP-441K-V": ["", "FortiAP-441K"],
+  "FAP-441K-Y": ["", "FortiAP-441K"],
+  "FAP-443K-A": ["", "FortiAP-443K"],
+  "FAP-443K-B": ["", "FortiAP-443K"],
+  "FAP-443K-D": ["", "FortiAP-443K"],
+  "FAP-443K-E": ["", "FortiAP-443K"],
+  "FAP-443K-H": ["", "FortiAP-443K"],
+  "FAP-443K-I": ["", "FortiAP-443K"],
+  "FAP-443K-K": ["", "FortiAP-443K"],
+  "FAP-443K-N": ["", "FortiAP-443K"],
+  "FAP-443K-P": ["", "FortiAP-443K"],
+  "FAP-443K-S": ["", "FortiAP-443K"],
+  "FAP-443K-T": ["", "FortiAP-443K"],
+  "FAP-443K-V": ["", "FortiAP-443K"],
+  "FAP-443K-Y": ["", "FortiAP-443K"],
+  "FAP-ALL-MTL-5": ["", "Standard wall or ceiling mount metal brackets"],
+  "FAP-BRKT-MNT-5": ["", "FAP-BRKT-MNT-5 (5 per pack)"],
+  "FAP-DESK-JK-10PK": ["", "FAP-DESK-JK-10"],
+  "FAP-ENC-12X10": ["", "FAP-ENC-12X10X6IN"],
+  "FAP-LGHT-ARST-1PACK": ["", "coaxial lightning arrestor"],
+  "FAP-MNT-GBOX-10PK": ["", "FAP-MNT-Gbox-10"],
+  "FAP-MNT-ODR-5PK": ["", "Outdoor/Indoor Mounting bracket"],
+  "GPI-130": ["", "GPI-130 Gigabit PoE Injector"],
+  "GPI-145": ["", "GPI-145 Gigabit PoE Injector"],
+  "SP-FAP200-PA-US": ["", "AC Power Adaptor"],
+  "SP-FAP23J-PA-10": ["", "AC Power Adaptor without power cord for FAP-23JF, FAP-23JK"],
+  "SP-FAP250-PA-10": ["", "AC Power Adaptor with extended temperature range"],
+  "SP-FAP400-PA-US": ["", "AC Power Adaptor"],
+};
+// Services priced per model: the same part number pattern and description for each model code.
+// NAMES: model code → name in the price list. SERVICES: [prefix, suffix, [term, description], model codes].
+const NAMES = {
+  "APGIS": "FortiAP-G", "F22KL": "FortiAP-222KL", "F244K": "FortiAP-244K", "FP41K": "FortiAP-441K",
+  "FP43K": "FortiAP-443K", "FPCLD": "FortiPresence", "MGT0A": "FortiManagement", "P221K": "FortiAP-221K",
+  "P231K": "FortiAP-231K", "P234G": "FortiAP-234G", "P23JF": "FortiAP-23JF", "P23JK": "FortiAP-23JK",
+  "P241K": "FortiAP-241K", "P243K": "FortiAP-243K", "P432G": "FortiAP-432G",
+};
+const SERVICES = [
+  ["FC-10-", "-768-02", ["-DD", "Series UTP Service 1 Year FortiAP Series UTP Service FortiAP G/K Series FortiGuard Universal Threat Protection Subscription Service License for Application control and Web filtering modules. Applicable to FortiGate or FortiCloud managed G-Series & K Series models FortiAP 241/243K, FortiAP 441/443K, FAP-23JK FortiAP product family."], "APGIS"],
+  ["FC-10-", "-210-02", ["-DD", "1 Year Next Calendar Day Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"], "F22KL F244K FP41K FP43K P221K P231K P234G P23JF P23JK P241K P243K P432G"],
+  ["FC-10-", "-211-02", ["-DD", "1 Year 4-Hour Hardware Delivery Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"], "F22KL F244K FP41K FP43K P221K P231K P234G P23JF P23JK P241K P243K P432G"],
+  ["FC-10-", "-212-02", ["-DD", "1 Year 4-Hour Hardware and Onsite Engineer Priority RMA Service (Requires FortiCare Premium or FortiCare Elite)"], "F22KL F244K FP41K FP43K P221K P231K P234G P23JF P23JK P241K P243K P432G"],
+  ["FC-10-", "-247-02", ["-DD", "1 Year FortiCare Premium Support"], "F22KL F244K FP41K FP43K P221K P231K P234G P23JF P23JK P241K P243K P432G"],
+  ["FC-10-", "-284-02", ["-DD", "1 Year FortiCare Elite Support"], "F22KL F244K FP41K FP43K P221K P231K P234G P23JF P23JK P241K P243K P432G"],
+  ["FC-10-", "-301-02", ["-DD", "1 Year Secure RMA Service"], "F22KL F244K FP41K FP43K P221K P231K P234G P23JF P23JK P241K P243K P432G"],
+  ["FC-10-", "-595-02", ["-DD", "1 Year FortiSASE subscription for cloud managed FortiAP with bandwidth included."], "F22KL F244K FP41K FP43K P221K P231K P234G P23JF P23JK P241K P243K P432G"],
+  ["FC-10-", "-169-02", ["-DD", "1 Year FortiPresence Cloud License for Integrated, Cloud, and Controller Wireless. Includes advanced features and 1 year Data Retention. Per AP License"], "FPCLD"],
+  ["FC-10-", "-639-02", ["-DD", "Cloud For FortiAP 1 Year FortiManagement Cloud Standard Subscription for all FortiAP Series. Includes cloud management,1-year log retention and FortiCare Premium."], "MGT0A"],
+];
+SERVICES.forEach(([a, z, d, codes]) => codes.split(' ').forEach(c => { PN[a + c + z] = [d[0], NAMES[c] + ' ' + d[1], ...d.slice(2)]; }));
+// model → [support code, label, takes threat protection, region codes, accessories]
+const UNIT = {
+  "23JF": ["P23JF", "23JF · Wi-Fi 6, 2×2, wall plate", 0, ["A", "B", "D", "E", "I", "J", "K", "N", "P", "S", "T", "U", "V", "Y"], ["g130", "pa23", "desk"]],
+  "23JK": ["P23JK", "23JK · Wi-Fi 7, 2×2, wall plate", 1, ["A", "B", "D", "E", "H", "I", "N", "P", "S", "V", "Y"], ["g145", "pa23", "desk"]],
+  "221K": ["P221K", "221K · Wi-Fi 7, 2×2, 2 radios", 0, ["A", "B", "D", "E", "F", "H", "I", "N", "P", "S", "T", "V", "Y"], []],
+  "231K": ["P231K", "231K · Wi-Fi 7, 2×2, 3 radios", 0, ["A", "B", "C", "D", "E", "F", "H", "I", "J", "K", "N", "P", "S", "T", "U", "V", "Y"], ["pa200", "mnt", "rmnt", "mtl", "enc", "gbox"]],
+  "241K": ["P241K", "241K · Wi-Fi 7, 2×2, 4 radios", 1, ["A", "B", "D", "E", "F", "H", "I", "N", "P", "S", "T", "U", "V", "Y"], ["g130", "g145", "pa400", "pa250", "mnt", "rmnt", "mtl", "enc", "gbox"]],
+  "243K": ["P243K", "243K · 241K with external antennas", 1, ["A", "B", "D", "E", "F", "H", "I", "N", "P", "S", "T", "V", "Y"], ["g130", "g145", "pa400", "pa250", "mnt", "rmnt", "mtl", "enc", "gbox"]],
+  "441K": ["FP41K", "441K · Wi-Fi 7, 4×4, 4 radios", 1, ["A", "B", "C", "D", "E", "F", "H", "I", "J", "K", "N", "P", "S", "T", "V", "Y"], ["g145", "pa250", "mnt", "rmnt", "mtl", "enc", "gbox"]],
+  "443K": ["FP43K", "443K · 441K with external antennas", 1, ["A", "B", "D", "E", "H", "I", "K", "N", "P", "S", "T", "V", "Y"], ["g145", "pa250", "mnt", "rmnt", "mtl"]],
+  "222KL": ["F22KL", "222KL · Wi-Fi 7, 2×2, LoRaWAN", 0, ["A", "B", "D", "E", "H", "I", "N", "P", "S", "T", "V", "Y"], ["brkt", "odr", "lght"]],
+  "234G": ["P234G", "234G · Wi-Fi 6E, 2×2, 3 radios", 1, ["A", "B", "D", "E", "EO", "I", "J", "N", "P", "S", "T", "U", "V", "Y"], ["brkt", "odr"]],
+  "244K": ["F244K", "244K · Wi-Fi 7, 2×2, 4 radios", 1, ["A", "B", "D", "E", "EO", "F", "H", "I", "N", "P", "S", "T", "V", "Y"], ["brkt", "odr"]],
+  "432G": ["P432G", "432G · Wi-Fi 6E, 4×4, 3 radios", 1, ["A", "B", "D", "E", "EO", "I", "K", "N", "P", "S", "T", "V", "Y"], ["brkt", "odr"]],
+};
+const LIST = {"w": ["23JF", "23JK"], "i": ["221K", "231K", "241K", "243K", "441K", "443K"], "o": ["222KL", "234G", "244K", "432G"]};
+const ACC = {"mnt": ["FAP-400-SMNT-20", "Standard wall or ceiling mounts, 20"], "rmnt": ["FAP-400-RMNT-20", "Recessed ceiling rail mounts, 20"], "mtl": ["FAP-ALL-MTL-5", "Metal brackets, 5"], "enc": ["FAP-ENC-12X10", "Weatherproof enclosure"], "gbox": ["FAP-MNT-GBOX-10PK", "Junction box and conduit mounts, 10"], "g130": ["GPI-130", "PoE injector, 1 Gbps, 30 W"], "g145": ["GPI-145", "PoE injector, 10 Gbps, 60 W"], "pa23": ["SP-FAP23J-PA-10", "Power adapters without cords, 10"], "pa200": ["SP-FAP200-PA-US", "Power adapter, US plug"], "pa400": ["SP-FAP400-PA-US", "Power adapter, US plug"], "pa250": ["SP-FAP250-PA-10", "Power adapters, EU and US plugs, 10"], "desk": ["FAP-DESK-JK-10PK", "Desktop stands, 10"], "brkt": ["FAP-BRKT-MNT-5", "Tilting wall or pole mounts, 5"], "odr": ["FAP-MNT-ODR-5PK", "Outdoor tilt brackets, 5"], "lght": ["FAP-LGHT-ARST-1PACK", "Lightning arrestor package"]};
+function rules() { return {}; }
+function mainRows(v, add) {
+  add('Hardware', `FAP-${v.model}-${v.region}`, v.qty, 'req');
+  if (v.sup === '639') add('Subscriptions', 'FC-10-MGT0A-639-02', v.qty, 'mand', 'One per access point');
+  else add('Support', `FC-10-${UNIT[v.model][0]}-${v.sup}-02`, v.qty, 'mand', 'One per access point');
+  if (v.acc) add('Accessories', ACC[v.acc][0], v.accq, 'opt');
+  if (v.acc2) add('Accessories', ACC[v.acc2][0], v.acc2q, 'opt');
+}
+const per = base => (v, add) => add('Subscriptions', base(v), v.qty, 'opt', 'One per access point');
+const ADDONS = {
+  utp: per(() => 'FC-10-APGIS-768-02'), pres: per(() => 'FC-10-FPCLD-169-02'), sase: per(v => `FC-10-${UNIT[v.model][0]}-595-02`),
+  rma: (v, add) => v.rma && add('Support', `FC-10-${UNIT[v.model][0]}-${v.rma}-02`, v.qty, 'opt', 'One per access point'),
+};
+const labelOf = v => `${v.model} region ${v.region} ×${v.qty}`;
+
+// Form controls, in order. when = shown, avail = usable, opts = choices that depend on earlier ones.
+const FIELDS = [
+  { id:'site', t:'radio', err:"Choose a location" },
+  { id:'model', t:'sel', err:"Choose a model", val:"", req:true, ph:"Choose a model", when: v => v.site, opts: v => (LIST[v.site] || []).map(m => [m, UNIT[m][1]]) },
+  { id:'region', t:'sel', err:"Choose a region code", val:"", req:true, ph:"Choose a region code", when: v => v.site, hint: v => 'The code must match the country of use.', opts: v => (v.model ? UNIT[v.model][3] : []).map(r => [r, `Region ${r}`]) },
+  { id:'qty', t:'num', unit:"access point", min:1, max:9999, val:1, when: v => v.site },
+  { id:'sup', t:'radio', err:"Choose the support" },
+  { id:'utp', t:'chk', addon:true, avail: v => v.model && UNIT[v.model][2] },
+  { id:'pres', t:'chk', addon:true, avail: v => v.model },
+  { id:'sase', t:'chk', addon:true, avail: v => v.model },
+  { id:'rma', t:'sel', val:"", req:false, ph:"None", avail: v => v.sup==='247' || v.sup==='284' },
+  { id:'acc', t:'sel', err:"Choose a power or mounting", val:"", req:false, ph:"None", when: v => v.model, opts: v => (v.model ? UNIT[v.model][4] : []).map(a => [a, ACC[a][1]]) },
+  { id:'accq', t:'num', unit:"unit", min:1, max:999, val:1, when: v => v.acc },
+  { id:'acc2', t:'sel', err:"Choose a second item", val:"", req:false, ph:"None", when: v => v.acc, opts: v => (v.model ? UNIT[v.model][4] : []).filter(a => a !== v.acc).map(a => [a, ACC[a][1]]) },
+  { id:'acc2q', t:'num', unit:"unit", min:1, max:999, val:1, when: v => v.acc2 },
+];
+const CALLOUTS = [['c1', v => v.model]];
+
+// ── Shared page behavior ────────────────────────────────────────────────────
+let _lastRows = [], _lastLabel = '', _lastMeta = {}, _tried = false;
+const $ = id => document.getElementById(id);
+const fid = f => (f.t === 'chk' && f.addon ? 'addon-' : 'f-') + f.id;
+const EMPTY = { radio: null, sel: '', num: 0, chk: false };
+
+// A part number by its base (no term). PN holds only part numbers found in the price list.
+function part(base, qty, kind, note) {
+  const p = PN[base];
+  if (!p) throw new Error('Not in the price list: ' + base);
+  const row = { sku: base + p[0], desc: p[1], qty, kind };
+  if (note) row.note = note;
+  if (/^-\d\d$/.test(p[0])) row.keepTerm = true;   // sold in one term only
+  return row;
+}
+
+// Values → rows, label and problems. Everything the page shows or sends comes from here.
+const SECTIONS = ['Hardware', 'Support', 'Subscriptions', 'Licenses', 'Add-ons', 'Accessories'];
+function calc(v) {
+  const errors = {};
+  for (const f of FIELDS) {
+    if (f.when && !f.when(v)) continue;
+    if ((f.t === 'radio' || (f.t === 'sel' && f.req)) && !v[f.id]) errors[fid(f)] = f.err;
+    if (f.t === 'num' && !(v[f.id] >= f.min)) errors[fid(f)] = `Enter at least ${f.min.toLocaleString()} ${f.unit}`;
+    if (f.t === 'num' && v[f.id] > f.max) errors[fid(f)] = `Enter ${f.max.toLocaleString()} or fewer`;
+  }
+  Object.entries(rules(v)).forEach(([id, msg]) => { errors[id] ||= msg; });
+  const addonParts = {}, by = {};
+  let rows = [], label = PRODUCT;
+  if (!Object.keys(errors).length) {
+    const add = (section, base, qty, kind, note) => { if (qty > 0) (by[section] ||= []).push(part(base, qty, kind, note)); };
+    const warnings = [];
+    mainRows(v, add, text => warnings.push({ sku: '⚠', desc: text, qty: null, kind: 'note' }));
+    for (const [id, fn] of Object.entries(ADDONS)) {
+      const f = FIELDS.find(x => x.id === id);
+      if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) continue;
+      const out = [];
+      fn(v, (section, base, qty, kind, note) => { if (qty > 0) out.push([section, base, qty, kind, note]); });
+      addonParts[id] = out.map(o => part(o[1], o[2], o[3], o[4]));
+      if (v[id]) out.forEach(o => add(...o));
+    }
+    rows = [...SECTIONS.filter(s => by[s]).flatMap(s => [{ section: s }, ...by[s]]), ...warnings];
+    label = `${PRODUCT} ${labelOf(v)}`;
+  }
+  const meta = { buildId: BUILD_ID, ...Object.fromEntries(Object.entries(v).filter(([, x]) => x)) };
+  return { rows, label, meta, errors, addonParts };
+}
+
+function readValues() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if ((f.when && !f.when(v)) || (f.avail && !f.avail(v))) { v[f.id] = EMPTY[f.t]; continue; }
+    v[f.id] = f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+  }
+  return v;
+}
+function buildRows() { return calc(readValues()); }
+
+// Show, hide and refill controls to match the choices so far.
+function syncForm() {
+  const v = {};
+  for (const f of FIELDS) {
+    const el = $(fid(f)), on = !f.when || f.when(v), usable = on && (!f.avail || f.avail(v));
+    $('w-' + f.id).hidden = !on;
+    if (f.avail) { setDisabled(el, !usable); $('w-' + f.id).setAttribute('aria-disabled', String(!usable)); if (!usable && f.t === 'chk') el.checked = false; }
+    if (on && f.opts) {
+      const list = f.opts(v), key = JSON.stringify(list);
+      if (el.dataset.key !== key) {
+        const was = el.value;
+        el.innerHTML = (f.ph ? `<option value="">${esc(f.ph)}</option>` : '') + list.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');
+        el.dataset.key = key;
+        el.value = list.some(o => o[0] === was) ? was : f.ph ? '' : list[0]?.[0] ?? '';
+      }
+    }
+    if (on && f.off) el.querySelectorAll('[role=radio]').forEach(b => {
+      const off = f.off(v, b.dataset.value); setDisabled(b, off);
+      if (off && b.getAttribute('aria-checked') === 'true') selectRadio(el, null);
+    });
+    v[f.id] = !usable ? EMPTY[f.t] : f.t === 'radio' ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null
+      : f.t === 'chk' ? el.checked : f.t === 'num' ? parseInt(el.value, 10) || 0 : el.value;
+    if (f.hint) $('h-' + f.id).textContent = usable ? f.hint(v) || '' : '';
+  }
+  CALLOUTS.forEach(([id, when]) => { $(id).hidden = !when(v); });
+  document.querySelectorAll('[data-step]').forEach(card => {
+    const wait = card.querySelector('[data-wait]');
+    if (wait) wait.hidden = [...card.querySelectorAll('[data-w]')].some(w => !w.hidden);
   });
 }
 
-function selectModel(id) {
-  selectedModel = MODELS.find(m => m.id === id);
-  document.querySelectorAll('.mc').forEach(c => c.classList.remove('selected'));
-  document.getElementById('mc-' + id.replace(/-/g,'')).classList.add('selected');
-  document.getElementById('err-model').style.display = 'none';
+function pick(group, v) { selectRadio($('f-' + group), v); refresh(); }
 
-  // Update SASE hint
-  const saseHint = document.getElementById('sase-hint');
-  if (selectedModel.saseSku) {
-    saseHint.textContent = `${selectedModel.saseSku} — FortiSASE subscription for cloud managed FortiAP with bandwidth included`;
-  } else {
-    saseHint.textContent = 'FortiSASE subscription not available for this model';
-    document.getElementById('f-sase').checked = false;
-  }
-  document.querySelector('label:has(#f-sase)').style.opacity = selectedModel.saseSku ? '1' : '0.4';
-  document.querySelector('label:has(#f-sase)').style.pointerEvents = selectedModel.saseSku ? '' : 'none';
-
-  // UTP eligibility
-  const utpRow = document.getElementById('row-utp');
-  utpRow.style.opacity = selectedModel.utpEligible ? '1' : '0.4';
-  utpRow.style.pointerEvents = selectedModel.utpEligible ? '' : 'none';
-  if (!selectedModel.utpEligible) document.getElementById('f-utp').checked = false;
-
-  // PoE recommendation note
-  document.querySelector('#grp-poe-qty .tn, #f-poe + div') && null;
-  const poeQtyHint = document.querySelector('#grp-poe-qty div');
-  if (poeQtyHint) poeQtyHint.textContent = `Recommended for this model: ${selectedModel.poeRec}`;
-}
-
-// ── postMessage ───────────────────────────────────────────────────────────────
-function addToProjectBOM() {
-  if (!generateBOM()) return;
-  if (window.parent && window.parent !== window) {
-    window.parent.postMessage({ type:'FORTIBOM_ADD', product:'FortiAP', label:_lastLabel, rows:_lastRows, meta:_lastMeta }, '*');
-    document.getElementById('smsg').textContent = '✓ Added to BOM.';
-    document.getElementById('smsg').style.color = '#2E7D32';
-  }
-}
-
-// ── GENERATE ──────────────────────────────────────────────────────────────────
 function generateBOM() {
-  if (!selectedModel) {
-    document.getElementById('err-model').style.display = 'block';
-    document.getElementById('smsg').textContent = '⚠ Please select an AP model.';
-    document.getElementById('smsg').style.color = '#C0392B';
-    return false;
-  }
-  const qty = parseInt(document.getElementById('f-qty').value, 10) || 0;
-  if (qty < 1) {
-    document.getElementById('f-qty').classList.add('invalid');
-    document.getElementById('err-qty').style.display = 'block';
-    document.getElementById('smsg').textContent = '⚠ Enter a valid quantity.';
-    document.getElementById('smsg').style.color = '#C0392B';
-    return false;
-  }
-  document.getElementById('f-qty').classList.remove('invalid');
-  document.getElementById('err-qty').style.display = 'none';
-  document.getElementById('smsg').textContent = '';
-
-  const m = selectedModel;
-  const careLevel = document.getElementById('f-care').value;
-  const incSase = document.getElementById('f-sase').checked && !!m.saseSku;
-  const incUtp = document.getElementById('f-utp').checked && m.utpEligible;
-  const incCloud = document.getElementById('f-cloud').checked;
-  const incPresence = document.getElementById('f-presence').checked;
-  const poeModel = document.getElementById('f-poe').value;
-  const poeQty = parseInt(document.getElementById('f-poe-qty').value, 10) || qty;
-
-  const careCode = CARE_CODE[careLevel];
-  const careLabel = CARE_LABEL[careLevel];
-  const careSku = `${m.carePfx}-${careCode}-02-DD`;
-
-  const isOut = m.seg.includes('outdoor');
-  const isRug = m.seg.includes('rugged');
-  const segLabel = isRug ? 'Rugged / Industrial OT' : isOut ? 'Outdoor' : 'Indoor';
-
-  const rows = [];
-
-  rows.push({ section: `${segLabel} · ${m.id} ×${qty} — ${m.wifi} ${m.mimo} MIMO` });
-
-  // Hardware AP
-  rows.push({
-    sku: `${m.hwBase}-A`,
-    desc: `${m.id} Wireless Access Point — ${m.desc} Managed by FortiGate, FortiEdge Cloud, or FortiSASE. Limited Lifetime Hardware Warranty.`,
-    qty, kind:'req',
-    note: `Replace -A with correct regional suffix (A/B/C/D/E/F/I/J/K/N/P/S/T/U/V/W/Y)`,
-  });
-
-  // FortiCare Support
-  if (careLevel === 'essential') {
-    rows.push({
-      sku: '⚠',
-      desc: 'NOTE: FortiCare Essential (-314-) is only available for renewal, not with initial hardware purchase.',
-      qty: null, kind:'note', note: 'Renewal only',
-    });
-  }
-  rows.push({
-    sku: careSku,
-    desc: `FortiCare ${careLabel} Support for ${m.id} — 24×7 TAC, firmware updates, hardware replacement`,
-    qty, kind:'req',
-    note: `${careLevel === 'essential' ? 'Renewal only — not with initial HW' : '24×7 TAC + RMA'} · co-term -DD`,
-  });
-
-  // FortiSASE subscription
-  if (incSase) {
-    rows.push({
-      sku: m.saseSku,
-      desc: `FortiSASE Subscription for ${m.id} — cloud managed FortiAP with SD-WAN bandwidth included. Enables SASE-managed deployment without FortiGate on-site.`,
-      qty, kind:'opt',
-      note: 'FortiSASE managed · bandwidth included',
-    });
-  }
-
-  // UTP Edge Services
-  if (incUtp) {
-    rows.push({
-      sku: 'FC-10-APGIS-768-02-DD',
-      desc: 'FortiAP G/K-Series UTP Edge Services — FortiGuard Universal Threat Protection: Application Control + Web Filtering. Applicable to FortiGate or FortiCloud managed G-Series and K-Series FortiAP.',
-      qty, kind:'opt',
-      note: 'G/K-Series models only · requires FortiGate or FortiCloud management',
-    });
-  }
-
-  // FortiEdge Cloud Management
-  if (incCloud) {
-    rows.push({
-      sku: 'FC-10-90AP1-639-02-DD',
-      desc: 'FortiEdge Cloud FortiAP Management License — full suite of FortiAP management features, 1-year log retention. FortiCare Premium included only when FortiEdge Cloud is the managing entity.',
-      qty, kind:'opt',
-      note: 'Cloud-managed · FortiCare only when FortiEdge Cloud manages unit',
-    });
-  }
-
-  // Presence Analytics
-  if (incPresence) {
-    rows.push({
-      sku: 'FC-10-FPCLD-169-02-DD',
-      desc: 'FortiCloud Presence Analytics License — location and presence analytics for FortiAP.',
-      qty, kind:'opt',
-      note: 'FortiCloud presence/location analytics',
-    });
-  }
-
-  // PoE Injector
-  if (poeModel !== 'none') {
-    const poe = POE_INJECTORS[poeModel];
-    rows.push({
-      sku: poeModel,
-      desc: `${poeModel} — ${poe.desc}`,
-      qty: poeQty, kind:'opt',
-      note: `${poeQty < qty ? `${poeQty} of ${qty} APs — remainder powered by PoE switch` : 'One per AP'}`,
-    });
-  }
-
-  _lastLabel = `${m.id} ×${qty} — ${m.wifi} ${m.mimo} ${careLabel}`;
-  _lastRows  = rows;
-  _lastMeta  = { model: m.id, qty, wifi: m.wifi, mimo: m.mimo, care: careLabel };
-  renderBOM(rows, _lastMeta);
+  _tried = true;
+  const r = buildRows();
+  showErrors(r.errors);
+  if (Object.keys(r.errors).length) return false;
+  _lastRows = r.rows; _lastLabel = r.label; _lastMeta = r.meta;
   return true;
 }
 
-function renderBOM(rows, meta) {
-  document.getElementById('bom-meta').innerHTML = [
-    { label:'Model',   value: meta.model },
-    { label:'Qty',     value: meta.qty },
-    { label:'Wi-Fi',   value: meta.wifi },
-    { label:'MIMO',    value: meta.mimo },
-    { label:'Support', value: meta.care },
-    { label:'SKU Suffix', value:'-DD (co-term)' },
-  ].map(m=>`<div class="bom-meta-item"><div class="ml">${m.label}</div><div class="mv">${m.value}</div></div>`).join('');
+function refresh() {
+  syncForm();
+  const r = buildRows();
+  _lastRows = r.rows;
+  if (_tried) showErrors(r.errors);
+  const first = Object.values(r.errors)[0];
+  renderLines($('out'), r.rows, { empty: first ? first + ' to see the part numbers.' : 'Nothing to add yet.' });
+  renderFoot(r.label, r.rows, first);
+  Object.keys(ADDONS).forEach(id => {
+    const parts = r.addonParts[id] || [];
+    $('sku-' + id).innerHTML = parts.length ? parts.map(p => skuHtml(p.sku) + (p.qty > 1 ? ` ×${p.qty.toLocaleString()}` : '')).join(', ') : '—';
+  });
+}
 
-  const tbody = document.getElementById('bom-tbody');
-  tbody.innerHTML = '';
-  let lines=0, totalQty=0;
-  for (const row of rows) {
-    const tr = document.createElement('tr');
-    if (row.section !== undefined) {
-      tr.className = 'rs';
-      tr.innerHTML = `<td colspan="5">${row.section}</td>`;
-    } else {
-      lines++;
-      if (typeof row.qty === 'number') totalQty += row.qty;
-      const bm={req:'<span class="br br-r">Required</span>',opt:'<span class="br br-o">Optional</span>',note:''};
-      tr.innerHTML = `<td><span class="sk">${row.sku}</span></td><td class="nc">${row.desc}</td><td class="qc">${row.qty??''}</td><td>${bm[row.kind]||''}</td><td class="nc">${row.note||''}</td>`;
-    }
-    tbody.appendChild(tr);
-  }
-  document.getElementById('bom-totals').innerHTML = `
-    <div class="tc"><div class="tl">Line Items</div><div class="tv">${lines}</div></div>
-    <div class="tc hi"><div class="tl">Total Units</div><div class="tv">${totalQty}</div></div>
-  `;
-  document.getElementById('bom-section').style.display='block';
-  document.getElementById('bom-section').scrollIntoView({behavior:'smooth',block:'start'});
-  document.getElementById('smsg').textContent='✓ BOM generated.';
-  document.getElementById('smsg').style.color='#2E7D32';
+function addToProjectBOM() {
+  if (!generateBOM()) { focusFirstError(); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:_lastLabel, rows:cartRowsFrom(_lastRows), meta:_lastMeta });
+  flashAdded($('add-btn'));
+  announce(`Added ${_lastLabel} to your BOM.`);
+  return true;
 }
 
 function resetForm() {
-  selectedModel = null;
-  document.querySelectorAll('.mc').forEach(c => c.classList.remove('selected'));
-  document.getElementById('f-qty').value = '1';
-  document.getElementById('f-care').value = 'premium';
-  document.getElementById('f-sase').checked = false;
-  document.getElementById('f-utp').checked = false;
-  document.getElementById('f-cloud').checked = false;
-  document.getElementById('f-presence').checked = false;
-  document.getElementById('f-poe').value = 'none';
-  document.getElementById('f-poe-qty').value = '1';
-  document.querySelector('label:has(#f-sase)').style.opacity = '1';
-  document.querySelector('label:has(#f-sase)').style.pointerEvents = '';
-  document.getElementById('row-utp').style.opacity = '1';
-  document.getElementById('row-utp').style.pointerEvents = '';
-  document.getElementById('bom-section').style.display = 'none';
-  document.getElementById('smsg').textContent = '';
-  document.querySelectorAll('.invalid').forEach(e => e.classList.remove('invalid'));
-  document.querySelectorAll('.err').forEach(e => e.style.display = 'none');
+  for (const f of FIELDS) {
+    const el = $(fid(f));
+    if (f.t === 'radio') selectRadio(el, null); else if (f.t === 'chk') el.checked = false; else el.value = f.val;
+  }
+  _tried = false; showErrors({});
+  refresh();
 }
 
-function copyTSV() {
-  const rows = document.querySelectorAll('#bom-table tbody tr');
-  const lines = ['Part Number\tDescription\tQty\tType\tNotes'];
-  rows.forEach(r => {
-    if (r.classList.contains('rs')) { lines.push(`\t${r.querySelector('td').textContent.trim()}\t\t\t`); }
-    else {
-      const c = r.querySelectorAll('td');
-      if (c.length >= 5) lines.push([c[0].textContent.trim(),c[1].textContent.trim(),c[2].textContent.trim(),c[3].textContent.trim(),c[4].textContent.trim()].join('\t'));
-    }
-  });
-  navigator.clipboard.writeText(lines.join('\n')).then(() => { document.getElementById('smsg').textContent='✓ Copied.'; document.getElementById('smsg').style.color='#2E7D32'; });
+function toggleCmp(btn) {
+  const rows = document.querySelectorAll('#cmp .cmp-extra'), show = rows[0].hidden;
+  rows.forEach(r => { r.hidden = !show; });
+  btn.textContent = show ? 'Show fewer rows' : btn.dataset.more;
+  btn.setAttribute('aria-expanded', String(show));
 }
 
-buildModelGrid();
+const _examples = {
+};
+const _exQty = {};
+function renderExamples() {
+  const el = $('ex-list'); if (!el) return;
+  el.innerHTML = Object.entries(_examples).map(([id, ex]) => {
+    const c = lineCounts(ex.rows);
+    return `<section class="card example-card" data-fb-role="example-card" data-example-id="${id}" aria-labelledby="h-ex-${id}">
+      <div class="card-h"><h2 id="h-ex-${id}">${esc(ex.title)}</h2><span class="card-m">${plural(c.lines, 'line item', 'line items')}</span></div>
+      <p>${esc(ex.scenario)}</p>
+      <ul class="lines edit" id="ex-${id}" aria-label="Part numbers in ${esc(ex.title)}"></ul>
+      <div class="acts">
+        <button type="button" class="tb-btn" data-fb-role="add-example" data-example-id="${id}" onclick="addExampleToProjectBOM('${id}')">${IC.plus}Add to BOM</button>
+        <button type="button" class="lnk" data-fb-role="reset-example" data-example-id="${id}" onclick="resetExample('${id}')">Reset quantities</button>
+      </div>
+    </section>`;
+  }).join('');
+  Object.entries(_examples).forEach(([id, ex]) => renderLines($('ex-' + id), ex.rows, { edit:id }));
+}
+function onExampleQty(inp) { (_exQty[inp.dataset.ex] ||= {})[inp.dataset.i] = Math.max(0, parseInt(inp.value, 10) || 0); }
+function readExampleRows(id) { const ex = _examples[id]; return ex ? ex.rows.map((r, i) => r.sku ? { ...r, qty: _exQty[id]?.[i] ?? r.qty } : r) : []; }
+function addExampleToProjectBOM(id) {
+  const ex = _examples[id]; if (!ex) return false;
+  const rows = cartRowsFrom(readExampleRows(id)).filter(r => r.qty > 0);
+  if (!rows.length) { announce('Set at least one quantity above zero.'); return false; }
+  toHub({ type:'FABRICBOM_ADD', product:PRODUCT, label:`${PRODUCT} · ${ex.title}`, rows, meta:{ buildId:BUILD_ID, source:'example', exampleId:id } });
+  flashAdded(document.querySelector(`[data-fb-role=add-example][data-example-id="${id}"]`));
+  announce(`Added ${ex.title} to your BOM.`);
+  return true;
+}
+function resetExample(id) { delete _exQty[id]; if (_examples[id]) renderLines($('ex-' + id), _examples[id].rows, { edit:id }); }
+
+// Build report (?qa=1): one entry per part number, from the same table the page orders from.
+const BUILD_REPORT = Object.entries(PN).map(([base, p]) => ({ sku: base + p[0], r: p[2] ? '⚠ ' + p[2] : '✓ exact', note: p[1] }));
+if (new URLSearchParams(location.search).get('qa') === '1') {
+  $('tab-buildreport').hidden = false;
+  $('br-list').innerHTML = BUILD_REPORT.map(x =>
+    `<li class="ln"><div class="ln-main"><span class="sk">${esc(x.sku)}</span><span class="ln-note">${esc(x.note)}</span><span class="ln-m"><span class="tag ${x.r[0] === '✓' ? 'k-ok' : 'k-warn'}">${esc(x.r)}</span></span></div></li>`).join('');
+}
+
+// For agents and tests: read the page and drive it without clicking.
+window.fabricbomPage = Object.freeze({
+  schemaVersion: '2.0.2',
+  product: PRODUCT,
+  buildId: BUILD_ID,
+  getMeta() { return JSON.parse($('fabricbom-page-meta').textContent); },
+  getState() {
+    const r = buildRows();
+    return {
+      activeTab: document.querySelector('[role="tab"][aria-selected="true"]')?.dataset.panel || null,
+      fields: Object.fromEntries(Object.keys(this.getMeta().form).map(id => {
+        const el = $(id);
+        return [id, el.matches('[role=radiogroup]') ? el.querySelector('[aria-checked="true"]')?.dataset.value ?? null : el.type === 'checkbox' ? el.checked : el.value];
+      })),
+      label: r.label, rows: r.rows.map(x => ({ ...x })), problems: { ...r.errors },
+    };
+  },
+  setTab(id) { switchTab(id); },
+  setField(id, value) {
+    const el = $(id); if (!el || el.getAttribute('aria-disabled') === 'true' || el.disabled) return false;
+    if (el.matches('[role=radiogroup]')) { const b = el.querySelector(`[role=radio][data-value="${value}"]:not([aria-disabled="true"])`); if (!b) return false; b.click(); return true; }
+    if (el.type === 'checkbox') el.checked = !!value; else el.value = String(value);
+    el.dispatchEvent(new Event(el.tagName === 'SELECT' || el.type === 'checkbox' ? 'change' : 'input', { bubbles:true }));
+    return true;
+  },
+  setModel(id) { return this.setField(MODEL_FIELD, id); },
+  setQuantity(n) { return this.setField(QTY_FIELD, n); },
+  setAddon(id, on) { return this.setField('addon-' + id, on); },
+  preview() { return generateBOM(); },
+  addToProject() { return addToProjectBOM(); },
+  reset() { resetForm(); },
+  listExamples() { return Object.keys(_examples); },
+  addExample(id) { return addExampleToProjectBOM(id); },
+});
+
+renderExamples();
+refresh();
 </script>
 </body>
 </html>
