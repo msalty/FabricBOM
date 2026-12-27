@@ -6,7 +6,7 @@
 
 ## Overview
 
-A FabricBOM plugin is a **single, self-contained HTML file** that can be installed by dragging it onto the Installed Plugins drop zone in the Saved Projects screen. Once installed, it appears as a first-class nav item in the sidebar and runs inside the main content iframe. Plugins share the app's origin and persist their data in the shared `toolbox_shared` IndexedDB so it is included in the app's **Backup All / Restore** flow on the Settings page.
+A FabricBOM plugin is a **single, self-contained HTML file** that can be installed by dragging it onto the Plugins drop zone in Settings. Once installed, it appears as a first-class nav item in the sidebar and runs inside the main content iframe. Plugins share the app's origin and persist their data in the shared `toolbox_shared` IndexedDB so it is included in the app's **Backup** flow on the Settings page.
 
 An alternative **external URL manifest** (`.json` file) is also supported for tools hosted on external servers, but these do not work offline.
 
@@ -481,7 +481,7 @@ tr.empty-row td { text-align: center; color: var(--c-text2); font-style: italic;
 
 ### Plugin Data — Use IndexedDB
 
-**All plugin data must be stored in the app's shared IndexedDB** (`toolbox_shared`, object store `datasets`), keyed with the prefix `plugin_data_<pluginname>`. This is required so that the **Backup All / Restore** flow on the Settings page (`index.html`) captures and restores your plugin's data alongside the rest of the app.
+**All plugin data must be stored in the app's shared IndexedDB** (`toolbox_shared`, object store `datasets`), keyed with the prefix `plugin_data_<pluginname>`. This is required so that the **Backup** flow on the Settings page (`index.html`) captures and restores your plugin's data alongside the rest of the app.
 
 Because plugins are loaded as Blob URLs derived from the app's origin, they share the origin with the host app and can open `toolbox_shared` directly. The `datasets` store is keyed by a string `key` field; the app already exports every record in that store as part of a backup, so anything you put there round-trips automatically.
 
@@ -601,7 +601,7 @@ function handleImport(event) {
 }
 ```
 
-> Per-plugin export/import is a convenience for moving data between installs. The app's **Backup All** in Settings already captures every `plugin_data_*` record automatically — you don't need to do anything beyond writing to IDB under the correct key prefix.
+> Per-plugin export/import is a convenience for moving data between installs. The app's **Download backup** in Settings already captures every `plugin_data_*` record automatically — you don't need to do anything beyond writing to IDB under the correct key prefix.
 
 Filename convention: `fabricbom-{pluginname}-YYYY-MM-DD.json`
 
