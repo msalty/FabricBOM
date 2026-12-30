@@ -1,7 +1,7 @@
 # Copyright and third-party notices
 
 FabricBOM
-Copyright (C) 2026 msalty
+Copyright (C) 2026 M. Soltesz (msalty)
 
 FabricBOM is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License, version 3, as published by the Free Software Foundation.
 

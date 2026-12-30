@@ -2,7 +2,7 @@
 
 The [license](LICENSE) covers FabricBOM's code. It doesn't give you rights to the FabricBOM name or logo. Under section 7(e) of the GNU AGPL, no trademark rights are granted.
 
-"FabricBOM" and the FabricBOM logo (the app icon and the FabricBOM wordmark), together "the marks", are trademarks of msalty, the project's owner. The official project is at:
+"FabricBOM" and the FabricBOM logo (the app icon and the FabricBOM wordmark), together "the marks", are trademarks of M. Soltesz (msalty), the project's owner. The official project is at:
 
 - https://github.com/msalty/FabricBOM
 - https://msalty.github.io/FabricBOM/
