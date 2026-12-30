@@ -2,7 +2,7 @@
 
 **Build Bills of Materials for Fortinet deployments, in your browser.**
 
-![License](https://img.shields.io/badge/license-MIT-green) ![PWA](https://img.shields.io/badge/PWA-installable-purple) ![Offline](https://img.shields.io/badge/works-offline-brightgreen)
+![License](https://img.shields.io/badge/license-AGPL--3.0-green) ![PWA](https://img.shields.io/badge/PWA-installable-purple) ![Offline](https://img.shields.io/badge/works-offline-brightgreen)
 
 **[Open FabricBOM](https://msalty.github.io/FabricBOM/)** · [Help](https://msalty.github.io/FabricBOM/docs/help-faq.html) · [Report a problem](https://github.com/msalty/FabricBOM/issues)
 
@@ -101,6 +101,8 @@ FabricBOM/
 ├── forti-icons/            # Product icons
 ├── js/xlsx.mini.min.js     # SheetJS, for Excel files
 ├── sw.js                   # Service worker, for offline use
+├── NOTICE.md               # Copyright and third-party notices
+├── TRADEMARKS.md           # Who can use the FabricBOM name and logo
 ├── llms.txt                # Notes on the code for AI tools
 └── tools/ordering-guides/  # Checks product pages against Fortinet's current guides
 ```
@@ -114,4 +116,8 @@ Every Monday, a GitHub workflow compares the product pages with Fortinet's curre
 
 ## License
 
-[MIT](LICENSE)
+FabricBOM's code is under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0-only). You can use, change and share it. If you distribute a modified version, or let people use one over a network, you have to offer them its source code under the same license.
+
+The FabricBOM name and logo aren't covered by the license. Public versions with changes need a different name: see the [trademark policy](TRADEMARKS.md).
+
+Third-party parts, including SheetJS and Fortinet's icons, keep their own terms: see the [notices](NOTICE.md). Versions published earlier under the MIT license stay under MIT.
