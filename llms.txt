@@ -10,6 +10,7 @@ FabricBOM is a single-page hub (`index.html`) that loads per-product configurato
 - [/docs/help-faq.html](docs/help-faq.html): user-facing help, searchable, one `<details>` per question
 - [/products/](products/): 40+ standalone per-product configurator pages, each loaded as an iframe child of the hub
 - [/README.md](README.md): full project README — features, supported products, architecture
+- [/LICENSE](LICENSE): AGPL-3.0-only; the name and logo are covered by [/TRADEMARKS.md](TRADEMARKS.md), third-party parts by [/NOTICE.md](NOTICE.md)
 - [/manifest.json](manifest.json): PWA manifest
 
 ## Workflow an agent should follow
