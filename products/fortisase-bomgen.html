@@ -259,12 +259,12 @@
 
   Open questions:
   - Guide R43 no longer mentions dedicated public IP addresses, FortiIdentity Cloud, FortiBranchSASE appliances, managed FortiAP or the FortiExtender 200F. All are still on the 2026Q4 price list, so the page keeps them, marked "price list only". Keep them here?
-  - The 500-user minimum for dedicated public IP addresses came from guide R42. Neither guide R43 nor the price list gives one. Kept until the owner decides.
-  - The Global Add-On (1136) is an add-on for Advanced and Comprehensive in guide R43. The guide doesn't say whether it is ordered per account or per user. The page orders one.
   - Guide R43 says the 1329 and 1389 bundles start at the 60G. The price list has them from the 70 series. The page follows the price list.
 
   Notes:
   - New in R43: the Application Connector (1272), and global access for Advanced.
+  - The 500-user minimum for dedicated public IP addresses came from guide R42. Neither guide R43 nor the price list gives one. Kept (owner's decision, 2027-01-02).
+  - The Global Add-On (1136) is ordered once per account (confirmed by the owner, 2027-01-02). Guide R43 doesn't say.
   - The guide prints its ID with an extra digit (202612018) and the date December 18, 2026. The ID is cited as printed.
   - Bundle codes follow the price list: 1337 and 1387 for models under the 70 series and older E models, 1329 and 1389 for the rest. 1387 and 1389 leave out FortiCare.
   - The price list has 4-address and 32-address part numbers; the page uses the larger one when it fits.
@@ -869,7 +869,7 @@
 <div class="addon-item" data-fb-role="addon-row" data-addon-id="glob" id="w-glob" data-w>
 <label class="addon"><input type="checkbox" id="addon-glob" data-fb-role="addon" data-addon-id="glob" onchange="refresh()"><span class="addon-label">Global access</span></label>
 <p class="addon-desc">Opens every current and future location.</p>
-<p class="addon-constraint"><i data-ic="warn"></i><span>Needs Advanced or Comprehensive.</span></p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Needs Advanced or Comprehensive. One per account.</span></p>
 <p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-glob">—</span></p>
 </div>
 <div class="addon-item" data-fb-role="addon-row" data-addon-id="ramp" id="w-ramp" data-w>
@@ -1463,7 +1463,7 @@ const ADDONS = {
   ip: (v, add) => { add('Add-ons', 'FC2-10-EMS05-658-02', Math.floor(v.ip / 32), 'opt', '32 addresses each'); add('Add-ons', 'FC1-10-EMS05-658-02', Math.ceil((v.ip % 32) / 4), 'opt', '4 addresses each'); },
   loc: (v, add) => add('Add-ons', `FC1-10-EMS05-${v.locp ? 766 : 752}-02`, v.loc, 'opt', 'One per location'),
   locp: () => {},
-  glob: (v, add) => add('Add-ons', 'FC-10-EMS05-1136-02', 1, 'opt'),
+  glob: (v, add) => add('Add-ons', 'FC-10-EMS05-1136-02', 1, 'opt', 'One per account'),
   ramp: (v, add) => add('Add-ons', `FC1-10-EMS05-${v.rampp ? 770 : 769}-02`, v.ramp, 'opt', 'One per location'),
   rampp: () => {},
   fic: (v, add) => add('Subscriptions', `FC${band(v.users, [[25, 1], [500, 2], [2000, 3], [10000, 4]])}-10-IDCLD-445-02`, v.users, 'opt', 'One per user'),
