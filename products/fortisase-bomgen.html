@@ -258,11 +258,11 @@
   ✓  exact                           FP-10-QSSASE-DP2-00
 
   Open questions:
-  - Guide R43 no longer mentions dedicated public IP addresses, FortiIdentity Cloud, FortiBranchSASE appliances, managed FortiAP or the FortiExtender 200F. All are still on the 2026Q4 price list, so the page keeps them, marked "price list only". Keep them here?
   - Guide R43 says the 1329 and 1389 bundles start at the 60G. The price list has them from the 70 series. The page follows the price list.
 
   Notes:
   - New in R43: the Application Connector (1272), and global access for Advanced.
+  - Guide R43 no longer mentions dedicated public IP addresses, FortiIdentity Cloud, FortiBranchSASE appliances, managed FortiAP or the FortiExtender 200F. All are still on the 2026Q4 price list, so the page keeps them, marked "price list only" (owner's decision, 2027-01-02).
   - The 500-user minimum for dedicated public IP addresses came from guide R42. Neither guide R43 nor the price list gives one. Kept (owner's decision, 2027-01-02).
   - The Global Add-On (1136) is ordered once per account (confirmed by the owner, 2027-01-02). Guide R43 doesn't say.
   - The guide prints its ID with an extra digit (202612018) and the date December 18, 2026. The ID is cited as printed.
@@ -849,7 +849,7 @@
 <div class="addon-item" data-fb-role="addon-row" data-addon-id="ip" id="w-ip" data-w>
 <label class="addon" for="f-ip"><span class="addon-label">Dedicated public IP addresses</span></label>
 <p class="addon-desc">Your own internet addresses, so partners can recognize your traffic.</p>
-<p class="addon-constraint"><i data-ic="warn"></i><span>Needs 500 users. One address is included.</span></p>
+<p class="addon-constraint"><i data-ic="warn"></i><span>Needs 500 users. One address is included. Each FC1-10-EMS05-658-02-DD adds 4 more, and each FC2-10-EMS05-658-02-DD adds 32.</span></p>
 <div class="addon-ctl"><div class="step"><button type="button" aria-label="Fewer Dedicated public IP addresses" onclick="stepQty('f-ip',-4)">−</button><input id="f-ip" type="number" inputmode="numeric" min="0" max="400" value="0" data-fb-role="addon" data-addon-id="ip" oninput="refresh()"><button type="button" aria-label="More Dedicated public IP addresses" onclick="stepQty('f-ip',4)">+</button></div></div>
 <p class="addon-sku">Part number <span data-fb-role="addon-sku" class="addon-sku-code" id="sku-ip">—</span></p>
 </div>
